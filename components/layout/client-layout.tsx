@@ -140,7 +140,6 @@ function ClientLayoutContent({
         canUseAnalytics={!isEuropeanCountry || canUseAnalytics}
         canUseMarketing={canUseMarketing}
       />
-      {!isPromotionExcludedPage && promotionReady && annual.ready && !annual.offer && <EnterpriseUnlimitedEntrySequence />}
       
       {/* Cookie Consent Banner - 仅在欧洲且未同意、且语言弹窗已关闭后展示 */}
       {hasConsent === false && isEuropeanCountry && !languagePromptOpen && (
