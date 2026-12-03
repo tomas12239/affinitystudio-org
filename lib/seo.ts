@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
 import { locales } from "@/i18n/locale";
 
-export const BASE_URL = (
+const rawBaseUrl = (
   process.env.NEXT_PUBLIC_BASE_URL || "https://www.affinitystudio.org"
 ).replace(/\/+$/, "");
+
+export const BASE_URL =
+  process.env.NODE_ENV === "production" && /^https?:\/\/(localhost|127\.0\.0\.1)(:|\/|$)/i.test(rawBaseUrl)
+    ? "https://www.affinitystudio.org"
+    : rawBaseUrl;
 
 export const SITE_NAME = "AffinityStudio";
 export const SITE_BRAND_LABEL = "Affinity Studio";
