@@ -1,0 +1,70 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# testing
+/coverage
+/playwright-report/
+/test-results/
+
+# next.js
+/.next/
+/.next-dev/
+/.generated/
+/public/_tools/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# macOS resource fork files
+._*
+
+# backup files
+*.bak
+*.bak2
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/.codex-backups/
+/.playwright-mcp/
+/tmp/
+/docs/
+
+# local env files
+.env
+.env.local
+.env.development
+.env.production
+.env.cloudflare.build
+
+# local deployment and payment-provider state
+wrangler.toml
+.clink/
+
+# vercel
+.vercel
+.tmp
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+Makefile
+supabasedev.log
+.open-next/
+.wrangler/
+supabase/.temp/
+
+# Browser tool installer local backups
+.browser-image-tools-backup/

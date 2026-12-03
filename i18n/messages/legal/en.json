@@ -1,0 +1,28 @@
+{
+  "lastUpdated": "December 3, 2026",
+  "atAGlanceLabel": "At a Glance",
+  "relatedTitle": "Related Trust & Legal Policies",
+  "supportEmail": "support@affinitystudio.org",
+  "links": [
+    {
+      "href": "/privacy-policy/",
+      "label": "Privacy Policy"
+    },
+    {
+      "href": "/terms-of-service/",
+      "label": "Terms of Service"
+    },
+    {
+      "href": "/refund-policy/",
+      "label": "Refund Policy"
+    },
+    {
+      "href": "/cookie-policy/",
+      "label": "Cookie Policy"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact Support"
+    }
+  ]
+}

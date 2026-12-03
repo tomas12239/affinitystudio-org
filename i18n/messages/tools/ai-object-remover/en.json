@@ -1,0 +1,100 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "AI Object & Watermark Remover — AffinityStudio",
+    "description": "Erase distracting wires, blemishes, clutter, and overlays with AffinityStudio AI object remover online. Context-aware browser retouching with natural texture."
+  },
+  "hero": {
+    "badge": "Context-Aware Inpainting",
+    "h1": "Affinity Studio AI Object Remover",
+    "subtitle": "Brush over power lines, background passersby, date stamps, or studio clutter and reconstruct surrounding grain, brick, skin, and lighting cleanly."
+  },
+  "steps": {
+    "title": "How to erase unwanted objects cleanly in three steps",
+    "items": [
+      {
+        "number": "01",
+        "title": "Load your photo into the cleanup canvas",
+        "description": "Drop any JPG, PNG, or WebP image into the interactive tool above. Zoom or adjust brush radius to match the distraction size."
+      },
+      {
+        "number": "02",
+        "title": "Paint slightly past the object boundary",
+        "description": "Include cast shadows and a narrow halo around the unwanted element so the inpainting engine blends surrounding surfaces seamlessly."
+      },
+      {
+        "number": "03",
+        "title": "Run context-aware fill and export",
+        "description": "Review the reconstructed area at full zoom, run a quick second pass on stubborn edges if needed, and download your clean PNG."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Common retouching fixes handled directly in the browser",
+    "intro": "Instead of clone-stamping repeating patterns by hand, context-aware browser cleanup infers lighting gradients and surface texture from neighboring pixels.",
+    "items": [
+      {
+        "title": "Travel & architectural photography",
+        "description": "Clear stray tourists, exit signs, trash bins, and overhead cables without distorting building lines."
+      },
+      {
+        "title": "Product & real-estate listings",
+        "description": "Remove tripod legs, floor cords, reflections, and temporary price stickers before publishing listings."
+      },
+      {
+        "title": "Portrait blemish & stray-item cleanup",
+        "description": "Eliminate lint on dark jackets, dust specks, or background clutter while preserving real skin grain."
+      },
+      {
+        "title": "Legacy date stamps & draft overlays",
+        "description": "Clean timestamp imprints or your own draft markers from personal archives you have rights to edit."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "AI context-aware erasure vs manual clone stamp",
+    "leftTitle": "AffinityStudio Object Remover",
+    "leftPoints": [
+      "Generates non-repeating texture across textured walls, foliage, and sky",
+      "Matches local brightness gradients automatically",
+      "Single brush pass for wires, signs, and background clutter",
+      "Works directly inside the browser with zero setup"
+    ],
+    "rightTitle": "Manual Clone Stamp Tool",
+    "rightPoints": [
+      "Frequently leaves visible repeating stamp patterns on skies or concrete",
+      "Requires sampling multiple source points and adjusting hardness",
+      "Slower for removing overlapping shadows and diagonal lines",
+      "Useful mainly for geometric pattern duplication"
+    ]
+  },
+  "callout": {
+    "title": "Respect copyright and licensing rights",
+    "body": "Only remove overlays, timestamps, or marks from photographs you own or have explicit permission to edit. AffinityStudio prohibits using cleanup tools to strip third-party copyright notices from unlicensed stock imagery."
+  },
+  "limits": {
+    "title": "Honest boundaries to keep in mind",
+    "points": [
+      "Removing a massive object that covers > 40% of a complex face or intricate lettering may require a prompt-guided edit in the main AI Photo Editor.",
+      "Always brush over the shadow cast by an object as well as the object itself so no orphan shadow remains."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Why should I paint slightly outside the object I want to erase?",
+      "answer": "Including a thin margin around the distraction removes edge color fringe and cast shadows, giving the inpainting model clean neighboring pixels to sample."
+    },
+    {
+      "question": "Can I erase multiple distractions in the same photo?",
+      "answer": "Yes. Either brush several small items in one pass or run sequential passes for overlapping elements like power lines crossing a roof."
+    },
+    {
+      "question": "Will erasing an object reduce my image sharpness?",
+      "answer": "No. Pixels outside your painted mask remain untouched, keeping the rest of your photograph at its original detail."
+    },
+    {
+      "question": "What if I want to replace an object with something new instead of erasing it?",
+      "answer": "Use the main Affinity Studio AI Photo Editor on the homepage and describe the replacement item in a natural-language prompt."
+    }
+  ]
+}

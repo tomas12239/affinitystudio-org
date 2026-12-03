@@ -1,0 +1,47 @@
+:root {
+  /* AffinityStudio Obsidian + Electric Lime editorial darkroom system */
+  --background: 0 0% 2%;
+  --foreground: 36 16% 95%;
+  --card: 30 6% 9%;
+  --card-foreground: 36 16% 95%;
+  --popover: 30 6% 8%;
+  --popover-foreground: 36 16% 95%;
+  --primary: 95 82% 70%;
+  --primary-foreground: 100 22% 7%;
+  --secondary: 30 6% 14%;
+  --secondary-foreground: 36 14% 92%;
+  --muted: 30 5% 13%;
+  --muted-foreground: 30 6% 65%;
+  --accent: 95 45% 16%;
+  --accent-foreground: 95 82% 78%;
+  --destructive: 0 72.2% 54%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 30 6% 18%;
+  --input: 30 6% 20%;
+  --ring: 95 82% 70%;
+  --radius: 0.75rem;
+  --chart-1: 95 82% 70%;
+  --chart-2: 192 95% 55%;
+  --chart-3: 271 80% 65%;
+  --chart-4: 350 85% 65%;
+  --chart-5: 42 94% 58%;
+
+  --affinity-obsidian: #050505;
+  --affinity-charcoal: #141312;
+  --affinity-surface: #1b1917;
+  --affinity-cream: #ece7de;
+  --affinity-cream-ink: #121110;
+  --affinity-lime: #a7f175;
+  --affinity-lime-hover: #baf690;
+  --affinity-cyan: #00d4ff;
+
+  --gradient-1: linear-gradient(135deg, #050505 0%, #141312 52%, #080807 100%);
+  --gradient-2: linear-gradient(45deg, #050505 0%, #171513 55%, #0a0a09 100%);
+  --gradient-3: linear-gradient(180deg, #050505 0%, #141312 50%, #050505 100%);
+  --gradient-4: linear-gradient(225deg, #050505 0%, #1a1816 45%, #050505 100%);
+  --hero-gradient: radial-gradient(circle at 50% 0%, rgba(167, 241, 117, 0.12), transparent 42%), linear-gradient(180deg, #050505 0%, #0e0d0c 58%, #050505 100%);
+}
+
+.dark {
+  color-scheme: dark;
+}

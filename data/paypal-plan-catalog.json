@@ -1,0 +1,73 @@
+{
+  "catalogVersion": 4,
+  "paypalProductName": "AffinityStudio Subscriptions v4",
+  "paypalProductDescription": "AffinityStudio fixed-price subscription plans v4",
+  "plans": [
+    {
+      "planKey": "starter_monthly_2990_v4",
+      "productId": "starter_monthly",
+      "priceTier": null,
+      "name": "AffinityStudio | Basic Monthly $29.90 | v4",
+      "amount": 2990,
+      "credits": 1100,
+      "currency": "usd",
+      "interval": "MONTH",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_monthly_7990_v4",
+      "productId": "pro_monthly",
+      "priceTier": null,
+      "name": "AffinityStudio | Professional Monthly $79.90 | v4",
+      "amount": 7990,
+      "credits": 3500,
+      "currency": "usd",
+      "interval": "MONTH",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "business_monthly_19990_v4",
+      "productId": "business_monthly",
+      "priceTier": null,
+      "name": "AffinityStudio | Enterprise Monthly $199.90 | v4",
+      "amount": 19990,
+      "credits": 10000,
+      "currency": "usd",
+      "interval": "MONTH",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "starter_yearly_28680_v4",
+      "productId": "starter_yearly",
+      "priceTier": null,
+      "name": "AffinityStudio | Basic Yearly $286.80 | v4",
+      "amount": 28680,
+      "credits": 13200,
+      "currency": "usd",
+      "interval": "YEAR",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "pro_yearly_67080_v4",
+      "productId": "pro_yearly",
+      "priceTier": null,
+      "name": "AffinityStudio | Professional Yearly $670.80 | v4",
+      "amount": 67080,
+      "credits": 42000,
+      "currency": "usd",
+      "interval": "YEAR",
+      "intervalCount": 1
+    },
+    {
+      "planKey": "business_yearly_143880_v4",
+      "productId": "business_yearly",
+      "priceTier": null,
+      "name": "AffinityStudio | Enterprise Yearly $1,438.80 | v4",
+      "amount": 143880,
+      "credits": 120000,
+      "currency": "usd",
+      "interval": "YEAR",
+      "intervalCount": 1
+    }
+  ]
+}

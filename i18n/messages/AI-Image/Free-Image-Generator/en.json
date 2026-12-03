@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "Free AI Image Generator & Editor No Sign Up, No Limits",
+    "description": "Generate and edit AI images online for free. No sign up, no login, no payment. Try prompts, edit images, switch sizes, and download what you like.",
+    "keywords": "free AI image generator, unlimited AI image generator, AI image generator no login, free text to image, online AI image generator"
+  },
+  "nav": {
+    "title": "Free AI Image Generator",
+    "short_title": "Free AI Image",
+    "standard_title": "AI Image"
+  },
+  "generator": {
+    "badge": "Free AI Image",
+    "hero_title": "Free AI Image Generator & Editor No Sign Up, No Limits",
+    "description": "Create free AI images instantly, no sign up or payment.",
+    "panel_title": "Text to Image",
+    "panel_description": "Prompt-to-image with backup models.",
+    "model_label": "Model",
+    "model_placeholder": "Select a model",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Describe the image you want to generate...",
+    "aspect_ratio_label": "Aspect ratio",
+    "aspect_ratios": {
+      "1_1": "Square (1:1)",
+      "9_16": "Portrait (9:16)",
+      "16_9": "Landscape (16:9)"
+    },
+    "fixed_ratio_note": "This model uses its own fixed output size.",
+    "generate_button": "Generate Image",
+    "generating_button": "Generating...",
+    "success": "Image generated successfully!",
+    "result_title": "Your Generated Image",
+    "model_used": "Generated with {model}",
+    "result_loading_title": "Generating image...",
+    "result_loading": "The free model may need a short cold start or queue wait during busy periods.",
+    "hf": {
+      "guest_status": "Guest GPU · 2 min/day",
+      "guest_summary": "Connect Hugging Face for more daily GPU time and higher queue priority.",
+      "failure_connect_prompt": "Connect Hugging Face to continue generating with your own GPU quota.",
+      "connected_as": "HF connected · @{username}",
+      "connected_summary": "Your Hugging Face GPU quota and queue priority are active.",
+      "connect_button": "Connect HF",
+      "connected_button": "HF Connected",
+      "connecting": "Connecting...",
+      "disconnect": "Disconnect",
+      "loading_connected": "Using your Hugging Face GPU quota",
+      "loading_guest": "Using guest Hugging Face GPU access",
+      "connected_success": "Hugging Face connected successfully.",
+      "disconnected_success": "Hugging Face disconnected.",
+      "connection_failed": "Could not connect Hugging Face. Please try again.",
+      "popup_blocked": "Allow pop-ups to connect your Hugging Face account.",
+      "not_configured": "Hugging Face connection is not configured yet."
+    },
+    "download": "Download",
+    "new_image": "New Image",
+    "errors": {
+      "prompt_required": "Enter a prompt.",
+      "prompt_too_long": "Shorten your prompt.",
+      "generation_failed": "Couldn't generate. Switch models and retry.",
+      "quota": "Free capacity is used up. Try again later.",
+      "busy": "Models are busy. Switch models or try later.",
+      "nsfw": "Revise your prompt and retry.",
+      "timeout": "Model is starting. Retry soon or switch models.",
+      "network": "Connection lost. Check your network and retry.",
+      "model_unavailable": "This model changed. Switch models.",
+      "image_parse": "Couldn't read the image. Re-upload or switch models.",
+      "download_failed": "Download failed. Try again.",
+      "image_required": "Upload an image to edit.",
+      "image_type": "Use PNG, JPG, or WebP.",
+      "image_too_large": "Image must be under 8MB.",
+      "hf_connection_expired": "Your Hugging Face connection has expired. Reconnect HF and try again.",
+      "hf_quota_exhausted": "Your Hugging Face GPU quota is used up for now. Wait for it to reset or continue with guest access.",
+      "daily_limit_exceeded": "Today's 10 free generations are used. Upgrade to continue."
+    },
+    "tabs": {
+      "text_to_image": "Text to Image",
+      "ai_image_editor": "AI Image Editor"
+    },
+    "editor_panel_description": "Upload an image and tell the AI what to change.",
+    "editor_image_label": "Reference image",
+    "editor_image_upload_text": "Click to upload an image to edit",
+    "editor_prompt_placeholder": "Describe the edit, style, or change you want...",
+    "editor_hint": "Use the editor tab for quick prompt edits, style tests, and small changes without logging in.",
+    "editor_button": "Generate Image",
+    "image_formats": "PNG, JPG or WEBP, up to 8MB"
+  },
+  "how_it_works": {
+    "title": "How to Use the Free AI Image Generator",
+    "description": "Write a prompt, pick a size, and generate an AI image in seconds.",
+    "steps": {
+      "prompt": {
+        "title": "Write your prompt",
+        "description": "Tell the AI what you want to see. Include the subject, style, mood, or any details that matter."
+      },
+      "generate": {
+        "title": "Pick a size and generate",
+        "description": "Choose square, portrait, or landscape. Hit generate and the free model makes your image."
+      },
+      "download": {
+        "title": "Download the result",
+        "description": "Check the result, download your image, or change the prompt to try a different version."
+      }
+    }
+  },
+  "features": {
+    "title": "Why Use This Free AI Image Generator",
+    "description": "Create AI images from text in seconds — no login, no payment, no limits.",
+    "features": {
+      "no_account": {
+        "title": "No Login Required",
+        "description": "Start generating right away. No email, no password, no payment required."
+      },
+      "multi_model": {
+        "title": "More Ways to Keep Going",
+        "description": "If one free route is busy, the generator automatically switches to another so you can keep creating."
+      },
+      "fast_previews": {
+        "title": "Quick Image Tests",
+        "description": "Test different subjects, styles, and colors quickly. Keep generating until the result matches what you imagined."
+      },
+      "aspect_ratios": {
+        "title": "Useful Aspect Ratios",
+        "description": "Generate square, portrait, or landscape images depending on where you plan to use them."
+      }
+    }
+  },
+  "cta": {
+    "title": "Want a More Stable Creative Workspace?",
+    "description": "For saved history, premium models, and a more consistent image workflow, check out AffinityStudio.",
+    "button": "Open AffinityStudio"
+  },
+  "faq": {
+    "title": "Free AI Image Generator FAQ",
+    "description": "Quick answers about using the free AI image generator without logging in.",
+    "cta_title": "Ready to Generate an Image?",
+    "cta_description": "Enter a prompt, choose a size, and create an image for free.",
+    "cta_button": "Generate Image",
+    "questions": [
+      {
+        "question": "Is this AI image generator really free?",
+        "answer": "Yes — completely free. Just open the page, type a prompt, and start generating. No login required and no fixed daily limit."
+      },
+      {
+        "question": "Do I need an account?",
+        "answer": "Not at all. Just enter a prompt and start generating — no email, no password, no account needed."
+      },
+      {
+        "question": "Can I edit an existing image?",
+        "answer": "Absolutely. Switch to the AI Image Editor tab, upload a PNG, JPG, or WEBP image, and tell the AI what you'd like to change."
+      },
+      {
+        "question": "Why did my image fail to generate?",
+        "answer": "Free models can be busy during peak times. Your prompt may also be flagged by safety filters — try rewording it and try again."
+      },
+      {
+        "question": "What should I write in the prompt?",
+        "answer": "Describe the image you have in mind. Include the subject, style, lighting, colors, and any specific details to get the best result."
+      }
+    ]
+  }
+}

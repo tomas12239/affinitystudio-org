@@ -1,0 +1,31 @@
+{
+  "source_commit": "a085cf6159950dd1ed62a0a8e8209bc4832b5036",
+  "prefix": "phototea_",
+  "brand": "phototea",
+  "files": {
+    "lib/browser-tool-telemetry.ts": "82ae05832e76f144d7555da84e2ef01fd23565eeb69963c1e04354f841d013f0",
+    "lib/browser-image-upscaler.ts": "1c0821989f6fa121a539d5cfb3674f485dcb61f5508f5771b882ef8f0af92533",
+    "lib/browser-tool-workers.ts": "e35c91eb45e80379bdf4897899ade27d60fc3af4281705ef7da12fb2b37a6c31",
+    "data/query_browser_tool_events.sql": "cb3823c113c2ab266d2ce30a1cef6a86b7ffa5a254fe32cd627298013b7ec179",
+    "data/migrate_browser_tool_events.sql": "9a6a1656e6fdcf1131bd9ba5aea5b69010815127912d5bcb3d6403ce97e8186d",
+    "public/workers/browser-image-tools-background-remover.js": "990b5a3c9a930acdc447e14ac9d9008b6ae830713f899b4356619a2e7cf94e11",
+    "public/workers/browser-image-tools-image-cleanup.js": "041676ced251d7884ba12f13bf2834550a0ceeaf5f7b9c7fbeeccbe7c64a7ce9",
+    "public/browser-tools/THIRD_PARTY_NOTICES.md": "4116efc84f794b79b37c3fa74b7576169ea4d0223872b6e8a56efad3be11dee3",
+    "public/models/background-remover/NOTICE.txt": "c2dc198ce24ed2a562b0516a6dd150f9c3b2901b52c33ba80c9ebc5a64d0bfe6",
+    "public/models/background-remover/u2netp.onnx": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
+    "public/models/background-remover/runtime/ort-wasm-simd-threaded.wasm": "d1ab1b94b16a65b29d710d0b587b29e7bed336827577623913479b8afe8113e6",
+    "public/models/background-remover/runtime/ort.wasm.min.js": "ea3a767b15df7dbe3d695ec9c182ca0f15b2ce7750156c6b70276e11c28997f0",
+    "public/models/background-remover/runtime/ort-wasm-simd-threaded.mjs": "0a1e718d99c41b22c21f2520ff4f9e883a6b5533856e398d21816ee8eb8185d3",
+    "components/blocks/browser-image-tools/index.tsx": "addc3ae63c4c9433d4ce9226c41e9d32cb455419bb300836bea086e50337d8b1",
+    "components/blocks/browser-image-tools/cutout-editor.tsx": "f4e96c426a821648b41927611b02e8569d10268cbd19b4fad7ace603f97da542",
+    "app/api/browser-image-tools/events/route.ts": "7d03b5b0cda33c652d973c6aef7ec7477f56e509d515ae09b5cfe29bd4ea9c34",
+    "lib/browser-image-tools-server.ts": "66fba8a7618ee104d631fcddbc96eb9de34badd7c72c6789453c5613f2f1297f",
+    "components/blocks/browser-image-tools/tools-tabs.tsx": "3e898cd1335d1e12c31656cb92454c3f46f64cb32fcc654f7a11cef7e0c678ad",
+    "app/[locale]/(default)/tools/free-image-tools/page.tsx": "351b5ead6cbfafb452dd256c2e16f7ce29dbbd5c1a018ceec3184d6315235255",
+    "i18n/messages/en.json": "cc799cde565da1ad809c29ef851b8553450e615e6bae6c2d70f1d393a87b5d41",
+    "components/blocks/browser-image-tools/navigation.tsx": "9b7f6b10e8dc82c770d9a118527e1d4b3ff7f6daba0cc7f84bc2f3025440b14f",
+    "tests/browser-image-tools.test.mjs": "f292e5f527c3944b4004b7f2841d4d4feba5df1f1e3413c07faa9414b42d347a",
+    "tests/browser-upscale-auto-fit.test.mjs": "ac7f4c5185fac3e92252f987bd4aa3363559023e2b24763882db33f582ec40a3"
+  },
+  "site_adapter": true
+}

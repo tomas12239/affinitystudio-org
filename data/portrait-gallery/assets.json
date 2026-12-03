@@ -1,0 +1,250 @@
+{
+  "jp-natural": {
+    "src": "/imgs/portraits/3d3c5e4cb79e074e71fb.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in an ivory off-shoulder knit top beside a sunlit window",
+    "title": "Morning light",
+    "style": "Soft daylight"
+  },
+  "jp-night": {
+    "src": "/imgs/portraits/022bd6a238ce033d6e1b.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in a black evening dress against city lights",
+    "title": "After dark",
+    "style": "City lights"
+  },
+  "jp-coast": {
+    "src": "/imgs/portraits/30735cbe24bb8216d8d8.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in a linen shirt, emerald skirt and straw hat on a coastal promenade",
+    "title": "Coastal escape",
+    "style": "Resort editorial"
+  },
+  "jp-evening": {
+    "src": "/imgs/portraits/cfddcf6b790e27b403d1.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in a high-neck champagne blouse in a warm wood lounge",
+    "title": "Golden hour",
+    "style": "Silk & warm light"
+  },
+  "jp-studio": {
+    "src": "/imgs/portraits/648b6583fa2a4c4f1876.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in a black sleeveless top and cream trousers in a studio",
+    "title": "Quiet confidence",
+    "style": "Studio portrait"
+  },
+  "kr-studio": {
+    "src": "/imgs/portraits/1d829737e9b2be907055.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in a burgundy off-shoulder cocktail dress against a studio backdrop",
+    "title": "Velvet mood",
+    "style": "Studio glamour"
+  },
+  "kr-rooftop": {
+    "src": "/imgs/portraits/7d214dda4268d7c212b1.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in a cream blazer and black camisole on a rooftop at sunset",
+    "title": "Skyline glow",
+    "style": "Sunset editorial"
+  },
+  "kr-summer": {
+    "src": "/imgs/portraits/a7f400dea77b34fe648d.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in a white crop top and linen trousers on a seaside terrace",
+    "title": "Summer muse",
+    "style": "Natural light"
+  },
+  "kr-evening": {
+    "src": "/imgs/portraits/7cb008e9102333db5796.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in a high-neck black dress with soft studio rim lighting",
+    "title": "Midnight elegance",
+    "style": "Evening portrait"
+  },
+  "kr-casual": {
+    "src": "/imgs/portraits/dd7497dfe6a42048e35d.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in a blush off-shoulder knit top at a sunlit cafe",
+    "title": "Slow mornings",
+    "style": "Lifestyle portrait"
+  },
+  "west-coast": {
+    "src": "/imgs/portraits/1c4b3efa53f2ca291cae.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult blonde woman in a white linen shirt and navy trousers by the coast",
+    "title": "Riviera days",
+    "style": "Resort editorial"
+  },
+  "west-studio": {
+    "src": "/imgs/portraits/d5511c05237416cbed75.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult auburn-haired woman in a black cashmere sweater in a warm studio",
+    "title": "Modern classic",
+    "style": "Studio portrait"
+  },
+  "west-city": {
+    "src": "/imgs/portraits/b7b0231458eb3ae16b95.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult woman in an emerald blouse and cream trousers on a city rooftop",
+    "title": "Emerald evening",
+    "style": "City editorial"
+  },
+  "west-evening": {
+    "src": "/imgs/portraits/98c8a50c1fdbedd5ca9e.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult brunette woman in a red satin dress on a balcony at blue hour",
+    "title": "Red afterglow",
+    "style": "Evening portrait"
+  },
+  "west-natural": {
+    "src": "/imgs/portraits/6740a7637b26007b0ec7.webp",
+    "width": 1122,
+    "height": 1402,
+    "alt": "AI-generated concept: Adult curly-haired woman in an ivory linen dress in a sunlit garden",
+    "title": "Sun-kissed",
+    "style": "Garden portrait"
+  },
+  "swim-blue": {
+    "src": "/imgs/portraits/c3475e1a3414b247fe79.webp",
+    "width": 960,
+    "height": 1440,
+    "alt": "AI-generated concept: Adult fictional woman in a blue bikini and sunglasses on a beach, with a vintage film texture",
+    "title": "Blue summer",
+    "style": "Swimwear · AI stock"
+  },
+  "swim-floral": {
+    "src": "/imgs/portraits/47af283aa5b35aca78c6.webp",
+    "width": 960,
+    "height": 960,
+    "alt": "AI-generated concept: Adult fictional woman smiling in a floral bikini on a beach, with a vintage film texture",
+    "title": "Summer smile",
+    "style": "Swimwear · AI stock"
+  },
+  "download-oct13-01": {
+    "src": "/imgs/portraits/bb394492d82cb675f44d.webp",
+    "width": 1440,
+    "height": 810,
+    "alt": "Woman in a pale bikini reclining beside tropical plants",
+    "title": "Poolside light",
+    "style": "Poolside portrait"
+  },
+  "download-oct13-02": {
+    "src": "/imgs/portraits/c289ca0637120bfff731.webp",
+    "width": 1440,
+    "height": 810,
+    "alt": "Woman in a pink bikini beside a rooftop pool",
+    "title": "Pink summer",
+    "style": "Poolside style"
+  },
+  "download-oct13-03": {
+    "src": "/imgs/portraits/684854e53d5a5a62f547.webp",
+    "width": 1440,
+    "height": 810,
+    "alt": "Woman in black lingerie and a jacket in a dimly lit lounge",
+    "title": "Evening lounge",
+    "style": "Dark editorial"
+  },
+  "download-oct13-04": {
+    "src": "/imgs/portraits/2320671e7809ea942aed.webp",
+    "width": 1440,
+    "height": 810,
+    "alt": "Woman in a gold evening dress in a warm hallway",
+    "title": "Golden evening",
+    "style": "Evening fashion"
+  },
+  "download-oct13-05": {
+    "src": "/imgs/portraits/02deb64596f8759190b6.webp",
+    "width": 1440,
+    "height": 810,
+    "alt": "Woman in a white bodysuit beside a sunlit window",
+    "title": "Window light",
+    "style": "Soft portrait"
+  },
+  "download-oct13-06": {
+    "src": "/imgs/portraits/083503825caa6e172f8f.webp",
+    "width": 1440,
+    "height": 810,
+    "alt": "Woman in a pale pink bikini reclining indoors",
+    "title": "Soft pink",
+    "style": "Indoor portrait"
+  },
+  "download-oct13-07": {
+    "src": "/imgs/portraits/aafcd0b0e7a18603fda9.webp",
+    "width": 640,
+    "height": 480,
+    "alt": "Purple-haired woman in a white shirt in an art studio",
+    "title": "Creative studio",
+    "style": "Artist portrait"
+  },
+  "download-oct13-08": {
+    "src": "/imgs/portraits/235cbd1e1a6361791cbc.webp",
+    "width": 640,
+    "height": 480,
+    "alt": "Woman in black athletic clothing in a bright studio",
+    "title": "Studio movement",
+    "style": "Fitness portrait"
+  },
+  "download-oct13-09": {
+    "src": "/imgs/portraits/d7b87ecbc5734cb58531.webp",
+    "width": 640,
+    "height": 480,
+    "alt": "Woman in a black jacket under a studio spotlight",
+    "title": "Spotlight",
+    "style": "Dark fashion"
+  },
+  "download-oct13-10": {
+    "src": "/imgs/portraits/8b7d0d54528d49b833f7.webp",
+    "width": 640,
+    "height": 480,
+    "alt": "Blonde woman in a satin blouse against a neutral backdrop",
+    "title": "Satin morning",
+    "style": "Soft editorial"
+  },
+  "download-oct13-11": {
+    "src": "/imgs/portraits/6aacf244e9f86cc0ac96.webp",
+    "width": 800,
+    "height": 1066,
+    "alt": "Woman wearing a black cropped top in a close-up portrait",
+    "title": "Casual close-up",
+    "style": "Casual portrait"
+  },
+  "download-oct13-12": {
+    "src": "/imgs/portraits/62b5870b365066f9c8e4.webp",
+    "width": 800,
+    "height": 1066,
+    "alt": "Woman wearing a dark cap and a blue bikini in a car",
+    "title": "Summer snapshot",
+    "style": "Casual summer"
+  },
+  "download-oct13-13": {
+    "src": "/imgs/portraits/8ae4348c88308e382500.webp",
+    "width": 800,
+    "height": 1066,
+    "alt": "Woman in yellow swimwear on a beach with mountains behind her",
+    "title": "Coastal summer",
+    "style": "Beach portrait"
+  },
+  "download-oct13-14": {
+    "src": "/imgs/portraits/a4bd575d32e885e4b11f.webp",
+    "width": 800,
+    "height": 1066,
+    "alt": "Blue-haired woman wearing a blue bikini indoors",
+    "title": "Blue palette",
+    "style": "Color portrait"
+  }
+}

@@ -1,0 +1,1634 @@
+{
+  "checkoutReturn": {
+    "eyebrow": "A LITTLE GIFT FOR YOU",
+    "title": "Special Offer Just for You!",
+    "description": "Copy the coupon code below and enter it at checkout to redeem your savings. Works on monthly, annual, and one-time purchases.",
+    "badge": "10% OFF",
+    "couponLabel": "YOUR COUPON CODE",
+    "copyButton": "Copy Coupon Code",
+    "copied": "Coupon code copied",
+    "copyFailed": "Copy failed. Select and copy the code above.",
+    "continue": "Use Discount and Pay Now",
+    "checkoutHint": "10% off your first payment. Enter code at checkout.",
+    "dismiss": "Maybe later",
+    "error": "We couldn’t reopen checkout. Please try again."
+  },
+  "my_invites": {
+    "invite_code": "Your invite code",
+    "copy_invite_link": "Copy invite link",
+    "invite_tip": "Share your invite link with friends.",
+    "invite_balance": "Reward balance",
+    "total_invite_count": "Total invites",
+    "total_paid_count": "Paid referrals",
+    "total_award_amount": "Total rewards",
+    "update_invite_code": "Update invite code",
+    "update_invite_code_tip": "Choose a code to use in your invite link.",
+    "update_invite_button": "Save invite code"
+  },
+  "feedback": {
+    "title": "Send feedback",
+    "description": "Tell us about your experience with AffinityStudio.",
+    "placeholder": "Share your feedback or describe a problem...",
+    "rating_tip": "How was your experience?",
+    "contact_tip": "Contact us",
+    "loading": "Sending...",
+    "submit": "Send feedback"
+  },
+  "mobile_starter_pricing_modal": {
+    "choose_title": "Keep creating",
+    "choose_description": "Choose how you want to pay",
+    "plan_selector_label": "Payment plan",
+    "monthly_option": "Monthly",
+    "one_time_option": "One-time",
+    "monthly_plan_name": "Monthly",
+    "monthly_usage": "{credits} credits",
+    "one_time_plan_name": "One-time",
+    "one_time_usage": "{credits} credits",
+    "best_value": "Best value",
+    "per_month": "/ month",
+    "once": "once",
+    "credits": "{credits} credits",
+    "cancel_anytime": "Cancel anytime",
+    "never_expires": "Never expires",
+    "continue_monthly": "Continue with Monthly",
+    "continue_one_time": "Continue with One-time",
+    "view_more_plans": "View all plans",
+    "back": "Back",
+    "payment_title": "Complete your payment",
+    "payment_description": "Choose a secure payment method",
+    "selected_plan": "Selected plan",
+    "processing": "Processing…",
+    "pay_by_card": "Pay by Card",
+    "pay_paypal": "PayPal",
+    "checkout_failed": "Payment could not be started. Please try again.",
+    "secure_subscription": "Secure payment · Cancel anytime",
+    "secure_one_time": "Secure one-time payment",
+    "purchase_type": "Purchase type",
+    "subscription_option": "Subscription",
+    "billing_period": "Billing period",
+    "billing_monthly": "Monthly",
+    "billing_yearly": "Yearly",
+    "per_year": "/ year",
+    "charged_monthly": "{amount} charged monthly",
+    "charged_yearly": "{amount} charged yearly",
+    "charged_once": "{amount} charged once",
+    "credits_label": "Available credits",
+    "other_payment_methods": "Other payment methods",
+    "included_title": "What's included"
+  },
+  "video_credit_fallback": {
+    "veo_badge": "Your credits can still create a video",
+    "veo_title": "Continue with Seed Fast Video",
+    "veo_description": "You have {credits} credits. That is not enough for {model}, but it is enough to create a free 480p, 4-second video with Seed Fast Video.",
+    "veo_primary": "Use Seed Fast Video",
+    "image_badge": "Keep creating with your credits",
+    "image_title": "Create an AI image instead",
+    "image_description": "You have {credits} credits. That is not enough for video generation, but you can still create an image.",
+    "image_primary": "Use Text to Image",
+    "upgrade": "Upgrade plan",
+    "credits_left": "{credits} credits available"
+  },
+  "video_paid_only": {
+    "title": "Video generation is for paid users",
+    "description": "Your {credits} free credits can generate up to {images} images. Upgrade to unlock video generation.",
+    "upgrade": "Upgrade to unlock video",
+    "use_images": "Use free credits for images"
+  },
+  "share_creation": {
+    "button_label": "Share",
+    "default_message": "I made this with AI—what do you think? ✨",
+    "dialog_title": "Share your creation",
+    "dialog_description": "Send your result to a friend or invite them to create their own.",
+    "close": "Close",
+    "reward_eyebrow": "One-time reward",
+    "reward_title": "Get 1 image free",
+    "reward_description": "Share your creation to unlock it",
+    "reward_after_sharing": "After sharing",
+    "reward_badge": "Get 1 free image",
+    "preparing_link": "Preparing your link",
+    "ready_to_share": "Ready to share",
+    "creation_preview": "Creation preview",
+    "media_image": "Image",
+    "media_video": "Video",
+    "message_label": "Message",
+    "message_aria": "Share message",
+    "share_via": "Share via",
+    "share_on_x": "Share on X",
+    "share_on_facebook": "Share on Facebook",
+    "share_on_whatsapp": "Share on WhatsApp",
+    "share_on_telegram": "Share on Telegram",
+    "copy_share_link": "Copy share link",
+    "copy_link": "Copy link",
+    "copied": "Copied",
+    "share_link_copied": "Share link copied.",
+    "more_sharing_options": "More sharing options",
+    "prompt_hidden": "Prompt hidden",
+    "download_complete": "Download complete",
+    "nudge_title": "Share once. Get 1 free image.",
+    "nudge_description": "Share this creation to unlock your free image.",
+    "nudge_mobile_title": "Get 1 Free Image",
+    "nudge_mobile_description": "Share this creation to unlock one more image—free.",
+    "nudge_primary": "Share & Get Free Image",
+    "nudge_mobile_primary": "Share & Get It",
+    "not_now": "Not now",
+    "close_share_suggestion": "Close share suggestion",
+    "prepare_failed": "We could not prepare the share link. Please try again.",
+    "sharing_unavailable": "Sharing is temporarily unavailable. Please try again.",
+    "reddit": {
+      "featured_reward": "Featured reward",
+      "card_title": "Share on Reddit · +{credits} credits",
+      "card_description": "Post your creation, then submit your public post for review.",
+      "start_task": "Start task",
+      "dialog_title": "Earn {credits} credits",
+      "dialog_description": "Share your creation on Reddit",
+      "credit_badge": "+{credits} credits",
+      "hero_title": "Share your creation with Reddit",
+      "hero_description": "Make a public post, then send us the post link. We’ll review it manually.",
+      "step_post_title": "Post your creation on Reddit",
+      "step_post_description": "Use the prepared share link and add a short, genuine description.",
+      "open_reddit": "Open Reddit",
+      "copy_share_text": "Copy share text",
+      "share_text_copied": "Share text copied.",
+      "step_paste_title": "Paste your public Reddit post link",
+      "step_paste_description": "We accept Reddit post URLs, not profile or community links.",
+      "url_placeholder": "https://www.reddit.com/r/aiArt/comments/…",
+      "url_valid": "Reddit post link looks good",
+      "url_invalid": "Paste a valid public Reddit post link.",
+      "submit": "Submit for review",
+      "submitting": "Submitting…",
+      "terms": "Public posts only · One reward per account · Credits are added after approval",
+      "review_timing": "Reviewed in 1–2 business days",
+      "manual_review": "Manual review",
+      "success_title": "Submitted for review",
+      "success_description": "We received your Reddit post. If approved, {credits} credits will be added to your account.",
+      "status": "Status",
+      "pending_review": "Pending review",
+      "reward": "Reward",
+      "reddit_post": "Reddit post",
+      "review_time": "Review time",
+      "done": "Done",
+      "keep_public": "Keep your Reddit post public until review is complete.",
+      "sign_in_required": "Sign in before submitting a Reddit reward request.",
+      "rate_limited": "Too many submissions. Please try again later.",
+      "service_unavailable": "Review submissions are temporarily unavailable. Please try again later.",
+      "submission_failed": "We couldn’t submit this post for review. Please try again.",
+      "open_failed": "We couldn’t open Reddit. Please try again.",
+      "post_title": "My AI creation from AffinityStudio",
+      "back_to_share": "Back to sharing"
+    }
+  },
+  "metadata": {
+    "title": "Affinity Studio — AI Photo Editor Online",
+    "description": "Affinity Studio is an independent AI photo editor online for prompt retouching, pixel grading, clean background cutouts, object erasure, and 4K upscaling.",
+    "keywords": "Affinity Studio, AI photo editor, AI photo editor online, browser photo studio, AI background remover, AI object remover, AI photo upscaler"
+  },
+  "auth_error": {
+    "title": "Sign-in did not complete",
+    "description": "Google could not finish this sign-in attempt. Please try again; your account and credits are safe.",
+    "retry_google": "Try Google again",
+    "retrying": "Opening Google...",
+    "back_home": "Back to home",
+    "error_code": "Error code: {code}",
+    "hint": "If this keeps happening, close extra Google sign-in tabs and start again from this page."
+  },
+  "user": {
+    "sign_in": "Sign In",
+    "sign_out": "Sign Out",
+    "credits": "Credits",
+    "api_keys": "API Keys",
+    "my_orders": "My Orders",
+    "user_center": "User Center",
+    "admin_system": "Admin System"
+  },
+  "header": {
+    "brand": "AffinityStudio",
+    "tools": "Studio Tools",
+    "studio": "Workbench",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact",
+    "startCta": "Start Editing",
+    "signIn": "Sign In",
+    "credits_remaining": "{count} credits",
+    "credits": "Credits"
+  },
+  "banner": {
+    "new_user_title": "New users get free credits when they register",
+    "annual_sale_50": "Annual plans start at $7.45/month—save 50%",
+    "annual_sale_50_mobile": "$7.45/mo · Save 50%",
+    "claim_now": "View Plans",
+    "get_more_credits": "Get More Credits",
+    "limited_offer": "New pricing",
+    "spots_left": "{count} spots left",
+    "new_pricing": "Save 50% on annual plans—use every flagship image and video model",
+    "get_70_off_annual": "Save 50% Annually",
+    "claim_70_off": "View Plans"
+  },
+  "sign_modal": {
+    "sign_in_title": "Sign In",
+    "sign_in_description": "Sign in to your account",
+    "bonus_banner": "Sign in now and get free credits!",
+    "sign_up_title": "Sign Up",
+    "sign_up_description": "Create an account",
+    "email_title": "Email",
+    "email_placeholder": "Enter your email address",
+    "password_title": "Password",
+    "password_placeholder": "Enter your password",
+    "forgot_password": "Forgot password?",
+    "or": "Or",
+    "continue": "Continue",
+    "no_account": "Don't have an account?",
+    "email_sign_in": "Sign in with Email",
+    "google_sign_in": "Sign in with Google",
+    "github_sign_in": "Sign in with GitHub",
+    "signing_in": "Signing in...",
+    "eyebrow": "Create without limits",
+    "welcome_title": "Welcome to AffinityStudio",
+    "countdown_prefix": "Sign in within",
+    "countdown_suffix": "to unlock:",
+    "benefit_free_credits": "150 free credits when you sign in",
+    "benefit_video_models": "Create videos with Seedance 2 and Veo",
+    "benefit_image_models": "Download watermark-free images in full quality",
+    "benefit_library": "Save and manage every creation in your library",
+    "one_account": "One account. Every creative model.",
+    "showcase_region_label": "Featured AI model creations",
+    "showcase_select_model": "Show {model} example",
+    "showcase_gpt_badge": "GPT Image",
+    "showcase_gpt_title": "Shape every detail",
+    "showcase_gpt_description": "Turn precise prompts into polished, high-impact visuals in seconds.",
+    "showcase_seedance_badge": "Seedance 2",
+    "showcase_seedance_title": "Make every frame move",
+    "showcase_seedance_description": "Create cinematic motion, natural camera work, and vivid stories from one idea.",
+    "showcase_badge": "Nano Banana",
+    "showcase_title": "Create the impossible",
+    "showcase_description": "Generate polished images and cinematic videos in one creative workspace.",
+    "close_title": "Close",
+    "cancel_title": "Cancel",
+    "features_title": "Why join us?",
+    "feature_ai_tools": "AI image & video generation",
+    "feature_quality": "HD quality output up to 4K",
+    "feature_speed": "Fast generation across supported models",
+    "feature_secure": "Secure login, no credit card needed",
+    "feature_download": "Instant downloads",
+    "feature_updates": "New models added regularly",
+    "disclaimer": "By continuing, you agree to our",
+    "terms": "Terms",
+    "and": "and",
+    "privacy": "Privacy Policy"
+  },
+  "hero": {
+    "kicker": "Independent Browser Darkroom · Zero Desktop Installer",
+    "title": "Affinity Studio AI Photo Editor",
+    "titleLead": "Affinity Studio",
+    "titleAccent": "AI photo editor",
+    "subtitle": "Retouch lighting with prompts, refine color in a live pixel canvas, remove backgrounds or clutter, and export crisp 4K images directly from your browser.",
+    "primaryCta": "Launch Studio Workbench",
+    "secondaryCta": "Explore Pricing",
+    "badges": [
+      "No Software Install",
+      "Prompt & Pixel Darkroom",
+      "Instant Cutouts & Eraser",
+      "4K Non-Destructive Export"
+    ]
+  },
+  "upload": {
+    "reference_limit": "You can upload up to {count} images",
+    "model_qwen_image": "Qwen Image",
+    "model_seedream_5_flash": "Seedream 5.0 Flash",
+    "model_qwen_image_desc": "Base model for generation and single-image editing",
+    "model_seedream_5_flash_desc": "Low-cost generation and reference-image editing",
+    "qwen_single_reference": "Qwen Image supports one reference image. Remove extra images before selecting it.",
+    "file_read_error": "Could not read the image. Please try uploading it again.",
+    "title": "Generate Images & Videos with AffinityStudio",
+    "description": "Enter a text prompt or upload an image, choose a model and style, then generate a new image or short video based on your creative direction.",
+    "change": "Click to change prompt",
+    "prompt": "Describe the image or video you want to create",
+    "formats": "Export: JPG, PNG, WEBP up to 4K resolution",
+    "style_label": "Style",
+    "style_placeholder": "Choose a style...",
+    "elements_label": "Additional Instructions (Optional)",
+    "elements_placeholder": "e.g., cinematic lighting, anime style, product background, specific colors...",
+    "generating": "AffinityStudio is generating your image...",
+    "generate_button": "Generate Image",
+    "result_title": "Your Generated Image",
+    "ai_complete": "AffinityStudio Complete",
+    "download": "Download Image",
+    "placeholder_title": "AffinityStudio Preview",
+    "placeholder_text": "Enter a prompt or upload an image to get started",
+    "sample_title": "Sample Output",
+    "sample_desc": "Your generated image will appear here",
+    "sample_tip": "Click image to view full size • Swipe or use arrows to see more",
+    "error_selection": "Please enter a prompt and select a style first",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Describe what you want to create... e.g., 'A serene mountain landscape at sunset, cinematic lighting, 4K'",
+    "smart_expansion": "Smart Expansion",
+    "number_of_images_label": "Number of Images",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "image_style_label": "Image Style",
+    "image_style_placeholder": "Choose a style...",
+    "additional_details_label": "Extra Details (Optional)",
+    "additional_details_placeholder": "e.g., lighting, mood, composition, or color palette...",
+    "generate_with_seedimagine": "Generate Image",
+    "generate_with_ai_editor": "Generate Image",
+    "generating_text": "Generating...",
+    "credits_per_gen": "{count} Credits",
+    "tab_edit": "AI Image Editor",
+    "tab_t2i": "Text to Image",
+    "t2i_coming": "Text-to-Image is ready. Describe any scene and AffinityStudio will bring it to life.",
+    "generated_image_title": "Generated Image",
+    "enter_prompt_error": "Please enter a prompt",
+    "upload_image_required": "Please upload an image",
+    "login_required": "Please login to start generating",
+    "progress_start": "AI is analyzing your request...",
+    "progress_15s": "About 15 seconds remaining...",
+    "progress_40s": "About 40 seconds remaining...",
+    "progress_creating": "AI is creating your visual...",
+    "progress_almost": "Almost done, please wait...",
+    "preview_processing_title": "AI is creating your visual...",
+    "preview_processing_desc": "Please wait while generation is in progress...",
+    "preview_processing_tip": "Fast generation in progress",
+    "veo_fast_single_hint": "Upload one image for an 8-second Image to Video, or upload both start and end frames.",
+    "single_image_duration_fixed": "Single-image Veo Fast videos are fixed at 8 seconds.",
+    "single_image_fast_only": "Single-image Image to Video only supports Veo 3.1 Fast. Select Fast or upload an end frame.",
+    "upload_image_label": "Upload Image",
+    "upload_image_click_text": "Click to upload or drag an image here",
+    "upload_image_formats": "Supports JPG, PNG, WEBP formats, max 10MB",
+    "upload_image_alt": "Uploaded Image Preview",
+    "remove_image": "Remove Image",
+    "image_uploaded": "Uploaded: {filename}",
+    "aspect_ratio_label": "Aspect Ratio",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "3_2": "3:2",
+      "2_3": "2:3",
+      "5_4": "5:4",
+      "4_5": "4:5",
+      "21_9": "21:9",
+      "auto": "Auto"
+    },
+    "download_success": "Downloaded successfully!",
+    "download_failed": "Download failed",
+    "stock_image_match_success": "A matching licensed photo is ready.",
+    "reference_images": "Reference images",
+    "max_images": "You can upload up to 10 images",
+    "add_image_progress": "Add Image {count}/{max}",
+    "generation_success": "Generated successfully!",
+    "generation_failed": "Generation failed",
+    "generation_failed_retry": "Generation failed, please try again",
+    "file_type_error": "Please select a valid image file",
+    "file_size_error": "Image size cannot exceed 10MB",
+    "upload_success": "Uploaded successfully!",
+    "unknown_filename": "Unknown",
+    "api_errors": {
+      "missing_prompt": "Please enter a prompt.",
+      "prompt_required": "Prompt is required for generation",
+      "image_required": "Image upload is required for this mode",
+      "invalid_data_url": "Invalid image data format",
+      "fetch_image_failed": "Failed to fetch image",
+      "no_image_generated": "No image was generated",
+      "invalid_response": "Invalid response structure",
+      "no_image_found": "No image found in response",
+      "no_image_data": "No image data in response",
+      "upload_failed": "Image upload failed",
+      "authentication_required": "Please sign in to generate a video.",
+      "insufficient_credits": "Insufficient credits",
+      "daily_limit_exceeded": "Daily limit exceeded",
+      "generation_failed": "Failed to generate image",
+      "api_key_missing": "API key is not configured",
+      "unexpected_output_format": "Unexpected output format from AI model",
+      "replicate_api_error": "Replicate API error",
+      "prompt_too_long_for_image_model": "This prompt is too long. Please shorten it and try again.",
+      "prompt_too_long_for_video_model": "This prompt is too long for the selected video model. Please shorten it and focus on one clear scene.",
+      "prompt_too_complex_for_video_model": "This prompt is too complex for the selected video model. Please focus on one clear scene.",
+      "prompt_public_figure_not_supported": "Public-figure prompts are not supported by this video model.",
+      "prompt_copyrighted_brand_not_supported": "Copyrighted characters or brands are not supported by this video model.",
+      "prompt_adult_content_not_supported": "Adult or explicit content is not supported.",
+      "prompt_sexualized_minor_not_supported": "Sexualized content involving minors or age-ambiguous young people is not supported.",
+      "prompt_hateful_content_not_supported": "Hateful or demeaning content is not supported.",
+      "prompt_sensitive_document_not_supported": "Requests to alter IDs, passports, licenses, or other sensitive documents are not supported.",
+      "first_last_frames_require_two_images": "Start/end frame mode requires 2 valid images. Please upload both images and try again.",
+      "generation_provider_temporarily_failed_refunded": "The video service is temporarily unavailable. Your credits were returned.",
+      "generation_provider_failed_refunded": "Video generation failed. Your credits were returned.",
+      "generation_provider_invalid_response_refunded": "The video service returned an invalid result. Your credits were returned.",
+      "generation_processing_failed_refunded": "Video processing failed. Your credits were returned.",
+      "generation_failed_refunded": "Video generation failed. Your credits were returned.",
+      "credit_rules_query_failed": "Unable to calculate the video cost. Please try again.",
+      "video_concurrency_limit": "You have eight videos processing from the last 15 minutes. Please wait for one to finish or try again shortly.",
+      "video_concurrency_limit_action": "View my videos",
+      "unsupported_audio_format": "This audio format is not supported by the selected Seedance model. Please upload a supported file and try again.",
+      "trial_video_in_progress": "Your free video is still generating. Please wait for it to finish before starting another.",
+      "trial_video_limit_reached": "Your free video trial is complete. You can still use your remaining credits to create an image.",
+      "prompt_nsfw_not_supported": "This request may include nudity or explicit sexual content. Please rewrite it as a safe, non-explicit image.",
+      "edit_image_required": "Please upload at least one image before using edit mode.",
+      "too_many_images": "You uploaded too many images. Please remove a few and try again."
+    },
+    "paywall_title": "Insufficient credits. Upgrade to keep generating—annual plans save 50%.",
+    "paywall_redirecting": "Redirecting to pricing...",
+    "model_version_label": "Model Version",
+    "model_nano_banana_2": "Nano Banana 2",
+    "model_nano_banana_2_desc": "Sharper details and flexible image generation",
+    "model_nano_banana_pro": "Nano Banana Pro",
+    "model_nano_banana_pro_desc": "Premium quality for polished, production-ready images",
+    "model_nano_banana": "Nano Banana",
+    "model_nano_banana_desc": "Fast, dependable image generation and editing",
+    "model_gpt_image_2": "GPT Image 2",
+    "model_gpt_image_2_desc": "Clear text and precise image creation",
+    "model_credits": "{count} credits",
+    "model_estimated_time": "≈ {count}s",
+    "model_tag_new": "New",
+    "model_tag_pro": "Pro",
+    "model_tag_fast": "Fast",
+    "model_tag_hot": "HOT",
+    "output_count_label": "Output Count",
+    "output_count_option": "{count} image(s)",
+    "output_count_cost": "Credit cost: {credits} credits",
+    "batch_results": "Batch Results",
+    "batch_progress": "{completed} of {total} completed",
+    "batch_download": "Download all",
+    "batch_download_item": "Download Image",
+    "batch_download_complete": "Downloaded {count} image(s).",
+    "batch_download_failed": "Some images could not be downloaded. Please try again.",
+    "batch_regenerate": "Regenerate",
+    "batch_retry_failed": "Try generating again",
+    "batch_finished": "Batch processing finished.",
+    "batch_item_generating": "Generating…",
+    "batch_item_failed": "Generation failed",
+    "batch_status_unavailable": "Connection interrupted. Check the result again.",
+    "batch_fast_mode": "Fast mode",
+    "batch_view_image": "View full-size image",
+    "batch_image_actions_hint": "Download or regenerate this image. More actions will be available here soon.",
+    "batch_more_actions_soon": "More image actions coming soon",
+    "progress_analyzing": "AI is analyzing your request...",
+    "generating_magic": "Creating your image...",
+    "progress_complete": "Generation complete!",
+    "generation_timeout": "Generation timed out, please try again",
+    "skip_queue_hint": "Upgrade to skip the queue and get faster generation",
+    "skip_queue_cta": "Upgrade Now",
+    "failure_preview": {
+      "title": "Generation failed",
+      "refund_note": "Credits for this attempt have been returned automatically.",
+      "retry_button": "Try generating again",
+      "messages": {
+        "generation_timeout_refunded": "The generation timed out after automatic retries. Please try again.",
+        "generation_policy_refunded": "The prompt or image may not meet content rules. Please adjust it and try again.",
+        "generation_image_format_refunded": "The image could not be processed. Please try generating again.",
+        "generation_failed_refunded": "Something went wrong during generation. Please try again."
+      }
+    },
+    "prompt_optimizer_button": "AI Optimize",
+    "prompt_optimizer_title": "Review optimized prompt",
+    "prompt_optimizer_expand": "Expanded for the selected video settings",
+    "prompt_optimizer_condense": "Condensed to fit the selected duration",
+    "prompt_optimizer_polish": "Polished for the selected video settings",
+    "prompt_optimizer_original": "Original",
+    "prompt_optimizer_recommended": "Recommended",
+    "prompt_optimizer_characters": "characters",
+    "prompt_optimizer_changes": "What changed",
+    "prompt_optimizer_warnings": "Needs attention",
+    "prompt_optimizer_keep_original": "Keep original",
+    "prompt_optimizer_use": "Use optimized prompt",
+    "prompt_optimizer_applied": "Optimized prompt applied",
+    "prompt_optimizer_failed": "Could not optimize this prompt. Please try again.",
+    "prompt_optimizer_timeout": "Prompt optimization timed out. Please try again.",
+    "prompt_optimizer_hint_expand": "Add motion and camera detail for more predictable results.",
+    "prompt_optimizer_hint_multiscene": "Multiple scenes detected. AI Optimize can fit them to the selected duration.",
+    "prompt_optimizer_hint_condense": "This prompt may be too complex for the selected duration. AI Optimize can shorten it.",
+    "prompt_preflight_title": "Optimize this prompt?",
+    "prompt_preflight_description": "This prompt may contain more detail than the selected video duration can reliably show. You can optimize it first or generate it as written.",
+    "prompt_preflight_generate_original": "Generate original"
+  },
+  "new_user_gift_modal": {
+    "badge": "New user gift",
+    "title": "Create your first AI visual",
+    "subtitle": "Sign in to receive starter credits and begin creating.",
+    "reward": "Free starter credits",
+    "body": "Use them for AI image generation.",
+    "benefit_speed": "Start creating in seconds",
+    "benefit_quality": "Access high-quality AI models",
+    "benefit_no_payment": "No payment required to get started",
+    "dont_remind": "Don’t remind me again",
+    "later": "Maybe later"
+  },
+  "anonymous_onboarding": {
+    "gift_badge": "Welcome Gift Inside",
+    "gift_credits": "free credits",
+    "gift_discount_lead": "&",
+    "gift_discount_value": "50% OFF",
+    "gift_discount_tail": "1st upgrade",
+    "gift_cta": "Unlock Now",
+    "seedance_badge": "Now available",
+    "seedance_title": "Seedance 2.5 is here",
+    "seedance_description": "Create cinematic videos from text or images with Seedance 2.5, now available directly in AffinityStudio.",
+    "seedance_video_label": "Snowy forest cabin video generated with Seedance 2.5",
+    "seedance_cta": "Try Seedance 2.5",
+    "seedance_later": "Maybe later"
+  },
+  "enterprise_unlimited_announcement": {
+    "close": "Close",
+    "eyebrow": "Enterprise members",
+    "title_line_one": "GPT Image 2",
+    "title_line_two": "& Nano Banana 2",
+    "title_unlimited": "Unlimited.",
+    "description": "Generate with GPT Image 2 and Nano Banana 2 without using credits.",
+    "benefit_no_credits": "No credit cost",
+    "benefit_models": "Two flagship image models",
+    "benefit_tools": "Unlimited background removal and upscaling",
+    "cta": "View Enterprise plans",
+    "availability": "Available with monthly and annual Enterprise plans"
+  },
+  "login_upgrade_offer": {
+    "badge": "Welcome to AffinityStudio",
+    "gallery_label": "Made with AffinityStudio",
+    "title": "Unlock your",
+    "title_accent": "creative potential",
+    "subtitle": "A limited new-user offer for creating and editing more images with flagship models in one workspace.",
+    "benefit_discount": "Save 50% with annual billing",
+    "benefit_models": "Create with GPT Image, Nano Banana, and powerful image editing tools",
+    "benefit_downloads": "Download full-resolution images with no watermarks",
+    "benefit_credits": "Get your annual credits upfront and use them anytime for 12 months",
+    "discount_badge": "Save 50%",
+    "starting_from": "Starting from",
+    "per_month": "/ month",
+    "billed_annually": "Billed annually. Cancel anytime.",
+    "offer_ends_in": "Offer ends in",
+    "cta": "See plans",
+    "later": "Continue with my current credits"
+  },
+  "video_generator": {
+    "ai_model": "AI Model",
+    "start_end_frames": "Start & end frames",
+    "reference_images": "Reference images",
+    "start_frame": "Start frame",
+    "end_frame": "End frame",
+    "veo_hint": "Veo requires exactly two images: one start frame and one end frame.",
+    "seedance_hint": "Seedance supports 1–{max} reference images.",
+    "optional_audio": "Optional audio reference",
+    "audio_hint": "MP3, MPEG, or WAV, up to 15 MB. Fast does not support M4A.",
+    "audio_hint_standard": "MP3, MPEG, WAV, AAC, MP4, or OGG, up to 15 MB.",
+    "audio_multimodal_notice": "Multimodal reference mode is active. Images guide the character, scene, or style, but are not guaranteed to be the exact first frame. Remove the reference audio to use the image strictly as the first frame.",
+    "audio": "Audio",
+    "generate_audio": "Generate audio",
+    "audio_on": "Native audio enabled",
+    "no_audio_free": "No audio · Free",
+    "fixed_lens": "Fixed lens",
+    "fixed_lens_hint": "Keep the camera stable",
+    "lens": "Lens",
+    "choose_audio": "Upload audio",
+    "remove_audio": "Remove audio",
+    "video_quality": "Video Quality",
+    "video_duration": "Video Duration",
+    "choose_length": "Choose clip length",
+    "generate": "Generate Video",
+    "preview": "Video Preview",
+    "preview_description": "Your generated video will appear here",
+    "download": "Download video",
+    "upgrade_download": "Upgrade to download",
+    "upgrade_more": "Upgrade for more videos and downloads",
+    "sample_title": "Sample Video",
+    "sample_description": "See what AffinityStudio can create while you prepare your prompt.",
+    "sample_tip": "Play the video or use the arrows to explore more examples",
+    "loading_title": "Creating your video",
+    "loading_description": "Please wait while your video is generated.",
+    "loading_tip": "You can keep this page open while we finish the video",
+    "preview_load_failed": "The video was generated, but the browser could not load the preview.",
+    "open_video": "Open video in a new tab"
+  },
+  "pricing": {
+    "title": "Affinity Studio Plans & Credits",
+    "description": "Use Pixel Lab locally at zero cost, or add cloud AI credits for prompt retouching, alpha cutouts, and 4K upscaling.",
+    "marketing_banner": {
+      "title_line_1": "Save 50% on annual Affinity Studio",
+      "title_line_2": "AI photo editor plans",
+      "models": "Prompt retouching, Pixel Lab, alpha cutouts, object cleanup & 4K upscaler",
+      "description": "all in one browser tab."
+    },
+    "value_banner": {
+      "title": "Annual Affinity Studio plans start at {price}/month",
+      "description": "Cut billing in half with yearly credits ready whenever shoots land"
+    },
+    "models_included": {
+      "title": "Included with paid Affinity Studio accounts",
+      "nano_banana": "Fast Prompt Retouch Model",
+      "gpt_image_2": "High-Fidelity Studio Model",
+      "image_upscaler": "4K Super-Resolution Engine",
+      "watermark_remover": "Context-Aware Object Eraser",
+      "background_remover": "Alpha Cutout Isolation"
+    },
+    "countdown": {
+      "title": "Limited Time Offer Ends In:",
+      "subtitle": "Don't miss out on our biggest sale!",
+      "hours": "hrs",
+      "minutes": "mins",
+      "seconds": "secs",
+      "limited_offer": "Limited Offer",
+      "black_friday_special": "Only {count} spots left",
+      "save_50_annual": "Save 50% on Annual Plans"
+    },
+    "annual_badge": {
+      "title": "Save 50% with Annual Billing",
+      "save_tag": "Save 50%"
+    },
+    "yearly_credits": "{count} credits/year",
+    "credits": "credits",
+    "credits_included": "Credits included",
+    "monthly_suffix": "/month",
+    "yearly_suffix": "/year",
+    "per_month": "/month",
+    "save_percent": "Save {percent}%",
+    "discount_label": "Pay {payPercent}% · Save {savePercent}%",
+    "checkout_reassurance": "Encrypted checkout · Cancel anytime · Clear per-edit credit ledger",
+    "output_estimate": {
+      "label": "Estimated studio volume",
+      "images": "Around {count} cloud AI edits",
+      "image_note": "Standard retouch uses 10 credits per run"
+    },
+    "comparison": {
+      "credits_month": "{count} monthly credits",
+      "credits_year": "{count} annual credits",
+      "credits_once": "{count} non-expiring credits",
+      "image_generations": "Approx. {count} studio edits",
+      "save_vs_monthly": "Save {amount} on yearly billing",
+      "no_recurring": "Single top-up · zero renewal",
+      "core_features": "Studio capabilities",
+      "image_models": "Included darkroom engines",
+      "full_access": "Included",
+      "most_popular": "Recommended studio tier"
+    },
+    "enterprise_unlimited": {
+      "top_badge": "Studio Pro Suite",
+      "eyebrow": "High-volume darkroom",
+      "title": "Affinity Studio Production Suite",
+      "enterprise_only": "Enterprise only",
+      "subtitle": "Run high-frequency cutouts, 4K upscaling, and prompt retouching smoothly.",
+      "unlimited": "Unlimited",
+      "nano_banana_2": "Prompt Retouch Engine",
+      "gpt_image_2": "Editorial Studio Model",
+      "background_remover": "Alpha Background Cutout",
+      "image_upscaler": "4K Photo Upscaler",
+      "one_image": "1 image per generation",
+      "fair_use": "Fair-use policy applies"
+    },
+    "billing": {
+      "monthly": "Billed monthly. Cancel anytime.",
+      "yearly": "{amount} billed yearly. Credits stay available for 12 months.",
+      "one_time": "One payment. Credits never expire."
+    },
+    "cost_per_100_credits_label": "Per 100 credits",
+    "credit_pack": {
+      "credits": "{count} credits",
+      "never_expires": "Never expires"
+    },
+    "cancel_anytime": "Cancel anytime",
+    "one_time_description": "Pay as you go—buy credits when you need them, they never expire",
+    "manage_subscription_prefix": "Change or cancel your plan anytime from",
+    "manage_subscription_link": "My Subscription",
+    "header": {
+      "benefits": {
+        "start_free": "Free credits to start",
+        "cancel_anytime": "Failed generations refunded",
+        "secure_payment": "Secure payment"
+      }
+    },
+    "plan_countdown": {
+      "label": "Limited Time Offer"
+    },
+    "countdown_bar": {
+      "limited_offer": "Limited Offer",
+      "spots_left": "Only {count} spots left",
+      "annual_off": "Save 50% on Annual"
+    },
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Annual",
+        "description": "Pay 50%",
+        "label": "Save 50%"
+      },
+      {
+        "name": "monthly",
+        "title": "Monthly",
+        "description": "Pay as you go"
+      },
+      {
+        "name": "one-time",
+        "title": "One Time",
+        "description": "One-time purchase"
+      }
+    ],
+    "paywall_notice": "Upgrade to AffinityStudio Pro to keep generating and editing images.",
+    "save_50": "Save 50%",
+    "plans": [
+      {
+        "title": "Basic",
+        "description": "Perfect for getting started with AI image creation",
+        "price": "$14.90",
+        "original_price": "",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "Every paid plan includes",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Standard processing speed",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Pro",
+        "description": "For regular creators who need more output",
+        "price": "$39.90",
+        "original_price": "",
+        "unit": "/month",
+        "group": "monthly",
+        "label": "Best Value",
+        "features_title": "Every paid plan includes",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Priority processing",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "For teams and high-volume creators",
+        "price": "$79.90",
+        "original_price": "",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "Every paid plan includes",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Highest-priority processing",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Basic",
+        "description": "Best value for casual creators",
+        "price": "$7.45",
+        "original_price": "$14.90",
+        "unit": "/month",
+        "group": "yearly",
+        "features_title": "Annual plan advantages",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Standard processing speed",
+          "Credits valid for 1 year",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "For creators and serious AI artists",
+        "price": "$19.95",
+        "original_price": "$39.90",
+        "unit": "/month",
+        "group": "yearly",
+        "label": "Best Value",
+        "features_title": "Annual plan advantages",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Priority processing",
+          "Credits valid for 1 year",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "For teams and professional studios",
+        "price": "$39.95",
+        "original_price": "$79.90",
+        "unit": "/month",
+        "group": "yearly",
+        "features_title": "Annual plan advantages",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Highest-priority processing",
+          "Credits valid for 1 year",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Starter Pack",
+        "description": "Great for occasional use",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "One-time pack benefits",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Standard processing speed",
+          "Credits never expire",
+          "No subscription or recurring charge",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Growth Pack",
+        "description": "Ideal for regular creators",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Best Value",
+        "features_title": "One-time pack benefits",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Priority processing",
+          "Credits never expire",
+          "No subscription or recurring charge",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Professional Pack",
+        "description": "Best value for heavy users",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "One-time pack benefits",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Priority processing",
+          "Credits never expire",
+          "No subscription or recurring charge",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      },
+      {
+        "title": "Business Pack",
+        "description": "For studios and business teams",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "One-time pack benefits",
+        "features": [
+          "No watermarks on downloads",
+          "Ad-free experience",
+          "Commercial use allowed",
+          "Full-resolution image downloads",
+          "Highest-priority processing",
+          "Credits never expire",
+          "No subscription or recurring charge",
+          "Failed generations automatically refunded"
+        ],
+        "button_title": "Buy Now",
+        "tip": ""
+      }
+    ],
+    "paywall_title": "Insufficient credits. Upgrade to keep creating—annual plans save 50%.",
+    "payment": {
+      "paypal": {
+        "loading": "Loading PayPal…",
+        "redirecting": "Opening PayPal…",
+        "popup_blocked": "Your browser blocked the PayPal window. Allow pop-ups and try again.",
+        "wallet_button": "PayPal",
+        "credit_button": "PayPal Credit",
+        "card_button": "Debit or Credit Card",
+        "card_title": "Pay securely by card",
+        "card_description": "Your card details are encrypted and processed directly by PayPal. They never pass through our servers.",
+        "card_number": "Card number",
+        "card_number_placeholder": "Card number",
+        "expiry": "Expiry date",
+        "expiry_placeholder": "MM / YY",
+        "security_code": "Security code",
+        "security_code_placeholder": "CVV",
+        "cardholder_name": "Cardholder name",
+        "cardholder_placeholder": "Name on card (optional)",
+        "card_invalid": "Check your card details and complete all required fields.",
+        "card_loading": "Loading secure card form…",
+        "processing_card": "Processing payment…",
+        "pay_by_card": "Secure card payment",
+        "card_unavailable": "Direct card entry is unavailable for this account or region. Please use PayPal.",
+        "credit_unavailable": "PayPal Credit is unavailable for this buyer.",
+        "powered_by": "Securely processed by PayPal",
+        "sdk_error": "PayPal payment options could not be loaded.",
+        "capture_failed": "We couldn't complete your PayPal payment.",
+        "cancelled": "PayPal checkout cancelled.",
+        "success": "Payment successful.",
+        "login_required": "Log in to continue"
+      }
+    }
+  },
+  "faq": {
+    "title": "Affinity Studio AI Photo Editor FAQ",
+    "subtitle": "Clear answers on independence, file privacy, image resolution limits, and account credits.",
+    "items": [
+      {
+        "question": "Is Affinity Studio affiliated with Serif or Canva's desktop Affinity app?",
+        "answer": "No. Affinity Studio (affinitystudio.org) is an independent browser AI photo editor operated separately from Serif (Europe) Ltd. and Canva Pty Ltd. We do not distribute or host desktop Affinity installers."
+      },
+      {
+        "question": "Can I use Affinity Studio online without downloading software?",
+        "answer": "Yes. Every tool—prompt-based AI photo editing, client-side Pixel Lab color grading, background removal, object erasure, and 4K upscaling—runs inside modern desktop and mobile web browsers."
+      },
+      {
+        "question": "Which parts of the AI photo editor are free to try?",
+        "answer": "The browser Pixel Lab (exposure, contrast, warmth, saturation, crop, and PNG export) works locally without spending credits, and new signed-in accounts receive starter credits to test cloud AI retouching and upscaling."
+      },
+      {
+        "question": "What file formats and sizes are supported?",
+        "answer": "Affinity Studio accepts standard RGB JPG, PNG, and WebP photographs up to 10 MB per upload. Outputs export cleanly as high-resolution PNG or WebP without forced branding watermarks on paid or local exports."
+      },
+      {
+        "question": "Do I keep ownership of photos edited in Affinity Studio?",
+        "answer": "Yes. You retain full rights to original photographs uploaded to Affinity Studio and edited outputs you export, subject to applicable law and our Terms of Service."
+      },
+      {
+        "question": "What are the honest limitations of browser-based AI editing?",
+        "answer": "Affinity Studio is built for RGB photography, e-commerce visuals, portraits, and rapid creative iteration. It does not support CMYK print separation profiles, multi-page book typesetting, or native .af/.psd multi-layer file editing."
+      },
+      {
+        "question": "How do subscriptions, credit packs, and cancellations work?",
+        "answer": "You can choose between recurring monthly/yearly plans or one-time credit packs with no automatic renewal. Subscriptions can be canceled anytime from your account billing dashboard, and eligible refund requests are handled within our published Refund Policy window."
+      },
+      {
+        "question": "How can I reach support if a generation fails or credits look wrong?",
+        "answer": "Email support@affinitystudio.org with your Affinity Studio account email and approximate timestamp. Failed server tasks avoid charging credits, and our team responds within one business day."
+      }
+    ]
+  },
+  "home_pricing_preview": {
+    "label": "Pricing",
+    "title": "Simple, Transparent Pricing",
+    "description": "Start with free credits, then choose a plan for AI image and video creation.",
+    "view_pricing": "View Pricing"
+  },
+  "footer": {
+    "features": "Features",
+    "prompts": "Prompts",
+    "examples": "Examples",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "about": "About",
+    "refund_policy": "Refund Policy",
+    "brand_description": "AffinityStudio is a browser-based AI image and video creation platform for turning text and reference images into original visual content.",
+    "copyright": "© 2026 • AffinityStudio. All rights reserved.",
+    "product": "Product",
+    "ai_image": "AI Image",
+    "ai_video": "AI Video",
+    "ai_model": "AI Model",
+    "free_ai_image_generator": "Free AI Image Generator",
+    "gemini_ai_photo_editor": "Gemini AI Photo Editor",
+    "free_ai_video_generator": "Free AI Video Generator",
+    "gemini_video_generator": "Gemini Video Generator",
+    "flow_ai_video": "Flow AI Video",
+    "domo_ai": "Domo AI",
+    "creen_ai": "Creen AI",
+    "nano_banana": "Nano Banana",
+    "gpt_image_2": "GPT Image 2",
+    "seedance_2_0": "Seedance 2.0",
+    "seedance_2_5": "Seedance 2.5",
+    "hailuo_03": "Hailuo 03",
+    "kling_3_5": "Kling 3.5",
+    "dola_ai_video": "Dola AI Video",
+    "upscayl": "Upscayl",
+    "upscale_media": "Upscale Media",
+    "background_remover": "Background Remover",
+    "watermark_remover": "Watermark Remover",
+    "vivago_ai_video": "Vivago AI Video",
+    "dreamface_ai": "DreamFace AI",
+    "dreamina_ai": "Dreamina AI",
+    "luma_dream_machine": "Luma Dream Machine",
+    "lumina_ai": "Lumina AI",
+    "pika_labs": "Pika Labs",
+    "magic_light_ai": "Magic Light AI",
+    "vibes_ai": "Vibes AI",
+    "deevid_ai": "DeeVid AI",
+    "jimeng_ai": "Jimeng AI",
+    "pixverse_ai_video": "PixVerse AI Video",
+    "viewmax_ai": "ViewMax AI",
+    "vidu_ai": "Vidu AI",
+    "viggle_ai": "Viggle AI",
+    "openart_ai": "OpenArt AI",
+    "pippit_ai": "Pippit AI",
+    "digen_ai": "Digen AI",
+    "snapgen_ai": "SnapGen AI",
+    "higgsfield_ai": "Higgsfield AI",
+    "toonbee_ai": "ToonBee AI",
+    "kira_ai": "Kira AI",
+    "picsart_photo_editor": "Picsart Photo Editor",
+    "deepai_image_generator": "Deep AI Image Generator",
+    "leonardo_ai_image_generator": "Leonardo AI Image Generator",
+    "legal": "Legal",
+    "privacy_policy": "Privacy Policy",
+    "terms_of_service": "Terms of Service",
+    "blog": "Blog"
+  },
+  "my_credits": {
+    "title": "My Credits",
+    "left_tip": "Remaining Credits: {left_credits}",
+    "no_credits": "No credit records found",
+    "recharge": "Recharge",
+    "table": {
+      "trans_no": "Transaction No",
+      "trans_type": "Type",
+      "credits": "Credits",
+      "updated_at": "Updated At"
+    }
+  },
+  "my_orders": {
+    "title": "My Orders",
+    "description": "View your order history",
+    "no_orders": "No orders found",
+    "table": {
+      "order_no": "Order No",
+      "email": "Email",
+      "product_name": "Product",
+      "amount": "Amount",
+      "paid_at": "Paid At"
+    }
+  },
+  "my_images": {
+    "title": "My Generated Images & Videos",
+    "no_images": "No images generated yet",
+    "download": "Download",
+    "downloading": "Downloading...",
+    "copy": "Copy",
+    "generation_date": "Generated",
+    "theme": "Style",
+    "elements": "Generation Details",
+    "credits_used": "Credits Used",
+    "status": "Status"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "try_again": "Try Again",
+    "success": "Success!",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close"
+  },
+  "cookie": {
+    "common": {
+      "cancel": "Cancel"
+    },
+    "banner": {
+      "title": "🍪 Cookie Notice",
+      "description": "We use cookies to improve your experience and analyze site traffic. You can manage your preferences at any time.",
+      "privacy_link": "Privacy Policy",
+      "accept_all": "Accept All",
+      "reject_all": "Decline Optional",
+      "settings": "Manage Cookies",
+      "saved": "✓ Settings Saved"
+    },
+    "settings": {
+      "title": "Cookie Settings",
+      "description": "Manage your cookie preferences. You can adjust these at any time.",
+      "necessary": {
+        "title": "Necessary Cookies",
+        "description": "These cookies are essential for the website to function and cannot be disabled.",
+        "always_enabled": "Always Enabled",
+        "purposes": [
+          "User authentication and session management",
+          "Website security and protection",
+          "Basic functionality and page navigation",
+          "Remembering your preferences"
+        ]
+      },
+      "analytics": {
+        "title": "Analytics Cookies",
+        "description": "Help us understand how the site is used so we can improve your experience.",
+        "services": [
+          "Google Analytics: Website traffic and behavior analysis",
+          "Microsoft Clarity: User experience and heatmap analysis",
+          "Plausible Analytics: Privacy-friendly traffic stats"
+        ],
+        "data_collected": "Data collected: Page views, session duration, click maps, device info (anonymized)"
+      },
+      "marketing": {
+        "title": "Marketing Cookies",
+        "description": "Used to show relevant ads and marketing content.",
+        "purposes": [
+          "Google Ads and social media advertising",
+          "Retargeting and personalized recommendations",
+          "Ad effectiveness measurement",
+          "Social media integration"
+        ],
+        "retention": "Data retention: Up to 365 days. You can withdraw consent at any time."
+      },
+      "save_settings": "Save Settings",
+      "reset_all": "Reset All Cookies",
+      "info": {
+        "title": "Learn More",
+        "points": [
+          "Your cookie preferences are saved for 365 days",
+          "You can change these settings or clear cookies through your browser at any time",
+          "Disabling some cookies may affect site functionality",
+          "For questions, check our {privacyLink} or contact support"
+        ]
+      }
+    }
+  },
+  "pricing_faq": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "copy_success": "Email copied to clipboard!",
+    "copy_error": "Failed to copy email",
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about AffinityStudio pricing, credits, and plans",
+    "support": {
+      "title": "Still have questions? We're here to help",
+      "description": "Can't find the answer you're looking for? Our support team is ready to assist you."
+    },
+    "questions": [
+      {
+        "question": "How do credits work for image and video generation?",
+        "answer": "Credits are used for each generation. Image generation costs fewer credits per output; video generation uses more due to higher processing requirements. Credits reset each billing cycle. One-time packs never expire."
+      },
+      {
+        "question": "Can I switch between plans anytime?",
+        "answer": "Yes. Upgrades take effect immediately. Downgrades apply at the next billing cycle. Your remaining credits stay available."
+      },
+      {
+        "question": "Do unused credits carry over?",
+        "answer": "Monthly plan credits expire at the end of each cycle. Yearly credits are valid for the subscription period. One-time credit packs never expire."
+      },
+      {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept major credit and debit cards as well as PayPal. All payments are processed securely."
+      },
+      {
+        "question": "Can I cancel my subscription?",
+        "answer": "Yes, anytime. You keep access until the end of your current billing period."
+      },
+      {
+        "question": "What's the difference between monthly and yearly plans?",
+        "answer": "Yearly plans save 50% compared with monthly billing, and the full credit balance stays available for 12 months. Monthly plans offer more flexibility with no long-term commitment."
+      },
+      {
+        "question": "How do one-time credit packs work?",
+        "answer": "Buy them once and they never expire. Good for occasional use or topping up without a subscription."
+      },
+      {
+        "question": "What happens when I run out of credits?",
+        "answer": "You can buy additional one-time packs or upgrade to a higher-tier plan for a larger monthly allowance."
+      },
+      {
+        "question": "Are there any hidden fees?",
+        "answer": "No. The price shown is what you pay. Any applicable taxes are displayed at checkout."
+      },
+      {
+        "question": "Do paid plans include commercial use rights?",
+        "answer": "Usage rights can vary by model and plan. Review the current terms and the policy for your selected model before using generated content commercially."
+      }
+    ]
+  },
+  "seo_breadcrumbs": {
+    "aria_label": "Breadcrumb",
+    "home": "Home",
+    "category": "AI Tools"
+  },
+  "checkout_exit_offer": {
+    "close": "Close",
+    "title": "You saved {amount} on this order",
+    "expires": "until your offer expires",
+    "discount": "Your savings",
+    "limited_offer": "Limited-time offer",
+    "leaving_expires": "Expires when you leave",
+    "continue_checkout": "Continue checkout",
+    "decline": "No thanks, give up my discount",
+    "expired": "Offer expired",
+    "checkout_failed": "We couldn't reopen checkout. Please try again."
+  },
+  "browser_tools": {
+    "upscale_tab": "Image Upscaler",
+    "background_tab": "Remove Background",
+    "watermark_tab": "Remove Watermark",
+    "upscale_title": "Image Upscaler",
+    "background_title": "Remove Background",
+    "watermark_title": "Remove Watermark",
+    "upscale_description": "Enlarge images 2× or 4× in your browser, with batch processing.",
+    "background_description": "Create a transparent cutout with an AI model running in your browser.",
+    "watermark_description": "Brush over a watermark, then let an AI model repair that area in your browser.",
+    "free_badge": "Free browser tool",
+    "privacy_note": "Your image stays on this device. No sign-in or credits required.",
+    "upload_label": "Click or drop an image",
+    "upload_hint": "PNG, JPG or WebP · up to 12 MB",
+    "file_type_error": "Please choose a PNG, JPG or WebP image.",
+    "file_size_error": "Image must be {size} MB or smaller.",
+    "image_too_large": "Image dimensions are too large for this browser tool.",
+    "upscale_hint": "2× AI enlargement. Images up to 4 megapixels are supported.",
+    "brush_hint": "Paint over only the watermark in the original image.",
+    "brush_size": "Brush size",
+    "clear_selection": "Clear selection",
+    "select_watermark": "Select the watermark first.",
+    "process_button": "Process image",
+    "loading_model": "Loading local model…",
+    "processing": "Processing on your device…",
+    "zero_credits": "0 credits · no account needed",
+    "original": "Original",
+    "result": "Result",
+    "preview_empty": "Upload an image to preview it",
+    "result_empty": "Add images to see your results here.",
+    "download": "Download PNG",
+    "complete": "Image ready to download",
+    "processing_failed": "Could not process this image. Try a smaller image or another browser.",
+    "image_open_failed": "We couldn't open this image. Try selecting it again, or save it as JPG or PNG and upload it.",
+    "memory_failed": "This image needs more memory. Try 2× enlargement or close other apps and retry.",
+    "batch_limit": "You can add up to {max} images at a time.",
+    "batch_file": "File",
+    "batch_status": "Status",
+    "batch_action": "Actions",
+    "batch_partial": "{completed} of {total} images completed. Retry the failed images.",
+    "retry_failed": "Retry failed",
+    "clear_all": "Clear all",
+    "drop_title": "Drag images here or browse files",
+    "drop_hint": "PNG, JPG or WebP · up to {size} MB each · {max} images per batch",
+    "add_images": "Add images",
+    "selected_count": "{count, plural, one {1 image selected} other {# images selected}}",
+    "max_batch": "Max {max}",
+    "edit_mask": "Edit selection",
+    "mark_watermark": "Mark watermark",
+    "remove_image": "Remove image",
+    "status_ready": "Ready",
+    "status_queued": "Queued",
+    "status_processing": "Processing",
+    "status_completed": "Completed",
+    "status_failed": "Failed",
+    "resolution": "Resolution",
+    "processing_mode": "Processing mode",
+    "local_zero": "Local · 0 credits",
+    "output_format": "Output format",
+    "upscale_private": "{scale}× browser enlargement · maximum {megapixels} MP input on this device.",
+    "background_fill": "Download background",
+    "transparent": "Transparent",
+    "white": "White",
+    "black": "Black",
+    "background_model_hint": "The model runs in your browser. Low memory devices use a smaller model.",
+    "process_batch": "Process images",
+    "results_title": "Results",
+    "results_description": "Processed images will appear here. Download them individually or together.",
+    "download_all": "Download all",
+    "completed_summary": "{completed} of {total} completed",
+    "refine_cutout": "Refine edges",
+    "retry": "Retry",
+    "close": "Close",
+    "undo_mask": "Undo",
+    "clear_mask": "Clear",
+    "save_mask": "Save selection",
+    "refine_description": "Brush away unwanted areas or restore missing parts.",
+    "erase": "Erase",
+    "restore": "Restore",
+    "apply": "Apply changes",
+    "upscale_auto_fit": "Large images automatically use a smaller output to fit this device. Your original file stays unchanged.",
+    "upscale_fit_notice": "Output adjusted to {width} × {height} (approximately {scale}× the original).",
+    "upscale_reduced_notice": "This output is smaller than the original. Use a computer for a larger output."
+  },
+  "mediaRecovery": {
+    "failed": "Image is temporarily unavailable.",
+    "reload": "Reload image",
+    "videoFailed": "Video is temporarily unavailable.",
+    "reloadVideo": "Reload video"
+  },
+  "submissionRecovery": {
+    "pending": "Your previous request has not been confirmed. Check it before generating again.",
+    "check": "Check previous request",
+    "checking": "Checking…",
+    "stop": "Stop checking",
+    "stopWarning": "The original task may still finish and use credits. Stop checking? A new generation may charge again.",
+    "rejected": "The original request was rejected. You can try again."
+  },
+  "affinityHome": {
+    "modesSection": {
+      "eyebrow": "Unified Browser Darkroom",
+      "title": "Four Affinity Studio editing modes without app switching",
+      "subtitle": "Keep your source photo inside one browser session as you move from prompt-guided AI retouching to pixel tone adjustments, alpha cutouts, and 4K detail recovery.",
+      "modes": [
+        {
+          "id": "prompt",
+          "label": "AI Prompt Studio",
+          "accent": "lime",
+          "headline": "Prompt-guided AI photo editor for lighting, backdrop, and wardrobe edits",
+          "description": "Upload any JPG, PNG, or WebP photograph and describe exact visual adjustments in plain language. Preserve subject identity, skin texture, and natural contact shadows while rebuilding harsh lighting or distracting rooms.",
+          "bullets": [
+            "Natural-language local and global photo retouching",
+            "Reference-consistent portrait lighting and studio backdrops",
+            "Fast side-by-side comparison before downloading"
+          ],
+          "image": "/images/affinity-studio/studio-portrait.webp",
+          "imageAlt": "Studio photographer portrait retouched inside Affinity Studio AI photo editor",
+          "ctaLabel": "Open AI Photo Enhancer",
+          "ctaHref": "/ai-photo-enhancer/"
+        },
+        {
+          "id": "pixel",
+          "label": "Pixel Lab",
+          "accent": "cyan",
+          "headline": "Client-side pixel grading with real-time exposure, contrast, and crop control",
+          "description": "Fine-tune brightness, contrast, saturation, warmth, vignette, sharpness, and aspect ratio directly on an HTML5 canvas inside your browser. Zero upload wait for rapid tonal adjustments and crisp PNG downloads.",
+          "bullets": [
+            "Instant exposure, white balance, and micro-contrast sliders",
+            "Non-destructive reset and split-view preview",
+            "One-click handoff into the AI photo editor prompt queue"
+          ],
+          "image": "/images/affinity-studio/studio-editorial-workspace.webp",
+          "imageAlt": "Color grading monitor inside Affinity Studio browser pixel lab",
+          "ctaLabel": "Open Pixel Lab Above",
+          "ctaHref": "/#studio"
+        },
+        {
+          "id": "cutout",
+          "label": "Cutout & Erase",
+          "accent": "violet",
+          "headline": "Clean alpha background removal and context-aware object erasure",
+          "description": "Isolate commercial products, headshots, and studio graphics on transparent PNG layers, or brush over stray cables, signage, and background clutter while keeping natural grain intact.",
+          "bullets": [
+            "Fine hair and hard-edge product alpha matting",
+            "Brush-guided object and blemish cleanup",
+            "Transparent PNG export ready for store listings and decks"
+          ],
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Brushed aluminum espresso grinder and ceramic cup isolated on travertine stone",
+          "ctaLabel": "Try AI Background Remover",
+          "ctaHref": "/ai-background-remover/"
+        },
+        {
+          "id": "upscale",
+          "label": "4K Upscale",
+          "accent": "amber",
+          "headline": "Super-resolution AI photo upscaler that keeps edges sharp without plastic haze",
+          "description": "Enlarge compressed web assets, soft portrait crops, and product detail shots by 2x or 4x while recovering realistic micro-texture across fabrics, metal, glass, and typography.",
+          "bullets": [
+            "2x and 4x resolution scaling for web banners and print layouts",
+            "Compression artifact reduction with restrained edge sharpening",
+            "Preserves authentic photographic film grain"
+          ],
+          "image": "/images/affinity-studio/studio-macro.webp",
+          "imageAlt": "Macro camera lens optical glass detail enhanced by Affinity Studio 4K upscaler",
+          "ctaLabel": "Try AI Photo Upscaler",
+          "ctaHref": "/ai-photo-upscaler/"
+        }
+      ]
+    },
+    "bentoSection": {
+      "eyebrow": "Craft & Precision",
+      "title": "Why creators run Affinity Studio as their daily AI photo editor",
+      "subtitle": "Built around practical photo production bottlenecks rather than gimmicky filters: transparent outputs, accurate lighting physics, and predictable credit costs.",
+      "cards": [
+        {
+          "tone": "dark",
+          "tag": "01 · AI Retouch",
+          "title": "Controlled AI photo editing that respects original texture",
+          "body": "Describe targeted adjustments in Affinity Studio—balancing harsh window shadows, neutralizing yellow tungsten cast, or cleaning studio creases—without turning real portraits into smooth plastic illustrations.",
+          "image": "/images/affinity-studio/studio-fashion-retouch.webp",
+          "imageAlt": "Editorial fashion studio portrait showing preserved skin detail and crisp rim lighting",
+          "href": "/ai-photo-enhancer/",
+          "linkLabel": "Explore AI Photo Enhancer"
+        },
+        {
+          "tone": "cream",
+          "tag": "02 · Commercial Cutouts",
+          "title": "Studio product cutouts ready for storefronts and pitch decks",
+          "body": "Use Affinity Studio to separate matte metal, ceramic edges, and glassware from busy rooms in one click. Download clean alpha PNG files or drop the isolated object straight onto a new studio plinth.",
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Commercial studio product photography on travertine surface after clean cutout",
+          "href": "/ai-background-remover/",
+          "linkLabel": "Open Background Remover"
+        },
+        {
+          "tone": "cream",
+          "tag": "03 · Distraction Cleanup",
+          "title": "Architectural and travel cleanup with faithful perspective",
+          "body": "Brush out utility lines, exit signs, tourists, or sensor dust inside Affinity Studio. Context-aware inpainting reconstructs concrete geometry, sunlit walls, and subtle shadows cleanly.",
+          "image": "/images/affinity-studio/studio-architecture.webp",
+          "imageAlt": "Minimalist concrete architectural study cleaned of background clutter",
+          "href": "/ai-object-remover/",
+          "linkLabel": "Open Object Remover"
+        },
+        {
+          "tone": "dark",
+          "tag": "04 · High-Res Recovery",
+          "title": "Crisp 4K detail recovery for low-light and cropped frames",
+          "body": "Bring tight editorial crops and noisy twilight shots up to print-ready sharpness. Affinity Studio balances clarity and shadow density without halo artifacts around high-contrast edges.",
+          "image": "/images/affinity-studio/studio-street-grade.webp",
+          "imageAlt": "Twilight portrait color-graded and denoised in Affinity Studio",
+          "href": "/ai-photo-upscaler/",
+          "linkLabel": "Open 4K Upscaler"
+        }
+      ]
+    },
+    "manifestoSection": {
+      "quote": "Software should stay out of the way of the image. We build direct, browser-native darkroom tools that respect detail, grain, and the photographer's intent.",
+      "attribution": "Affinity Studio Engineering Principle",
+      "role": "Independent Browser AI Photo Editor · affinitystudio.org",
+      "specs": [
+        {
+          "label": "Supported Inputs",
+          "value": "JPG · PNG · WebP",
+          "detail": "Direct drag-and-drop upload up to 10 MB per source frame"
+        },
+        {
+          "label": "Runtime Footprint",
+          "value": "100% Browser",
+          "detail": "Runs in Chrome, Safari, Firefox, and Edge on macOS, Windows, or Chromebook"
+        },
+        {
+          "label": "Billing Transparency",
+          "value": "Free Start + Credits",
+          "detail": "Free browser pixel tools plus clear per-edit credits and cancel-anytime plans"
+        }
+      ]
+    },
+    "beforeAfterSection": {
+      "eyebrow": "Before & After",
+      "title": "Inspect real Affinity Studio photo transformations side by side",
+      "subtitle": "Drag the split handle on any frame to evaluate shadow recovery, neutral white balance, 4K sharpness, and twilight tonal balance.",
+      "items": [
+        {
+          "id": "portrait",
+          "title": "Studio Portrait Exposure & Rim Lighting",
+          "toolTag": "AI Photo Enhancer",
+          "beforeImage": "/images/affinity-studio/ba-portrait-before.webp",
+          "afterImage": "/images/affinity-studio/studio-portrait.webp",
+          "caption": "Affinity Studio AI photo editor lifts flat underexposed raw shadows into crisp directional key light while preserving natural skin texture.",
+          "href": "/ai-photo-enhancer/"
+        },
+        {
+          "id": "product",
+          "title": "Commercial Product Cast Removal",
+          "toolTag": "AI Background & Color",
+          "beforeImage": "/images/affinity-studio/ba-product-before.webp",
+          "afterImage": "/images/affinity-studio/studio-product-cutout.webp",
+          "caption": "Affinity Studio neutralizes warm indoor haze and restores crisp brushed-aluminum reflections and clean stone texture.",
+          "href": "/ai-background-remover/"
+        },
+        {
+          "id": "upscale",
+          "title": "4x Optical Detail Reconstruction",
+          "toolTag": "AI Photo Upscaler",
+          "beforeImage": "/images/affinity-studio/ba-upscale-before.webp",
+          "afterImage": "/images/affinity-studio/studio-macro.webp",
+          "caption": "Affinity Studio recovers crisp lens typography engravings and glass reflections from soft 320px source compression.",
+          "href": "/ai-photo-upscaler/"
+        },
+        {
+          "id": "grade",
+          "title": "Twilight Cinematic Tone Grading",
+          "toolTag": "Pixel Lab + AI Retouch",
+          "beforeImage": "/images/affinity-studio/ba-color-before.webp",
+          "afterImage": "/images/affinity-studio/studio-street-grade.webp",
+          "caption": "Affinity Studio converts washed-out flat exposure into deep obsidian blacks and balanced sunset skin highlights.",
+          "href": "/#studio"
+        }
+      ]
+    },
+    "workflowSection": {
+      "eyebrow": "How It Works",
+      "title": "Three direct steps from raw upload to finished export",
+      "subtitle": "No multi-gigabyte desktop downloads, GPU driver checks, or bloated layer menus required to ship clean photography.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Drop a photo or pick a studio mode",
+          "description": "Open the Affinity Studio workbench above and upload a JPG, PNG, or WebP file—or start from a prompt to compose a fresh studio concept."
+        },
+        {
+          "number": "02",
+          "title": "Guide AI retouching or brush directly",
+          "description": "Type plain editing instructions in the Affinity Studio AI photo editor, dial exposure and crop in Pixel Lab, or brush objects and backgrounds for clean isolation."
+        },
+        {
+          "number": "03",
+          "title": "Compare and export high-resolution files",
+          "description": "Inspect fine edges at full scale inside Affinity Studio, switch models if needed, and download watermark-free PNG or WebP images ready for publishing."
+        }
+      ],
+      "comparisonTitle": "Honest comparison: Affinity Studio online vs desktop suites",
+      "comparisonSubtitle": "Choose the right tool for your session. Here is where our browser AI photo editor saves time and where native desktop apps still make sense.",
+      "comparisonColumns": [
+        "Workflow Need",
+        "Affinity Studio (Web)",
+        "Desktop Creative Suites",
+        "Basic Mobile Filters"
+      ],
+      "comparisonRows": [
+        [
+          "Setup & Device Support",
+          "Instant tab on macOS, Windows, Linux & Chromebook",
+          "Multi-GB install + dedicated local GPU recommended",
+          "Phone app store install with small screen limits"
+        ],
+        [
+          "Prompt AI Retouching & Cleanup",
+          "Built-in multi-model prompt edit, cutouts & 4K upscale",
+          "Often requires paid add-on plugins or cloud tier",
+          "Preset filters only; limited structural editing"
+        ],
+        [
+          "Complex Print CMYK / Multi-Page DTP",
+          "Best for RGB web, commerce & digital photo assets",
+          "Purpose-built for CMYK prepress & 200-page books",
+          "Not supported"
+        ],
+        [
+          "Pricing Structure",
+          "Free browser pixel tools + transparent credit plans",
+          "Recurring full-suite seat subscriptions or license",
+          "Ad-heavy free tiers with aggressive watermarks"
+        ]
+      ]
+    },
+    "faqSection": {
+      "eyebrow": "Questions & Honest Boundaries",
+      "title": "Affinity Studio AI Photo Editor FAQ",
+      "subtitle": "Clear answers on independence, file privacy, image resolution limits, and account credits.",
+      "items": [
+        {
+          "question": "Is Affinity Studio affiliated with Serif or Canva's desktop Affinity app?",
+          "answer": "No. Affinity Studio (affinitystudio.org) is an independent browser AI photo editor operated separately from Serif (Europe) Ltd. and Canva Pty Ltd. We do not distribute or host desktop Affinity installers."
+        },
+        {
+          "question": "Can I use Affinity Studio online without downloading software?",
+          "answer": "Yes. Every tool—prompt-based AI photo editing, client-side Pixel Lab color grading, background removal, object erasure, and 4K upscaling—runs inside modern desktop and mobile web browsers."
+        },
+        {
+          "question": "Which parts of the AI photo editor are free to try?",
+          "answer": "The browser Pixel Lab (exposure, contrast, warmth, saturation, crop, and PNG export) works locally without spending credits, and new signed-in accounts receive starter credits to test cloud AI retouching and upscaling."
+        },
+        {
+          "question": "What file formats and sizes are supported?",
+          "answer": "Affinity Studio accepts standard RGB JPG, PNG, and WebP photographs up to 10 MB per upload. Outputs export cleanly as high-resolution PNG or WebP without forced branding watermarks on paid or local exports."
+        },
+        {
+          "question": "Do I keep ownership of photos edited in Affinity Studio?",
+          "answer": "Yes. You retain full rights to original photographs uploaded to Affinity Studio and edited outputs you export, subject to applicable law and our Terms of Service."
+        },
+        {
+          "question": "What are the honest limitations of browser-based AI editing?",
+          "answer": "Affinity Studio is built for RGB photography, e-commerce visuals, portraits, and rapid creative iteration. It does not support CMYK print separation profiles, multi-page book typesetting, or native .af/.psd multi-layer file editing."
+        },
+        {
+          "question": "How do subscriptions, credit packs, and cancellations work?",
+          "answer": "You can choose between recurring monthly/yearly plans or one-time credit packs with no automatic renewal. Subscriptions can be canceled anytime from your account billing dashboard, and eligible refund requests are handled within our published Refund Policy window."
+        },
+        {
+          "question": "How can I reach support if a generation fails or credits look wrong?",
+          "answer": "Email support@affinitystudio.org with your Affinity Studio account email and approximate timestamp. Failed server tasks avoid charging credits, and our team responds within one business day."
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "Independent browser-based AI photo editor for prompt retouching, pixel grading, alpha cutouts, object erasure, and 4K upscaling.",
+      "disclaimer": "Independent web studio: AffinityStudio (affinitystudio.org) is not affiliated with, endorsed by, or sponsored by Serif (Europe) Ltd. or Canva Pty Ltd.",
+      "email": "support@affinitystudio.org",
+      "copyright": "© 2026 AffinityStudio (affinitystudio.org). All rights reserved."
+    }
+  }
+}

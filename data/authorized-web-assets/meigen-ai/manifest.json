@@ -1,0 +1,132 @@
+{
+  "source_id": "meigen-ai",
+  "source_title": "Meigen AI Prompts Gallery",
+  "source_url": "https://www.meigen.ai/",
+  "rights_status": "user-confirmed-authorized",
+  "authorization_note": "On 2026-09-27, the user explicitly confirmed they have authorization to reuse Meigen images on this website.",
+  "captured_at": "2026-09-27T15:19:00+08:00",
+  "runtime_policy": "The public UI uses local reviewed paths only and does not expose source CDN URLs or audit metadata.",
+  "selected_count": 10,
+  "items": [
+    {
+      "id": "meigen-02-color-block-flat-lay",
+      "display_order": 9,
+      "title": "Color-block product flat lay",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/02-seafood-flat-lay.jpg",
+      "bytes": 140301,
+      "width": 1200,
+      "height": 908,
+      "sha256": "34590cc385ef1c35b11292d1e7cfa83449331d61b53b02f613194967ba5b0ac9",
+      "rights_status": "user-confirmed-authorized"
+    },
+    {
+      "id": "meigen-03-cinematic-food-campaign",
+      "display_order": 10,
+      "title": "Cinematic food campaign",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/03-spice-poster.jpg",
+      "bytes": 207272,
+      "width": 960,
+      "height": 1200,
+      "sha256": "e79fd92b26f6d4df4b401e04f0f23df4157e4d7bace59238a3d94594e6fd9fb3",
+      "rights_status": "user-confirmed-authorized"
+    },
+    {
+      "id": "meigen-07-creator-fashion-cover",
+      "display_order": 8,
+      "title": "Creator fashion cover",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/07-creator-fashion.jpg",
+      "bytes": 116320,
+      "width": 799,
+      "height": 1200,
+      "sha256": "21c8a5ede2d4198e79628f3b360a257f83beadfe110a6fa60f629766cd6be0e8",
+      "rights_status": "user-confirmed-authorized"
+    },
+    {
+      "id": "meigen-08-paper-cut-city",
+      "display_order": 4,
+      "title": "Paper-cut city",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/08-paper-cut.jpg",
+      "bytes": 227110,
+      "width": 993,
+      "height": 1200,
+      "sha256": "33f1927bdb78be4b3bf554ad10af8b3356d8fa9b9081c7db759d27b639a864ed",
+      "rights_status": "user-confirmed-authorized"
+    },
+    {
+      "id": "meigen-10-island-travel-diorama",
+      "display_order": 2,
+      "title": "Island travel diorama",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/10-travel-diorama.jpg",
+      "bytes": 240535,
+      "width": 848,
+      "height": 1200,
+      "sha256": "faf8accf7904602fbbc9e66b12967d857789869a397aec02a712ba5a91f40c39",
+      "rights_status": "user-confirmed-authorized"
+    },
+    {
+      "id": "meigen-11-forest-rail-editorial",
+      "display_order": 5,
+      "title": "Forest rail editorial",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/11-roadside-editorial.jpg",
+      "bytes": 242587,
+      "width": 960,
+      "height": 1200,
+      "sha256": "5994a2c8d13947d039983f11ff200cfd7ffe6bb5fc2994a6a4a13d1d3e778ccf",
+      "rights_status": "user-confirmed-authorized"
+    },
+    {
+      "id": "meigen-12-retro-summer-poster",
+      "display_order": 7,
+      "title": "Retro summer poster",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/12-retro-summer.jpg",
+      "bytes": 356367,
+      "width": 900,
+      "height": 1200,
+      "sha256": "19e692b6319311e4853caa83c502967f0107013c200973e979eed0487f4e4ae5",
+      "rights_status": "user-confirmed-authorized"
+    },
+    {
+      "id": "meigen-13-blue-glass-editorial",
+      "display_order": 3,
+      "title": "Blue glass editorial",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/13-blue-glass-beauty.jpg",
+      "bytes": 79090,
+      "width": 959,
+      "height": 1200,
+      "sha256": "02ac7e8eeb1a649e75cf1f54962260818ebf80ec7aade77369022bdac3369ab0",
+      "rights_status": "user-confirmed-authorized"
+    },
+    {
+      "id": "meigen-14-vintage-cinema-portrait",
+      "display_order": 6,
+      "title": "Vintage cinema portrait",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/14-vintage-car.jpg",
+      "bytes": 167980,
+      "width": 1200,
+      "height": 960,
+      "sha256": "dc88a9bf9a2deb434b94a4cc5e64a745e0d217836ff0051508af9d9f6066e307",
+      "rights_status": "user-confirmed-authorized"
+    },
+    {
+      "id": "meigen-15-bougainvillea-summer",
+      "display_order": 1,
+      "title": "Bougainvillea summer",
+      "source_page": "https://www.meigen.ai/",
+      "local_path": "public/imgs/meigen/15-bougainvillea-summer.jpg",
+      "bytes": 345110,
+      "width": 1200,
+      "height": 2150,
+      "sha256": "a2311161f6d7f1771e87d12ea2fb8d57ff6fc78555cd02987d3bdde0a6bcfc91",
+      "rights_status": "user-confirmed-authorized"
+    }
+  ]
+}

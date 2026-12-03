@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "About Affinity Studio — Browser AI Photo Editor",
+    "description": "Learn how AffinityStudio builds fast, independent browser-based AI photo editing tools—our architecture, privacy boundaries, and non-affiliation notice."
+  },
+  "hero": {
+    "badge": "About AffinityStudio",
+    "h1": "An independent browser darkroom built for real photo work",
+    "subtitle": "AffinityStudio (affinitystudio.org) brings prompt-guided AI retouching, client-side pixel grading, clean alpha cutouts, and 4K upscaling into one fast web tab."
+  },
+  "glance": [
+    {
+      "label": "Platform",
+      "value": "100% Browser Web App (No Desktop Installer)"
+    },
+    {
+      "label": "Core Stack",
+      "value": "Client HTML5 Canvas + Multi-Model Cloud AI"
+    },
+    {
+      "label": "Independence",
+      "value": "Not Affiliated with Serif Europe or Canva"
+    },
+    {
+      "label": "Support Desk",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why we built AffinityStudio",
+      "paragraphs": [
+        "Most everyday photo production tasks—clearing background clutter from a product shot, rescuing an underexposed portrait, scaling a tight crop for a hero banner, or tuning contrast before a launch—do not justify launching a multi-gigabyte desktop suite.",
+        "AffinityStudio focuses on direct, high-craft web workflows. Every screen uses a calm obsidian darkroom surface so colors and tones stay accurate to the eye while your tools stay one click away."
+      ]
+    },
+    {
+      "heading": "What runs locally vs in the cloud",
+      "paragraphs": [
+        "Pixel Lab adjustments (exposure, contrast, saturation, warmth, vignette, sharpening, and crop) execute right inside your browser canvas for instantaneous feedback without consuming account credits.",
+        "Heavy generative retouching, prompt-driven scene relighting, and 4K super-resolution run through cloud imaging models over encrypted HTTPS, with strict per-user account isolation and transparent credit accounting."
+      ]
+    },
+    {
+      "heading": "Independent service & trademark notice",
+      "paragraphs": [
+        "AffinityStudio (https://www.affinitystudio.org) is an independent web-based AI photo editor. We are not affiliated with, endorsed by, authorized by, or sponsored by Serif (Europe) Ltd. or Canva Pty Ltd., and we do not host, distribute, or modify desktop Affinity software packages.",
+        "Any references to desktop creative suites on comparison tables are strictly descriptive so creators can pick the right environment for RGB web editing versus desktop CMYK print workflows."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "AI Background Remover Online — AffinityStudio",
+    "description": "Isolate portraits and products with crisp alpha edges using AffinityStudio AI background remover online. Transparent PNG cutouts directly in your browser."
+  },
+  "hero": {
+    "badge": "Alpha Matting Studio",
+    "h1": "Affinity Studio AI Background Remover",
+    "subtitle": "Separate portraits, apparel, and commercial products from cluttered backdrops in one pass, then export clean transparent PNG files with zero software install."
+  },
+  "steps": {
+    "title": "How to remove an image background in three steps",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload a JPG, PNG, or WebP photograph",
+        "description": "Drag a product photo, headshot, or graphic into the canvas above. High-contrast lighting around edges yields the sharpest alpha mask."
+      },
+      {
+        "number": "02",
+        "title": "Inspect hair, glass, and product contours",
+        "description": "Our browser matting pipeline separates foreground subjects from complex studio or indoor rooms while keeping edge softness natural."
+      },
+      {
+        "number": "03",
+        "title": "Download transparent PNG or continue retouching",
+        "description": "Save a crisp alpha-channel PNG for e-commerce marketplaces, slide decks, or bring the cutout into Affinity Studio to build a new backdrop."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Where clean browser cutouts save production hours",
+    "intro": "Manual pen-tool masking around hair strands or textured apparel slows down daily catalog releases. Automated alpha isolation keeps edge fidelity consistent across batches.",
+    "items": [
+      {
+        "title": "Marketplace-ready product listings",
+        "description": "Place hardware, cosmetics, footwear, and ceramics onto clean white or brand-colored studio backgrounds without jagged halo edges."
+      },
+      {
+        "title": "Editorial headshots & team pages",
+        "description": "Unify remote team portraits shot in different rooms onto one cohesive studio tone in minutes."
+      },
+      {
+        "title": "Design thumbnails & layered graphics",
+        "description": "Export transparent PNG assets ready to drop into presentation decks, social banners, or web hero sections."
+      },
+      {
+        "title": "Zero local plugin installation",
+        "description": "Runs cleanly inside Chrome, Safari, Firefox, and Edge without installing desktop extensions."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Automated browser matting vs manual pen-tool masking",
+    "leftTitle": "AffinityStudio Browser Cutout",
+    "leftPoints": [
+      "Generates a transparent PNG alpha channel in seconds",
+      "Handles fine hair strands and soft fur transitions cleanly",
+      "Zero desktop software download or GPU driver setup",
+      "Immediate handoff to AI backdrop replacement"
+    ],
+    "rightTitle": "Manual Desktop Path Masking",
+    "rightPoints": [
+      "Requires 5–20 minutes of careful Bezier tracing per image",
+      "Excels when pixel-exact vector clipping paths are legally required for print",
+      "Needs local creative suite license and workstation",
+      "Best reserved for bespoke print packaging jobs"
+    ]
+  },
+  "callout": {
+    "title": "Tip for complex translucent glassware",
+    "body": "Transparent glass and thin smoke blends carry background colors through the material itself. For tricky reflective glass, shoot against a neutral gray wall first, cut out the silhouette here, and refine reflections in the AI Photo Enhancer."
+  },
+  "limits": {
+    "title": "Honest boundaries to keep in mind",
+    "points": [
+      "Output format is RGB transparent PNG; vector SVG paths and CMYK TIFF clipping paths are not exported.",
+      "Very low-resolution images (< 300 px wide) with heavy motion blur may leave soft borders; upscale first for sharper edges."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Does Affinity Studio AI Background Remover preserve transparency?",
+      "answer": "Yes. Removed regions are saved with a true alpha transparency channel in PNG format so you can place the subject over any color or design canvas."
+    },
+    {
+      "question": "Can I replace the removed background with a custom studio scene?",
+      "answer": "Yes. Switch to the AI Photo Editor workbench on the homepage, upload your subject, and describe the exact surface and lighting backdrop you want."
+    },
+    {
+      "question": "Is there a watermark added to transparent cutouts?",
+      "answer": "No branding watermark is stamped on standard browser background-remover exports."
+    },
+    {
+      "question": "What image dimensions work best for clean edge cutouts?",
+      "answer": "Photographs between 800 px and 4000 px on the longest side in JPG, PNG, or WebP format produce the cleanest hair and product silhouettes."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "Contact Affinity Studio Support & Billing Help",
+    "description": "Reach AffinityStudio support at support@affinitystudio.org for account access, billing or refund requests, technical bug reports, and privacy inquiries."
+  },
+  "hero": {
+    "badge": "Direct Human Support",
+    "h1": "Contact Affinity Studio Support",
+    "subtitle": "Questions about your account, credits, checkout receipts, or a specific photo edit? Write directly to our support team and we will follow up within one business day."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "Monday – Friday, 09:00 – 18:00 UTC (typical response within 24 hours on business days).",
+  "channels": [
+    {
+      "title": "Billing, Credits & Refund Requests",
+      "tag": "Priority Billing",
+      "description": "Need an invoice receipt, help with a subscription renewal, or an eligible refund review? Include your signed-in account email, order reference number, and date of purchase so we can verify your ledger immediately.",
+      "actionHint": "Subject line tip: Billing / Order #<number>"
+    },
+    {
+      "title": "Technical Issues & Failed Generations",
+      "tag": "Engineering Desk",
+      "description": "If an image upload stalled, a background cutout missed edges, or a browser tab threw an error, include your browser version (Chrome, Safari, Firefox, Edge), approximate UTC timestamp, and the tool URL you used.",
+      "actionHint": "Subject line tip: Technical Issue — <tool name>"
+    },
+    {
+      "title": "Privacy, Data Deletion & Copyright",
+      "tag": "Trust & Compliance",
+      "description": "To request account deletion, export personal account data under GDPR or CCPA, or submit a copyright / DMCA notice regarding hosted content, contact support@affinitystudio.org with clear identification of the affected account or asset.",
+      "actionHint": "Subject line tip: Privacy Request or Legal Notice"
+    }
+  ],
+  "checklistTitle": "What to include so we can solve your ticket in one reply",
+  "checklistItems": [
+    "The exact Google account email address used to sign in to AffinityStudio.",
+    "The page or tool you were using (AI Photo Editor, Background Remover, Object Remover, Upscaler, or Pricing).",
+    "For billing questions: your checkout date, plan or credit pack name, and order ID from My Orders.",
+    "For visual or upload bugs: file format (JPG/PNG/WebP), approximate file size, and whether you are on desktop or mobile."
+  ]
+}

@@ -1,0 +1,14 @@
+U2NetP model attribution
+
+The bundled u2netp.onnx weights and the optional browser-downloaded u2net.onnx
+weights are the portable U2Net models published by the U2-Net project and
+distributed under the Apache License 2.0.
+
+Project: https://github.com/xuebinqin/U-2-Net
+Paper: U2-Net: Going Deeper with Nested U-Structure for Salient Object Detection
+Model SHA-256: 309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8
+Full model source: https://huggingface.co/f5aiteam/rembg/resolve/0097d75761f9310c2041e7c64bb30846071ccb06/u2net.onnx
+Full model SHA-256: 8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491
+
+The ONNX Runtime Web runtime files are distributed by Microsoft under the MIT
+License: https://github.com/microsoft/onnxruntime

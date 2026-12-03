@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Cookie Policy — AffinityStudio Privacy Controls",
+    "description": "Understand the essential authentication, preference, and optional analytics cookies used by AffinityStudio and how to manage consent settings."
+  },
+  "h1": "Cookie Policy",
+  "intro": "This Cookie Policy explains how AffinityStudio (https://www.affinitystudio.org) uses cookies and local browser storage to keep sign-in sessions secure, remember workspace preferences, and respect regional consent choices.",
+  "glance": [
+    {
+      "label": "Essential Cookies",
+      "value": "Required for Google OAuth sign-in, CSRF protection, and secure checkout."
+    },
+    {
+      "label": "Preference Storage",
+      "value": "Remembers your studio mode, consent choice, and draft recovery."
+    },
+    {
+      "label": "Optional Analytics",
+      "value": "Disabled for EEA/UK visitors until explicit opt-in consent."
+    },
+    {
+      "label": "Your Control",
+      "value": "Update preferences anytime at /cookie-settings/ or in browser settings."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Strictly Necessary Cookies",
+      "paragraphs": [
+        "Essential cookies power core security and account functions—including encrypted NextAuth session tokens, CSRF verification cookies, checkout attempt continuity, and trial abuse prevention. Because the editor cannot authenticate sessions or prevent cross-site request forgery without them, strictly necessary cookies remain active when you sign in or use paid features."
+      ]
+    },
+    {
+      "heading": "2. Workspace Preference Storage",
+      "paragraphs": [
+        "We use lightweight browser cookies and localStorage entries to remember your cookie consent choice, preserve unfinished prompt drafts across sign-in redirects, and keep UI preferences consistent across page reloads."
+      ]
+    },
+    {
+      "heading": "3. Optional Analytics Cookies",
+      "paragraphs": [
+        "When configured and consented to, aggregate analytics help us understand which editing tools load slowly or encounter broken workflows. Visitors from the European Economic Area and United Kingdom are never loaded with optional analytics scripts unless they explicitly opt in."
+      ]
+    },
+    {
+      "heading": "4. Managing Your Cookie Preferences",
+      "paragraphs": [
+        "You can adjust or revoke optional cookie consent at any time on our Cookie Settings page (/cookie-settings/), or clear cookies directly through your browser privacy controls. For privacy questions, write to support@affinitystudio.org."
+      ]
+    }
+  ]
+}

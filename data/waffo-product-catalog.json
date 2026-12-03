@@ -1,0 +1,130 @@
+{
+  "catalogVersion": 2,
+  "environment": "prod",
+  "storeId": "STO_2Yh5EQyHKdK7Ss0082XnNJ",
+  "storeName": "AffinityStudio",
+  "successUrl": "https://www.affinitystudio.org/my-orders?payment=waffo",
+  "webhookUrl": "https://www.affinitystudio.org/api/waffo/webhook",
+  "products": [
+    {
+      "businessProductId": "starter_monthly",
+      "name": "AffinityStudio | Basic Monthly 2026-10",
+      "amount": 1490,
+      "currency": "usd",
+      "credits": 500,
+      "validMonths": 1,
+      "type": "subscription",
+      "billingPeriod": "monthly",
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_1k4QDzkX0hqbNMbXLfiHoC"
+    },
+    {
+      "businessProductId": "pro_monthly",
+      "name": "AffinityStudio | Professional Monthly 2026-10",
+      "amount": 3990,
+      "currency": "usd",
+      "credits": 1500,
+      "validMonths": 1,
+      "type": "subscription",
+      "billingPeriod": "monthly",
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_3nPFokm1lDKfcynR09oePi"
+    },
+    {
+      "businessProductId": "business_monthly",
+      "name": "AffinityStudio | Enterprise Monthly 2026-10",
+      "amount": 7990,
+      "currency": "usd",
+      "credits": 5000,
+      "validMonths": 1,
+      "type": "subscription",
+      "billingPeriod": "monthly",
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_4imMSZEgFqzie0hAKVIzWq"
+    },
+    {
+      "businessProductId": "starter_yearly",
+      "name": "AffinityStudio | Basic Yearly 2026-10",
+      "amount": 8940,
+      "currency": "usd",
+      "credits": 6000,
+      "validMonths": 12,
+      "type": "subscription",
+      "billingPeriod": "yearly",
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_7HXAFOdwcJi5SeDnQcYdxN"
+    },
+    {
+      "businessProductId": "pro_yearly",
+      "name": "AffinityStudio | Professional Yearly 2026-10",
+      "amount": 23940,
+      "currency": "usd",
+      "credits": 18000,
+      "validMonths": 12,
+      "type": "subscription",
+      "billingPeriod": "yearly",
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_60x3txL2WlSvmsvtV1gxRI"
+    },
+    {
+      "businessProductId": "business_yearly",
+      "name": "AffinityStudio | Enterprise Yearly 2026-10",
+      "amount": 47940,
+      "currency": "usd",
+      "credits": 60000,
+      "validMonths": 12,
+      "type": "subscription",
+      "billingPeriod": "yearly",
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_354OhUEC5CdTJoYrkaqyeN"
+    },
+    {
+      "businessProductId": "starter_pack",
+      "name": "AffinityStudio | Starter Pack 2026-10",
+      "amount": 2000,
+      "currency": "usd",
+      "credits": 500,
+      "validMonths": null,
+      "type": "onetime",
+      "billingPeriod": null,
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_0YzwW1eKH1hf6gkSPxbFEh"
+    },
+    {
+      "businessProductId": "growth_pack",
+      "name": "AffinityStudio | Growth Pack 2026-10",
+      "amount": 5000,
+      "currency": "usd",
+      "credits": 3000,
+      "validMonths": null,
+      "type": "onetime",
+      "billingPeriod": null,
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_47LtUXR9gxU0UKybVaan2H"
+    },
+    {
+      "businessProductId": "professional_pack",
+      "name": "AffinityStudio | Professional Pack 2026-10",
+      "amount": 10000,
+      "currency": "usd",
+      "credits": 10000,
+      "validMonths": null,
+      "type": "onetime",
+      "billingPeriod": null,
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_1fQumbqBMZBlrKX9I3dBI2"
+    },
+    {
+      "businessProductId": "business_pack",
+      "name": "AffinityStudio | Business Pack 2026-10",
+      "amount": 20000,
+      "currency": "usd",
+      "credits": 250000,
+      "validMonths": null,
+      "type": "onetime",
+      "billingPeriod": null,
+      "taxCategory": "saas",
+      "waffoProductId": "PROD_5UQFGfwmpBOppy9m491DXL"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Privacy Policy — AffinityStudio AI Photo Editor",
+    "description": "How AffinityStudio collects, processes, protects, and deletes account data, uploaded photographs, and billing records under GDPR and CCPA principles."
+  },
+  "h1": "Privacy Policy",
+  "intro": "This Privacy Policy explains how AffinityStudio (https://www.affinitystudio.org) handles account information, uploaded photographs, payment metadata, and browser preferences when you use our independent AI photo editor.",
+  "glance": [
+    {
+      "label": "No Password Storage",
+      "value": "Sign-in uses Google OAuth; AffinityStudio never sees or stores your Google password."
+    },
+    {
+      "label": "Your Image Rights",
+      "value": "Uploaded photos are processed solely to deliver the edits you request."
+    },
+    {
+      "label": "Payment Security",
+      "value": "Card and billing details are processed by our checkout partner; we never store raw card numbers."
+    },
+    {
+      "label": "Deletion Rights",
+      "value": "Request full account and history deletion anytime via support@affinitystudio.org."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Information We Collect",
+      "paragraphs": [
+        "Account details: When you sign in with Google OAuth, we receive your email address, display name, profile avatar URL, and unique provider identifier so we can create your account, track credits, and restore your editing history.",
+        "Uploaded media and prompts: When you use cloud AI editing, upscaling, or retouching tools, we transmit your uploaded photograph and text prompt over HTTPS to generate your requested output. Local Pixel Lab adjustments execute directly in your browser without uploading to cloud AI providers unless you explicitly send the image to an AI tool.",
+        "Billing and order records: When you purchase a subscription or credit pack, our payment processor handles full payment card or wallet credentials. AffinityStudio stores only transaction references, plan identifiers, payment status, and credit ledger entries.",
+        "Technical diagnostics: Standard server logs (IP address, country code header, browser user-agent, request timestamps, and error diagnostics) help prevent abuse, enforce rate limits, and troubleshoot failed generations."
+      ]
+    },
+    {
+      "heading": "2. How We Use Information",
+      "paragraphs": [
+        "We use collected data exclusively to authenticate your session, execute requested AI photo edits, maintain your My Images library, credit and reconcile purchases, prevent automated abuse or prohibited content, and respond to support requests sent to support@affinitystudio.org.",
+        "We do not sell your personal information or uploaded photographs to data brokers or third-party advertising networks."
+      ]
+    },
+    {
+      "heading": "3. Third-Party Infrastructure & Subprocessors",
+      "paragraphs": [
+        "AffinityStudio relies on vetted cloud infrastructure to operate reliably: Cloudflare Workers and object storage for edge delivery and generated image hosting, Supabase PostgreSQL for account and credit ledger records, Google Identity Services for OAuth authentication, Anyway for checkout processing, and AI inference APIs solely to render requested edits.",
+        "Each provider processes only the minimum payload required to complete its designated function under encrypted transport."
+      ]
+    },
+    {
+      "heading": "4. Data Retention & Deletion",
+      "paragraphs": [
+        "Account records and order receipts remain active while your account stays open or as required for accounting and fraud-prevention compliance. You can delete generated assets or request permanent account removal at any time by emailing support@affinitystudio.org from your registered email address; verified deletion requests are completed within 30 days."
+      ]
+    },
+    {
+      "heading": "5. GDPR, CCPA & International Privacy Rights",
+      "paragraphs": [
+        "Depending on your jurisdiction (including the EEA, UK, and California), you have the right to access personal data we hold about you, correct inaccurate profile details, request erasure, restrict non-essential analytics cookies via our Cookie Settings page, and lodge a complaint with a supervisory authority.",
+        "For European Economic Area visitors, non-essential analytics scripts remain off unless you provide explicit consent through the cookie banner or /cookie-settings/."
+      ]
+    },
+    {
+      "heading": "6. Contact & Policy Updates",
+      "paragraphs": [
+        "We may update this Privacy Policy as our platform evolves, with the effective date shown at the top of this page. Direct any privacy or data-protection inquiry to support@affinitystudio.org."
+      ]
+    }
+  ]
+}

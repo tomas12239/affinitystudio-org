@@ -1,0 +1,100 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "AI Photo Upscaler 4K Online — AffinityStudio",
+    "description": "Enlarge photos 2x to 4x without blurry edges using AffinityStudio AI photo upscaler online. Recover crisp detail for web banners, storefronts, and prints."
+  },
+  "hero": {
+    "badge": "Super-Resolution Engine",
+    "h1": "Affinity Studio AI Photo Upscaler",
+    "subtitle": "Scale compressed web thumbnails, cropped portraits, and product shots up to 4K clarity while holding crisp edges and natural photographic texture."
+  },
+  "steps": {
+    "title": "How to upscale photo resolution in three steps",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload a small, cropped, or compressed image",
+        "description": "Drop your JPG, PNG, or WebP file into the upscaler canvas above. Works especially well on 400 px–1200 px assets destined for retina displays."
+      },
+      {
+        "number": "02",
+        "title": "Run super-resolution detail recovery",
+        "description": "The upscaler suppresses JPEG block noise and reconstructs crisp micro-contrast along fabrics, foliage, lenses, and lettering."
+      },
+      {
+        "number": "03",
+        "title": "Inspect 1:1 edge clarity and download",
+        "description": "Verify sharpness across fine details and download a clean high-resolution file ready for storefronts, hero banners, or archival prints."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Practical jobs built for 2x–4x AI photo upscaling",
+    "intro": "Standard bicubic resizing simply stretches blurry pixels bigger. Super-resolution neural scaling infers sharp edge transitions while taming compression blocks.",
+    "items": [
+      {
+        "title": "Tightly cropped editorial photos",
+        "description": "Rescue distant telephoto crops that lost megapixel count during framing without turning textures muddy."
+      },
+      {
+        "title": "E-commerce zoom & retina banners",
+        "description": "Meet high-DPI storefront zoom guidelines when supplier product images arrive at small legacy dimensions."
+      },
+      {
+        "title": "Compressed messaging & social saves",
+        "description": "Clean mosquito noise and JPEG artifacts from images re-saved through chat apps before printing."
+      },
+      {
+        "title": "AI-generated artwork prep",
+        "description": "Scale 1K concept generations up to crisp presentation and poster dimensions while maintaining clean linework."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "AI super-resolution vs standard bicubic resize",
+    "leftTitle": "AffinityStudio AI Upscaler",
+    "leftPoints": [
+      "Removes JPEG compression blocks before reconstructing sharp edges",
+      "Preserves natural fabric weave, hair strands, and metallic highlights",
+      "Runs directly in your browser with instant preview",
+      "Ideal for 2x–4x upgrades on photos and design renders"
+    ],
+    "rightTitle": "Standard Bicubic Enlargement",
+    "rightPoints": [
+      "Stretches existing softness and enlarges compression artifacts",
+      "Leaves stair-stepped diagonals and fuzzy text borders",
+      "Requires manual multi-pass unsharp masking that adds white halos",
+      "Suitable only for minor < 15% scaling adjustments"
+    ]
+  },
+  "callout": {
+    "title": "Avoid over-upscaling severely blurred motion shots",
+    "body": "AI upscaling excels on sharp-but-small images and JPEG-compressed frames. If a photograph suffers from severe camera shake or completely out-of-focus faces, pair upscaling with a gentle prompt restoration pass in the AI Photo Enhancer."
+  },
+  "limits": {
+    "title": "Honest boundaries to keep in mind",
+    "points": [
+      "Super-resolution cannot invent unreadable microscopic text (such as distant license plates or 4 px signage) accurately.",
+      "Output files are delivered in standard sRGB PNG/WebP for digital and RGB print workflows."
+    ]
+  },
+  "faq": [
+    {
+      "question": "How much larger can Affinity Studio upscale my photograph?",
+      "answer": "Depending on your starting resolution, you can scale photos cleanly by 2x to 4x up to high-resolution 4K display dimensions."
+    },
+    {
+      "question": "Will AI upscaling make skin look overly smooth or artificial?",
+      "answer": "Our enhancement pipeline targets compression cleanup and edge clarity rather than heavy beauty smoothing, keeping natural grain and skin detail intact."
+    },
+    {
+      "question": "Should I remove the background before or after upscaling?",
+      "answer": "For very small images (< 600 px), upscale first so the background remover has sharper subject edges to trace."
+    },
+    {
+      "question": "Can I upscale old scanned family photographs?",
+      "answer": "Yes. Scan at the highest native optical DPI available, then run the upscaler or AI Photo Enhancer to clear soft grain and compression haze."
+    }
+  ]
+}

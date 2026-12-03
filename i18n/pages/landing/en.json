@@ -1,0 +1,47 @@
+{
+  "header": {
+    "brand": {
+      "title": "AffinityStudio",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "AffinityStudio Logo"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Studio",
+          "url": "/#studio"
+        },
+        {
+          "title": "Background Remover",
+          "url": "/ai-background-remover/"
+        },
+        {
+          "title": "Object Remover",
+          "url": "/ai-object-remover/"
+        },
+        {
+          "title": "Photo Upscaler",
+          "url": "/ai-photo-upscaler/"
+        },
+        {
+          "title": "Photo Enhancer",
+          "url": "/ai-photo-enhancer/"
+        },
+        {
+          "title": "Pricing",
+          "url": "/pricing/"
+        },
+        {
+          "title": "About",
+          "url": "/about/"
+        }
+      ]
+    },
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": false
+  }
+}

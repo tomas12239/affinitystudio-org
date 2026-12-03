@@ -1,0 +1,11 @@
+{
+  "site_id": "phototea",
+  "MODERATION_CENTER_URL": "https://content-moderation-center.zackarygosa.workers.dev",
+  "code_switch": "config/moderation.ts: MODERATION_ENABLED=false",
+  "required_server_secrets": [
+    "MODERATION_SITE_API_KEY",
+    "MODERATION_USER_HASH_KEY",
+    "MODERATION_RECOVERY_KEY"
+  ],
+  "integration_status": "connected_default_off"
+}

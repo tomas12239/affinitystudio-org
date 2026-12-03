@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Terms of Service — AffinityStudio AI Photo Editor",
+    "description": "Read the AffinityStudio Terms of Service covering independent service disclosure, user upload rights, acceptable use, credits, and liability boundaries."
+  },
+  "h1": "Terms of Service",
+  "intro": "By accessing or using AffinityStudio (https://www.affinitystudio.org), you agree to these Terms of Service. Please review our independent-service notice, content rules, and billing terms carefully.",
+  "glance": [
+    {
+      "label": "Independent Studio",
+      "value": "AffinityStudio is independent and not affiliated with Serif (Europe) Ltd. or Canva Pty Ltd."
+    },
+    {
+      "label": "Content Ownership",
+      "value": "You keep ownership of your original uploads and edited outputs."
+    },
+    {
+      "label": "Acceptable Use",
+      "value": "No unlawful imagery, non-consensual likeness abuse, or third-party watermark theft."
+    },
+    {
+      "label": "Billing Support",
+      "value": "Subscriptions cancel anytime; contact support@affinitystudio.org for help."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Independent Service Disclosure",
+      "paragraphs": [
+        "AffinityStudio (affinitystudio.org) is an independently operated web-based AI photo editing platform. AffinityStudio is not affiliated with, endorsed by, sponsored by, or officially connected to Serif (Europe) Ltd. or Canva Pty Ltd., and does not provide or distribute desktop Affinity software products."
+      ]
+    },
+    {
+      "heading": "2. Eligibility & Account Responsibility",
+      "paragraphs": [
+        "You must be at least 13 years old (or the minimum digital consent age in your country) to use AffinityStudio. You are responsible for maintaining access to the Google account linked to your session and for all editing jobs and credit consumption initiated under your account."
+      ]
+    },
+    {
+      "heading": "3. Ownership of Uploads & Outputs",
+      "paragraphs": [
+        "You retain all intellectual property rights you already hold in photographs you upload. Subject to your compliance with these Terms and applicable law, AffinityStudio assigns to you all rights we may have in the edited outputs generated from your prompts and uploads, including commercial use for paid plans and local exports.",
+        "You grant AffinityStudio a limited, temporary technical license solely to store, process, and transmit your uploaded images and prompts to fulfill your editing requests and maintain account safety."
+      ]
+    },
+    {
+      "heading": "4. Prohibited Conduct & Safety Rules",
+      "paragraphs": [
+        "You agree not to upload or generate illegal content, non-consensual intimate imagery, child exploitation material, deceptive impersonation intended to defraud, malware, or images infringing third-party copyrights or trademarks.",
+        "You also agree not to strip copyright watermarks from unlicensed stock media, scrape or bypass API rate limits, or automate bulk account creation to abuse starter credits."
+      ]
+    },
+    {
+      "heading": "5. Credits, Subscriptions & Availability",
+      "paragraphs": [
+        "Cloud AI tools consume credits according to the rate displayed in the studio interface. Failed server tasks are designed not to deduct credits, or will be restored upon review. While we strive for high availability, AI inference models and third-party infrastructure may experience occasional downtime or latency, and services are provided on an 'as is' and 'as available' basis."
+      ]
+    },
+    {
+      "heading": "6. Limitation of Liability & Contact",
+      "paragraphs": [
+        "To the maximum extent permitted by law, AffinityStudio's total aggregate liability arising out of or relating to the service will not exceed the total fees you paid to AffinityStudio during the twelve (12) months preceding the claim. Questions regarding these Terms may be directed to support@affinitystudio.org."
+      ]
+    }
+  ]
+}

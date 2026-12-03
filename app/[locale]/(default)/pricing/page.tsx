@@ -1,0 +1,95 @@
+import Link from "next/link";
+import { ChevronRight } from "lucide-react";
+import PricingI18n from "@/components/blocks/pricing-i18n";
+import copy from "@/i18n/messages/pricing/en.json";
+import { BASE_URL, buildPageMetadata } from "@/lib/seo";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  return buildPageMetadata({
+    locale,
+    pathname: "/pricing",
+    title: copy.meta.title,
+    description: copy.meta.description,
+    ogImage: "/og-pricing.jpg",
+    index: true,
+  });
+}
+
+export default function PricingPage() {
+  const baseUrl = BASE_URL.replace(/\/+$/, "");
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${baseUrl}/` },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Pricing",
+        item: `${baseUrl}/pricing/`,
+      },
+    ],
+  };
+
+  return (
+    <div className="bg-[#050505] py-12 text-[#f5f2eb] sm:py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
+
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <nav
+          aria-label="Breadcrumb"
+          className="mb-6 flex items-center gap-1.5 text-xs text-[#9e9990]"
+        >
+          <Link href="/" className="hover:text-white transition">
+            <span>Affinity Studio</span>
+          </Link>
+          <ChevronRight className="size-3.5" aria-hidden="true" />
+          <span className="text-[#a7f175] font-medium">Pricing</span>
+        </nav>
+
+        <div className="mx-auto max-w-3xl text-center">
+          <span className="inline-flex items-center rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-3.5 py-1 text-xs font-semibold text-[#a7f175]">
+            <span>{copy.hero.badge}</span>
+          </span>
+          <h1 className="mt-4 font-serif text-4xl font-bold tracking-[-0.025em] text-white sm:text-5xl">
+            <span>{copy.hero.h1}</span>
+          </h1>
+          <p className="mt-4 text-base leading-7 text-[#b3aea5]">
+            <span>{copy.hero.subtitle}</span>
+          </p>
+        </div>
+
+        <div className="mt-10">
+          <PricingI18n />
+        </div>
+
+        <section
+          aria-label="Billing guarantees"
+          className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-3"
+        >
+          {copy.guarantees.map((g) => (
+            <div
+              key={g.title}
+              className="rounded-2xl border border-white/10 bg-[#141312] p-6"
+            >
+              <h2 className="font-serif text-xl font-bold text-white">
+                <span>{g.title}</span>
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-[#b3aea5]">
+                <span>{g.description}</span>
+              </p>
+            </div>
+          ))}
+        </section>
+      </div>
+    </div>
+  );
+}

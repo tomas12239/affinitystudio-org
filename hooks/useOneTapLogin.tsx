@@ -1,0 +1,120 @@
+"use client";
+
+import { signIn } from "@/lib/draft-sign-in";
+import { useEffect, useRef } from "react";
+import { useSession } from "next-auth/react";
+import { usePathname } from "next/navigation";
+
+type OneTapOptions = {
+  enabled?: boolean;
+  suppressed?: boolean;
+};
+
+export default function useOneTapLogin(options: OneTapOptions = {}) {
+  const { enabled = true, suppressed = false } = options;
+  const { status, update } = useSession();
+  const pathname = usePathname();
+  const triggeredRef = useRef(false);
+
+  const setDismissCookie = () => {
+    const expires = new Date(Date.now() + 24 * 3600 * 1000).toUTCString();
+    document.cookie = `onetap_dismissed=1; Path=/; SameSite=Lax; Expires=${expires}`;
+  };
+
+  const isDismissed = () =>
+    typeof document !== "undefined" &&
+    document.cookie.includes("onetap_dismissed=1");
+
+  const isAuthOrCheckoutPath =
+    typeof pathname === "string" &&
+    /\/auth\/|\/login\/confirm|\/pay-success/.test(pathname);
+
+  useEffect(() => {
+    if (!enabled || suppressed || isAuthOrCheckoutPath) return;
+    if (triggeredRef.current || status !== "unauthenticated" || isDismissed()) {
+      return;
+    }
+
+    const clientId = process.env.NEXT_PUBLIC_AUTH_GOOGLE_ID;
+    if (!clientId) return;
+
+    triggeredRef.current = true;
+    let cancelled = false;
+
+    const handleCredential = async (credential: string) => {
+      try {
+        const res = await signIn("google-one-tap", {
+          credential,
+          redirect: false,
+        });
+        if (res && !res.error) {
+          try {
+            (globalThis as any).google?.accounts?.id?.cancel?.();
+            (globalThis as any).google?.accounts?.id?.disableAutoSelect?.();
+          } catch {}
+          setDismissCookie();
+          await update();
+        }
+      } catch (err) {
+        console.warn("[OneTap] signIn failed:", err);
+      }
+    };
+
+    const startOneTap = async () => {
+      const start = Date.now();
+      while (!cancelled && Date.now() - start < 4000) {
+        if ((globalThis as any).google?.accounts?.id) break;
+        await new Promise((r) => setTimeout(r, 80));
+      }
+      if (cancelled) return;
+      const gsi = (globalThis as any).google?.accounts?.id;
+      if (!gsi) return;
+
+      try {
+        gsi.initialize({
+          client_id: clientId,
+          callback: (response: { credential?: string }) => {
+            if (response?.credential) {
+              void handleCredential(response.credential);
+            }
+          },
+          auto_select: true,
+          cancel_on_tap_outside: true,
+          context: "signin",
+          itp_support: true,
+          use_fedcm_for_prompt: true,
+        });
+        gsi.prompt((notification: any) => {
+          if (notification?.isDismissedMoment?.()) {
+            const reason = notification?.getDismissedReason?.();
+            if (reason === "cancel_called" || reason === "credential_returned") {
+              return;
+            }
+            setDismissCookie();
+          }
+        });
+      } catch (err) {
+        console.warn("[OneTap] initialize/prompt skipped:", err);
+      }
+    };
+
+    void startOneTap();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [enabled, suppressed, isAuthOrCheckoutPath, status, update]);
+
+  // Cancel One Tap immediately when user signs in or opens the Sign Modal
+  useEffect(() => {
+    if (status === "authenticated" || suppressed) {
+      try {
+        (globalThis as any).google?.accounts?.id?.cancel?.();
+        if (status === "authenticated") {
+          (globalThis as any).google?.accounts?.id?.disableAutoSelect?.();
+          setDismissCookie();
+        }
+      } catch {}
+    }
+  }, [status, suppressed]);
+}

@@ -1,0 +1,44 @@
+{
+  "studio-portrait": {
+    "file": "/images/affinity-studio/studio-portrait.webp",
+    "pexels_id": 39106286,
+    "photographer": "abubakar mamman",
+    "alt": "Artistic portrait of a woman holding a vintage Zenit camera with dramatic lighting.",
+    "size": "1280x720"
+  },
+  "studio-architecture": {
+    "file": "/images/affinity-studio/studio-architecture.webp",
+    "pexels_id": 6039882,
+    "photographer": "Sinitta Leunen",
+    "alt": "A shadowed section of a modern bridge over a tranquil river in Maastricht at sunset.",
+    "size": "1280x720"
+  },
+  "studio-macro": {
+    "file": "/images/affinity-studio/studio-macro.webp",
+    "pexels_id": 21411943,
+    "photographer": "Abdulvahap Demir",
+    "alt": "Detailed close-up image of a Fujinon aspherical camera lens with reflections.",
+    "size": "1280x720"
+  },
+  "studio-street-grade": {
+    "file": "/images/affinity-studio/studio-street-grade.webp",
+    "pexels_id": 29356751,
+    "photographer": "Alexander London",
+    "alt": "A vivid night scene in Tokyo showcasing neon-lit stores and reflections, capturing the urban nightlife.",
+    "size": "1280x720"
+  },
+  "studio-fashion-retouch": {
+    "file": "/images/affinity-studio/studio-fashion-retouch.webp",
+    "pexels_id": 32321512,
+    "photographer": "atelier Moss",
+    "alt": "Captivating side-profile portrait of a young man in a black hoodie against dark background.",
+    "size": "1280x720"
+  },
+  "studio-editorial-workspace": {
+    "file": "/images/affinity-studio/studio-editorial-workspace.webp",
+    "pexels_id": 24497392,
+    "photographer": "abdo alshreef",
+    "alt": "Curved monitor displaying video editing software in a tech-savvy workspace with mood lighting.",
+    "size": "1280x720"
+  }
+}

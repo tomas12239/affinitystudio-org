@@ -1,0 +1,100 @@
+.partners {
+  min-width: 0;
+  padding: 0 0 24px;
+  color: #a8a29e;
+  font-size: 12px;
+}
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 0 16px 8px;
+}
+
+.controls a:hover,
+.pause:hover {
+  color: #fffaf2;
+  text-decoration: underline;
+}
+
+.pause {
+  min-height: 32px;
+  cursor: pointer;
+}
+
+.viewport {
+  width: 100%;
+  overflow: hidden;
+  direction: ltr;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: partners-scroll 180s linear infinite;
+}
+
+.group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 24px;
+  padding-right: 24px;
+}
+
+.link {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  min-height: 32px;
+  white-space: nowrap;
+}
+
+.link img {
+  height: 15px;
+  width: auto;
+  max-width: none;
+}
+
+.link:hover {
+  color: #fffaf2;
+}
+
+.track[data-paused="true"],
+.viewport:hover .track {
+  animation-play-state: paused;
+}
+
+/* Let keyboard focus reveal every original link without a moving target. */
+.viewport:focus-within {
+  overflow-x: auto;
+}
+
+.viewport:focus-within .track {
+  animation: none;
+}
+
+@keyframes partners-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    width: 100%;
+    animation: none;
+  }
+
+  .group {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0 16px;
+  }
+
+  .group[aria-hidden="true"],
+  .pause {
+    display: none;
+  }
+}

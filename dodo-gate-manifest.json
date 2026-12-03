@@ -1,0 +1,10 @@
+{
+  "policyFile": "lib/payment/provider-policy.ts",
+  "checkoutFile": "app/api/dodo/checkout/route.ts",
+  "pricingRoots": [
+    "app/[locale]/(default)/pricing",
+    "components/pricing",
+    "components/blocks/pricing",
+    "components/blocks/pricing-i18n"
+  ]
+}

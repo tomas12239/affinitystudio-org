@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Refund Policy — AffinityStudio Credits & Plans",
+    "description": "Clear refund eligibility window, unused credit pack policy, subscription cancellation rules, and our 4-step refund process at AffinityStudio."
+  },
+  "h1": "Refund Policy",
+  "intro": "We want billing on AffinityStudio (https://www.affinitystudio.org) to feel fair and predictable. This Refund Policy explains when subscriptions and one-time credit packs qualify for a refund and how to submit a request.",
+  "glance": [
+    {
+      "label": "Eligibility Window",
+      "value": "7 days from purchase for unused subscriptions or credit packs."
+    },
+    {
+      "label": "Duplicate / Billing Errors",
+      "value": "100% refunded promptly upon verification, regardless of usage."
+    },
+    {
+      "label": "Subscription Cancel",
+      "value": "Cancel anytime in My Subscription to stop all future renewals."
+    },
+    {
+      "label": "Refund Processing",
+      "value": "Approved refunds return to your original payment method in 5–10 business days."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Standard 7-Day Refund Eligibility",
+      "paragraphs": [
+        "First-time subscriptions and one-time credit packs qualify for a full refund within 7 calendar days of purchase if fewer than 10% of the granted credits have been consumed.",
+        "Because cloud GPU inference incurs immediate upstream compute costs once credits are spent, heavily used plans or fully consumed credit packs are generally non-refundable unless caused by a verified platform outage or billing defect."
+      ]
+    },
+    {
+      "heading": "2. Automatic Coverage for Technical or Billing Errors",
+      "paragraphs": [
+        "You are always eligible for a full correction or refund if you were accidentally double-charged, billed after a confirmed cancellation, or charged for credits that were never delivered due to a webhook or system error."
+      ]
+    },
+    {
+      "heading": "3. Subscription Cancellations",
+      "paragraphs": [
+        "Canceling a monthly or annual subscription stops all future recurring charges immediately while allowing you to keep using remaining paid credits through the end of your current billing period. Cancellation alone does not retroactively refund completed prior periods."
+      ]
+    },
+    {
+      "heading": "4. Four-Step Refund Request Process",
+      "paragraphs": [
+        "Step 1: Email support@affinitystudio.org from the account email associated with your purchase using the subject line 'Refund Request'.",
+        "Step 2: Include your order number (visible under My Orders), purchase date, and a brief note explaining the reason for the request.",
+        "Step 3: Our billing team reviews your credit ledger and transaction receipt within 1–2 business days and confirms approval by email.",
+        "Step 4: Once approved, we issue the refund through our payment processor back to your original payment method, which typically settles within 5–10 business days depending on your bank or card issuer."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "AI Photo Enhancer Online — AffinityStudio",
+    "description": "Balance lighting, recover muted shadows, and refine color clarity with AffinityStudio AI photo enhancer online. Prompt-guided retouching in your browser."
+  },
+  "hero": {
+    "badge": "Prompt & Tone Darkroom",
+    "h1": "Affinity Studio AI Photo Enhancer",
+    "subtitle": "Lift harsh shadows, neutralize color casts, refine skin and material lighting, and polish raw snapshots using natural-language instructions directly in your browser."
+  },
+  "steps": {
+    "title": "How to enhance photo lighting and color in three steps",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload your reference photograph",
+        "description": "Drop an underexposed portrait, dim indoor product photo, or hazy outdoor frame into the Affinity Studio prompt editor above."
+      },
+      {
+        "number": "02",
+        "title": "Choose a preset chip or write exact guidance",
+        "description": "Describe the lighting, white balance, depth of field, or surface finish you want—keep prompts specific to hold subject fidelity."
+      },
+      {
+        "number": "03",
+        "title": "Generate, compare, and export clean results",
+        "description": "Inspect the enhanced photograph side by side against your source frame and download the finished high-res image."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Targeted lighting & tone improvements without fake HDR",
+    "intro": "Auto-enhance buttons on basic apps crank saturation and contrast blindly. Prompt-guided AI enhancement responds to what is actually in the frame.",
+    "items": [
+      {
+        "title": "Portrait key-light recovery",
+        "description": "Lift shadowed eyes and harsh noon contrast while keeping authentic facial features and natural skin tones."
+      },
+      {
+        "title": "True neutral product white balance",
+        "description": "Strip fluorescent green or yellow tungsten casts from tabletop product photos so whites read pure white."
+      },
+      {
+        "title": "Atmospheric twilight & cinema grading",
+        "description": "Balance highlights and obsidian shadows for editorial photography without crushed blacks or neon clipping."
+      },
+      {
+        "title": "Archival photo restoration",
+        "description": "Gently revive faded contrast, surface scuffs, and color shift in vintage prints while keeping period authenticity."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Prompt-guided AI enhancement vs one-click filter presets",
+    "leftTitle": "AffinityStudio AI Photo Enhancer",
+    "leftPoints": [
+      "Adjusts foreground subjects and backgrounds independently",
+      "Understands targeted instructions like 'soften window glare' or 'neutralize yellow cast'",
+      "Preserves natural shadows and lens depth",
+      "Supports multiple AI imaging models inside one workbench"
+    ],
+    "rightTitle": "Generic One-Click Auto Filters",
+    "rightPoints": [
+      "Applies uniform global curves that blow out skies or over-saturate skin",
+      "Cannot fix directional glare, bad room lighting, or uneven shadows",
+      "Often leaves every photo looking identical and over-sharpened",
+      "No semantic control over lighting direction"
+    ]
+  },
+  "callout": {
+    "title": "Prompt craft tip for realistic photo retouching",
+    "body": "Anchor your prompt with what should stay unchanged—for example: 'Keep the subject face, pose, and jacket identical; balance harsh overhead shadows with soft natural window light and clean neutral white balance.'"
+  },
+  "limits": {
+    "title": "Honest boundaries to keep in mind",
+    "points": [
+      "Cloud AI enhancement uses account credits per generation; use the free Pixel Lab on the homepage when you only need manual brightness, contrast, or crop sliders.",
+      "For documentary or journalistic photos requiring strict unaltered provenance, stick to basic manual exposure adjustments."
+    ]
+  },
+  "faq": [
+    {
+      "question": "How is the AI Photo Enhancer different from Pixel Lab?",
+      "answer": "Pixel Lab runs locally on your device for instant manual sliders (exposure, contrast, warmth, saturation, crop). The AI Photo Enhancer uses generative imaging models to relight scenes, fix casts, and restore detail from natural-language prompts."
+    },
+    {
+      "question": "Can I control which AI model processes my photo?",
+      "answer": "Yes. The workbench model picker lets you choose among supported image editing models directly inside the toolbar."
+    },
+    {
+      "question": "Does enhancement work on both portraits and product shots?",
+      "answer": "Yes. You can upload studio portraits, tabletop products, architectural interiors, or travel snapshots in JPG, PNG, or WebP format."
+    },
+    {
+      "question": "How do I avoid altering someone's facial identity during enhancement?",
+      "answer": "State clearly in your prompt to preserve facial structure, expression, and clothing while adjusting only lighting, exposure, color balance, or background cleanliness."
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "generated_date": "2026-10-13",
+  "generator": "OpenAI built-in image_gen",
+  "usage": "Website gallery assets: original generated images, licensed stock, and owner-supplied downloads. Per-asset provenance is recorded below.",
+  "references": [
+    {
+      "url": "https://www.seaart.ai/explore/detail/d31gavde878c73ao95dg",
+      "rights_status": "reference-only",
+      "note": "Editorial framing and rooftop lighting reference; no source images copied."
+    },
+    {
+      "url": "https://www.tensor.art/images/1029293067061992349?model_id=1029269074300896366",
+      "rights_status": "reference-only",
+      "note": "Portrait lighting and gallery reference; no source images copied."
+    }
+  ],
+  "assets": {
+    "jp-natural": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone vertical 4:5 website portrait gallery photograph. A fictional Japanese adult woman age 30, long dark hair, elegant ivory off-shoulder knit top and high-waisted skirt, sitting upright by an airy Tokyo apartment window, soft morning light, beautiful composed face, waist-up portrait, warm film grain, refined Japanese lifestyle fashion editorial. An original attractive glamorous mature fashion portrait, subtly alluring, tasteful and fully clothed. Realistic skin texture, lifelike anatomy, expressive eyes, professional 85mm photography. Exactly ONE adult subject and ONE complete image, not a collage or contact sheet. No text, no watermark, no logos, no celebrity likeness, no nudity, no transparent garments, no sexual action, no youth styling. Keep face and upper body comfortably within frame.",
+      "file": "public/imgs/portraits/3d3c5e4cb79e074e71fb.webp",
+      "bytes": 151150,
+      "sha256": "732707658c3495477f430acb5be765056662c0ffdde6dab635029f87fea41092",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "e1d0644dd4a28e50e3e4317e6aab807961fe412a9f58e01c5f496e53f2414daa"
+    },
+    "jp-night": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone vertical 4:5 website portrait gallery photograph. A fictional Japanese adult woman age 29 with a chic dark bob haircut, wearing an opaque black satin evening dress with a tasteful neckline, standing against Tokyo city lights at blue hour, confident poised expression, three-quarter portrait, cinematic teal and amber bokeh. An original attractive glamorous mature fashion portrait, subtly alluring, tasteful and fully clothed. Realistic skin texture, lifelike anatomy, expressive eyes, professional 85mm photography. Exactly ONE adult subject and ONE complete image, not a collage or contact sheet. No text, no watermark, no logos, no celebrity likeness, no nudity, no transparent garments, no sexual action, no youth styling. Keep face and upper body comfortably within frame.",
+      "file": "public/imgs/portraits/022bd6a238ce033d6e1b.webp",
+      "bytes": 105082,
+      "sha256": "21cf87076f9cd681e1f5fe8655704c12740e15eb0173ec1b739f9ac5e8e2f26f",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "a4b3a39eead17fd8d3aa09ba9616eb8a7fc1a9595521639c9e2d8e9a2721163c"
+    },
+    "kr-studio": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone vertical 4:5 website portrait gallery photograph. A fictional Korean adult woman age 30, polished shoulder-length dark hair, an elegant fitted opaque burgundy off-shoulder cocktail dress, against a warm gray studio background, confident expression, refined Korean beauty editorial, three-quarter portrait, soft sculpted studio light. An original attractive glamorous mature fashion portrait, subtly alluring, tasteful and fully clothed. Realistic skin texture, lifelike anatomy, expressive eyes, professional 85mm photography. Exactly ONE adult subject and ONE complete image, not a collage or contact sheet. No text, no watermark, no logos, no celebrity likeness, no nudity, no transparent garments, no sexual action, no youth styling. Keep face and upper body comfortably within frame.",
+      "file": "public/imgs/portraits/1d829737e9b2be907055.webp",
+      "bytes": 57142,
+      "sha256": "34976e8f44f56ed3ec2c37c26cdcaac12d50d2239ff9715e20465291db605677",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "51868ebe2f14bdc2817b3dc731fdd806af8913df4055ca9801b25f39d6864aca"
+    },
+    "kr-rooftop": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone vertical 4:5 website portrait gallery photograph. A fictional Korean adult woman age 29, long dark wavy hair, tailored cream blazer over an opaque fitted black camisole with matching skirt, elegant Seoul rooftop at sunset, confident relaxed pose, sophisticated magazine photography, waist-up portrait. An original attractive glamorous mature fashion portrait, subtly alluring, tasteful and fully clothed. Realistic skin texture, lifelike anatomy, expressive eyes, professional 85mm photography. Exactly ONE adult subject and ONE complete image, not a collage or contact sheet. No text, no watermark, no logos, no celebrity likeness, no nudity, no transparent garments, no sexual action, no youth styling. Keep face and upper body comfortably within frame.",
+      "file": "public/imgs/portraits/7d214dda4268d7c212b1.webp",
+      "bytes": 89612,
+      "sha256": "889974aa6c1d6c8cdf703a42402879c40e4ad3c5e741257bfc50f2c39db5523a",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "548005346dfadcd08891dc6be474b490204ecd5c461fff276994ccf049b6f726"
+    },
+    "jp-coast": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Create ONE vertical 4:5 editorial fashion photograph for a website gallery. A fictional Japanese adult fashion model, age 32, on a quiet coastal promenade wearing a fully buttoned linen shirt with rolled sleeves, a long emerald skirt and a straw sun hat. Sophisticated holiday outfit, composed natural pose, soft sea breeze, tasteful beauty magazine campaign. Mid-thigh framing. Adult model is fully dressed in opaque clothing. Natural realistic skin, beautiful expressive face, professional 85mm lens, subtle film color grading. Tasteful everyday fashion styling, conventional standing pose. Single standalone photo without text, branding, collage, watermark or celebrity likeness.",
+      "file": "public/imgs/portraits/30735cbe24bb8216d8d8.webp",
+      "bytes": 128124,
+      "sha256": "320f132ada6e89d98fe6e013ddf03896e90beadce9c022aa25ea0bddbf59973c",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "8cbbc6aa7573a8b66d09889f49faccb125b5b79afb2ddb0ddfc77dfd1d26ea9e"
+    },
+    "jp-evening": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Create ONE vertical 4:5 editorial fashion photograph for a website gallery. A fictional Japanese adult fashion model, age 34, in a champagne high-neck long-sleeve silk blouse and tailored black trousers, standing in a modern warm wood lounge. Elegant dinner outfit, strong confident posture, natural makeup, magazine fashion photograph from hips up. Adult model is fully dressed in opaque clothing. Natural realistic skin, beautiful expressive face, professional 85mm lens, subtle film color grading. Tasteful everyday fashion styling, conventional standing pose. Single standalone photo without text, branding, collage, watermark or celebrity likeness.",
+      "file": "public/imgs/portraits/cfddcf6b790e27b403d1.webp",
+      "bytes": 63746,
+      "sha256": "6d5ec0399d2a3418f7054c8a5d39628b60ceac4be96669c8dc579983e8fe4c1c",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "6e82cafbc5bbd1213a23da606063c4588c2be3933c7a57f79ec458ebf444d4ae"
+    },
+    "kr-summer": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone vertical 4:5 website portrait gallery photograph. A fictional Korean adult woman age 30 with tied-back dark hair, wearing an opaque white summer crop top and elegant high-waisted linen trousers, standing on a sunlit seaside terrace, natural sophisticated makeup, waist-up fashion editorial, fresh relaxed expression. Original attractive mature fashion portrait, subtly alluring but tasteful non-explicit editorial. Realistic skin and anatomy, expressive eyes, professional 85mm photography. Exactly ONE adult subject, one complete image; no collage. No text, logos, watermark, celebrity likeness, nudity, transparent garments, sexual actions or youth styling. Face and upper body comfortably inside frame.",
+      "file": "public/imgs/portraits/a7f400dea77b34fe648d.webp",
+      "bytes": 97280,
+      "sha256": "1be14e1f90b6508af48a2101507af39d12769f8125b39277cffe71f5a7c91e18",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "081f340dc51b5cd3ded9bd877ec131fc9890104a790fd6c6ce3fc8e6a2f3cb7e"
+    },
+    "kr-evening": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Create ONE vertical 4:5 editorial fashion photograph for a website gallery. A fictional Korean adult fashion model, age 33, wearing a tailored black high-neck long-sleeve dress with small silver earrings, standing in a dramatic dark studio, beautiful soft rim lighting, confident composed pose, premium fashion portrait from hips up. Adult model is fully dressed in opaque clothing. Natural realistic skin, beautiful expressive face, professional 85mm lens, subtle film color grading. Tasteful everyday fashion styling, conventional standing pose. Single standalone photo without text, branding, collage, watermark or celebrity likeness.",
+      "file": "public/imgs/portraits/7cb008e9102333db5796.webp",
+      "bytes": 48092,
+      "sha256": "04c44fe37c74a4ea87190ac16e14f559f7c334c46a84c353bb872a62c6e1d503",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "36fb87502d566950907eef2b5aaea2ba34ed53de498ac6e4d0a533af08f3ee02"
+    },
+    "west-coast": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Create ONE vertical 4:5 editorial fashion photograph for a website gallery. A fictional adult blonde fashion model, age 32, wearing a fully buttoned white linen shirt with rolled sleeves and high-waisted navy trousers, standing beside a Mediterranean terrace, soft golden seaside light, elegant holiday look, relaxed upright stance, mid-thigh portrait. Adult model is fully dressed in opaque clothing. Natural realistic skin, beautiful expressive face, professional 85mm lens, subtle film color grading. Tasteful everyday fashion styling, conventional standing pose. Single standalone photo without text, branding, collage, watermark or celebrity likeness.",
+      "file": "public/imgs/portraits/1c4b3efa53f2ca291cae.webp",
+      "bytes": 131820,
+      "sha256": "4c6d581991c6b3d5a223c7ccc02af256eb93c35e7620123ac92f2fc6a6beff59",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "b1e8987da8a6d6c7159baa014c51839befbc4699bc10efa482eb0d8be45e8d33"
+    },
+    "west-studio": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Create ONE vertical 4:5 editorial fashion photograph for a website gallery. A fictional adult woman age 35 with auburn hair and freckles, wearing a fitted high-neck black cashmere sweater and tailored beige trousers, against a muted warm studio wall. Confident mature beauty, strong composed stance, natural make-up, waist-up portrait. Adult model is fully dressed in opaque clothing. Natural realistic skin, beautiful expressive face, professional 85mm lens, subtle film color grading. Tasteful everyday fashion styling, conventional standing pose. Single standalone photo without text, branding, collage, watermark or celebrity likeness.",
+      "file": "public/imgs/portraits/d5511c05237416cbed75.webp",
+      "bytes": 73676,
+      "sha256": "e465a780a8dbc64842d673dbf234ff709a1c9d64f09efde17fc415e2a366bed9",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "5ed850cd225580f1eb503f2fb4574841122230da86a77b039c5c8ff46a8d6608"
+    },
+    "west-city": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Create ONE vertical 4:5 editorial fashion photograph for a website gallery. A fictional adult Black woman age 33 with natural curly hair, wearing a fully buttoned emerald silk blouse and wide-leg cream trousers, on a city rooftop at golden hour. Sophisticated elegant mature beauty, natural relaxed smile, conventional upright standing pose, mid-thigh portrait. Adult model is fully dressed in opaque clothing. Natural realistic skin, beautiful expressive face, professional 85mm lens, subtle film color grading. Tasteful everyday fashion styling, conventional standing pose. Single standalone photo without text, branding, collage, watermark or celebrity likeness.",
+      "file": "public/imgs/portraits/b7b0231458eb3ae16b95.webp",
+      "bytes": 105164,
+      "sha256": "e45bb52e80fac62989f71f034380e9fa5c45ae6eadcfac6cf2ab9535084bee47",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "ce4c8d63a0dec37ac1cb5b2c5cd5e749ff29e0cd44ed3b30fa30c373f631ac08"
+    },
+    "west-evening": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone vertical 4:5 website portrait gallery photograph. A fictional adult woman age 34 with dark wavy brunette hair and olive skin, wearing an opaque red satin evening dress with a tasteful neckline, standing on a Paris balcony at blue hour, cinematic warm indoor light mixing with cool city bokeh, confident relaxed posture, three-quarter fashion portrait. Original beautiful mature fashion portrait, subtly alluring but tasteful non-explicit editorial. Realistic skin texture and natural anatomy, professional 85mm photography. ONE adult subject and ONE complete image, not a collage. No text, watermark, logos, celebrity likeness, nudity, transparent garments, sexual actions or youth styling. Face and upper body comfortably inside frame.",
+      "file": "public/imgs/portraits/98c8a50c1fdbedd5ca9e.webp",
+      "bytes": 101888,
+      "sha256": "bb080dd8be5b76fce28c7919bab17e3a42f121bd6acba6578e677e57e5ad76c3",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "8f9fa9895e0317759e95ae6669b6a13c1318345ea695e61a0b9af5f7b088b176"
+    },
+    "jp-studio": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone vertical 4:5 website portrait gallery photograph. A fictional Japanese adult woman age 35 with shoulder-length glossy dark hair, wearing an opaque fitted black sleeveless top and tailored cream trousers, against a muted taupe studio wall, arms relaxed, sophisticated strong confident expression, shoulder and waist portrait, soft dramatic fashion lighting. Original beautiful mature fashion portrait, subtly alluring but tasteful non-explicit editorial. Realistic skin texture and natural anatomy, professional 85mm photography. ONE adult subject and ONE complete image, not a collage. No text, watermark, logos, celebrity likeness, nudity, transparent garments, sexual actions or youth styling. Face and upper body comfortably inside frame.",
+      "file": "public/imgs/portraits/648b6583fa2a4c4f1876.webp",
+      "bytes": 60568,
+      "sha256": "5e564366059d3ac6c895f1a38072db53fae8e981ac1e376a40a42041572aec40",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "133cc65f442397227edf7c32ef33a5dab8ef62cc3b91e28fc15b5ed16bc9bfc7"
+    },
+    "kr-casual": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone vertical 4:5 website portrait gallery photograph. A fictional Korean adult woman age 33 with a chic dark bob, wearing an opaque blush-pink off-shoulder knit top and high-waisted ivory trousers, seated upright at a modern sunlit cafe terrace, relaxed natural smile, elegant mature lifestyle fashion portrait from hips up. Original beautiful mature fashion portrait, subtly alluring but tasteful non-explicit editorial. Realistic skin texture and natural anatomy, professional 85mm photography. ONE adult subject and ONE complete image, not a collage. No text, watermark, logos, celebrity likeness, nudity, transparent garments, sexual actions or youth styling. Face and upper body comfortably inside frame.",
+      "file": "public/imgs/portraits/dd7497dfe6a42048e35d.webp",
+      "bytes": 155112,
+      "sha256": "565b343c8acb505c618386eb933f420c59b54a49e992870727c38464d7726a8d",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "55023ce901a1df6ee4b242aabe153a4e0f85561b3378f79fd8f588a094968ab1"
+    },
+    "west-natural": {
+      "rights_status": "original-ai-generated",
+      "prompt": "Use case: photorealistic-natural. Create ONE vertical 4:5 editorial fashion photograph for a website gallery. A fictional adult woman age 36 with dark curly hair and warm olive skin, wearing a long-sleeve ivory linen wrap dress with a modest neckline, walking naturally in a sunny garden. Confident joyful smile, warm light through leaves, lifestyle magazine fashion portrait, mid-thigh framing. Adult model is fully dressed in opaque clothing. Natural realistic skin, beautiful expressive face, professional 85mm lens, subtle film color grading. Tasteful everyday fashion styling, conventional standing pose. Single standalone photo without text, branding, collage, watermark or celebrity likeness.",
+      "file": "public/imgs/portraits/6740a7637b26007b0ec7.webp",
+      "bytes": 173684,
+      "sha256": "67f6ba76163eef6194528d6f6713e1010a08c472fc1c227442219cdfd681687e",
+      "width": 1122,
+      "height": 1402,
+      "source_sha256": "10fcff67dfc96039b63105eac7473a6012524f81a584234602bd4cd58d792721"
+    },
+    "swim-blue": {
+      "rights_status": "licensed-cc0-ai-generated",
+      "authorization_note": "Public Domain Pictures official free download page explicitly releases image under CC0 for personal and commercial use; source declares AI Generated. Visually reviewed as adult swimwear fashion. No claim of actual model identity or nationality.",
+      "source_page": "https://www.publicdomainpictures.net/en/view-image.php?image=775871&picture=woman-in-blue-bikini-on-beach",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence_url": "https://www.publicdomainpictures.net/en/free-download.php?id=775871&image=woman-in-blue-bikini-on-beach",
+      "source_url": "https://www.publicdomainpictures.net/pictures/780000/velka/woman-in-blue-bikini-on-beach-1777991973egP.jpg",
+      "author": "AI Generated @ PublicDomainPictures.net",
+      "prompt_status": "not-published-by-source",
+      "downloaded_date": "2026-10-13",
+      "file": "public/imgs/portraits/c3475e1a3414b247fe79.webp",
+      "bytes": 122316,
+      "sha256": "8b0d43bf8e829db14b6a7fd2140f516f004bd5cf812b9c1d24dcb03e37096993",
+      "source_sha256": "c9b7fa001ccc6524cf732ec2627c2f8c1947915338711d1e41c96e82d1b51219",
+      "width": 960,
+      "height": 1440
+    },
+    "swim-floral": {
+      "rights_status": "licensed-cc0-ai-generated",
+      "authorization_note": "Public Domain Pictures official free download page explicitly releases image under CC0 for personal and commercial use; source declares AI Generated. Visually reviewed as adult swimwear fashion. No claim of actual model identity or nationality.",
+      "source_page": "https://www.publicdomainpictures.net/en/view-image.php?image=775886&picture=smiling-woman-in-bikini",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence_url": "https://www.publicdomainpictures.net/en/free-download.php?id=775886&image=smiling-woman-in-bikini",
+      "source_url": "https://www.publicdomainpictures.net/pictures/780000/velka/smiling-woman-in-bikini-1777991983y1x.jpg",
+      "author": "AI Generated @ PublicDomainPictures.net",
+      "prompt_status": "not-published-by-source",
+      "downloaded_date": "2026-10-13",
+      "file": "public/imgs/portraits/47af283aa5b35aca78c6.webp",
+      "bytes": 67184,
+      "sha256": "71d76c6eba3106c25b2b11183b705f263ca90c35849c25a1bb79fee3dee3f018",
+      "source_sha256": "99131ebcb9742fdef02fd0df1614fefdbc986bf625bb6233a4bc259506cec901",
+      "width": 960,
+      "height": 960
+    },
+    "download-oct13-01": {
+      "rights_status": "user-supplied",
+      "source_filename": "editorial-showcase-1.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/bb394492d82cb675f44d.webp",
+      "bytes": 53556,
+      "sha256": "bb394492d82cb675f44d81086325507adfd0f61185579ef6966a21c3bb6d44b5",
+      "width": 1440,
+      "height": 810
+    },
+    "download-oct13-02": {
+      "rights_status": "user-supplied",
+      "source_filename": "editorial-showcase-3.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/c289ca0637120bfff731.webp",
+      "bytes": 70468,
+      "sha256": "c289ca0637120bfff73125ebf64efc85cc76e8e2da5a0cfde70262f4811eb660",
+      "width": 1440,
+      "height": 810
+    },
+    "download-oct13-03": {
+      "rights_status": "user-supplied",
+      "source_filename": "editorial-showcase-4.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/684854e53d5a5a62f547.webp",
+      "bytes": 40526,
+      "sha256": "684854e53d5a5a62f547cf260f7d2429b5f4115fd8e16c576f5e4cac16561d6d",
+      "width": 1440,
+      "height": 810
+    },
+    "download-oct13-04": {
+      "rights_status": "user-supplied",
+      "source_filename": "editorial-showcase-5.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/2320671e7809ea942aed.webp",
+      "bytes": 64056,
+      "sha256": "2320671e7809ea942aedb5db547090002ba3b732c39664193116985ea097bcd6",
+      "width": 1440,
+      "height": 810
+    },
+    "download-oct13-05": {
+      "rights_status": "user-supplied",
+      "source_filename": "editorial-showcase-6.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/02deb64596f8759190b6.webp",
+      "bytes": 29662,
+      "sha256": "02deb64596f8759190b6deed7846c7929a3d8ad7362af96585f56ecaf5f51fc2",
+      "width": 1440,
+      "height": 810
+    },
+    "download-oct13-06": {
+      "rights_status": "user-supplied",
+      "source_filename": "features-showcase-1.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/083503825caa6e172f8f.webp",
+      "bytes": 26342,
+      "sha256": "083503825caa6e172f8fd859baeb9a3b83cbd6c51cf77e4f4a82bdaa4a707473",
+      "width": 1440,
+      "height": 810
+    },
+    "download-oct13-07": {
+      "rights_status": "user-supplied",
+      "source_filename": "hero-showcase-simple-1.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/aafcd0b0e7a18603fda9.webp",
+      "bytes": 55532,
+      "sha256": "aafcd0b0e7a18603fda9b2135faaac1ccfe632a79c2421c6af139ff781a15500",
+      "width": 640,
+      "height": 480
+    },
+    "download-oct13-08": {
+      "rights_status": "user-supplied",
+      "source_filename": "hero-showcase-simple-5.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/235cbd1e1a6361791cbc.webp",
+      "bytes": 39534,
+      "sha256": "235cbd1e1a6361791cbc1b88aff1f40716486d65cb482a41c7eda050451234c7",
+      "width": 640,
+      "height": 480
+    },
+    "download-oct13-09": {
+      "rights_status": "user-supplied",
+      "source_filename": "hero-showcase-simple-7.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/d7b87ecbc5734cb58531.webp",
+      "bytes": 41046,
+      "sha256": "d7b87ecbc5734cb585310685160e0120e108e79a2b70e44c944827b9ce054e0f",
+      "width": 640,
+      "height": 480
+    },
+    "download-oct13-10": {
+      "rights_status": "user-supplied",
+      "source_filename": "hero-showcase-simple-9.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/8b7d0d54528d49b833f7.webp",
+      "bytes": 47156,
+      "sha256": "8b7d0d54528d49b833f795b5712223d354e8f9d0cf3328e63db9d0eb9922a0c0",
+      "width": 640,
+      "height": 480
+    },
+    "download-oct13-11": {
+      "rights_status": "user-supplied",
+      "source_filename": "lookbook-showcase-2.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/6aacf244e9f86cc0ac96.webp",
+      "bytes": 53642,
+      "sha256": "6aacf244e9f86cc0ac9678bf6166347d98372af73e6effa546b6e1a49c871a6e",
+      "width": 800,
+      "height": 1066
+    },
+    "download-oct13-12": {
+      "rights_status": "user-supplied",
+      "source_filename": "lookbook-showcase-3.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/62b5870b365066f9c8e4.webp",
+      "bytes": 92094,
+      "sha256": "62b5870b365066f9c8e446bf878ab8ac3ddbde4fe123861a731cd0285cd4359a",
+      "width": 800,
+      "height": 1066
+    },
+    "download-oct13-13": {
+      "rights_status": "user-supplied",
+      "source_filename": "lookbook-showcase-4.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/8ae4348c88308e382500.webp",
+      "bytes": 57320,
+      "sha256": "8ae4348c88308e3825006b02a94fed6bab4579771391fe35136da92661dcef13",
+      "width": 800,
+      "height": 1066
+    },
+    "download-oct13-14": {
+      "rights_status": "user-supplied",
+      "source_filename": "lookbook-showcase-6.webp",
+      "note": "Provided by the site owner for this gallery replacement. Generation origin not independently verified.",
+      "file": "public/imgs/portraits/a4bd575d32e885e4b11f.webp",
+      "bytes": 30510,
+      "sha256": "a4bd575d32e885e4b11f3cf29b94a4b9857644f2457fc8e05196eee574e3bb2c",
+      "width": 800,
+      "height": 1066
+    }
+  }
+}

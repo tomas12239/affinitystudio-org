@@ -1,0 +1,23 @@
+{
+  "status": "generated",
+  "content": "{\n  \"metaTitle\": \"AffinityStudio — Independent AI Photo Editor Online\",\n  \"metaDescription\": \"AffinityStudio is an independent browser-based AI photo editor online. Remove backgrounds, clean up objects, upscale, and refine images in your browser.\",\n  \"heroTitle\": \"AffinityStudio: Browser-Based AI Photo Editor\",\n  \"heroSubtitle\": \"Direct, high-precision retouching, isolation, and resolution work built natively for the modern browser.\",\n  \"manifestoQuote\": \"Software should stay out of the way of the image. We build direct, browser-native darkroom tools that respect detail, grain, and the photographer's intent.\",\n  \"toolPages\": {\n    \"ai-background-remover\": {\n      \"metaTitle\": \"AI Background Remover Online — AffinityStudio\",\n      \"metaDescription\": \"Isolate subjects with clean edge fidelity using the AffinityStudio AI background remover. Browser-based masking for studio portraits and product work.\",\n      \"h1\": \"AI Background Remover\",\n      \"subtitle\": \"Clean subject isolation and accurate edge masking directly in your browser.\"\n    },\n    \"ai-object-remover\": {\n      \"metaTitle\": \"AI Object Remover for Clean Retouching — AffinityStudio\",\n      \"metaDescription\": \"Clear distractions, wires, and blemishes with the AffinityStudio AI object remover. Context-aware browser retouching that preserves surrounding texture.\",\n      \"h1\": \"AI Object Remover\",\n      \"subtitle\": \"Remove unwanted elements while preserving surrounding grain, lighting, and surface structure.\"\n    },\n    \"ai-photo-upscaler\": {\n      \"metaTitle\": \"AI Photo Upscaler for High-Res Output — AffinityStudio\",\n      \"metaDescription\": \"Increase image dimensions while holding edge definition with the AffinityStudio AI photo upscaler. Browser-based resolution scaling for web and print.\",\n      \"h1\": \"AI Photo Upscaler\",\n      \"subtitle\": \"Scale image dimensions upward while maintaining clean edges and natural texture.\"\n    },\n    \"ai-photo-enhancer\": {\n      \"metaTitle\": \"AI Photo Enhancer for Tone & Clarity — AffinityStudio\",\n      \"metaDescription\": \"Balance exposure, contrast, and micro-detail using the AffinityStudio AI photo enhancer. Controlled, browser-based image refinement without over-processing.\",\n      \"h1\": \"AI Photo Enhancer\",\n      \"subtitle\": \"Recover clarity, tonal balance, and fine detail without synthetic over-sharpening.\"\n    }\n  }\n}",
+  "proof": {
+    "provider": "kie",
+    "model": "gemini-4-carbon",
+    "base_url": "https://api.kie.ai/gemini-4-carbon-openai/v1",
+    "response_id": "chatcmpl-01e5f2919e81485c8c4a57b208a08607",
+    "usage": {
+      "completion_tokens": 543,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 334,
+      "total_tokens": 877
+    },
+    "credits_consumed": 0.49,
+    "latency_ms": 13722,
+    "finish_reason": "stop",
+    "brief_sha256": "5127c3958764b7769af4ee77f0fd972504b3de681d930b17469937782876c82a",
+    "implementation": "local compatibility CLI 2026-12-01"
+  }
+}

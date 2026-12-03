@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Affinity Studio Pricing — Free Start & Pro Plans",
+    "description": "Compare Affinity Studio free browser tools, monthly or annual Pro subscriptions, and one-time credit packs. Transparent pricing with no forced lock-in."
+  },
+  "hero": {
+    "badge": "Transparent Studio Billing",
+    "h1": "Simple pricing for Affinity Studio AI photo editing",
+    "subtitle": "Start with free browser pixel tools and starter credits, then upgrade to a recurring creator plan or one-time credit pack only when you need higher volume."
+  },
+  "guarantees": [
+    {
+      "title": "Clear credit math",
+      "description": "Every cloud AI edit shows its credit cost before you click run—no surprise overage charges."
+    },
+    {
+      "title": "Cancel anytime",
+      "description": "Manage or cancel recurring subscriptions directly from your My Subscription dashboard with one click."
+    },
+    {
+      "title": "Commercial usage rights",
+      "description": "Paid exports are clean and watermark-free for storefronts, client campaigns, and published web content."
+    }
+  ]
+}

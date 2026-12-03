@@ -1,0 +1,11 @@
+MI-GAN browser image-cleanup model attribution
+
+Project: https://github.com/Picsart-AI-Research/MI-GAN
+Paper: MI-GAN: A Simple Baseline for Image Inpainting on Mobile Devices (ICCV 2023)
+License: MIT
+Model: migan_pipeline_v2.onnx
+Model bytes: 28079181
+Owned delivery URL: https://pub-1e73368cc19442939402bbabeabf389b.r2.dev/browser-models/image-cleanup/migan_pipeline_v2.onnx
+
+ONNX Runtime Web is distributed by Microsoft under the MIT License:
+https://github.com/microsoft/onnxruntime
