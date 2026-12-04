@@ -10,6 +10,10 @@ import {
   normalizeAnywaySubscriptionEventTime,
   verifyAnywayWebhook,
 } from "@/lib/payment/anyway";
+import {
+  assertRemoteAnywayOrderMatches,
+  fulfillVerifiedAnywayInitialOrder,
+} from "@/lib/payment/anyway-fulfillment";
 import { parseCheckoutAttemptDetail } from "@/lib/payment/checkout-attempt";
 import {
   findOrderByOrderNo,
@@ -19,7 +23,6 @@ import {
   updateLatestOrderSubscriptionLifecycle,
   updateOrderFromAnyway,
 } from "@/models/order";
-import { updateAffiliateForOrder } from "@/services/affiliate";
 import { updateCreditForOrder } from "@/services/credit";
 import type { Order } from "@/types/order";
 
@@ -58,17 +61,32 @@ type AnywaySubscriptionPayload = {
   createdAt?: string;
   updatedAt?: string;
 };
+type AnywayRefundPayload = {
+  refundId?: string;
+  orderId?: string;
+  orgId?: string;
+  merchantReference?: string;
+  amountCents?: number;
+  currency?: string;
+  status?: string;
+  fullyRefunded?: boolean;
+  createdAt?: string;
+  updatedAt?: string;
+};
 type AnywayEvent = {
   type?: string;
   timestamp?: string;
   data?: {
     order?: AnywayOrderPayload;
     subscription?: AnywaySubscriptionPayload;
+    refund?: AnywayRefundPayload;
   };
 };
 
 function iso(value: string | undefined, fallback = new Date().toISOString()) {
-  return value && Number.isFinite(Date.parse(value)) ? new Date(value).toISOString() : fallback;
+  return value && Number.isFinite(Date.parse(value))
+    ? new Date(value).toISOString()
+    : fallback;
 }
 
 function unixSeconds(value?: string) {
@@ -121,130 +139,38 @@ function assertOrderMatches(order: Order, payload: AnywayOrderPayload) {
   }
 }
 
-async function verifyOrderViaMerchantApi(
-  order: Order,
-  payload: AnywayOrderPayload,
-) {
-  if (!getAnywayApiKey() || !payload.orderId) return;
-  const remote = await fetchAnywayOrder(payload.orderId);
-  if (String(remote.status || "").toUpperCase() !== "PAID") {
-    throw new Error(`Anyway Merchant API order is not PAID (${remote.status || "unknown"})`);
-  }
-  assertAnywayOrganization(remote.orgId);
-  const remoteAmount = remote.amountCents ?? remote.amount;
-  if (
-    remoteAmount !== undefined &&
-    (!Number.isSafeInteger(remoteAmount) || remoteAmount !== order.amount)
-  ) {
-    throw new Error("Anyway Merchant API order amount mismatch");
-  }
-  if (
-    remote.currency &&
-    remote.currency.toLowerCase() !== order.currency.toLowerCase()
-  ) {
-    throw new Error("Anyway Merchant API order currency mismatch");
-  }
-  if (remote.merchantReference && remote.merchantReference !== order.order_no) {
-    throw new Error("Anyway Merchant API merchant reference mismatch");
-  }
-  const detail = parseCheckoutAttemptDetail(order);
-  const expectedSessionId =
-    typeof detail.anyway_checkout_session_id === "string"
-      ? detail.anyway_checkout_session_id
-      : "";
-  if (
-    expectedSessionId &&
-    remote.checkoutSessionId &&
-    remote.checkoutSessionId !== expectedSessionId
-  ) {
-    throw new Error("Anyway Merchant API checkout session mismatch");
-  }
-}
-
-async function resolveOrder(payload: AnywayOrderPayload) {
-  const reference = payload.merchantReference || payload.merchantMetadata?.merchant_reference;
-  if (!reference) throw new Error("Anyway order is missing merchant reference");
+async function resolveLocalOrder(payload: AnywayOrderPayload): Promise<Order | null> {
+  const reference =
+    payload.merchantReference || payload.merchantMetadata?.merchant_reference;
+  if (!reference) return null;
   const order = await findOrderByOrderNo(reference);
   if (!order || order.payment_provider !== "anyway") {
-    throw new Error("Anyway merchant order was not found");
+    // Shared-org broadcast: this event belongs to another site in ORG26ZTHH6U5EANHW.
+    return null;
   }
   assertOrderMatches(order, { ...payload, merchantReference: reference });
   return order;
 }
 
-async function fulfillOneTime(
+async function fulfillRenewalOrder(
   order: Order,
   payload: AnywayOrderPayload,
   eventId: string,
 ) {
-  if (order.interval !== "one-time") {
-    throw new Error("Anyway one-time order maps to a subscription product");
-  }
-  const orderId = payload.orderId || "";
-  if (!orderId) throw new Error("Anyway order ID is missing");
-  const existing = await findOrderByProviderTransactionId(orderId);
-  if (existing && existing.order_no !== order.order_no) {
-    throw new Error("Anyway transaction belongs to another order");
-  }
-  if (order.status !== "paid") {
-    await updateOrderFromAnyway(order.order_no, {
-      status: "paid",
-      anyway_order_id: orderId,
-      anyway_status: "paid",
-      anyway_payment_link_id: payload.paymentLinkId,
-      provider_transaction_id: orderId,
-      provider_event_id: eventId,
-      paid_at: iso(payload.updatedAt || payload.createdAt),
-      paid_email: payload.customerEmail || order.user_email,
-      paid_detail: JSON.stringify(payload),
-      order_type: "one_time",
-    });
-    if (order.credits > 0) await updateCreditForOrder(order);
-    await updateAffiliateForOrder(order);
-  }
-}
-
-async function fulfillSubscriptionOrder(
-  order: Order,
-  payload: AnywayOrderPayload,
-  eventId: string,
-) {
-  if (order.interval === "one-time") {
-    throw new Error("Anyway subscription order maps to a one-time product");
-  }
   const transactionId = payload.orderId || "";
-  const subscriptionId = payload.subscriptionId || payload.providerSubscriptionId || order.sub_id || "";
+  const subscriptionId =
+    payload.subscriptionId || payload.providerSubscriptionId || order.sub_id || "";
   if (!transactionId || !subscriptionId) {
-    throw new Error("Anyway subscription payment identifiers are missing");
+    throw new Error("Anyway subscription renewal identifiers are missing");
   }
   const existing = await findOrderByProviderTransactionId(transactionId);
   if (existing) return;
 
-  const paidAt = iso(payload.updatedAt || payload.createdAt);
-  if (order.status !== "paid") {
-    await updateOrderFromAnyway(order.order_no, {
-      status: "paid",
-      anyway_order_id: transactionId,
-      anyway_status: "paid",
-      anyway_payment_link_id: payload.paymentLinkId,
-      sub_id: subscriptionId,
-      order_type: "subscription_initial",
-      subscription_status: "active",
-      cancel_at_period_end: false,
-      provider_transaction_id: transactionId,
-      provider_event_id: eventId,
-      paid_at: paidAt,
-      paid_email: payload.customerEmail || order.user_email,
-      paid_detail: JSON.stringify(payload),
-    });
-    if (order.credits > 0) await updateCreditForOrder(order);
-    await updateAffiliateForOrder(order);
-    return;
-  }
-
   if (order.sub_id && order.sub_id !== subscriptionId) {
     throw new Error("Anyway renewal belongs to another subscription");
   }
+
+  const paidAt = iso(payload.updatedAt || payload.createdAt);
   const suffix = createHash("sha256").update(`anyway:${transactionId}`).digest("hex");
   const renewal: Order = {
     order_no: `renewal_anyway_${suffix}`,
@@ -293,22 +219,52 @@ async function fulfillSubscriptionOrder(
   if (renewal.credits > 0) await updateCreditForOrder(renewal);
 }
 
-async function handleOrderEvent(type: string, payload: AnywayOrderPayload, eventId: string) {
+async function handleOrderEvent(
+  type: string,
+  payload: AnywayOrderPayload,
+  eventId: string,
+): Promise<{ ignored?: string }> {
   assertAnywayOrganization(payload.orgId);
-  const order = await resolveOrder(payload);
-  if (type === "order.paid") {
-    await verifyOrderViaMerchantApi(order, payload);
-    if (order.interval === "one-time") await fulfillOneTime(order, payload, eventId);
-    else await fulfillSubscriptionOrder(order, payload, eventId);
-    return;
+  const order = await resolveLocalOrder(payload);
+  if (!order) {
+    return { ignored: "other_site_order" };
   }
-  if (order.status === "paid") return;
+
+  if (type === "order.paid") {
+    if (!getAnywayApiKey() || !payload.orderId) {
+      throw new Error("Anyway Merchant API verification requires orderId and API key");
+    }
+    const remote = await fetchAnywayOrder(payload.orderId);
+    assertRemoteAnywayOrderMatches(order, remote);
+
+    if (order.status === "paid" && order.interval !== "one-time") {
+      await fulfillRenewalOrder(order, payload, eventId);
+      return {};
+    }
+
+    await fulfillVerifiedAnywayInitialOrder({
+      order,
+      remote: {
+        ...remote,
+        subscriptionId:
+          remote.subscriptionId ||
+          payload.subscriptionId ||
+          payload.providerSubscriptionId,
+      },
+      eventId,
+      paidDetail: JSON.stringify(payload),
+    });
+    return {};
+  }
+
+  if (order.status === "paid" || order.status === "refunded") return {};
   await updateOrderFromAnyway(order.order_no, {
     anyway_order_id: payload.orderId,
     anyway_status: type === "order.failed" ? "failed" : "pending",
     provider_event_id: eventId,
     paid_detail: JSON.stringify(payload),
   });
+  return {};
 }
 
 function lifecycle(type: string, payload: AnywaySubscriptionPayload) {
@@ -327,23 +283,24 @@ async function handleSubscriptionEvent(
   payload: AnywaySubscriptionPayload,
   eventId: string,
   envelopeTimestamp: string | undefined,
-) {
+): Promise<{ ignored?: string }> {
   assertAnywayOrganization(payload.orgId);
-  if (!payload.subscriptionId) throw new Error("Anyway subscription ID is missing");
+  if (!payload.subscriptionId) return { ignored: "missing_subscription_id" };
   const order = await findOrderBySubId(payload.subscriptionId);
   if (!order || order.payment_provider !== "anyway") {
-    throw new Error("Anyway subscription owner was not found");
+    // Shared-org broadcast: subscription belongs to another site in ORG26ZTHH6U5EANHW.
+    return { ignored: "other_site_subscription" };
   }
   const eventTimestamp = payload.updatedAt || envelopeTimestamp;
   const eventAt = normalizeAnywaySubscriptionEventTime(
     order.anyway_last_event_at,
     eventTimestamp,
   );
-  if (!eventAt) return;
+  if (!eventAt) return {};
   const expectedProductId =
     order.anyway_product_id ||
     getAnywayProductConfig(order.product_id || "").productId;
-  if (expectedProductId && payload.product?.id !== expectedProductId) {
+  if (expectedProductId && payload.product?.id && payload.product.id !== expectedProductId) {
     throw new Error("Anyway subscription product mismatch");
   }
   if (payload.amountCents != null && payload.amountCents !== order.amount) {
@@ -368,6 +325,32 @@ async function handleSubscriptionEvent(
         }
       : {}),
   });
+  return {};
+}
+
+async function handleRefundEvent(
+  type: string,
+  payload: AnywayRefundPayload,
+  eventId: string,
+): Promise<{ ignored?: string }> {
+  assertAnywayOrganization(payload.orgId);
+  const order =
+    (payload.orderId ? await findOrderByProviderTransactionId(payload.orderId) : undefined) ||
+    (payload.merchantReference ? await findOrderByOrderNo(payload.merchantReference) : undefined);
+
+  if (!order || order.payment_provider !== "anyway") {
+    return { ignored: "other_site_refund" };
+  }
+
+  if (type === "refund.succeeded" && payload.fullyRefunded) {
+    await updateOrderFromAnyway(order.order_no, {
+      status: "refunded",
+      anyway_status: "refunded",
+      provider_event_id: eventId,
+      paid_detail: JSON.stringify(payload),
+    });
+  }
+  return {};
 }
 
 export async function GET() {
@@ -402,17 +385,24 @@ export async function POST(req: Request) {
   }
 
   try {
+    let outcome: { ignored?: string } = {};
     if (event.type?.startsWith("order.") && event.data?.order) {
-      await handleOrderEvent(event.type, event.data.order, eventId);
+      outcome = await handleOrderEvent(event.type, event.data.order, eventId);
     } else if (event.type?.startsWith("subscription.") && event.data?.subscription) {
-      await handleSubscriptionEvent(
+      outcome = await handleSubscriptionEvent(
         event.type,
         event.data.subscription,
         eventId,
         event.timestamp,
       );
+    } else if (event.type?.startsWith("refund.") && event.data?.refund) {
+      outcome = await handleRefundEvent(event.type, event.data.refund, eventId);
     }
-    return Response.json({ received: true });
+    return Response.json(
+      outcome.ignored
+        ? { received: true, ignored: outcome.ignored }
+        : { received: true },
+    );
   } catch (error) {
     console.error("[Anyway][Webhook] processing failed", {
       eventId,
@@ -422,4 +412,3 @@ export async function POST(req: Request) {
     return Response.json({ error: "Webhook processing failed" }, { status: 500 });
   }
 }
-

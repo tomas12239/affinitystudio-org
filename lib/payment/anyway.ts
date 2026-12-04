@@ -29,6 +29,20 @@ type AnywayCheckoutSessionResponse = {
   merchantReference?: string;
 };
 
+export type AnywayCheckoutSessionDetail = {
+  id?: string;
+  url?: string | null;
+  status?: string;
+  orderId?: string | null;
+  orderStatus?: string;
+  merchantReference?: string | null;
+  amount?: number;
+  currency?: string;
+  productName?: string;
+  product?: { id?: string; productId?: string; name?: string };
+  metadata?: Record<string, string> | null;
+};
+
 export type AnywayVerifiedOrder = {
   orderId?: string;
   id?: string;
@@ -37,11 +51,16 @@ export type AnywayVerifiedOrder = {
   amountCents?: number;
   amount?: number;
   currency?: string;
+  customerEmail?: string;
   merchantReference?: string;
   checkoutSessionId?: string;
   productId?: string;
-  product?: { id?: string; name?: string };
+  product?: { id?: string; productId?: string; name?: string };
   paymentLinkId?: string;
+  subscriptionId?: string;
+  providerSubscriptionId?: string;
+  createdAt?: string;
+  updatedAt?: string;
 };
 
 let cachedVerificationKeys:
@@ -279,6 +298,14 @@ export async function anywayMerchantApiRequest<T>(path: string): Promise<T> {
     throw new Error(`Anyway Merchant API request failed (${response.status})`);
   }
   return envelope.data;
+}
+
+export async function fetchAnywayCheckoutSession(
+  sessionId: string,
+): Promise<AnywayCheckoutSessionDetail> {
+  return anywayMerchantApiRequest<AnywayCheckoutSessionDetail>(
+    `/v1/checkout-sessions/${encodeURIComponent(sessionId)}`,
+  );
 }
 
 export async function fetchAnywayOrder(orderId: string): Promise<AnywayVerifiedOrder> {

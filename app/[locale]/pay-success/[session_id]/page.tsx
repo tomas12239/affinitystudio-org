@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Stripe from "stripe";
 import { redirect } from "next/navigation";
+import { reconcileAnywayOrderOnReturn } from "@/lib/payment/anyway-fulfillment";
 import { findOrderByOrderNo } from "@/models/order";
 import { handleOrderSession } from "@/services/order";
 
@@ -30,8 +31,12 @@ export default async function PaySuccessPage({
   try {
     // 1. Anyway Checkout return: session_id is our order_no in affinitystudio_orders
     if (rawId && !rawId.startsWith("cs_")) {
-      const order = await findOrderByOrderNo(rawId);
-      if (order && order.status !== "deleted") {
+      const existingOrder = await findOrderByOrderNo(rawId);
+      if (existingOrder && existingOrder.status !== "deleted") {
+        // Authoritative double-insurance: check GET /v1/checkout-sessions/{id} -> GET /v1/orders/{orderId}
+        // and atomically fulfill if Anyway confirms status === "PAID" before the async webhook lands.
+        const order = await reconcileAnywayOrderOnReturn(existingOrder);
+
         const successUrl = new URL(
           process.env.NEXT_PUBLIC_PAY_SUCCESS_URL || "/",
           baseUrl,

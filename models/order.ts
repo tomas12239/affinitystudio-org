@@ -374,6 +374,22 @@ export async function updateOrderFromAnyway(orderNo: string, update: Partial<Ord
   return data as Order;
 }
 
+export async function claimOrderPaidFromAnywayAtomically(
+  orderNo: string,
+  update: Partial<Order>,
+): Promise<Order | undefined> {
+  const { data, error } = await getSupabaseClient()
+    .from(getTableName("orders"))
+    .update(await attachOrderLanguage(update))
+    .eq("order_no", orderNo)
+    .neq("status", "paid")
+    .neq("status", "refunded")
+    .select("*")
+    .maybeSingle();
+  if (error) throw error;
+  return (data as Order | null) || undefined;
+}
+
 export async function findOrderByCheckoutAttemptId(
   user_uuid: string,
   checkout_attempt_id: string,
