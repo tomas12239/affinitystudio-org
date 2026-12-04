@@ -1,7 +1,6 @@
 "use client";
 
 import Script from "next/script";
-import { VideoPromptOptimizerPlausible } from "@/components/analytics/video-prompt-optimizer-plausible";
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { useSession } from "next-auth/react";
@@ -22,6 +21,8 @@ interface ConditionalAnalyticsProps {
   canUseMarketing: boolean;
 }
 
+const DEFAULT_GA4_MEASUREMENT_ID = "G-TMQ61JC27P";
+
 const CLARITY_PROJECT_ID =
   process.env.NEXT_PUBLIC_MICROSOFT_ANALYTICS_ID || "";
 
@@ -38,11 +39,12 @@ export default function ConditionalAnalytics({
   canUseMarketing,
 }: ConditionalAnalyticsProps) {
   const googleAnalyticsId =
-    process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS_ID || "G-4GM0S3QCM7";
+    process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS_ID || DEFAULT_GA4_MEASUREMENT_ID;
   const pathname = usePathname();
   const { status } = useSession();
   const { user } = useAppContext();
   const identifiedUserRef = useRef<string | null>(null);
+  const lastTrackedPathRef = useRef<string | null>(null);
 
   useEffect(() => {
     if (status !== "authenticated") return;
@@ -75,8 +77,27 @@ export default function ConditionalAnalytics({
     return cancelClarityInit;
   }, [canUseAnalytics, canUseMarketing]);
 
+  // Emit SPA route transitions to GA4 without duplicating the initial page_view
   useEffect(() => {
-    if (!canUseAnalytics) {
+    if (typeof window === "undefined" || !pathname || !googleAnalyticsId) return;
+    if (lastTrackedPathRef.current === null) {
+      lastTrackedPathRef.current = pathname;
+      return;
+    }
+    if (lastTrackedPathRef.current === pathname) return;
+    lastTrackedPathRef.current = pathname;
+
+    if (canUseAnalytics && typeof (window as any).gtag === "function") {
+      (window as any).gtag("event", "page_view", {
+        page_title: document.title,
+        page_location: window.location.href,
+        page_path: pathname,
+      });
+    }
+  }, [canUseAnalytics, googleAnalyticsId, pathname]);
+
+  useEffect(() => {
+    if (!canUseAnalytics || !CLARITY_PROJECT_ID) {
       identifiedUserRef.current = null;
       return;
     }
@@ -121,9 +142,10 @@ export default function ConditionalAnalytics({
     identifiedUserRef.current = authenticatedUuid;
   }, [canUseAnalytics, canUseMarketing, pathname, status, user]);
 
+  if (!googleAnalyticsId) return null;
+
   return (
     <>
-      <VideoPromptOptimizerPlausible enabled={canUseAnalytics} />
       <Script
         src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`}
         strategy="afterInteractive"
@@ -133,6 +155,7 @@ export default function ConditionalAnalytics({
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
+          window.gtag = gtag;
           gtag('consent', 'default', {
             'analytics_storage': '${canUseAnalytics ? "granted" : "denied"}',
             'ad_storage': '${canUseMarketing ? "granted" : "denied"}',
@@ -143,32 +166,13 @@ export default function ConditionalAnalytics({
           gtag('config', '${googleAnalyticsId}', {
             page_title: document.title,
             page_location: window.location.href,
+            page_path: window.location.pathname,
             anonymize_ip: true,
             allow_google_signals: false,
             allow_ad_personalization_signals: false
           });
         `}
       </Script>
-
-      {canUseAnalytics && (
-        <>
-          <Script
-            src="https://plausible-production-dc2b.up.railway.app/js/pa-5Ju0FV0Z5QzGw2RJmEO-R.js"
-            strategy="lazyOnload"
-          />
-          <Script id="plausible-init" strategy="lazyOnload">
-            {`
-              window.plausible = window.plausible || function() {
-                (window.plausible.q = window.plausible.q || []).push(arguments);
-              };
-              window.plausible.init = window.plausible.init || function(options) {
-                window.plausible.o = options || {};
-              };
-              window.plausible.init();
-            `}
-          </Script>
-        </>
-      )}
     </>
   );
 }

@@ -36,6 +36,7 @@ type PlausibleOptions = {
 
 declare global {
   interface Window {
+    gtag?: (...args: unknown[]) => void;
     plausible?: {
       (...args: [string, PlausibleOptions?]): void;
       q?: unknown[][];
@@ -164,6 +165,24 @@ function getBrowserContext(): AnalyticsProps {
   };
 }
 
+function toGa4EventName(name: string): string {
+  const aliases: Record<string, string> = {
+    SignUpCompleted: "sign_up",
+    BeginCheckout: "begin_checkout",
+    PurchaseCompleted: "purchase",
+    GenerationStarted: "generation_started",
+    GenerationCompleted: "generation_completed",
+    GenerationFailed: "generation_failed",
+    InsufficientCredits: "insufficient_credits",
+  };
+  if (aliases[name]) return aliases[name];
+  return name
+    .replace(/([a-z0-9])([A-Z])/g, "$1_$2")
+    .replace(/[^a-zA-Z0-9_]+/g, "_")
+    .toLowerCase()
+    .slice(0, 40);
+}
+
 export function trackAnalyticsEvent(
   name: string,
   props: AnalyticsProps = {},
@@ -173,21 +192,24 @@ export function trackAnalyticsEvent(
 
   bridgeCanonicalClarityEvent(name, props);
 
-  window.plausible =
-    window.plausible ||
-    Object.assign(
-      (...args: [string, PlausibleOptions?]) => {
-        window.plausible!.q = window.plausible!.q || [];
-        window.plausible!.q!.push(args);
-      },
-      { q: [] as unknown[][] },
-    );
+  const mergedProps = cleanProps({ ...getBrowserContext(), ...props });
 
-  window.plausible(name, {
-    props: cleanProps({ ...getBrowserContext(), ...props }),
-    revenue,
-    interactive: true,
-  });
+  if (typeof window.gtag === "function") {
+    const gaParams: Record<string, AnalyticsValue> = { ...mergedProps };
+    if (revenue && typeof revenue.amount === "number") {
+      gaParams.currency = revenue.currency || "USD";
+      gaParams.value = revenue.amount;
+    }
+    window.gtag("event", toGa4EventName(name), gaParams);
+  }
+
+  if (typeof window.plausible === "function") {
+    window.plausible(name, {
+      props: mergedProps,
+      revenue,
+      interactive: true,
+    });
+  }
 }
 
 export type ShareAnalyticsEvent =

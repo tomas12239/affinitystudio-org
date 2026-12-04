@@ -43,6 +43,8 @@ const nextConfig = {
       process.env.NEXT_PUBLIC_CLINK_CHECKOUT_ENABLED ?? "false",
     NEXT_PUBLIC_ANYWAY_CHECKOUT_ENABLED:
       process.env.NEXT_PUBLIC_ANYWAY_CHECKOUT_ENABLED ?? "true",
+    NEXT_PUBLIC_GOOGLE_ANALYTICS_ID:
+      process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS_ID ?? "G-TMQ61JC27P",
   },
   distDir: process.env.NEXT_DIST_DIR || ".next",
   output: "standalone",

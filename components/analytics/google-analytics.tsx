@@ -7,7 +7,7 @@ export default function GoogleAnalytics() {
     return null;
   }
 
-  const analyticsId = process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS_ID || 'G-4GM0S3QCM7';
+  const analyticsId = process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS_ID || 'G-TMQ61JC27P';
 
   return <NextGoogleAnalytics gaId={analyticsId} />;
 }
