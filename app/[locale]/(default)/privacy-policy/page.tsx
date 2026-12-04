@@ -13,11 +13,17 @@ export async function generateMetadata({
     pathname: "/privacy-policy",
     title: copy.meta.title,
     description: copy.meta.description,
-    ogImage: "/og-home.jpg",
+    ogImage: "/images/affinity-studio/og/privacy-policy.jpg",
     index: true,
   });
 }
 
 export default function PrivacyPolicyPage() {
-  return <LegalPageShell pathname="/privacy-policy" copy={copy} />;
+  return (
+    <LegalPageShell
+      pathname="/privacy-policy"
+      copy={copy}
+      heroImage="/images/affinity-studio/og/privacy-policy.jpg"
+    />
+  );
 }

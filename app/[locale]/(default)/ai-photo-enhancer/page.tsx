@@ -14,7 +14,7 @@ export async function generateMetadata({
     pathname: "/ai-photo-enhancer",
     title: copy.meta.title,
     description: copy.meta.description,
-    ogImage: "/og-image.jpg",
+    ogImage: "/images/affinity-studio/og/ai-photo-enhancer.jpg",
     index: true,
   });
 }

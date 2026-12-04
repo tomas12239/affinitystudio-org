@@ -164,14 +164,14 @@ function ImageModelLogo({
 }) {
   return (
     <span className="home-image-model-logo" aria-hidden="true">
-      {provider === "google" ? <FcGoogle /> : provider === "openai" ? <SiOpenai /> : (
-        <img
-          src={provider === "qwen" ? "/imgs/logos/qwen.png" : "/imgs/logos/bytedance-seed.ico"}
-          alt=""
-          width={24}
-          height={24}
-          className="h-6 w-6 object-contain"
-        />
+      {provider === "google" ? (
+        <FcGoogle />
+      ) : provider === "openai" ? (
+        <SiOpenai />
+      ) : provider === "qwen" ? (
+        <Sparkles className="h-4 w-4 text-[#a7f175]" />
+      ) : (
+        <Zap className="h-4 w-4 text-emerald-400" />
       )}
     </span>
   );

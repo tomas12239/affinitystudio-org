@@ -15,7 +15,7 @@ export async function generateMetadata({
     pathname: "/pricing",
     title: copy.meta.title,
     description: copy.meta.description,
-    ogImage: "/og-pricing.jpg",
+    ogImage: "/images/affinity-studio/og/pricing-plans.jpg",
     index: true,
   });
 }
@@ -72,8 +72,22 @@ export default function PricingPage() {
         </div>
 
         <section
+          aria-label="Studio credit ledger overview"
+          className="mt-14 overflow-hidden rounded-3xl border border-white/10 bg-[#121110]"
+        >
+          <img
+            src="/images/affinity-studio/og/pricing-plans.jpg"
+            alt="Affinity Studio transparent credit ledger and annual pricing overview"
+            width={1200}
+            height={630}
+            loading="lazy"
+            className="h-auto w-full object-cover"
+          />
+        </section>
+
+        <section
           aria-label="Billing guarantees"
-          className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-3"
+          className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3"
         >
           {copy.guarantees.map((g) => (
             <div

@@ -14,7 +14,7 @@ export async function generateMetadata({
     pathname: "/about",
     title: copy.meta.title,
     description: copy.meta.description,
-    ogImage: "/og-home.jpg",
+    ogImage: "/images/affinity-studio/og/about-studio.jpg",
     index: true,
   });
 }
@@ -65,6 +65,16 @@ export default function AboutPage() {
             <span>{copy.hero.subtitle}</span>
           </p>
         </header>
+
+        <figure className="mt-8 overflow-hidden rounded-3xl border border-white/10 bg-[#121110]">
+          <img
+            src="/images/affinity-studio/og/about-studio.jpg"
+            alt="Affinity Studio independent browser darkroom architecture"
+            width={1200}
+            height={630}
+            className="h-auto w-full object-cover"
+          />
+        </figure>
 
         <section aria-label="At a Glance" className="mt-8">
           <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-[#a7f175]">

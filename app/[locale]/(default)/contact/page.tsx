@@ -14,7 +14,7 @@ export async function generateMetadata({
     pathname: "/contact",
     title: copy.meta.title,
     description: copy.meta.description,
-    ogImage: "/og-home.jpg",
+    ogImage: "/images/affinity-studio/og/contact-support.jpg",
     index: true,
   });
 }
@@ -81,6 +81,16 @@ export default function ContactPage() {
             </div>
           </div>
         </header>
+
+        <figure className="mt-8 overflow-hidden rounded-3xl border border-white/10 bg-[#121110]">
+          <img
+            src="/images/affinity-studio/og/contact-support.jpg"
+            alt="Affinity Studio direct support channels and response SLA"
+            width={1200}
+            height={630}
+            className="h-auto w-full object-cover"
+          />
+        </figure>
 
         {/* Triage Channels */}
         <section aria-label="Support Channels" className="mt-10">

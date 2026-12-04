@@ -465,9 +465,9 @@
       "studio_pro": "Editorial Studio Model"
     },
     "billing": {
-      "monthly": "Billed monthly. Cancel anytime.",
-      "yearly": "{amount} billed yearly. Credits stay available for 12 months.",
-      "one_time": "One payment. Credits never expire."
+      "monthly": "Monthly subscription · end renewal whenever you like.",
+      "yearly": "{amount} paid upfront once a year · credits remain usable across 12 months.",
+      "one_time": "Single charge · credit balance stays on your account permanently."
     },
     "cost_per_100_credits_label": "Per 100 credits",
     "credit_pack": {
@@ -475,14 +475,14 @@
       "never_expires": "Never expires"
     },
     "cancel_anytime": "Cancel anytime",
-    "one_time_description": "Pay as you go—buy credits when you need them, they never expire",
-    "manage_subscription_prefix": "Change or cancel your plan anytime from",
+    "one_time_description": "Top up credits only when client work spikes—balances stay active indefinitely.",
+    "manage_subscription_prefix": "Switch tiers or stop auto-renewal anytime inside",
     "manage_subscription_link": "My Subscription",
     "header": {
       "benefits": {
-        "start_free": "Free credits to start",
-        "cancel_anytime": "Failed generations refunded",
-        "secure_payment": "Secure payment"
+        "start_free": "Starter credits included",
+        "cancel_anytime": "Auto credit return on errors",
+        "secure_payment": "Encrypted card checkout"
       }
     },
     "plan_countdown": {
@@ -511,207 +511,203 @@
         "description": "One-time purchase"
       }
     ],
-    "paywall_notice": "Upgrade to AffinityStudio Pro to keep generating and editing images.",
+    "paywall_notice": "Add AffinityStudio credits to continue cloud retouching and 4K exports.",
     "save_50": "Save 50%",
     "plans": [
       {
         "title": "Basic",
-        "description": "Perfect for getting started with AI image creation",
+        "description": "Built for solo creators handling weekly image edits",
         "price": "$14.90",
         "original_price": "",
         "unit": "/month",
         "group": "monthly",
-        "features_title": "Every paid plan includes",
+        "features_title": "Included in Basic Monthly",
         "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Standard processing speed",
-          "Failed generations automatically refunded"
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Standard cloud GPU processing queue",
+          "Automatic credit restoration if any run fails"
         ],
-        "button_title": "Buy Now",
-        "tip": ""
-      },
-      {
-        "title": "Pro",
-        "description": "For regular creators who need more output",
-        "price": "$39.90",
-        "original_price": "",
-        "unit": "/month",
-        "group": "monthly",
-        "label": "Best Value",
-        "features_title": "Every paid plan includes",
-        "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Priority processing",
-          "Failed generations automatically refunded"
-        ],
-        "button_title": "Buy Now",
-        "tip": ""
-      },
-      {
-        "title": "Enterprise",
-        "description": "For teams and high-volume creators",
-        "price": "$79.90",
-        "original_price": "",
-        "unit": "/month",
-        "group": "monthly",
-        "features_title": "Every paid plan includes",
-        "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Highest-priority processing",
-          "Failed generations automatically refunded"
-        ],
-        "button_title": "Buy Now",
-        "tip": ""
-      },
-      {
-        "title": "Basic",
-        "description": "Best value for casual creators",
-        "price": "$7.45",
-        "original_price": "$14.90",
-        "unit": "/month",
-        "group": "yearly",
-        "features_title": "Annual plan advantages",
-        "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Standard processing speed",
-          "Credits valid for 1 year",
-          "Failed generations automatically refunded"
-        ],
-        "button_title": "Buy Now",
+        "button_title": "Choose Basic",
         "tip": ""
       },
       {
         "title": "Professional",
-        "description": "For creators and serious AI artists",
+        "description": "Tailored for active photographers and e-commerce sellers",
+        "price": "$39.90",
+        "original_price": "",
+        "unit": "/month",
+        "group": "monthly",
+        "label": "Most Popular",
+        "features_title": "Included in Pro Monthly",
+        "features": [
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Priority cloud GPU routing for faster retouches",
+          "Automatic credit restoration if any run fails"
+        ],
+        "button_title": "Choose Pro",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Engineered for high-volume catalog desks and agencies",
+        "price": "$79.90",
+        "original_price": "",
+        "unit": "/month",
+        "group": "monthly",
+        "features_title": "Included in Enterprise Monthly",
+        "features": [
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Fastest top-tier studio GPU lane",
+          "Automatic credit restoration if any run fails"
+        ],
+        "button_title": "Choose Enterprise",
+        "tip": ""
+      },
+      {
+        "title": "Basic",
+        "description": "Half-price yearly seat for everyday photo cleanup",
+        "price": "$7.45",
+        "original_price": "$14.90",
+        "unit": "/month",
+        "group": "yearly",
+        "features_title": "Included in Basic Annual",
+        "features": [
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Standard cloud GPU processing queue",
+          "Upfront 12-month credit bank ready anytime",
+          "Automatic credit restoration if any run fails"
+        ],
+        "button_title": "Start Basic Annual",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Best per-edit rate for working photographers and designers",
         "price": "$19.95",
         "original_price": "$39.90",
         "unit": "/month",
         "group": "yearly",
         "label": "Best Value",
-        "features_title": "Annual plan advantages",
+        "features_title": "Included in Pro Annual",
         "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Priority processing",
-          "Credits valid for 1 year",
-          "Failed generations automatically refunded"
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Priority cloud GPU routing for faster retouches",
+          "Upfront 12-month credit bank ready anytime",
+          "Automatic credit restoration if any run fails"
         ],
-        "button_title": "Buy Now",
+        "button_title": "Start Pro Annual",
         "tip": ""
       },
       {
         "title": "Enterprise",
-        "description": "For teams and professional studios",
+        "description": "Maximum annual throughput for studios and creative teams",
         "price": "$39.95",
         "original_price": "$79.90",
         "unit": "/month",
         "group": "yearly",
-        "features_title": "Annual plan advantages",
+        "features_title": "Included in Enterprise Annual",
         "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Highest-priority processing",
-          "Credits valid for 1 year",
-          "Failed generations automatically refunded"
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Fastest top-tier studio GPU lane",
+          "Upfront 12-month credit bank ready anytime",
+          "Automatic credit restoration if any run fails"
         ],
-        "button_title": "Buy Now",
+        "button_title": "Start Enterprise Annual",
         "tip": ""
       },
       {
         "title": "Starter Pack",
-        "description": "Great for occasional use",
+        "description": "Flexible one-off top-up for occasional shoots",
         "price": "$20.00",
         "group": "one-time",
-        "features_title": "One-time pack benefits",
+        "features_title": "Included in Starter Pack",
         "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Standard processing speed",
-          "Credits never expire",
-          "No subscription or recurring charge",
-          "Failed generations automatically refunded"
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Standard cloud GPU processing queue",
+          "Non-expiring balance with zero renewal charges",
+          "Automatic credit restoration if any run fails"
         ],
-        "button_title": "Buy Now",
+        "button_title": "Get Starter Pack",
         "tip": ""
       },
       {
         "title": "Growth Pack",
-        "description": "Ideal for regular creators",
+        "description": "Popular credit reserve for recurring product launches",
         "price": "$50.00",
         "group": "one-time",
         "label": "Best Value",
-        "features_title": "One-time pack benefits",
+        "features_title": "Included in Growth Pack",
         "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Priority processing",
-          "Credits never expire",
-          "No subscription or recurring charge",
-          "Failed generations automatically refunded"
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Priority cloud GPU routing for faster retouches",
+          "Non-expiring balance with zero renewal charges",
+          "Automatic credit restoration if any run fails"
         ],
-        "button_title": "Buy Now",
+        "button_title": "Get Growth Pack",
         "tip": ""
       },
       {
         "title": "Professional Pack",
-        "description": "Best value for heavy users",
+        "description": "Deep credit reserve built for heavy retouch batches",
         "price": "$100.00",
         "group": "one-time",
-        "features_title": "One-time pack benefits",
+        "features_title": "Included in Professional Pack",
         "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Priority processing",
-          "Credits never expire",
-          "No subscription or recurring charge",
-          "Failed generations automatically refunded"
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Priority cloud GPU routing for faster retouches",
+          "Non-expiring balance with zero renewal charges",
+          "Automatic credit restoration if any run fails"
         ],
-        "button_title": "Buy Now",
+        "button_title": "Get Pro Pack",
         "tip": ""
       },
       {
         "title": "Business Pack",
-        "description": "For studios and business teams",
+        "description": "Large agency credit pool with no monthly billing",
         "price": "$200.00",
         "group": "one-time",
-        "features_title": "One-time pack benefits",
+        "features_title": "Included in Business Pack",
         "features": [
-          "No watermarks on downloads",
-          "Ad-free experience",
-          "Commercial use allowed",
-          "Full-resolution image downloads",
-          "Highest-priority processing",
-          "Credits never expire",
-          "No subscription or recurring charge",
-          "Failed generations automatically refunded"
+          "Clean watermark-free PNG, JPG & WebP exports",
+          "Distraction-free browser darkroom workspace",
+          "Full commercial publishing rights on exports",
+          "Native 4K resolution downloads without compression",
+          "Fastest top-tier studio GPU lane",
+          "Non-expiring balance with zero renewal charges",
+          "Automatic credit restoration if any run fails"
         ],
-        "button_title": "Buy Now",
+        "button_title": "Get Business Pack",
         "tip": ""
       }
     ],
-    "paywall_title": "Insufficient credits. Upgrade to keep creating—annual plans save 50%.",
+    "paywall_title": "Out of cloud credits — pick an annual studio tier for 50% savings.",
     "payment": {}
   },
   "faq": {
@@ -892,56 +888,28 @@
     }
   },
   "pricing_faq": {
-    "copy": "Copy",
-    "copied": "Copied",
-    "copy_success": "Email copied to clipboard!",
-    "copy_error": "Failed to copy email",
-    "title": "Frequently Asked Questions",
-    "description": "Common questions about AffinityStudio pricing, credits, and plans",
-    "support": {
-      "title": "Still have questions? We're here to help",
-      "description": "Can't find the answer you're looking for? Our support team is ready to assist you."
-    },
+    "title": "Billing & Credit Questions",
+    "subtitle": "Straight answers on AffinityStudio plans, credit metering, and cancellations.",
     "questions": [
       {
-        "question": "How do credits work for image and video generation?",
-        "answer": "Credits are used for each generation. Image generation costs fewer credits per output; video generation uses more due to higher processing requirements. Credits reset each billing cycle. One-time packs never expire."
+        "question": "How are AffinityStudio cloud credits calculated?",
+        "answer": "Local Pixel Lab adjustments run inside your browser at zero credit cost. Cloud AI prompt retouching and super-resolution deduct a fixed credit amount shown right beside the Run button before you start."
       },
       {
-        "question": "Can I switch between plans anytime?",
-        "answer": "Yes. Upgrades take effect immediately. Downgrades apply at the next billing cycle. Your remaining credits stay available."
+        "question": "What happens if an AI photo edit encounters a processing error?",
+        "answer": "If our cloud pipeline cannot deliver a finished image, the reserved credits return to your AffinityStudio ledger automatically."
       },
       {
-        "question": "Do unused credits carry over?",
-        "answer": "Monthly plan credits expire at the end of each cycle. Yearly credits are valid for the subscription period. One-time credit packs never expire."
+        "question": "Can I switch or cancel a subscription later?",
+        "answer": "Yes. Open My Subscription inside your account dashboard to stop auto-renewal at any time. Remaining credits stay usable through the active billing window."
       },
       {
-        "question": "What payment methods do you accept?",
-        "answer": "We accept major credit and debit cards processed securely over HTTPS via our encrypted checkout partner. We never store raw card details."
+        "question": "Which payment methods are supported at checkout?",
+        "answer": "We accept major debit and credit cards over encrypted HTTPS checkout. Raw card numbers are handled exclusively by our payment processor and never stored on AffinityStudio servers."
       },
       {
-        "question": "Can I cancel my subscription?",
-        "answer": "Yes, anytime. You keep access until the end of your current billing period."
-      },
-      {
-        "question": "What's the difference between monthly and yearly plans?",
-        "answer": "Yearly plans save 50% compared with monthly billing, and the full credit balance stays available for 12 months. Monthly plans offer more flexibility with no long-term commitment."
-      },
-      {
-        "question": "How do one-time credit packs work?",
-        "answer": "Buy them once and they never expire. Good for occasional use or topping up without a subscription."
-      },
-      {
-        "question": "What happens when I run out of credits?",
-        "answer": "You can buy additional one-time packs or upgrade to a higher-tier plan for a larger monthly allowance."
-      },
-      {
-        "question": "Are there any hidden fees?",
-        "answer": "No. The price shown is what you pay. Any applicable taxes are displayed at checkout."
-      },
-      {
-        "question": "Do paid plans include commercial use rights?",
-        "answer": "Usage rights can vary by model and plan. Review the current terms and the policy for your selected model before using generated content commercially."
+        "question": "Do one-time credit packs expire?",
+        "answer": "No. Credits bought through Starter, Growth, Professional, or Business Packs stay on your account indefinitely with zero recurring fees."
       }
     ]
   },

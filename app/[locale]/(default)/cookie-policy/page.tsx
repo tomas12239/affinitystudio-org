@@ -13,11 +13,17 @@ export async function generateMetadata({
     pathname: "/cookie-policy",
     title: copy.meta.title,
     description: copy.meta.description,
-    ogImage: "/og-home.jpg",
+    ogImage: "/images/affinity-studio/og/cookie-policy.jpg",
     index: true,
   });
 }
 
 export default function CookiePolicyPage() {
-  return <LegalPageShell pathname="/cookie-policy" copy={copy} />;
+  return (
+    <LegalPageShell
+      pathname="/cookie-policy"
+      copy={copy}
+      heroImage="/images/affinity-studio/og/cookie-policy.jpg"
+    />
+  );
 }

@@ -14,9 +14,11 @@ export type LegalPageCopy = {
 export default function LegalPageShell({
   pathname,
   copy,
+  heroImage,
 }: {
   pathname: string;
   copy: LegalPageCopy;
+  heroImage?: string;
 }) {
   const baseUrl = BASE_URL.replace(/\/+$/, "");
   const cleanPath = pathname.replace(/^\/+|\/+$/g, "");
@@ -61,6 +63,18 @@ export default function LegalPageShell({
             <span>{copy.intro}</span>
           </p>
         </header>
+
+        {heroImage && (
+          <figure className="mt-8 overflow-hidden rounded-3xl border border-white/10 bg-[#121110]">
+            <img
+              src={heroImage}
+              alt={`${copy.h1} — AffinityStudio visual summary`}
+              width={1200}
+              height={630}
+              className="h-auto w-full object-cover"
+            />
+          </figure>
+        )}
 
         {/* At a Glance Cards */}
         <section aria-label="At a Glance" className="mt-8">

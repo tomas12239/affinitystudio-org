@@ -34,7 +34,7 @@ export default function HomeVideoGenerator({
   creditsLabel?: string;
 }) {
   return (
-    <div className="home-seedream-video-generator" data-generation-workspace>
+    <div className="affinity-studio-motion-panel" data-generation-workspace>
       <UploadSectionVideo
         initialModelId={initialModelId}
         initialMode={mode}

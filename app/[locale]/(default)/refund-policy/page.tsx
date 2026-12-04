@@ -13,11 +13,17 @@ export async function generateMetadata({
     pathname: "/refund-policy",
     title: copy.meta.title,
     description: copy.meta.description,
-    ogImage: "/og-home.jpg",
+    ogImage: "/images/affinity-studio/og/refund-policy.jpg",
     index: true,
   });
 }
 
 export default function RefundPolicyPage() {
-  return <LegalPageShell pathname="/refund-policy" copy={copy} />;
+  return (
+    <LegalPageShell
+      pathname="/refund-policy"
+      copy={copy}
+      heroImage="/images/affinity-studio/og/refund-policy.jpg"
+    />
+  );
 }

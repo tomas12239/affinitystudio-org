@@ -2361,7 +2361,7 @@
 }
 
 @media (min-width: 1024px) {
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -2375,7 +2375,7 @@
     margin: 0;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -2394,7 +2394,7 @@
     padding: 0.55rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -2402,7 +2402,7 @@
     width: 190px !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -2411,12 +2411,12 @@
     transition: width 220ms ease, box-shadow 220ms ease;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
     > .home-video-reference-composer--multi:hover,
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -2441,7 +2441,7 @@
     margin-left: 0.4rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-launcher)
@@ -2450,7 +2450,7 @@
     padding-left: 7rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-composer--frames)
@@ -2459,7 +2459,7 @@
     padding-left: 13.5rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-composer--multi)
@@ -2483,7 +2483,7 @@
     padding-right: 0.25rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -2525,13 +2525,13 @@
   grid-template-columns: minmax(0, 1fr);
 }
 
-.home-seedream-video-generator aside:not(:has(video)):not(:has(.animate-spin)):not(:has(a[href])) {
+.affinity-studio-motion-panel aside:not(:has(video)):not(:has(.animate-spin)):not(:has(a[href])) {
   display: none;
 }
 
 /* The homepage does not show the original auto-playing sample carousel.
  * Generated result videos do not use autoplay and remain visible. */
-.home-seedream-video-generator
+.affinity-studio-motion-panel
   > section
   > .grid
   > aside:has(video[autoplay]) {
@@ -3004,7 +3004,7 @@
 }
 
 @media (min-width: 1024px) {
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) {
     position: absolute;
     top: 1.15rem;
     left: 8.7rem;
@@ -3018,26 +3018,26 @@
     padding: 0;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .mb-3,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > p {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .mb-3,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > p {
     display: none;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid {
     display: flex;
     gap: 0.45rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid > *,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid > .space-y-2 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid > *,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid > .space-y-2 {
     width: 70px;
     height: 70px;
     flex: 0 0 70px;
     margin: 0;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) button[class*="aspect-"],
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) div[class*="aspect-"] {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) button[class*="aspect-"],
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) div[class*="aspect-"] {
     width: 70px;
     height: 70px;
     aspect-ratio: 1;
@@ -3047,14 +3047,14 @@
     background: rgb(255 255 255 / 0.04);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(textarea) textarea {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(textarea) textarea {
     padding-left: 8rem;
   }
 
   /* Preserve the original per-model uploader structure:
    * Multi-frame renders a multi-reference rail, while Studio renders named
    * start/end frame slots. Only their compact presentation changes here. */
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3068,7 +3068,7 @@
     margin: 0;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3078,7 +3078,7 @@
     display: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3095,7 +3095,7 @@
     line-height: 1;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3107,7 +3107,7 @@
     border-radius: 0.7rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3134,7 +3134,7 @@
     pointer-events: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3144,7 +3144,7 @@
     color: rgb(202 255 171);
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3155,7 +3155,7 @@
     display: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3379,7 +3379,7 @@
 }
 
 @media (min-width: 1024px) {
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3397,7 +3397,7 @@
     background: transparent !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3417,7 +3417,7 @@
     flex-basis: 78px;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3432,7 +3432,7 @@
       box-shadow 180ms ease;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3484,12 +3484,12 @@
     font-size: 0.56rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-zone--single)
     > div:has(textarea),
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-zone--multi)
@@ -3497,7 +3497,7 @@
     padding-left: 8.8rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-zone--frames)
@@ -3505,7 +3505,7 @@
     padding-left: 15.5rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-zone)
@@ -3516,7 +3516,7 @@
 }
 
 @media (max-width: 1023px) {
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3606,7 +3606,7 @@
 
 /* Final semantic override for the compact video reference composer. */
 @media (min-width: 1024px) {
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3627,7 +3627,7 @@
     padding: 0.55rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3635,7 +3635,7 @@
     width: 190px;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3643,12 +3643,12 @@
     width: 154px;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
     > .home-video-reference-composer--multi:hover,
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3656,7 +3656,7 @@
     width: min(480px, 42vw);
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-launcher)
@@ -3665,7 +3665,7 @@
     padding-left: 7rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-composer--frames)
@@ -3674,7 +3674,7 @@
     padding-left: 13.5rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0:has(> .home-video-reference-composer--multi)
@@ -3685,7 +3685,7 @@
 }
 
 @media (max-width: 1023px) {
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3748,7 +3748,7 @@
 }
 
 @media (min-width: 1024px) {
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -3761,7 +3761,7 @@
     margin: 0;
   }
 
-  .home-seedream-video-generator .home-video-settings-trigger {
+  .affinity-studio-motion-panel .home-video-settings-trigger {
     width: fit-content;
     height: 42px;
     justify-content: flex-start;
@@ -3769,7 +3769,7 @@
     background: rgb(255 255 255 / 0.035);
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-trigger
     > svg:last-child {
     margin-left: 0.1rem;
@@ -3777,11 +3777,11 @@
 }
 
 @media (max-width: 1023px) {
-  .home-seedream-video-generator .home-video-settings {
+  .affinity-studio-motion-panel .home-video-settings {
     width: 100%;
   }
 
-  .home-seedream-video-generator .home-video-settings-trigger {
+  .affinity-studio-motion-panel .home-video-settings-trigger {
     width: 100%;
     min-height: 2.85rem;
     justify-content: space-between;
@@ -3801,7 +3801,7 @@
 }
 
 @media (max-width: 1023px) {
-  .home-seedream-video-generator .home-video-reference-toggle {
+  .affinity-studio-motion-panel .home-video-reference-toggle {
     position: relative;
     inset: auto;
     z-index: 1;
@@ -5149,16 +5149,16 @@
     margin-bottom: 0.65rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) {
     padding: 0.75rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > p {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > p {
     display: none;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) button[class*="aspect-"],
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) div[class*="aspect-"] {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) button[class*="aspect-"],
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) div[class*="aspect-"] {
     min-height: 92px;
     aspect-ratio: auto;
   }
@@ -5713,7 +5713,7 @@ img:not([src]), img[src=""] {
   backdrop-filter: none;
 }
 
-.home-seedream-video-generator {
+.affinity-studio-motion-panel {
   --creator-accent: #baff58;
   --creator-accent-soft: rgb(186 255 88 / 0.1);
   --creator-card: #101310;
@@ -5722,19 +5722,19 @@ img:not([src]), img[src=""] {
   width: 100%;
 }
 
-.home-seedream-video-generator > section {
+.affinity-studio-motion-panel > section {
   border: 0;
   background: transparent;
   padding: 0;
   box-shadow: none;
 }
 
-.home-seedream-video-generator > section > .grid {
+.affinity-studio-motion-panel > section > .grid {
   grid-template-columns: minmax(0, 1fr);
   gap: 0.875rem;
 }
 
-.home-seedream-video-generator aside {
+.affinity-studio-motion-panel aside {
   border-color: rgb(255 255 255 / 0.08);
   background: linear-gradient(180deg, #0e120f, #080b09);
   box-shadow: none;
@@ -5743,28 +5743,28 @@ img:not([src]), img[src=""] {
 /* The compact homepage preview is normally short, but its generation state
  * contains a spinner, two copy rows and progress details. Keep that state
  * tall enough for every child to remain visible instead of clipping it. */
-.home-seedream-video-generator .home-video-preview[data-loading="true"] {
+.affinity-studio-motion-panel .home-video-preview[data-loading="true"] {
   min-height: 360px;
 }
 
-.home-seedream-video-generator
+.affinity-studio-motion-panel
   .home-video-preview[data-loading="true"]
   .home-video-preview__stage {
   min-height: 270px;
 }
 
 @media (max-width: 640px) {
-  .home-seedream-video-generator .home-video-preview[data-loading="true"] {
+  .affinity-studio-motion-panel .home-video-preview[data-loading="true"] {
     min-height: 330px;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-preview[data-loading="true"]
     .home-video-preview__stage {
     min-height: 240px;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-preview[data-loading="true"]
     [data-testid="video-generation-loading"] {
     padding: 1rem;
@@ -5772,7 +5772,7 @@ img:not([src]), img[src=""] {
 }
 
 @media (min-width: 1024px) {
-  .home-seedream-video-generator > section > .grid > .min-w-0 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 {
     position: relative;
     display: flex;
     flex-flow: row wrap;
@@ -5791,12 +5791,12 @@ img:not([src]), img[src=""] {
       inset 0 1px 0 rgb(255 255 255 / 0.035);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > * {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > * {
     margin-top: 0;
   }
 
   /* Reference media keeps its original uploader and handlers. */
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) {
     order: 5;
     flex: 1 0 100%;
     margin: 0;
@@ -5806,7 +5806,7 @@ img:not([src]), img[src=""] {
   }
 
   /* Bing-style prompt well. */
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(textarea) {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(textarea) {
     position: relative;
     order: 10;
     flex: 1 0 100%;
@@ -5819,16 +5819,16 @@ img:not([src]), img[src=""] {
     transition: border-color 180ms ease, box-shadow 180ms ease;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(textarea):focus-within {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(textarea):focus-within {
     border-color: rgb(186 255 88 / 0.55);
     box-shadow: 0 0 0 3px rgb(186 255 88 / 0.06);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(textarea) > .mb-3 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(textarea) > .mb-3 {
     display: none;
   }
 
-  .home-seedream-video-generator textarea {
+  .affinity-studio-motion-panel textarea {
     min-height: 108px;
     border: 0;
     background: transparent;
@@ -5838,17 +5838,17 @@ img:not([src]), img[src=""] {
     box-shadow: none;
   }
 
-  .home-seedream-video-generator textarea:focus-visible {
+  .affinity-studio-motion-panel textarea:focus-visible {
     outline: 0;
     box-shadow: none;
   }
 
-  .home-seedream-video-generator textarea::placeholder {
+  .affinity-studio-motion-panel textarea::placeholder {
     color: rgb(203 213 225 / 0.84);
     opacity: 1;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(textarea) > .mt-2 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(textarea) > .mt-2 {
     position: absolute;
     right: 0.9rem;
     top: 0.9rem;
@@ -5860,17 +5860,17 @@ img:not([src]), img[src=""] {
   }
 
   /* Model button: original menu, Bing visual treatment. */
-  .home-seedream-video-generator > section > .grid > .min-w-0 > :first-child {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > :first-child {
     order: 20;
     flex: 0 0 340px;
     min-width: 340px;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > :first-child > p {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > :first-child > p {
     display: none;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > :first-child > button {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > :first-child > button {
     height: 42px;
     gap: 0.55rem;
     border-color: transparent;
@@ -5880,29 +5880,29 @@ img:not([src]), img[src=""] {
     box-shadow: none;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > :first-child > button:hover {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > :first-child > button:hover {
     border-color: rgb(186 255 88 / 0.22);
     background: var(--creator-accent-soft);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > :first-child > button > span:first-child {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > :first-child > button > span:first-child {
     width: 1.9rem;
     height: 1.9rem;
     background: linear-gradient(135deg, #baff58, #75eeb2);
     color: #081009;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > :first-child > button > span:nth-child(2) > span {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > :first-child > button > span:nth-child(2) > span {
     flex-wrap: nowrap;
     gap: 0.4rem;
     white-space: nowrap;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > :first-child > button > span:nth-child(2) > span > span:last-child {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > :first-child > button > span:nth-child(2) > span > span:last-child {
     flex: 0 0 auto;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > :first-child > div {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > :first-child > div {
     top: auto;
     bottom: calc(100% + 0.5rem);
     width: min(390px, calc(100vw - 3rem));
@@ -5912,7 +5912,7 @@ img:not([src]), img[src=""] {
   }
 
   /* Keep the homepage audio upload explicit: icon + translated action label. */
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .home-video-audio-upload {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .home-video-audio-upload {
     order: 21;
     display: flex;
     flex: 0 1 auto;
@@ -5929,13 +5929,13 @@ img:not([src]), img[src=""] {
     transition: border-color 160ms ease, background 160ms ease;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .home-video-audio-upload:hover,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .home-video-audio-upload:focus-within {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .home-video-audio-upload:hover,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .home-video-audio-upload:focus-within {
     border-color: rgb(186 255 88 / 0.25);
     background: var(--creator-accent-soft);
   }
 
-  .home-seedream-video-generator .home-video-audio-upload__action {
+  .affinity-studio-motion-panel .home-video-audio-upload__action {
     display: inline-flex;
     min-width: 0;
     flex: 1;
@@ -5948,12 +5948,12 @@ img:not([src]), img[src=""] {
     text-align: left;
   }
 
-  .home-seedream-video-generator .home-video-audio-upload__action:disabled {
+  .affinity-studio-motion-panel .home-video-audio-upload__action:disabled {
     cursor: not-allowed;
     opacity: 0.45;
   }
 
-  .home-seedream-video-generator .home-video-audio-upload__remove {
+  .affinity-studio-motion-panel .home-video-audio-upload__remove {
     display: grid;
     width: 1.75rem;
     height: 1.75rem;
@@ -5964,13 +5964,13 @@ img:not([src]), img[src=""] {
     transition: background 160ms ease, color 160ms ease;
   }
 
-  .home-seedream-video-generator .home-video-audio-upload__remove:hover {
+  .affinity-studio-motion-panel .home-video-audio-upload__remove:hover {
     background: rgb(255 255 255 / 0.08);
     color: #fff;
   }
 
   /* One summary control opens the untouched ratio/quality/duration controls. */
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 {
     position: relative;
     z-index: 26;
     order: 22;
@@ -5987,20 +5987,20 @@ img:not([src]), img[src=""] {
     padding: 0.25rem 0.4rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within {
     border-color: rgb(186 255 88 / 0.23);
     background: var(--creator-accent-soft);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6::after {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6::after {
     content: "⌄";
     margin-left: auto;
     padding: 0 0.25rem;
     color: rgb(148 163 184);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div {
     display: flex;
     align-items: center;
     min-width: 0;
@@ -6008,25 +6008,25 @@ img:not([src]), img[src=""] {
     padding: 0 0.55rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div + div {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div + div {
     border-left: 1px solid rgb(255 255 255 / 0.08);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > p,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > .mb-3 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > p,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > .mb-3 {
     display: none;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > .grid {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > .grid {
     display: flex;
     gap: 0;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > .grid > button {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > .grid > button {
     display: none;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > .grid > button.bg-emerald-500 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > .grid > button.bg-emerald-500 {
     display: flex;
     min-height: 32px;
     height: 32px;
@@ -6037,11 +6037,11 @@ img:not([src]), img[src=""] {
     box-shadow: none;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > .grid > button.bg-emerald-500 > span:first-child:not(:last-child) {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > .grid > button.bg-emerald-500 > span:first-child:not(:last-child) {
     background: #baff58;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl {
     display: flex;
     align-items: center;
     min-width: 2.8rem;
@@ -6050,22 +6050,22 @@ img:not([src]), img[src=""] {
     padding: 0;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl > .mb-3 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl > .mb-3 {
     margin: 0;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl b {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl b {
     color: #e8ece9;
     font-size: 0.8rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl span,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl input {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl span,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl input {
     display: none;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover::before,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within::before {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover::before,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within::before {
     content: "";
     position: absolute;
     right: auto;
@@ -6082,8 +6082,8 @@ img:not([src]), img[src=""] {
     backdrop-filter: blur(20px);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div {
     position: absolute;
     right: auto;
     left: 0;
@@ -6095,58 +6095,58 @@ img:not([src]), img[src=""] {
     padding: 0.9rem 1rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(1),
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(1) {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(1),
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(1) {
     top: auto;
     bottom: 214px;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(2),
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(2) {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(2),
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(2) {
     top: auto;
     bottom: 118px;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(3),
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(3) {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(3),
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(3) {
     top: auto;
     bottom: 0.45rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div + div,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div + div {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div + div,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div + div {
     border-left: 0;
     border-top: 1px solid rgb(255 255 255 / 0.06);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div > p,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div > p,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div > .mb-3,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div > .mb-3 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div > p,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div > p,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div > .mb-3,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div > .mb-3 {
     display: flex;
     margin-bottom: 0.6rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div > .grid,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div > .grid {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div > .grid,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div > .grid {
     display: grid;
     gap: 0.4rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(1) > .grid,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(1) > .grid {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(1) > .grid,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(1) > .grid {
     grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(2) > .grid,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(2) > .grid,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(3) > .grid,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(3) > .grid {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(2) > .grid,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(2) > .grid,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(3) > .grid,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(3) > .grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div > .grid > button,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div > .grid > button {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div > .grid > button,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div > .grid > button {
     display: flex;
     height: 42px;
     min-height: 42px;
@@ -6155,35 +6155,35 @@ img:not([src]), img[src=""] {
     padding: 0.25rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(1) > .grid > button,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(1) > .grid > button {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div:nth-child(1) > .grid > button,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div:nth-child(1) > .grid > button {
     height: 56px;
     min-height: 56px;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div > div.rounded-2xl,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div > div.rounded-2xl {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div > div.rounded-2xl,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div > div.rounded-2xl {
     display: block;
     border: 1px solid rgb(255 255 255 / 0.08);
     background: rgb(255 255 255 / 0.03);
     padding: 0.75rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div > div.rounded-2xl > .mb-3,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div > div.rounded-2xl > .mb-3 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div > div.rounded-2xl > .mb-3,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div > div.rounded-2xl > .mb-3 {
     display: flex;
     margin-bottom: 0.55rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div > div.rounded-2xl span,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div > div.rounded-2xl span,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:hover > div > div.rounded-2xl input,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > .space-y-6:focus-within > div > div.rounded-2xl input {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div > div.rounded-2xl span,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div > div.rounded-2xl span,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:hover > div > div.rounded-2xl input,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > .space-y-6:focus-within > div > div.rounded-2xl input {
     display: block;
   }
 
   /* Original generate action, restyled only. */
-  .home-seedream-video-generator > section > .grid > .min-w-0 > button {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > button {
     order: 23;
     flex: 0 0 auto;
     width: auto;
@@ -6199,17 +6199,17 @@ img:not([src]), img[src=""] {
     box-shadow: 0 10px 26px rgb(186 255 88 / 0.12);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > button:hover {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > button:hover {
     background: linear-gradient(90deg, #c6ff76, #91f8c2);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(> .h-2),
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div[class*="bg-rose"] {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(> .h-2),
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div[class*="bg-rose"] {
     order: 24;
     flex: 1 0 100%;
   }
 
-  .home-seedream-video-generator aside {
+  .affinity-studio-motion-panel aside {
     min-height: 230px;
     border-radius: 1.25rem;
     padding: 1rem;
@@ -6477,7 +6477,7 @@ img:not([src]), img[src=""] {
 
 /* Final cascade for the unified homepage video reference strip. */
 @media (min-width: 1024px) {
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) {
     position: absolute;
     top: 1.15rem;
     left: 8.7rem;
@@ -6492,26 +6492,26 @@ img:not([src]), img[src=""] {
     padding: 0;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .mb-3,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > p {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .mb-3,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > p {
     display: none;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid {
     display: flex;
     gap: 0.45rem;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid > *,
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid > .space-y-2 {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid > *,
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) > .grid > .space-y-2 {
     width: 70px;
     height: 70px;
     flex: 0 0 70px;
     margin: 0;
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) button[class*="aspect-"],
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) div[class*="aspect-"] {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) button[class*="aspect-"],
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(input[type="file"][accept^="image"]) div[class*="aspect-"] {
     width: 70px;
     height: 70px;
     min-height: 70px;
@@ -6522,7 +6522,7 @@ img:not([src]), img[src=""] {
     background: rgb(255 255 255 / 0.04);
   }
 
-  .home-seedream-video-generator > section > .grid > .min-w-0 > div:has(textarea) textarea {
+  .affinity-studio-motion-panel > section > .grid > .min-w-0 > div:has(textarea) textarea {
     padding-left: 8rem;
   }
 
@@ -6530,7 +6530,7 @@ img:not([src]), img[src=""] {
    * homepage composer. The component still decides whether this is a
    * Multi-frame reference rail or Studio start/end frames, including its real
    * per-model upload limit. */
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -6544,7 +6544,7 @@ img:not([src]), img[src=""] {
     margin: 0;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -6554,7 +6554,7 @@ img:not([src]), img[src=""] {
     display: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -6571,7 +6571,7 @@ img:not([src]), img[src=""] {
     line-height: 1;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -6583,7 +6583,7 @@ img:not([src]), img[src=""] {
     border-radius: 0.7rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -6610,7 +6610,7 @@ img:not([src]), img[src=""] {
     pointer-events: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -6620,7 +6620,7 @@ img:not([src]), img[src=""] {
     color: rgb(202 255 171);
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -6631,7 +6631,7 @@ img:not([src]), img[src=""] {
     display: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     > section
     > .grid
     > .min-w-0
@@ -6751,29 +6751,29 @@ img:not([src]), img[src=""] {
     box-shadow: -10px 0 18px rgb(0 0 0 / 0.35);
   }
 
-  .home-seedream-video-generator .home-video-settings-menu {
+  .affinity-studio-motion-panel .home-video-settings-menu {
     width: calc(100vw - 0.75rem) !important;
     max-height: calc(100svh - 5rem) !important;
     overflow-y: auto !important;
     padding: 0.6rem !important;
   }
 
-  .home-seedream-video-generator .home-video-settings-menu__fields {
+  .affinity-studio-motion-panel .home-video-settings-menu__fields {
     gap: 0.55rem;
   }
 
-  .home-seedream-video-generator .home-video-settings-menu__fields > div + div {
+  .affinity-studio-motion-panel .home-video-settings-menu__fields > div + div {
     padding-top: 0.55rem;
   }
 
-  .home-seedream-video-generator .home-video-settings-menu__fields p,
-  .home-seedream-video-generator .home-video-settings-menu__fields b {
+  .affinity-studio-motion-panel .home-video-settings-menu__fields p,
+  .affinity-studio-motion-panel .home-video-settings-menu__fields b {
     margin-bottom: 0.42rem !important;
     font-size: 0.82rem;
     line-height: 1.15;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:first-child
     > .grid {
@@ -6781,7 +6781,7 @@ img:not([src]), img[src=""] {
     gap: 0.35rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:first-child
     button {
@@ -6793,7 +6793,7 @@ img:not([src]), img[src=""] {
     line-height: 1.05;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:first-child
     button
@@ -6801,14 +6801,14 @@ img:not([src]), img[src=""] {
     transform: scale(0.82);
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(2)
     .grid {
     gap: 0.45rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(2)
     button {
@@ -6816,7 +6816,7 @@ img:not([src]), img[src=""] {
     padding: 0.25rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(3)
     > .rounded-2xl {
@@ -6824,7 +6824,7 @@ img:not([src]), img[src=""] {
     padding: 0.65rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(3)
     .mb-3 {
@@ -6844,7 +6844,7 @@ img:not([src]), img[src=""] {
 }
 
 @media (max-width: 1023px) {
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references {
     display: flex !important;
     max-width: 100%;
@@ -6857,12 +6857,12 @@ img:not([src]), img[src=""] {
     scrollbar-width: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references::-webkit-scrollbar {
     display: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-stack {
     width: max-content !important;
@@ -6872,7 +6872,7 @@ img:not([src]), img[src=""] {
     overflow: visible !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-add-card {
     width: 2.9rem !important;
@@ -6881,7 +6881,7 @@ img:not([src]), img[src=""] {
     margin-left: 0.1rem;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-total {
     position: sticky !important;
@@ -7024,7 +7024,7 @@ img:not([src]), img[src=""] {
 }
 
 @media (max-width: 1023px) {
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references {
     display: flex !important;
     max-width: 100% !important;
@@ -7038,12 +7038,12 @@ img:not([src]), img[src=""] {
     scrollbar-width: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references::-webkit-scrollbar {
     display: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-stack {
     position: relative !important;
@@ -7057,7 +7057,7 @@ img:not([src]), img[src=""] {
     padding: 0 !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-stack
     .home-video-reference-thumb {
@@ -7071,7 +7071,7 @@ img:not([src]), img[src=""] {
     transform: none !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-add-card {
     width: 2.85rem !important;
@@ -7083,7 +7083,7 @@ img:not([src]), img[src=""] {
     pointer-events: auto !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-total {
     position: sticky !important;
@@ -7097,7 +7097,7 @@ img:not([src]), img[src=""] {
  * visible in one compact panel. Presentation-only; existing state handlers
  * and provider rules remain unchanged. */
 @media (max-width: 640px) {
-  .home-seedream-video-generator .home-video-settings-menu {
+  .affinity-studio-motion-panel .home-video-settings-menu {
     width: calc(100vw - 0.75rem) !important;
     max-height: min(25rem, calc(100svh - 4.5rem)) !important;
     padding: 0.58rem !important;
@@ -7105,26 +7105,26 @@ img:not([src]), img[src=""] {
     overflow-y: auto !important;
   }
 
-  .home-seedream-video-generator .home-video-settings-menu__fields {
+  .affinity-studio-motion-panel .home-video-settings-menu__fields {
     gap: 0.45rem !important;
   }
 
-  .home-seedream-video-generator .home-video-settings-menu__fields > div {
+  .affinity-studio-motion-panel .home-video-settings-menu__fields > div {
     min-width: 0 !important;
   }
 
-  .home-seedream-video-generator .home-video-settings-menu__fields > div + div {
+  .affinity-studio-motion-panel .home-video-settings-menu__fields > div + div {
     padding-top: 0.45rem !important;
   }
 
-  .home-seedream-video-generator .home-video-settings-menu__fields p,
-  .home-seedream-video-generator .home-video-settings-menu__fields b {
+  .affinity-studio-motion-panel .home-video-settings-menu__fields p,
+  .affinity-studio-motion-panel .home-video-settings-menu__fields b {
     margin-bottom: 0.34rem !important;
     font-size: 0.78rem !important;
     line-height: 1.12 !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:first-child
     > .grid {
@@ -7132,7 +7132,7 @@ img:not([src]), img[src=""] {
     gap: 0.28rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:first-child
     button {
@@ -7145,7 +7145,7 @@ img:not([src]), img[src=""] {
     line-height: 1 !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:first-child
     button
@@ -7153,14 +7153,14 @@ img:not([src]), img[src=""] {
     transform: scale(0.78);
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(2)
     > .grid {
     gap: 0.34rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(2)
     button {
@@ -7171,14 +7171,14 @@ img:not([src]), img[src=""] {
     font-size: 0.78rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(3)
     .mb-3 {
     margin-bottom: 0.32rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(3)
     .mb-3
@@ -7186,7 +7186,7 @@ img:not([src]), img[src=""] {
     font-size: 0.68rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(3)
     > .rounded-2xl {
@@ -7194,7 +7194,7 @@ img:not([src]), img[src=""] {
     padding: 0.48rem 0.55rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(3)
     > .rounded-2xl
@@ -7202,7 +7202,7 @@ img:not([src]), img[src=""] {
     margin-bottom: 0.28rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(3)
     > .rounded-2xl
@@ -7210,7 +7210,7 @@ img:not([src]), img[src=""] {
     font-size: 0.92rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:nth-child(3)
     > .rounded-2xl
@@ -7218,7 +7218,7 @@ img:not([src]), img[src=""] {
     display: none !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     input[type="range"] {
     height: 0.32rem !important;
@@ -7226,7 +7226,7 @@ img:not([src]), img[src=""] {
 }
 
 @media (max-width: 390px) {
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-settings-menu__fields
     > div:first-child
     button {
@@ -7235,7 +7235,7 @@ img:not([src]), img[src=""] {
     font-size: 0.61rem !important;
   }
 
-  .home-seedream-video-generator .home-video-settings-menu {
+  .affinity-studio-motion-panel .home-video-settings-menu {
     max-height: min(23.5rem, calc(100svh - 4rem)) !important;
   }
 }
@@ -7464,7 +7464,7 @@ img:not([src]), img[src=""] {
     grid-column: 2;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) 2.85rem auto !important;
@@ -7474,12 +7474,12 @@ img:not([src]), img[src=""] {
     padding-inline: 0.55rem !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references:not(:has(.home-video-reference-add-card)) {
     grid-template-columns: minmax(0, 1fr) auto !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-stack {
     width: auto !important;
@@ -7491,13 +7491,13 @@ img:not([src]), img[src=""] {
     scrollbar-width: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-stack::-webkit-scrollbar {
     display: none;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-add-card {
     grid-column: 2;
@@ -7507,7 +7507,7 @@ img:not([src]), img[src=""] {
     margin: 0 !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references
     .home-video-reference-total {
     position: static !important;
@@ -7517,7 +7517,7 @@ img:not([src]), img[src=""] {
     box-shadow: none !important;
   }
 
-  .home-seedream-video-generator
+  .affinity-studio-motion-panel
     .home-video-reference-zone--multi.has-references:not(:has(.home-video-reference-add-card))
     .home-video-reference-total {
     grid-column: 2;

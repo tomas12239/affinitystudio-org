@@ -13,11 +13,17 @@ export async function generateMetadata({
     pathname: "/terms-of-service",
     title: copy.meta.title,
     description: copy.meta.description,
-    ogImage: "/og-home.jpg",
+    ogImage: "/images/affinity-studio/og/terms-of-service.jpg",
     index: true,
   });
 }
 
 export default function TermsOfServicePage() {
-  return <LegalPageShell pathname="/terms-of-service" copy={copy} />;
+  return (
+    <LegalPageShell
+      pathname="/terms-of-service"
+      copy={copy}
+      heroImage="/images/affinity-studio/og/terms-of-service.jpg"
+    />
+  );
 }
