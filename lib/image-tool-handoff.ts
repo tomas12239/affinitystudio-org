@@ -113,7 +113,7 @@ export async function imageHandoffToFile(imageUrl: string) {
 
   return new File(
     [blob],
-    `seedimagine-result.${extensionForMimeType(blob.type)}`,
+    `affinitystudio-result.${extensionForMimeType(blob.type)}`,
     { type: blob.type },
   );
 }

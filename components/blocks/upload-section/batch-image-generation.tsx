@@ -529,7 +529,7 @@ export function useBatchImageGeneration({
       for (let index = 0; index < completedItems.length; index += 1) {
         await downloadPhoto(
           completedItems[index].imageUrl!,
-          `seedimagine-batch-${index + 1}.png`
+          `affinitystudio-batch-${index + 1}.png`
         );
       }
       toast.success(
@@ -664,7 +664,7 @@ export function useBatchImageGeneration({
                   onClick={() =>
                     downloadPhoto(
                       item.imageUrl!,
-                      `seedimagine-batch-${index + 1}.png`
+                      `affinitystudio-batch-${index + 1}.png`
                     )
                   }
                 >
@@ -712,7 +712,7 @@ export function useBatchImageGeneration({
               variant="outline"
               onClick={() =>
                 previewBatchItem?.imageUrl &&
-                downloadPhoto(previewBatchItem.imageUrl, "seedimagine-batch.png")
+                downloadPhoto(previewBatchItem.imageUrl, "affinitystudio-batch.png")
               }
             >
               <Download className="mr-1.5 h-4 w-4" />

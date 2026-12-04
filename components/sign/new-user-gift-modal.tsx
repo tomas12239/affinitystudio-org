@@ -10,8 +10,8 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } f
 import { Button } from "@/components/ui/button";
 import { useAppContext } from "@/contexts/app";
 
-const SESSION_KEY = "seedimagine_new_user_gift_dismissed_session";
-const FOREVER_KEY = "seedimagine_new_user_gift_dismissed_forever";
+const SESSION_KEY = "affinitystudio_new_user_gift_dismissed_session";
+const FOREVER_KEY = "affinitystudio_new_user_gift_dismissed_forever";
 
 export default function NewUserGiftModal() {
   const t = useTranslations("new_user_gift_modal");

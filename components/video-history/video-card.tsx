@@ -32,7 +32,7 @@ export default function VideoHistoryCard({ task }: { task: VideoTask }) {
     setDownloading(true);
     const toastId = toast.loading(<span>Preparing download…</span>);
     try {
-      await downloadVideo(storedUrl, `seedimagine-video-${task.id}.mp4`);
+      await downloadVideo(storedUrl, `affinitystudio-video-${task.id}.mp4`);
       toast.success(<span>Download started.</span>, { id: toastId });
     } catch {
       toast.error(<span>Download failed.</span>, { id: toastId });

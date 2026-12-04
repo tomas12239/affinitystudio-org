@@ -660,7 +660,7 @@ export default function FreeVideoGenerator({
       if (/hf_connection_expired/i.test(msg)) {
         setError(t("errors.hf_connection_expired"));
         setHfConnected(false);
-        window.dispatchEvent(new Event("seedimagine:hf-session-expired"));
+        window.dispatchEvent(new Event("affinitystudio:hf-session-expired"));
       } else if (/hf_quota_exhausted/i.test(msg)) {
         setError(t("errors.hf_quota_exhausted"));
       } else if (/quota|ZeroGPU|GPU quota|rate.?limit/i.test(msg)) {
@@ -682,7 +682,7 @@ export default function FreeVideoGenerator({
     if (!videoUrl || isDownloading) return;
     setIsDownloading(true);
     try {
-      await downloadVideo(videoUrl, `seedimagine-free-video-${Date.now()}.mp4`);
+      await downloadVideo(videoUrl, `affinitystudio-free-video-${Date.now()}.mp4`);
       toast.success(<span>{t("download")}</span>);
       setDownloadCompletedSignal(Date.now());
     } catch {

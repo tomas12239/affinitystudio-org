@@ -36,7 +36,7 @@ function callbackPage(status: "connected" | "cancelled" | "error") {
   </main>
   <script>
     if (window.opener) {
-      window.opener.postMessage({ type: "seedimagine:hf-oauth", status: ${eventStatus} }, window.location.origin);
+      window.opener.postMessage({ type: "affinitystudio:hf-oauth", status: ${eventStatus} }, window.location.origin);
       if (${successful ? "true" : "false"}) window.setTimeout(() => window.close(), 500);
     }
   </script>

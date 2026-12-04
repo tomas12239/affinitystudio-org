@@ -1227,7 +1227,7 @@ export default function UploadSectionVideo({
     setDownloading(true);
     const toastId = toast.loading(<span>{videoT("download")}</span>);
     try {
-      await downloadVideo(result.download, `seedimagine-video-${Date.now()}.mp4`);
+      await downloadVideo(result.download, `affinitystudio-video-${Date.now()}.mp4`);
       toast.success(<span>{uploadT("download_success")}</span>, { id: toastId });
       setDownloadCompletedSignal(Date.now());
     } catch {

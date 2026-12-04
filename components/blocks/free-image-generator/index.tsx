@@ -697,7 +697,7 @@ export default function FreeImageGenerator({
       let userMessage: string;
       if (message === "hf_connection_expired") {
         setHfConnected(false);
-        window.dispatchEvent(new Event("seedimagine:hf-session-expired"));
+        window.dispatchEvent(new Event("affinitystudio:hf-session-expired"));
         userMessage = t("errors.hf_connection_expired");
       } else if (message === "hf_quota_exhausted") {
         userMessage = t("errors.hf_quota_exhausted");
@@ -738,7 +738,7 @@ export default function FreeImageGenerator({
       const objectUrl = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = objectUrl;
-      link.download = "seedimagine-free-ai-image.png";
+      link.download = "affinitystudio-free-ai-image.png";
       link.style.display = "none";
       document.body.appendChild(link);
       link.click();

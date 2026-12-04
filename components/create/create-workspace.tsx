@@ -312,13 +312,13 @@ function CreationActions({
         }
         await downloadPhoto(
           downloadUrl,
-          `seedimagine-image-${item.id}.png`,
+          `affinitystudio-image-${item.id}.png`,
         );
         toast.success(<span>{uploadT("download_success")}</span>);
       } else {
         await downloadVideo(
           downloadUrl,
-          `seedimagine-video-${item.id}.mp4`,
+          `affinitystudio-video-${item.id}.mp4`,
         );
         toast.success(<span>{uploadT("download_success")}</span>, {
           id: toastId,

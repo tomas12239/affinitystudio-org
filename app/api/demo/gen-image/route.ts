@@ -61,7 +61,7 @@ export async function POST(req: Request) {
             const storage = newStorage();
             const batch = getUuid();
             const filename = `replicate_image_${batch}_0.png`;
-            const key = `seedimagine/${filename}`;
+            const key = `affinitystudio/${filename}`;
             
             try {
               const res = await storage.uploadFile({
@@ -121,7 +121,7 @@ export async function POST(req: Request) {
       const processedImages = await Promise.all(
         images.map(async (image, index) => {
           const filename = `${provider}_image_${batch}_${index}.png`;
-          const key = `seedimagine/${filename}`;
+          const key = `affinitystudio/${filename}`;
           const body = base64ToArrayBuffer(image.base64);
 
           try {

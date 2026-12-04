@@ -93,7 +93,7 @@ export default function HuggingFaceQuotaConnection({
 
     const handleOAuthMessage = (event: MessageEvent) => {
       if (event.origin !== window.location.origin) return;
-      if (event.data?.type !== "seedimagine:hf-oauth") return;
+      if (event.data?.type !== "affinitystudio:hf-oauth") return;
 
       stopPopupWatcher();
       popupRef.current = null;
@@ -122,11 +122,11 @@ export default function HuggingFaceQuotaConnection({
     };
 
     window.addEventListener("message", handleOAuthMessage);
-    window.addEventListener("seedimagine:hf-session-expired", handleExpiredSession);
+    window.addEventListener("affinitystudio:hf-session-expired", handleExpiredSession);
     return () => {
       window.removeEventListener("message", handleOAuthMessage);
       window.removeEventListener(
-        "seedimagine:hf-session-expired",
+        "affinitystudio:hf-session-expired",
         handleExpiredSession,
       );
       stopPopupWatcher();
@@ -147,7 +147,7 @@ export default function HuggingFaceQuotaConnection({
 
     const popup = window.open(
       "/api/huggingface/oauth/connect",
-      "seedimagine-hf-oauth",
+      "affinitystudio-hf-oauth",
       "popup=yes,width=560,height=720,resizable=yes,scrollbars=yes",
     );
     if (!popup) {

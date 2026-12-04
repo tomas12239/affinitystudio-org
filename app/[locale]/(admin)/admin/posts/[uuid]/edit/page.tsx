@@ -62,11 +62,11 @@ export default async function ({
         name: "slug",
         title: "Slug",
         type: "text",
-        placeholder: "what-is-seedimagine",
+        placeholder: "what-is-affinitystudio",
         validation: {
           required: true,
         },
-        tip: "post slug should be unique, visit like: /blog/what-is-seedimagine",
+        tip: "post slug should be unique, visit like: /blog/what-is-affinitystudio",
       },
       {
         name: "locale",

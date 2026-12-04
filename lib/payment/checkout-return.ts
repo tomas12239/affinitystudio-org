@@ -1,7 +1,7 @@
 "use client";
 
-export const CHECKOUT_RETURN_KEY = "seedimagine_checkout_return_v1";
-export const CHECKOUT_RETURN_COOLDOWN_KEY = "seedimagine_checkout_return_shown_v1";
+export const CHECKOUT_RETURN_KEY = "affinitystudio_checkout_return_v1";
+export const CHECKOUT_RETURN_COOLDOWN_KEY = "affinitystudio_checkout_return_shown_v1";
 export const CHECKOUT_RETURN_TTL = 24 * 60 * 60 * 1000;
 
 export type CheckoutReturn = {

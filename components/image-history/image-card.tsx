@@ -46,7 +46,7 @@ export default function ImageCard({
     try {
       await downloadPhoto(
         imageUrl,
-        `seedimagine-${generation.theme}-${generation.uuid}.png`,
+        `affinitystudio-${generation.theme}-${generation.uuid}.png`,
       );
       setDownloadCompletedSignal(Date.now());
       toast.success(<span>Image downloaded successfully!</span>);

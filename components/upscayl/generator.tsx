@@ -829,7 +829,7 @@ export default function UpscaylGenerator({
     try {
       await downloadPhoto(
         item.outputUrl,
-        `seedimagine-${
+        `affinitystudio-${
           isBackgroundRemover
             ? "background-removed"
             : isWatermarkRemover

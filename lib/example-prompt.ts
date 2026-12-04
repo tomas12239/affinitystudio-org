@@ -9,7 +9,7 @@ export type ExamplePromptDetail = {
 };
 
 type ExamplePromptWindow = Window & {
-  __seedImaginePendingExamplePrompt?: ExamplePromptDetail;
+  __affinityStudioPendingExamplePrompt?: ExamplePromptDetail;
 };
 
 function normalizeExamplePromptDetail(
@@ -40,14 +40,14 @@ export function readExamplePromptDetail(
 export function consumePendingExamplePrompt(): ExamplePromptDetail | null {
   const promptWindow = window as ExamplePromptWindow;
   const detail = normalizeExamplePromptDetail(
-    promptWindow.__seedImaginePendingExamplePrompt,
+    promptWindow.__affinityStudioPendingExamplePrompt,
   );
-  delete promptWindow.__seedImaginePendingExamplePrompt;
+  delete promptWindow.__affinityStudioPendingExamplePrompt;
   return detail;
 }
 
 export function applyExamplePrompt(detail: ExamplePromptDetail) {
-  (window as ExamplePromptWindow).__seedImaginePendingExamplePrompt = detail;
+  (window as ExamplePromptWindow).__affinityStudioPendingExamplePrompt = detail;
   window.dispatchEvent(
     new CustomEvent<ExamplePromptDetail>(APPLY_EXAMPLE_PROMPT_EVENT, {
       detail,

@@ -6,7 +6,6 @@ export const PAYMENT_ENTRY_VISIBILITY = {
   paypal: false,
   clink: false,
   dodo: false,
-  waffo: false,
   anyway: true,
 } as const;
 

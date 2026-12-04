@@ -455,7 +455,7 @@ export default function FreeMusicGenerator({ embedded = false }: { embedded?: bo
       if (error instanceof TypeError) code = "network";
       if (code === "hf_connection_expired") {
         setHfConnected(false);
-        window.dispatchEvent(new Event("seedimagine:hf-session-expired"));
+        window.dispatchEvent(new Event("affinitystudio:hf-session-expired"));
       }
 
       console.warn("[free-music-generation]", { code });

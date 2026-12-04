@@ -217,7 +217,7 @@
     "image_style_placeholder": "Choose a style...",
     "additional_details_label": "Extra Details (Optional)",
     "additional_details_placeholder": "e.g., lighting, mood, composition, or color palette...",
-    "generate_with_seedimagine": "Generate Image",
+    "generate_with_studio": "Generate Image",
     "generate_with_ai_editor": "Generate Image",
     "generating_text": "Generating...",
     "credits_per_gen": "{count} Credits",

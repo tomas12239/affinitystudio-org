@@ -23,17 +23,17 @@ import { getPaymentProduct } from "@/lib/payment/catalog";
 
 const SHOWCASE_IMAGES = [
   {
-    src: "/imgs/meigen/13-blue-glass-beauty.jpg",
+    src: "/imgs/studio-samples/13-blue-glass-beauty.jpg",
     className: "row-span-2",
     sizes: "(min-width: 1024px) 19vw, 50vw",
   },
   {
-    src: "/imgs/meigen-gpt/16-red-studio-portrait.jpg",
+    src: "/imgs/studio-editorial/16-red-studio-portrait.jpg",
     className: "",
     sizes: "(min-width: 1024px) 19vw, 50vw",
   },
   {
-    src: "/imgs/meigen/14-vintage-car.jpg",
+    src: "/imgs/studio-samples/14-vintage-car.jpg",
     className: "",
     sizes: "(min-width: 1024px) 19vw, 50vw",
   },
@@ -47,7 +47,7 @@ const BENEFITS = [
 ] as const;
 
 const OFFER_DURATION_SECONDS = 30 * 60;
-const OFFER_DEADLINE_KEY = "seedimagine_login_upgrade_offer_deadline";
+const OFFER_DEADLINE_KEY = "affinitystudio_login_upgrade_offer_deadline";
 
 export default function LoginUpgradeOfferModal({
   open,
