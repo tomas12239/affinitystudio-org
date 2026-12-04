@@ -1,16 +1,54 @@
 import Link from "next/link";
-import { ArrowRight, Check, ChevronRight, Info, ShieldAlert } from "lucide-react";
+import {
+  ArrowRight,
+  Check,
+  ChevronRight,
+  Info,
+  ShieldAlert,
+  Star,
+  Users,
+} from "lucide-react";
 import { BASE_URL, SITE_NAME } from "@/lib/seo";
+import SplitCompareCard, {
+  type BeforeAfterItem,
+} from "@/components/sites/affinity-studio/split-compare-card";
+
+export type ToolAudiencePersona = {
+  badge: string;
+  title: string;
+  description: string;
+  outcome: string;
+};
+
+export type ToolReviewItem = {
+  quote: string;
+  author: string;
+  role: string;
+  workflow: string;
+};
 
 export type ToolPageCopy = {
   slug: string;
   meta: { title: string; description: string };
   hero: { badge: string; h1: string; subtitle: string };
+  beforeAfter: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    items: BeforeAfterItem[];
+  };
+  whoUses: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    personas: ToolAudiencePersona[];
+  };
   steps: {
     title: string;
     items: { number: string; title: string; description: string }[];
   };
-  benefits: {
+  whySection: {
+    eyebrow: string;
     title: string;
     intro: string;
     items: { title: string; description: string }[];
@@ -21,6 +59,12 @@ export type ToolPageCopy = {
     leftPoints: string[];
     rightTitle: string;
     rightPoints: string[];
+  };
+  reviews: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    items: ToolReviewItem[];
   };
   callout: { title: string; body: string };
   limits: { title: string; points: string[] };
@@ -123,7 +167,72 @@ export default function ToolPageShell({
         </div>
       </section>
 
-      {/* Block 1: 3-Step Numbered Timeline (01/02/03) */}
+      {/* Block 1: Multi-Example Rule-Matched Before & After Sliders (3 per tool page) */}
+      <section className="border-b border-white/[0.08] bg-[#141312] py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
+              <span>{copy.beforeAfter.eyebrow}</span>
+            </p>
+            <h2 className="mt-2.5 font-serif text-3xl font-bold tracking-[-0.02em] text-white sm:text-4xl">
+              <span>{copy.beforeAfter.title}</span>
+            </h2>
+            <p className="mt-3 text-sm leading-6 text-[#b3aea5] sm:text-base">
+              <span>{copy.beforeAfter.subtitle}</span>
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
+            {copy.beforeAfter.items.map((item) => (
+              <SplitCompareCard key={item.id} item={item} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Block 2: Who Uses This Tool (Real User Personas — 4-up balanced grid) */}
+      <section className="border-b border-white/[0.08] bg-[#050505] py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
+              <Users className="size-3.5" aria-hidden="true" />
+              <span>{copy.whoUses.eyebrow}</span>
+            </p>
+            <h2 className="mt-2.5 font-serif text-3xl font-bold tracking-[-0.02em] text-white sm:text-4xl">
+              <span>{copy.whoUses.title}</span>
+            </h2>
+            <p className="mt-3 text-sm leading-6 text-[#b3aea5] sm:text-base">
+              <span>{copy.whoUses.subtitle}</span>
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {copy.whoUses.personas.map((persona) => (
+              <article
+                key={persona.title}
+                className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#141312] p-6 transition hover:border-[#a7f175]/35"
+              >
+                <div>
+                  <span className="inline-block rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#a7f175]">
+                    {persona.badge}
+                  </span>
+                  <h3 className="mt-4 font-serif text-xl font-bold leading-snug text-white">
+                    <span>{persona.title}</span>
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-6 text-[#aba69d]">
+                    <span>{persona.description}</span>
+                  </p>
+                </div>
+                <p className="mt-5 border-t border-white/10 pt-3.5 text-xs font-semibold text-[#e6f9d8]">
+                  <span>{persona.outcome}</span>
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Block 3: 3-Step Numbered Timeline (01/02/03) */}
       <section className="border-b border-white/[0.08] bg-[#141312] py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
@@ -153,26 +262,26 @@ export default function ToolPageShell({
         </div>
       </section>
 
-      {/* Block 2: 2x2 Borderless-Rail Structured Benefits (Zero Orphan Cards) */}
-      <section className="border-b border-white/[0.08] bg-[#050505] py-16">
+      {/* Block 4: Dedicated Why Choose Section + Dual Column Comparison + Craft & Boundaries */}
+      <section className="border-b border-white/[0.08] bg-[#050505] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             <div className="lg:col-span-4">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
-                <span>Practical Advantages</span>
+                <span>{copy.whySection.eyebrow}</span>
               </p>
               <h2 className="mt-2 font-serif text-3xl font-bold text-white">
-                <span>{copy.benefits.title}</span>
+                <span>{copy.whySection.title}</span>
               </h2>
               <p className="mt-3 text-sm leading-6 text-[#b3aea5] sm:text-base">
-                <span>{copy.benefits.intro}</span>
+                <span>{copy.whySection.intro}</span>
               </p>
             </div>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-8">
-              {copy.benefits.items.map((item) => (
+              {copy.whySection.items.map((item) => (
                 <div
                   key={item.title}
-                  className="border-l-2 border-[#a7f175]/50 pl-5"
+                  className="border-l-2 border-[#a7f175]/55 pl-5"
                 >
                   <h3 className="font-serif text-lg font-bold text-white">
                     <span>{item.title}</span>
@@ -184,49 +293,47 @@ export default function ToolPageShell({
               ))}
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* Block 3: Real-Title Dual Column Comparison (Obsidian vs Warm Cream) */}
-      <section className="border-b border-white/[0.08] bg-[#141312] py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-serif text-3xl font-bold text-white sm:text-4xl">
-            <span>{copy.comparison.title}</span>
-          </h2>
-          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-            <div className="rounded-3xl border border-[#a7f175]/35 bg-[#0b0a09] p-7">
-              <h3 className="font-serif text-2xl font-bold text-[#a7f175]">
-                <span>{copy.comparison.leftTitle}</span>
-              </h3>
-              <ul className="mt-5 space-y-3 text-sm leading-6 text-[#e4dfd6]">
-                {copy.comparison.leftPoints.map((pt) => (
-                  <li key={pt} className="flex items-start gap-2.5">
-                    <Check
-                      className="mt-1 size-4 shrink-0 text-[#a7f175]"
-                      aria-hidden="true"
-                    />
-                    <span>{pt}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          {/* Dual Column Comparison (Obsidian vs Warm Cream) */}
+          <div className="mt-14">
+            <h3 className="font-serif text-2xl font-bold text-white sm:text-3xl">
+              <span>{copy.comparison.title}</span>
+            </h3>
+            <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+              <div className="rounded-3xl border border-[#a7f175]/35 bg-[#111210] p-7">
+                <h4 className="font-serif text-2xl font-bold text-[#a7f175]">
+                  <span>{copy.comparison.leftTitle}</span>
+                </h4>
+                <ul className="mt-5 space-y-3 text-sm leading-6 text-[#e4dfd6]">
+                  {copy.comparison.leftPoints.map((pt) => (
+                    <li key={pt} className="flex items-start gap-2.5">
+                      <Check
+                        className="mt-1 size-4 shrink-0 text-[#a7f175]"
+                        aria-hidden="true"
+                      />
+                      <span>{pt}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
 
-            <div className="rounded-3xl border border-[#dfd8cb] bg-[#ece7de] p-7 text-[#121110]">
-              <h3 className="font-serif text-2xl font-bold text-[#121110]">
-                <span>{copy.comparison.rightTitle}</span>
-              </h3>
-              <ul className="mt-5 space-y-3 text-sm leading-6 text-[#383530]">
-                {copy.comparison.rightPoints.map((pt) => (
-                  <li key={pt} className="flex items-start gap-2.5">
-                    <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#121110]" />
-                    <span>{pt}</span>
-                  </li>
-                ))}
-              </ul>
+              <div className="rounded-3xl border border-[#dfd8cb] bg-[#ece7de] p-7 text-[#121110]">
+                <h4 className="font-serif text-2xl font-bold text-[#121110]">
+                  <span>{copy.comparison.rightTitle}</span>
+                </h4>
+                <ul className="mt-5 space-y-3 text-sm leading-6 text-[#383530]">
+                  {copy.comparison.rightPoints.map((pt) => (
+                    <li key={pt} className="flex items-start gap-2.5">
+                      <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#121110]" />
+                      <span>{pt}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
 
-          {/* Block 4 + 5: Studio Craft Callout + Dashed Honest Boundaries */}
+          {/* Studio Craft Callout + Dashed Honest Boundaries */}
           <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
             <aside className="rounded-2xl border border-[#a7f175]/30 bg-[#191f14] p-6">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#a7f175]">
@@ -255,6 +362,61 @@ export default function ToolPageShell({
                 ))}
               </ul>
             </aside>
+          </div>
+        </div>
+      </section>
+
+      {/* Block 5: User Reviews / Creator Feedback (3 grounded cards) */}
+      <section className="border-b border-white/[0.08] bg-[#141312] py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
+              <span>{copy.reviews.eyebrow}</span>
+            </p>
+            <h2 className="mt-2.5 font-serif text-3xl font-bold tracking-[-0.02em] text-white sm:text-4xl">
+              <span>{copy.reviews.title}</span>
+            </h2>
+            <p className="mt-3 text-sm leading-6 text-[#b3aea5] sm:text-base">
+              <span>{copy.reviews.subtitle}</span>
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+            {copy.reviews.items.map((rev) => (
+              <figure
+                key={rev.author}
+                className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#0b0a09] p-6 sm:p-7"
+              >
+                <div>
+                  <div
+                    className="flex items-center gap-1 text-[#a7f175]"
+                    aria-label="5 out of 5 stars"
+                  >
+                    {[0, 1, 2, 3, 4].map((starIdx) => (
+                      <Star
+                        key={starIdx}
+                        className="size-4 fill-[#a7f175] text-[#a7f175]"
+                        aria-hidden="true"
+                      />
+                    ))}
+                  </div>
+                  <blockquote className="mt-4 text-sm leading-6 text-[#e4dfd6] sm:text-[15px] sm:leading-7">
+                    <span>“{rev.quote}”</span>
+                  </blockquote>
+                </div>
+                <figcaption className="mt-6 border-t border-white/10 pt-4">
+                  <p className="font-bold text-white">
+                    <span>{rev.author}</span>
+                  </p>
+                  <p className="text-xs text-[#9e9990]">
+                    <span>{rev.role}</span>
+                  </p>
+                  <span className="mt-2.5 inline-block rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-0.5 text-[11px] font-medium text-[#a7f175]">
+                    {rev.workflow}
+                  </span>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </section>

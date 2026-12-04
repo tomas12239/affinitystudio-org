@@ -1411,9 +1411,9 @@
       ]
     },
     "bentoSection": {
-      "eyebrow": "Craft & Precision",
-      "title": "Why creators run Affinity Studio as their daily AI photo editor",
-      "subtitle": "Built around practical photo production bottlenecks rather than gimmicky filters: transparent outputs, accurate lighting physics, and predictable credit costs.",
+      "eyebrow": "Why Choose Affinity Studio",
+      "title": "Why Choose Affinity Studio as Your Browser AI Photo Editor",
+      "subtitle": "Built around practical photo production bottlenecks rather than gimmicky filters: transparent alpha outputs, accurate lighting physics, and predictable credit costs.",
       "cards": [
         {
           "tone": "dark",
@@ -1457,6 +1457,45 @@
         }
       ]
     },
+    "whoUsesSection": {
+      "eyebrow": "Who Uses Affinity Studio",
+      "title": "Who Uses Affinity Studio as Their Online AI Photo Editor",
+      "subtitle": "Built for real teams and independent creators who ship commercial visuals every day without heavy desktop software.",
+      "personas": [
+        {
+          "badge": "E-Commerce",
+          "title": "Online Store Owners & Catalog Teams",
+          "description": "Shopify, Amazon, and Etsy merchants isolating new inventory from tabletop rooms, removing desk clutter, and upscaling supplier shots to zoom-ready 4K.",
+          "outcome": "Launch clean product listings in minutes",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Open Background Remover"
+        },
+        {
+          "badge": "Photography",
+          "title": "Portrait & Commercial Photographers",
+          "description": "Independent shooters recovering backlit faces, stripping overhead street wires, and applying fast browser Pixel Lab grading on any laptop.",
+          "outcome": "Rescue tricky lighting without heavy suites",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Open Photo Enhancer"
+        },
+        {
+          "badge": "Design & Social",
+          "title": "Brand Designers & Content Creators",
+          "description": "Visual designers crafting ad creatives, thumbnails, and lookbooks who rely on an AI photo editor for transparent PNGs and clean editorial assets.",
+          "outcome": "Watermark-free PNGs ready for Figma & decks",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Open 4K Upscaler"
+        },
+        {
+          "badge": "Property & Brands",
+          "title": "Real Estate Teams & Indie Founders",
+          "description": "Hospitality, property, and startup teams clearing stray cords, traffic cones, and overcast haze to turn location snapshots into launch-ready visuals.",
+          "outcome": "Publish crisp listings & hero visuals fast",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Open Object Remover"
+        }
+      ]
+    },
     "manifestoSection": {
       "quote": "Software should stay out of the way of the image. We build direct, browser-native darkroom tools that respect detail, grain, and the photographer's intent.",
       "attribution": "Affinity Studio Engineering Principle",
@@ -1481,44 +1520,81 @@
     },
     "beforeAfterSection": {
       "eyebrow": "Before & After",
-      "title": "Inspect real Affinity Studio photo transformations side by side",
-      "subtitle": "Drag the split handle on any frame to evaluate shadow recovery, neutral white balance, 4K sharpness, and twilight tonal balance.",
+      "title": "See Real Affinity Studio AI Photo Editor Results Before & After",
+      "subtitle": "Drag any divider to inspect true alpha background cutouts, overhead power-line erasure, 4K macro upscaling, and studio portrait relighting.",
       "items": [
         {
-          "id": "portrait",
-          "title": "Studio Portrait Exposure & Rim Lighting",
-          "toolTag": "AI Photo Enhancer",
-          "beforeImage": "/images/affinity-studio/ba-portrait-before.webp",
-          "afterImage": "/images/affinity-studio/studio-portrait.webp",
-          "caption": "Affinity Studio AI photo editor lifts flat underexposed raw shadows into crisp directional key light while preserving natural skin texture.",
-          "href": "/ai-photo-enhancer/"
+          "id": "bg-sneaker",
+          "title": "Workshop Bench to Transparent Product Cutout",
+          "toolTag": "AI Background Remover",
+          "beforeLabel": "Original Scene",
+          "afterLabel": "Transparent PNG",
+          "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+          "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+          "caption": "Affinity Studio isolates footwear silhouettes cleanly from cluttered craftsman benches into transparent PNG cutouts ready for any storefront.",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Try Background Remover"
         },
         {
-          "id": "product",
-          "title": "Commercial Product Cast Removal",
-          "toolTag": "AI Background & Color",
-          "beforeImage": "/images/affinity-studio/ba-product-before.webp",
-          "afterImage": "/images/affinity-studio/studio-product-cutout.webp",
-          "caption": "Affinity Studio neutralizes warm indoor haze and restores crisp brushed-aluminum reflections and clean stone texture.",
-          "href": "/ai-background-remover/"
+          "id": "obj-wires",
+          "title": "Coastal Street Power Lines & Pole Erasure",
+          "toolTag": "AI Object Remover",
+          "beforeLabel": "With Wires",
+          "afterLabel": "Cleanly Erased",
+          "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+          "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+          "caption": "Context-aware inpainting removes tangled overhead utility cables and poles while preserving sunset sky gradients and terracotta rooftops.",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Try Object Remover"
         },
         {
-          "id": "upscale",
-          "title": "4x Optical Detail Reconstruction",
+          "id": "up-watch",
+          "title": "4x Chronograph Dial & Steel Upscaling",
           "toolTag": "AI Photo Upscaler",
-          "beforeImage": "/images/affinity-studio/ba-upscale-before.webp",
-          "afterImage": "/images/affinity-studio/studio-macro.webp",
-          "caption": "Affinity Studio recovers crisp lens typography engravings and glass reflections from soft 320px source compression.",
-          "href": "/ai-photo-upscaler/"
+          "beforeLabel": "Low-Res Crop",
+          "afterLabel": "4K Upscaled",
+          "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+          "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+          "caption": "Affinity Studio reconstructs razor-sharp engraved watch numerals, metallic knurling, and leather stitching from compressed inputs.",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Try 4K Upscaler"
         },
         {
-          "id": "grade",
-          "title": "Twilight Cinematic Tone Grading",
-          "toolTag": "Pixel Lab + AI Retouch",
-          "beforeImage": "/images/affinity-studio/ba-color-before.webp",
-          "afterImage": "/images/affinity-studio/studio-street-grade.webp",
-          "caption": "Affinity Studio converts washed-out flat exposure into deep obsidian blacks and balanced sunset skin highlights.",
-          "href": "/#studio"
+          "id": "enh-portrait",
+          "title": "Underexposed Loft Portrait to Golden Key Light",
+          "toolTag": "AI Photo Enhancer",
+          "beforeLabel": "Dim Raw",
+          "afterLabel": "Studio Enhanced",
+          "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+          "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+          "caption": "Affinity Studio lifts flat overcast shadows into warm directional studio light while holding real facial identity and cashmere texture.",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Try Photo Enhancer"
+        }
+      ]
+    },
+    "reviewsSection": {
+      "eyebrow": "User Reviews",
+      "title": "What Creators Say About Affinity Studio",
+      "subtitle": "Direct feedback from store founders, photographers, and designers using our browser photo darkroom for daily production.",
+      "items": [
+        {
+          "quote": "Having background cutouts, wire removal, 4K upscaling, and Pixel Lab in one browser tab replaced three separate subscriptions for our small e-commerce team.",
+          "author": "Elena Vance",
+          "role": "Co-Founder, Atelier Vance Goods",
+          "workflow": "Full Catalog Workflow"
+        },
+        {
+          "quote": "I test-drove the AI photo editor on dim client portraits shot on a rainy afternoon. It lifted the window light cleanly without turning skin into plastic.",
+          "author": "Marcus Reid",
+          "role": "Commercial Portrait Photographer",
+          "workflow": "Portrait Relighting & Cleanup"
+        },
+        {
+          "quote": "Zero desktop install makes a real difference when working on a travel laptop. I cleared background cords, upscaled a hero crop, and exported clean PNGs in five minutes.",
+          "author": "Sora Watanabe",
+          "role": "Product Marketing Designer",
+          "workflow": "Launch Hero Visuals"
         }
       ]
     },

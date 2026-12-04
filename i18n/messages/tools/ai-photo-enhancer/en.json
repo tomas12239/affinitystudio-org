@@ -7,7 +7,75 @@
   "hero": {
     "badge": "Prompt & Tone Darkroom",
     "h1": "Affinity Studio AI Photo Enhancer",
-    "subtitle": "Lift harsh shadows, neutralize color casts, refine skin and material lighting, and polish raw snapshots using natural-language instructions directly in your browser."
+    "subtitle": "Lift dim underexposed shadows, neutralize muddy indoor color casts, and transform hazy overcast frames into crisp editorial lighting directly in your browser."
+  },
+  "beforeAfter": {
+    "eyebrow": "Real Relighting & Color Results",
+    "title": "See Real Affinity Studio Photo Enhancer Results Before & After",
+    "subtitle": "Slide across each pair to inspect natural portrait key-light recovery, true daylight white balance correction, and dramatic twilight architectural grading.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Portrait Relighting",
+        "beforeLabel": "Dim Raw Snapshot",
+        "afterLabel": "Studio Enhanced",
+        "title": "Underexposed Loft Portrait to Warm Key Light",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Lifts muddy cloudy-day shadows with warm directional studio window light while keeping facial identity, eyes, and cashmere texture authentic."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "White Balance Fix",
+        "beforeLabel": "Tungsten Cast",
+        "afterLabel": "Daylight Grade",
+        "title": "Muddy Indoor Cafe Cast to Editorial Daylight",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Strips heavy yellow-amber indoor lighting casts so white ceramics read clean and flaky golden pastries pop with crisp natural depth."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Atmosphere & Contrast",
+        "beforeLabel": "Flat Overcast Haze",
+        "afterLabel": "Twilight Enhanced",
+        "title": "Hazy Coastal Villa to Crisp Golden Twilight",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Clears washed-out coastal gray haze into deep obsidian shadows, glowing interior amber light, and sharp architectural concrete lines."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Who Uses This Tool",
+    "title": "Who Uses Affinity Studio AI Photo Enhancer",
+    "subtitle": "Built for creators and teams who need realistic light recovery and clean color grading—never garish auto-HDR filters.",
+    "personas": [
+      {
+        "badge": "Portraits",
+        "title": "Event & Editorial Portrait Photographers",
+        "description": "Photographers rescuing dim indoor venues, cloudy window portraits, and mixed lighting shots while keeping authentic skin tones and expressions.",
+        "outcome": "Balances directional key light without losing facial fidelity"
+      },
+      {
+        "badge": "Hospitality & Food",
+        "title": "Restaurants, Cafes & Tabletop Brands",
+        "description": "Food stylists and hospitality marketers fixing harsh yellow tungsten or green fluorescent dining-room lighting on menus and social posts.",
+        "outcome": "Restores appetizing natural daylight white balance in one prompt"
+      },
+      {
+        "badge": "Architecture",
+        "title": "Real Estate & Architecture Studios",
+        "description": "Property marketers converting dull overcast exterior shots into crisp golden-hour twilight hero frames with warm interior glow.",
+        "outcome": "Turns flat weather days into magazine-grade twilight listings"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Small Brand Founders & Content Teams",
+        "description": "Founders shooting behind-the-scenes founder portraits and studio tabletop updates on phones who want cohesive campaign color quickly.",
+        "outcome": "Matches raw snapshots to polished editorial brand standards"
+      }
+    ]
   },
   "steps": {
     "title": "How to enhance photo lighting and color in three steps",
@@ -25,29 +93,30 @@
       {
         "number": "03",
         "title": "Generate, compare, and export clean results",
-        "description": "Inspect the enhanced photograph side by side against your source frame and download the finished high-res image."
+        "description": "Inspect the enhanced photograph side by side against your source frame and download the finished high-resolution image."
       }
     ]
   },
-  "benefits": {
-    "title": "Targeted lighting & tone improvements without fake HDR",
-    "intro": "Auto-enhance buttons on basic apps crank saturation and contrast blindly. Prompt-guided AI enhancement responds to what is actually in the frame.",
+  "whySection": {
+    "eyebrow": "Why Choose Affinity Studio",
+    "title": "Why Choose Affinity Studio for AI Photo Enhancement",
+    "intro": "Basic auto-enhance buttons crank global saturation and contrast blindly, blowing out skies and turning skin orange. Affinity Studio understands scene lighting semantically.",
     "items": [
       {
-        "title": "Portrait key-light recovery",
-        "description": "Lift shadowed eyes and harsh noon contrast while keeping authentic facial features and natural skin tones."
+        "title": "Targeted relighting, not fake HDR",
+        "description": "Lifts shadowed subjects and clears haze independently without crushing deep blacks or clipping window highlights."
       },
       {
-        "title": "True neutral product white balance",
-        "description": "Strip fluorescent green or yellow tungsten casts from tabletop product photos so whites read pure white."
+        "title": "True neutral white balance recovery",
+        "description": "Removes muddy tungsten or fluorescent indoor casts while keeping natural warm highlights on food, wood, and skin."
       },
       {
-        "title": "Atmospheric twilight & cinema grading",
-        "description": "Balance highlights and obsidian shadows for editorial photography without crushed blacks or neon clipping."
+        "title": "Natural-language creative direction",
+        "description": "Ask for soft window rim light, crisp twilight interior glow, or clean studio contrast instead of fighting twenty curves."
       },
       {
-        "title": "Archival photo restoration",
-        "description": "Gently revive faded contrast, surface scuffs, and color shift in vintage prints while keeping period authenticity."
+        "title": "Flexible multi-model studio toolbar",
+        "description": "Switch AI imaging models or drop into local Pixel Lab sliders whenever you want manual exposure and crop control."
       }
     ]
   },
@@ -68,9 +137,34 @@
       "No semantic control over lighting direction"
     ]
   },
+  "reviews": {
+    "eyebrow": "User Reviews",
+    "title": "What Creators Say About Our AI Photo Enhancer",
+    "subtitle": "Real feedback from portrait photographers, hospitality marketers, and architectural studios.",
+    "items": [
+      {
+        "quote": "Our overcast coastal villa shoot looked completely lifeless out of camera. One twilight enhancement pass lit the interior glass and saved a full reshoot flight.",
+        "author": "Claire Henderson",
+        "role": "Architectural Marketing Director",
+        "workflow": "Overcast-to-Twilight Grading"
+      },
+      {
+        "quote": "Cafe tungsten lights always made our ceramics look dingy yellow. Neutralizing the color cast while keeping the flaky croissant golden took less than a minute.",
+        "author": "Mateo Alvarez",
+        "role": "Creative Lead, Roast & Crumb",
+        "workflow": "Hospitality White Balance"
+      },
+      {
+        "quote": "When you specify to keep facial features untouched and only lift directional window light, the portrait comes back looking like a real studio strobe setup.",
+        "author": "Priya Nair",
+        "role": "Corporate & Founder Photographer",
+        "workflow": "Natural Portrait Relighting"
+      }
+    ]
+  },
   "callout": {
     "title": "Prompt craft tip for realistic photo retouching",
-    "body": "Anchor your prompt with what should stay unchanged—for example: 'Keep the subject face, pose, and jacket identical; balance harsh overhead shadows with soft natural window light and clean neutral white balance.'"
+    "body": "Anchor your prompt with what should stay unchanged—for example: 'Keep the subject face, pose, and sweater identical; lift dim shadows with warm directional window light and clean neutral white balance.'"
   },
   "limits": {
     "title": "Honest boundaries to keep in mind",

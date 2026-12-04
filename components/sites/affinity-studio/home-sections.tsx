@@ -7,12 +7,16 @@ import {
   ArrowRight,
   Check,
   ChevronDown,
-  MoveHorizontal,
   SlidersHorizontal,
   Scissors,
   Sparkles,
   ImageUp,
+  Star,
+  Users,
 } from "lucide-react";
+import SplitCompareCard, {
+  type BeforeAfterItem,
+} from "@/components/sites/affinity-studio/split-compare-card";
 
 type ModeItem = {
   id: string;
@@ -27,6 +31,15 @@ type ModeItem = {
   ctaHref: string;
 };
 
+type PersonaCard = {
+  badge: string;
+  title: string;
+  description: string;
+  outcome: string;
+  href: string;
+  ctaLabel: string;
+};
+
 type BentoCard = {
   tone: "dark" | "cream";
   tag: string;
@@ -36,16 +49,6 @@ type BentoCard = {
   imageAlt: string;
   href: string;
   linkLabel: string;
-};
-
-type BeforeAfterItem = {
-  id: string;
-  title: string;
-  toolTag: string;
-  beforeImage: string;
-  afterImage: string;
-  caption: string;
-  href: string;
 };
 
 type StepItem = {
@@ -58,6 +61,13 @@ type SpecItem = {
   label: string;
   value: string;
   detail: string;
+};
+
+type ReviewItem = {
+  quote: string;
+  author: string;
+  role: string;
+  workflow: string;
 };
 
 type FaqItem = {
@@ -91,113 +101,30 @@ const MODE_ACCENTS: Record<
   },
 };
 
-function SplitCompareCard({ item }: { item: BeforeAfterItem }) {
-  const [split, setSplit] = useState(50);
-
-  return (
-    <article className="flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-[#161513] transition hover:border-white/20">
-      <div className="relative aspect-[16/10] w-full select-none overflow-hidden bg-[#0a0a09]">
-        {/* After (full) */}
-        <img
-          src={item.afterImage}
-          alt={`${item.title} after editing`}
-          width={1280}
-          height={720}
-          className="absolute inset-0 h-full w-full object-cover"
-          loading="eager"
-        />
-        {/* Before (clipped) */}
-        <div
-          className="absolute inset-0 overflow-hidden"
-          style={{ clipPath: `inset(0 ${100 - split}% 0 0)` }}
-        >
-          <img
-            src={item.beforeImage}
-            alt={`${item.title} before editing`}
-            width={1280}
-            height={720}
-            className="h-full w-full object-cover"
-            loading="eager"
-          />
-        </div>
-        {/* Divider line + handle */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-y-0 w-0.5 bg-[#a7f175] shadow-[0_0_16px_rgba(167,241,117,0.8)]"
-          style={{ left: `${split}%` }}
-        >
-          <span className="absolute left-1/2 top-1/2 grid size-8 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-2 border-[#050505] bg-[#a7f175] text-[#050505] shadow-lg">
-            <MoveHorizontal className="size-4" />
-          </span>
-        </div>
-
-        {/* Labels */}
-        <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-black/75 px-2.5 py-0.5 text-[11px] font-semibold text-[#e5e0d8] backdrop-blur-xs">
-          Before
-        </span>
-        <span className="pointer-events-none absolute right-3 top-3 rounded-full bg-[#a7f175] px-2.5 py-0.5 text-[11px] font-bold text-[#0a0d08]">
-          After
-        </span>
-
-        {/* Accessible range slider overlay */}
-        <input
-          type="range"
-          min={5}
-          max={95}
-          value={split}
-          onChange={(e) => setSplit(Number(e.target.value))}
-          aria-label={`Compare before and after for ${item.title}`}
-          className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0"
-        />
-      </div>
-
-      <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
-        <div>
-          <span className="inline-block rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#a7f175]">
-            {item.toolTag}
-          </span>
-          <h3 className="mt-2.5 font-serif text-xl font-bold text-white">
-            <span>{item.title}</span>
-          </h3>
-          <p className="mt-2 text-sm leading-6 text-[#aba69d]">
-            <span>{item.caption}</span>
-          </p>
-        </div>
-        <div className="mt-4 pt-2">
-          <Link
-            href={item.href}
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#a7f175] transition hover:text-[#cef9ad]"
-          >
-            <span>Open tool</span>
-            <ArrowRight className="size-4" aria-hidden="true" />
-          </Link>
-        </div>
-      </div>
-    </article>
-  );
-}
-
 export default function AffinityHomeSections() {
   const t = useTranslations("affinityHome");
 
   const modes = t.raw("modesSection.modes") as ModeItem[];
+  const beforeAfterItems = t.raw("beforeAfterSection.items") as BeforeAfterItem[];
+  const personas = t.raw("whoUsesSection.personas") as PersonaCard[];
   const bentoCards = t.raw("bentoSection.cards") as BentoCard[];
   const specs = t.raw("manifestoSection.specs") as SpecItem[];
-  const beforeAfterItems = t.raw("beforeAfterSection.items") as BeforeAfterItem[];
   const steps = t.raw("workflowSection.steps") as StepItem[];
   const comparisonCols = t.raw("workflowSection.comparisonColumns") as string[];
   const comparisonRows = t.raw("workflowSection.comparisonRows") as string[][];
+  const reviews = t.raw("reviewsSection.items") as ReviewItem[];
   const faqItems = t.raw("faqSection.items") as FaqItem[];
 
   const [activeModeId, setActiveModeId] = useState(modes[0]?.id || "prompt");
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   const activeMode = modes.find((m) => m.id === activeModeId) || modes[0];
-  const activeStyle = MODE_ACCENTS[activeMode?.accent || "lime"] || MODE_ACCENTS.lime;
+  const activeStyle =
+    MODE_ACCENTS[activeMode?.accent || "lime"] || MODE_ACCENTS.lime;
 
   return (
     <div className="bg-[#050505] text-[#f5f2eb]">
-      {/* SECTION 1: Affinity-inspired Interactive Mode Switcher ("No more app switching") */}
+      {/* SECTION 1: Interactive 4-Mode Studio Switcher */}
       <section className="border-b border-white/[0.08] bg-[#141312] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
@@ -291,7 +218,81 @@ export default function AffinityHomeSections() {
         </div>
       </section>
 
-      {/* SECTION 2: Alternating Obsidian + Warm Cream Editorial Bento Deck */}
+      {/* SECTION 2: Interactive Rule-Matched Before & After Results (4 pairs covering all 4 tools) */}
+      <section className="border-b border-white/[0.08] bg-[#050505] py-16 sm:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
+              <span>{t("beforeAfterSection.eyebrow")}</span>
+            </p>
+            <h2 className="mt-3 font-serif text-3xl font-bold tracking-[-0.025em] text-white sm:text-5xl sm:leading-[1.08]">
+              <span>{t("beforeAfterSection.title")}</span>
+            </h2>
+            <p className="mt-4 text-base leading-7 text-[#b3aea5]">
+              <span>{t("beforeAfterSection.subtitle")}</span>
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+            {beforeAfterItems.map((item) => (
+              <SplitCompareCard key={item.id} item={item} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 3: Who Uses Affinity Studio (True User Personas) */}
+      <section className="border-b border-white/[0.08] bg-[#141312] py-16 sm:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
+              <Users className="size-3.5" aria-hidden="true" />
+              <span>{t("whoUsesSection.eyebrow")}</span>
+            </p>
+            <h2 className="mt-3 font-serif text-3xl font-bold tracking-[-0.025em] text-white sm:text-5xl sm:leading-[1.08]">
+              <span>{t("whoUsesSection.title")}</span>
+            </h2>
+            <p className="mt-4 text-base leading-7 text-[#b3aea5]">
+              <span>{t("whoUsesSection.subtitle")}</span>
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {personas.map((persona) => (
+              <article
+                key={persona.title}
+                className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#0b0a09] p-6 transition hover:border-[#a7f175]/35"
+              >
+                <div>
+                  <span className="inline-block rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#a7f175]">
+                    {persona.badge}
+                  </span>
+                  <h3 className="mt-4 font-serif text-xl font-bold leading-snug text-white">
+                    <span>{persona.title}</span>
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-6 text-[#aba69d]">
+                    <span>{persona.description}</span>
+                  </p>
+                </div>
+                <div className="mt-5 border-t border-white/10 pt-4">
+                  <p className="text-xs font-semibold text-[#e6f9d8]">
+                    <span>{persona.outcome}</span>
+                  </p>
+                  <Link
+                    href={persona.href}
+                    className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#a7f175] transition hover:text-[#cef9ad]"
+                  >
+                    <span>{persona.ctaLabel}</span>
+                    <ArrowRight className="size-3.5" aria-hidden="true" />
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 4: Dedicated Why Choose Affinity Studio (Obsidian + Warm Cream Bento + Specs) */}
       <section className="border-b border-white/[0.08] bg-[#050505] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
@@ -371,45 +372,12 @@ export default function AffinityHomeSections() {
               );
             })}
           </div>
-        </div>
-      </section>
 
-      {/* SECTION 3: Editorial Manifesto Quote + Honest Specs Strip */}
-      <section className="border-b border-white/[0.08] bg-[#141312] py-16 sm:py-24">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <figure>
-            <div
-              aria-hidden="true"
-              className="font-serif text-7xl font-bold leading-none text-[#a7f175]"
-            >
-              “
-            </div>
-            <blockquote className="mt-2 font-serif text-2xl font-bold leading-snug tracking-[-0.02em] text-white sm:text-4xl sm:leading-[1.18]">
-              <span>{t("manifestoSection.quote")}</span>
-            </blockquote>
-            <figcaption className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5 text-sm">
-              <div>
-                <p className="font-bold text-white">
-                  <span>{t("manifestoSection.attribution")}</span>
-                </p>
-                <p className="text-[#a8a39b]">
-                  <span>{t("manifestoSection.role")}</span>
-                </p>
-              </div>
-              <span
-                translate="no"
-                className="notranslate font-serif text-lg font-bold text-white/40"
-              >
-                affinitystudio.org
-              </span>
-            </figcaption>
-          </figure>
-
-          <dl className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <dl className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
             {specs.map((spec) => (
               <div
                 key={spec.label}
-                className="rounded-2xl border border-white/10 bg-[#0b0a09] p-5"
+                className="rounded-2xl border border-white/10 bg-[#141312] p-5"
               >
                 <dt className="text-xs font-bold uppercase tracking-wider text-[#a7f175]">
                   <span>{spec.label}</span>
@@ -423,29 +391,6 @@ export default function AffinityHomeSections() {
               </div>
             ))}
           </dl>
-        </div>
-      </section>
-
-      {/* SECTION 4: Interactive Before/After Transformations */}
-      <section className="border-b border-white/[0.08] bg-[#050505] py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
-              <span>{t("beforeAfterSection.eyebrow")}</span>
-            </p>
-            <h2 className="mt-3 font-serif text-3xl font-bold tracking-[-0.025em] text-white sm:text-5xl sm:leading-[1.08]">
-              <span>{t("beforeAfterSection.title")}</span>
-            </h2>
-            <p className="mt-4 text-base leading-7 text-[#b3aea5]">
-              <span>{t("beforeAfterSection.subtitle")}</span>
-            </p>
-          </div>
-
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
-            {beforeAfterItems.map((item) => (
-              <SplitCompareCard key={item.id} item={item} />
-            ))}
-          </div>
         </div>
       </section>
 
@@ -526,7 +471,7 @@ export default function AffinityHomeSections() {
               </table>
             </div>
 
-            {/* Mobile stacked comparison cards (zero horizontal overflow on 390px!) */}
+            {/* Mobile stacked comparison cards */}
             <div className="mt-6 space-y-4 md:hidden">
               {comparisonRows.map((row) => (
                 <div
@@ -552,10 +497,65 @@ export default function AffinityHomeSections() {
         </div>
       </section>
 
-      {/* SECTION 6: Bespoke AffinityStudio Pricing Overview -> Full Checkout on /pricing/ */}
+      {/* SECTION 6: User Reviews / Creator Feedback */}
+      <section className="border-b border-white/[0.08] bg-[#050505] py-16 sm:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
+              <span>{t("reviewsSection.eyebrow")}</span>
+            </p>
+            <h2 className="mt-3 font-serif text-3xl font-bold tracking-[-0.025em] text-white sm:text-5xl">
+              <span>{t("reviewsSection.title")}</span>
+            </h2>
+            <p className="mt-4 text-base leading-7 text-[#b3aea5]">
+              <span>{t("reviewsSection.subtitle")}</span>
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+            {reviews.map((rev) => (
+              <figure
+                key={rev.author}
+                className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#141312] p-6 sm:p-7"
+              >
+                <div>
+                  <div
+                    className="flex items-center gap-1 text-[#a7f175]"
+                    aria-label="5 out of 5 stars"
+                  >
+                    {[0, 1, 2, 3, 4].map((starIdx) => (
+                      <Star
+                        key={starIdx}
+                        className="size-4 fill-[#a7f175] text-[#a7f175]"
+                        aria-hidden="true"
+                      />
+                    ))}
+                  </div>
+                  <blockquote className="mt-4 text-sm leading-6 text-[#e4dfd6] sm:text-[15px] sm:leading-7">
+                    <span>“{rev.quote}”</span>
+                  </blockquote>
+                </div>
+                <figcaption className="mt-6 border-t border-white/10 pt-4">
+                  <p className="font-bold text-white">
+                    <span>{rev.author}</span>
+                  </p>
+                  <p className="text-xs text-[#9e9990]">
+                    <span>{rev.role}</span>
+                  </p>
+                  <span className="mt-2.5 inline-block rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-0.5 text-[11px] font-medium text-[#a7f175]">
+                    {rev.workflow}
+                  </span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 7: Bespoke Pricing Overview -> Full Checkout on /pricing/ */}
       <section
         id="pricing"
-        className="border-b border-white/[0.08] bg-[#050505] py-16 sm:py-24"
+        className="border-b border-white/[0.08] bg-[#141312] py-16 sm:py-24"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
@@ -575,7 +575,7 @@ export default function AffinityHomeSections() {
           </div>
 
           <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
-            <article className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#141312] p-7">
+            <article className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#0b0a09] p-7">
               <div>
                 <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-xs font-bold text-[#e5e0d8]">
                   Free Browser Darkroom
@@ -591,15 +591,24 @@ export default function AffinityHomeSections() {
                 </p>
                 <ul className="mt-5 space-y-2.5 text-sm text-[#c8c3ba]">
                   <li className="flex items-start gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-[#a7f175]" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
+                      aria-hidden="true"
+                    />
                     <span>Unlimited client-side Pixel Lab grading &amp; PNG exports</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-[#a7f175]" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
+                      aria-hidden="true"
+                    />
                     <span>Starter account credits on Google sign-in</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-[#a7f175]" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
+                      aria-hidden="true"
+                    />
                     <span>Zero desktop installation required</span>
                   </li>
                 </ul>
@@ -629,15 +638,24 @@ export default function AffinityHomeSections() {
                 </p>
                 <ul className="mt-5 space-y-2.5 text-sm text-[#e3ebdc]">
                   <li className="flex items-start gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-[#a7f175]" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
+                      aria-hidden="true"
+                    />
                     <span>12,000 annual AI photo editor &amp; retouch credits</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-[#a7f175]" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
+                      aria-hidden="true"
+                    />
                     <span>Priority alpha cutouts, object erasure &amp; 4K upscale</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-[#a7f175]" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
+                      aria-hidden="true"
+                    />
                     <span>Watermark-free commercial exports · cancel anytime</span>
                   </li>
                 </ul>
@@ -667,15 +685,24 @@ export default function AffinityHomeSections() {
                 </p>
                 <ul className="mt-5 space-y-2.5 text-sm text-[#383530]">
                   <li className="flex items-start gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-[#121110]" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-[#121110]"
+                      aria-hidden="true"
+                    />
                     <span>Non-expiring credits from 150 to 5,000 per pack</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-[#121110]" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-[#121110]"
+                      aria-hidden="true"
+                    />
                     <span>Works across every Affinity Studio AI tool</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-[#121110]" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-[#121110]"
+                      aria-hidden="true"
+                    />
                     <span>Single secure checkout with zero recurring billing</span>
                   </li>
                 </ul>
@@ -692,8 +719,8 @@ export default function AffinityHomeSections() {
         </div>
       </section>
 
-      {/* SECTION 7: FAQ Accordion */}
-      <section id="faq" className="bg-[#141312] py-16 sm:py-24">
+      {/* SECTION 8: FAQ Accordion */}
+      <section id="faq" className="bg-[#050505] py-16 sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
@@ -707,7 +734,7 @@ export default function AffinityHomeSections() {
             </p>
           </div>
 
-          <div className="mt-10 divide-y divide-white/10 rounded-3xl border border-white/10 bg-[#0b0a09] px-5 sm:px-8">
+          <div className="mt-10 divide-y divide-white/10 rounded-3xl border border-white/10 bg-[#141312] px-5 sm:px-8">
             {faqItems.map((item, idx) => {
               const isOpen = openFaq === idx;
               return (

@@ -2,12 +2,80 @@
   "slug": "ai-object-remover",
   "meta": {
     "title": "AI Object & Watermark Remover — AffinityStudio",
-    "description": "Erase distracting wires, blemishes, clutter, and overlays with AffinityStudio AI object remover online. Context-aware browser retouching with natural texture."
+    "description": "Erase wires, tourists, blemishes, and desk clutter with AffinityStudio AI object remover online. Context-aware browser retouching with natural grain."
   },
   "hero": {
     "badge": "Context-Aware Inpainting",
     "h1": "Affinity Studio AI Object Remover",
-    "subtitle": "Brush over power lines, background passersby, date stamps, or studio clutter and reconstruct surrounding grain, brick, skin, and lighting cleanly."
+    "subtitle": "Brush over power lines, background tourists, traffic cones, charging cables, or studio clutter and reconstruct surrounding sky, stone, wood grain, and shadows cleanly."
+  },
+  "beforeAfter": {
+    "eyebrow": "Real Erasure Results",
+    "title": "See Real Affinity Studio Object Remover Results Before & After",
+    "subtitle": "Drag the slider across each frame to verify how context-aware inpainting removes distracting objects while preserving architecture, shadows, and wood texture.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Power Lines & Poles",
+        "beforeLabel": "With Cables",
+        "afterLabel": "Cleanly Erased",
+        "title": "Overhead Utility Wires & Pole Removal",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Strips tangled black utility cables and poles across a golden-hour coastal sky while keeping every terracotta rooftop and window untouched."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Crowds & Cones",
+        "beforeLabel": "With Distractions",
+        "afterLabel": "Cleanly Erased",
+        "title": "Background Tourist & Traffic Cone Cleanup",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Erases passersby and bright orange safety cones from a sunlit limestone courtyard while keeping natural architectural light arcs seamless."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Interior & Tabletop",
+        "beforeLabel": "Cluttered Desk",
+        "afterLabel": "Cleanly Erased",
+        "title": "USB Cables, Charger & Cup Erasure",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Clears tangled black cables, power bricks, and disposable cups off a Scandinavian oak table while reconstructing continuous wood grain."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Who Uses This Tool",
+    "title": "Who Uses Affinity Studio AI Object Remover",
+    "subtitle": "Designed for photographers, property teams, and content creators who want distractions gone without leaving smudged clone-stamp marks.",
+    "personas": [
+      {
+        "badge": "Real Estate",
+        "title": "Property Photographers & Staging Agents",
+        "description": "Listing photographers removing floor cords, trash bins, alarm panels, and temporary signs before publishing residential or hospitality tours.",
+        "outcome": "Delivers spotless room interiors without reshooting on site"
+      },
+      {
+        "badge": "Travel & Editorial",
+        "title": "Travel & Architectural Photographers",
+        "description": "Location shooters clearing overhead utility wires, safety cones, and stray pedestrians out of iconic streetscapes and landmark courtyards.",
+        "outcome": "Restores clean architectural lines and uncluttered horizons"
+      },
+      {
+        "badge": "Commercial",
+        "title": "Product & Interior Stylists",
+        "description": "Lifestyle and tabletop teams erasing tripod legs, tape marks, coffee rings, and packaging clutter from finished lookbook frames.",
+        "outcome": "Rebuilds continuous wood, marble, and linen surface grain"
+      },
+      {
+        "badge": "Creators",
+        "title": "Social Media & Everyday Creators",
+        "description": "Photographers and brand storytellers cleaning lint, dust specks, date stamps, or accidental photobombers from personal archives they own.",
+        "outcome": "Turns candid almost-perfect frames into clean hero images"
+      }
+    ]
   },
   "steps": {
     "title": "How to erase unwanted objects cleanly in three steps",
@@ -15,39 +83,40 @@
       {
         "number": "01",
         "title": "Load your photo into the cleanup canvas",
-        "description": "Drop any JPG, PNG, or WebP image into the interactive tool above. Zoom or adjust brush radius to match the distraction size."
+        "description": "Drop any JPG, PNG, or WebP image into the interactive tool above. Adjust brush radius to match the exact size of the distraction."
       },
       {
         "number": "02",
         "title": "Paint slightly past the object boundary",
-        "description": "Include cast shadows and a narrow halo around the unwanted element so the inpainting engine blends surrounding surfaces seamlessly."
+        "description": "Cover cast shadows and a narrow halo around the unwanted element so the inpainting engine blends neighboring surfaces seamlessly."
       },
       {
         "number": "03",
         "title": "Run context-aware fill and export",
-        "description": "Review the reconstructed area at full zoom, run a quick second pass on stubborn edges if needed, and download your clean PNG."
+        "description": "Inspect the reconstructed area at full zoom, run a quick second pass on overlapping edges if needed, and download your clean PNG."
       }
     ]
   },
-  "benefits": {
-    "title": "Common retouching fixes handled directly in the browser",
-    "intro": "Instead of clone-stamping repeating patterns by hand, context-aware browser cleanup infers lighting gradients and surface texture from neighboring pixels.",
+  "whySection": {
+    "eyebrow": "Why Choose Affinity Studio",
+    "title": "Why Choose Affinity Studio for Object Removal",
+    "intro": "Old clone-stamp tools repeat obvious texture patterns across skies, stone floors, and wood tables. Affinity Studio synthesizes fresh, perspective-aware background pixels right in your browser.",
     "items": [
       {
-        "title": "Travel & architectural photography",
-        "description": "Clear stray tourists, exit signs, trash bins, and overhead cables without distorting building lines."
+        "title": "Zero repeating clone-stamp seams",
+        "description": "Reconstructs organic sky gradients, limestone tiles, and tabletop wood grain without visible copy-pasted blotches."
       },
       {
-        "title": "Product & real-estate listings",
-        "description": "Remove tripod legs, floor cords, reflections, and temporary price stickers before publishing listings."
+        "title": "Respects shadow direction and geometry",
+        "description": "Infers ambient light angles so architectural arches, window shadows, and table edges stay structurally true."
       },
       {
-        "title": "Portrait blemish & stray-item cleanup",
-        "description": "Eliminate lint on dark jackets, dust specks, or background clutter while preserving real skin grain."
+        "title": "Preserves untouched pixels at 100% sharpness",
+        "description": "Only masked regions are rebuilt; your main subject, faces, and fine textures outside the brush stroke remain crisp."
       },
       {
-        "title": "Legacy date stamps & draft overlays",
-        "description": "Clean timestamp imprints or your own draft markers from personal archives you have rights to edit."
+        "title": "Fast multi-pass cleanup in any browser",
+        "description": "Handle thin diagonal power lines and wide foreground cones in seconds without launching heavy desktop retouching apps."
       }
     ]
   },
@@ -66,6 +135,31 @@
       "Requires sampling multiple source points and adjusting hardness",
       "Slower for removing overlapping shadows and diagonal lines",
       "Useful mainly for geometric pattern duplication"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "User Reviews",
+    "title": "What Creators Say About Our AI Object Remover",
+    "subtitle": "How real estate shooters, travel photographers, and stylists clean up frames without clone-stamp artifacts.",
+    "items": [
+      {
+        "quote": "Every historic street in southern Europe has overhead cables ruining the sunset sky. One brush pass wiped the pole and wires out without blurring the rooftops.",
+        "author": "Marco Bellini",
+        "role": "Architectural & Travel Photographer",
+        "workflow": "Streetscape Wire Removal"
+      },
+      {
+        "quote": "We shoot thirty furnished apartments a month. Clearing stray TV cords, power bricks, and staging tags right in the browser cut our post-production queue in half.",
+        "author": "Rachel Kim",
+        "role": "Lead Editor, Brightspace Listings",
+        "workflow": "Real Estate Interior Cleanup"
+      },
+      {
+        "quote": "A tourist walked straight into the sunlit courtyard arch right as the shadow lined up. Affinity Studio erased both the person and the orange cones cleanly.",
+        "author": "Tomasz Nowak",
+        "role": "Editorial Location Scout",
+        "workflow": "Courtyard Crowd Cleanup"
+      }
     ]
   },
   "callout": {

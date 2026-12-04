@@ -2,12 +2,80 @@
   "slug": "ai-background-remover",
   "meta": {
     "title": "AI Background Remover Online — AffinityStudio",
-    "description": "Isolate portraits and products with crisp alpha edges using AffinityStudio AI background remover online. Transparent PNG cutouts directly in your browser."
+    "description": "Isolate portraits, hair strands, and products with crisp alpha edges using AffinityStudio AI background remover online. Transparent PNG cutouts in your browser."
   },
   "hero": {
     "badge": "Alpha Matting Studio",
     "h1": "Affinity Studio AI Background Remover",
-    "subtitle": "Separate portraits, apparel, and commercial products from cluttered backdrops in one pass, then export clean transparent PNG files with zero software install."
+    "subtitle": "Separate portraits, curly hair, glassware, and commercial products from cluttered backdrops in one pass, then export clean transparent PNG files directly from your browser."
+  },
+  "beforeAfter": {
+    "eyebrow": "Real Cutout Results",
+    "title": "See Real Affinity Studio Background Remover Results Before & After",
+    "subtitle": "Drag the divider on each example to inspect real alpha transparency edges around footwear, curly portrait hair, and reflective amber glassware.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "E-Commerce Footwear",
+        "beforeLabel": "Workshop Scene",
+        "afterLabel": "Transparent PNG",
+        "title": "Busy Workbench to Crisp Product Cutout",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Strips tools, shelving, and brick wall textures cleanly around knit mesh and rubber soles so the sneaker drops onto any store banner."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Hair & Portrait Matting",
+        "beforeLabel": "Cafe Street",
+        "afterLabel": "Transparent PNG",
+        "title": "Curly Hair Isolation Against Busy Bokeh",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Preserves delicate backlit curls and tailored wool lapels while clearing crowded European street backgrounds cleanly."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Glass & Cosmetics",
+        "beforeLabel": "Vanity Counter",
+        "afterLabel": "Transparent PNG",
+        "title": "Faceted Perfume Bottle Alpha Separation",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "Separates crisp glass shoulders and brushed brass caps from vanity mirrors, towels, and skincare jars in seconds."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Who Uses This Tool",
+    "title": "Who Uses Affinity Studio AI Background Remover",
+    "subtitle": "Built for people shipping clean visual assets every day who cannot afford 15 minutes of manual pen-tool tracing per photo.",
+    "personas": [
+      {
+        "badge": "E-Commerce",
+        "title": "Shopify, Amazon & Etsy Sellers",
+        "description": "Store owners and catalog assistants who shoot new inventory on tabletops or studio benches and need marketplace-compliant clean cutouts fast.",
+        "outcome": "Ships uniform white or branded SKU galleries in minutes"
+      },
+      {
+        "badge": "Photography",
+        "title": "Headshot & Portrait Photographers",
+        "description": "Studio and location photographers unifying corporate team portraits photographed across different offices onto one consistent backdrop tone.",
+        "outcome": "Preserves natural hair flyaways without crunchy matte halos"
+      },
+      {
+        "badge": "Design",
+        "title": "Brand & Social Media Designers",
+        "description": "Creatives assembling YouTube thumbnails, ad carousels, lookbooks, and pitch slides who need instant transparent PNG subjects.",
+        "outcome": "Drops clean alpha assets straight into Figma or Canva layouts"
+      },
+      {
+        "badge": "Resale & Retail",
+        "title": "Sneaker, Apparel & Vintage Resellers",
+        "description": "Independent sellers listing curated footwear, handbags, and collectibles from home rooms without renting a permanent cyclorama wall.",
+        "outcome": "Turns everyday room snapshots into crisp catalog shots"
+      }
+    ]
   },
   "steps": {
     "title": "How to remove an image background in three steps",
@@ -15,7 +83,7 @@
       {
         "number": "01",
         "title": "Upload a JPG, PNG, or WebP photograph",
-        "description": "Drag a product photo, headshot, or graphic into the canvas above. High-contrast lighting around edges yields the sharpest alpha mask."
+        "description": "Drag a product photo, headshot, or graphic into the canvas above. Clear lighting contrast along edges produces the sharpest alpha mask."
       },
       {
         "number": "02",
@@ -24,30 +92,31 @@
       },
       {
         "number": "03",
-        "title": "Download transparent PNG or continue retouching",
-        "description": "Save a crisp alpha-channel PNG for e-commerce marketplaces, slide decks, or bring the cutout into Affinity Studio to build a new backdrop."
+        "title": "Download transparent PNG or swap scenes",
+        "description": "Save a true alpha-channel PNG for store listings and decks, or move the isolated subject into Affinity Studio to build a custom studio backdrop."
       }
     ]
   },
-  "benefits": {
-    "title": "Where clean browser cutouts save production hours",
-    "intro": "Manual pen-tool masking around hair strands or textured apparel slows down daily catalog releases. Automated alpha isolation keeps edge fidelity consistent across batches.",
+  "whySection": {
+    "eyebrow": "Why Choose Affinity Studio",
+    "title": "Why Choose Affinity Studio for Background Removal",
+    "intro": "Generic one-click cutout apps slice off wispy hair or leave jagged white fringes around dark coats. Affinity Studio pairs precision alpha matting with an immediate browser studio workflow.",
     "items": [
       {
-        "title": "Marketplace-ready product listings",
-        "description": "Place hardware, cosmetics, footwear, and ceramics onto clean white or brand-colored studio backgrounds without jagged halo edges."
+        "title": "True alpha feathering on hair and fabric",
+        "description": "Soft edge transitions retain realistic curls, fur collars, and woven textiles instead of harsh stair-stepped binary masks."
       },
       {
-        "title": "Editorial headshots & team pages",
-        "description": "Unify remote team portraits shot in different rooms onto one cohesive studio tone in minutes."
+        "title": "Zero watermarks on transparent exports",
+        "description": "Download clean transparent PNG files ready for commercial storefronts, paid ad creatives, and client decks."
       },
       {
-        "title": "Design thumbnails & layered graphics",
-        "description": "Export transparent PNG assets ready to drop into presentation decks, social banners, or web hero sections."
+        "title": "Direct handoff to AI scene generation",
+        "description": "Keep editing in the same browser tab when you want to place an isolated sneaker or bottle onto stone, linen, or studio lighting."
       },
       {
-        "title": "Zero local plugin installation",
-        "description": "Runs cleanly inside Chrome, Safari, Firefox, and Edge without installing desktop extensions."
+        "title": "No desktop plugins or GPU setup",
+        "description": "Runs smoothly in Chrome, Safari, Firefox, and Edge on any laptop without installing multi-gigabyte desktop suites."
       }
     ]
   },
@@ -68,9 +137,34 @@
       "Best reserved for bespoke print packaging jobs"
     ]
   },
+  "reviews": {
+    "eyebrow": "User Reviews",
+    "title": "What Creators Say About Our AI Background Remover",
+    "subtitle": "Real workflow feedback from catalog operators, portrait retouchers, and brand designers running browser cutouts.",
+    "items": [
+      {
+        "quote": "We uploaded forty new footwear colorways shot on our workshop bench and had transparent PNGs ready for Shopify before lunch. The sole edges stayed razor sharp.",
+        "author": "Hannah Lindqvist",
+        "role": "Founder, Nordic Sole Studio",
+        "workflow": "E-Commerce Footwear Cutouts"
+      },
+      {
+        "quote": "Curly hair is usually where browser cutout tools fall apart. Affinity Studio kept the backlit curls intact so I could drop our remote team onto one clean charcoal background.",
+        "author": "Devon Brooks",
+        "role": "Brand Photographer",
+        "workflow": "Team Headshot Uniformity"
+      },
+      {
+        "quote": "I build campaign decks on a Chromebook while traveling. Being able to isolate glass perfume bottles cleanly without opening a desktop suite saved two hours on our launch brief.",
+        "author": "Camila Ortega",
+        "role": "Senior Visual Designer",
+        "workflow": "Campaign Pitch Decks"
+      }
+    ]
+  },
   "callout": {
     "title": "Tip for complex translucent glassware",
-    "body": "Transparent glass and thin smoke blends carry background colors through the material itself. For tricky reflective glass, shoot against a neutral gray wall first, cut out the silhouette here, and refine reflections in the AI Photo Enhancer."
+    "body": "Transparent glass and thin smoke carry background colors through the material itself. For tricky reflective glass, shoot against a neutral gray wall first, cut out the silhouette here, and refine reflections in the AI Photo Enhancer."
   },
   "limits": {
     "title": "Honest boundaries to keep in mind",

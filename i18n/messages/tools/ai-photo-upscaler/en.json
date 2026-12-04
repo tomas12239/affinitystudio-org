@@ -7,7 +7,75 @@
   "hero": {
     "badge": "Super-Resolution Engine",
     "h1": "Affinity Studio AI Photo Upscaler",
-    "subtitle": "Scale compressed web thumbnails, cropped portraits, and product shots up to 4K clarity while holding crisp edges and natural photographic texture."
+    "subtitle": "Scale compressed web thumbnails, cropped portraits, and product macro shots up to 4K clarity while holding crisp edges, typography, and authentic photographic texture."
+  },
+  "beforeAfter": {
+    "eyebrow": "Real Super-Resolution Results",
+    "title": "See Real Affinity Studio 4K Upscaler Results Before & After",
+    "subtitle": "Drag each split handle to compare heavily compressed low-resolution inputs against crisp 4K detail recovery across watchmaking steel, portraits, and ceramic textures.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "4x Commercial Macro",
+        "beforeLabel": "Low-Res Input",
+        "afterLabel": "4K Upscaled",
+        "title": "Chronograph Dial & Brushed Steel Recovery",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Reconstructs razor-sharp engraved dial numerals, brushed titanium bevels, and leather stitching from a blocky 200px source crop."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Portrait Clarity",
+        "beforeLabel": "Soft Crop",
+        "afterLabel": "4K Upscaled",
+        "title": "Iris Catchlights, Lashes & Herringbone Wool",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Sharpens eye detail, individual eyelashes, and woven wool fabric without smearing skin into an artificial wax surface."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Texture & Print Prep",
+        "beforeLabel": "Compressed JPEG",
+        "afterLabel": "4K Upscaled",
+        "title": "Stoneware Glaze Speckles & Raw Linen Weave",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "Eliminates JPEG mosquito noise and restores fine speckled ceramic texture and woven cloth threads for retina storefront zoom."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Who Uses This Tool",
+    "title": "Who Uses Affinity Studio AI Photo Upscaler",
+    "subtitle": "Built for teams who receive small, compressed, or heavily cropped images and must publish crisp high-DPI visuals on tight deadlines.",
+    "personas": [
+      {
+        "badge": "Merchandising",
+        "title": "E-Commerce & Marketplace Managers",
+        "description": "Operations teams upgrading small supplier thumbnails into crisp 2000px+ zoomable product images that pass Amazon and Shopify quality thresholds.",
+        "outcome": "Eliminates blurry zoom rejections across legacy catalogs"
+      },
+      {
+        "badge": "Print & Publishing",
+        "title": "Print Designers & Editorial Studios",
+        "description": "Layout artists preparing magazine spreads, posters, and packaging mockups from tightly cropped editorial photos or 1K concept generations.",
+        "outcome": "Delivers clean print-ready micro-contrast without white sharpening halos"
+      },
+      {
+        "badge": "AI Workflows",
+        "title": "AI Art Directors & Concept Creators",
+        "description": "Designers scaling 1K AI-generated product scenes and hero visuals up to 4K web banners while keeping typography and surface grain natural.",
+        "outcome": "Turns rapid 1K drafts into crisp widescreen retina hero assets"
+      },
+      {
+        "badge": "Archival",
+        "title": "Photographers & Family Archivists",
+        "description": "Photographers rescuing distant telephoto crops and families restoring small chat-compressed or scanned vintage photos before framing.",
+        "outcome": "Recovers readable edge clarity while keeping natural grain intact"
+      }
+    ]
   },
   "steps": {
     "title": "How to upscale photo resolution in three steps",
@@ -20,7 +88,7 @@
       {
         "number": "02",
         "title": "Run super-resolution detail recovery",
-        "description": "The upscaler suppresses JPEG block noise and reconstructs crisp micro-contrast along fabrics, foliage, lenses, and lettering."
+        "description": "The upscaler suppresses JPEG block noise and reconstructs crisp micro-contrast along fabrics, lenses, metallic hardware, and facial features."
       },
       {
         "number": "03",
@@ -29,25 +97,26 @@
       }
     ]
   },
-  "benefits": {
-    "title": "Practical jobs built for 2x–4x AI photo upscaling",
-    "intro": "Standard bicubic resizing simply stretches blurry pixels bigger. Super-resolution neural scaling infers sharp edge transitions while taming compression blocks.",
+  "whySection": {
+    "eyebrow": "Why Choose Affinity Studio",
+    "title": "Why Choose Affinity Studio for 4K Photo Upscaling",
+    "intro": "Standard bicubic resizing simply stretches blurry pixels bigger, while aggressive sharpening apps paint plastic skin and harsh halos. Affinity Studio restores realistic photographic texture.",
     "items": [
       {
-        "title": "Tightly cropped editorial photos",
-        "description": "Rescue distant telephoto crops that lost megapixel count during framing without turning textures muddy."
+        "title": "Denoises JPEG compression before scaling",
+        "description": "Strips blocky chat-app artifacts first so compression grit is never magnified into your final 4K export."
       },
       {
-        "title": "E-commerce zoom & retina banners",
-        "description": "Meet high-DPI storefront zoom guidelines when supplier product images arrive at small legacy dimensions."
+        "title": "Restrained skin and fabric authenticity",
+        "description": "Preserves natural skin pores, woven herringbone wool, and stoneware ceramic speckles instead of over-smoothing."
       },
       {
-        "title": "Compressed messaging & social saves",
-        "description": "Clean mosquito noise and JPEG artifacts from images re-saved through chat apps before printing."
+        "title": "2x to 4x scaling inside any browser",
+        "description": "Run cloud GPU super-resolution directly from a laptop or tablet without needing local VRAM or desktop upscaler installs."
       },
       {
-        "title": "AI-generated artwork prep",
-        "description": "Scale 1K concept generations up to crisp presentation and poster dimensions while maintaining clean linework."
+        "title": "Pairs cleanly with cutout and retouching",
+        "description": "Upscale small product shots first, then move straight to Background Remover or AI Photo Enhancer in the same studio."
       }
     ]
   },
@@ -66,6 +135,31 @@
       "Leaves stair-stepped diagonals and fuzzy text borders",
       "Requires manual multi-pass unsharp masking that adds white halos",
       "Suitable only for minor < 15% scaling adjustments"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "User Reviews",
+    "title": "What Creators Say About Our 4K Photo Upscaler",
+    "subtitle": "Feedback from merchandising leads, watch retailers, and art directors scaling real production assets.",
+    "items": [
+      {
+        "quote": "Our watch supplier only sent 600px catalog thumbnails. Affinity Studio brought back the dial numerals and brushed bezel grain cleanly enough for our desktop zoom viewer.",
+        "author": "Oliver Grant",
+        "role": "Digital Merchandising Lead",
+        "workflow": "Luxury Watch Catalog 4K"
+      },
+      {
+        "quote": "Most AI upscalers turn knitwear and skin into glossy CGI. Here the herringbone wool coat and eye catchlights stayed genuinely photographic.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Editorial Retoucher",
+        "workflow": "Tight Portrait Crop Recovery"
+      },
+      {
+        "quote": "I use it every week to take 1K studio hero concepts up to crisp 4K landing banners. Zero local GPU fan noise and clean PNG downloads every time.",
+        "author": "Kenji Takahashi",
+        "role": "Independent Product Designer",
+        "workflow": "Retina Web Hero Banners"
+      }
     ]
   },
   "callout": {
