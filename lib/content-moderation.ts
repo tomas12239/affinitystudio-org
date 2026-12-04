@@ -205,7 +205,7 @@ export async function flushModerationOutbox(limit = 20) {
   if (error) throw new Error('moderation_outbox_unavailable');
   for (const row of data || []) {
     try {
-      await moderationClient().reportOutcome(row.event, `snapseedapp:${row.id}`);
+      await moderationClient().reportOutcome(row.event, `affinitystudio:${row.id}`);
       const { error: saved } = await table('outbox').update({ sent_at: new Date().toISOString() }).eq('id', row.id);
       if (saved) throw saved;
     } catch { console.warn('[Moderation] receipt_retry_pending'); }

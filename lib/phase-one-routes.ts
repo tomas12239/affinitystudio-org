@@ -30,65 +30,7 @@ const PHASE_ONE_INFRASTRUCTURE_PREFIXES = [
   "/s",
 ] as const;
 
-export const GONE_LEGACY_PREFIXES = [
-  "/background-remover",
-  "/watermark-remover",
-  "/blog",
-  "/brand-upgrade",
-  "/changelog",
-  "/creen-ai",
-  "/deepai-image-generator",
-  "/deevid-ai",
-  "/digen-ai",
-  "/directory-partners",
-  "/dola-ai-video",
-  "/domo-ai",
-  "/dreamface-ai",
-  "/dreamina-ai",
-  "/flow-ai-video",
-  "/gemini-ai-photo-editor",
-  "/gemini-video-generator",
-  "/gpt-image-2",
-  "/gpt-image-3",
-  "/hailuo-03",
-  "/higgsfield-ai",
-  "/how-to-use",
-  "/jimeng-ai",
-  "/kira-ai",
-  "/kling-3-5",
-  "/kling-4-0",
-  "/leonardo-ai-image-generator",
-  "/luma-dream-machine",
-  "/lumina-ai",
-  "/magic-light-ai",
-  "/nano-banana",
-  "/nano-banana-2-5",
-  "/openart-ai",
-  "/openmontage",
-  "/picsart-photo-editor",
-  "/pika-labs",
-  "/pippit-ai",
-  "/pixelle-video",
-  "/pixverse-ai-video",
-  "/posts",
-  "/prompts",
-  "/seedance-2-0",
-  "/seedance-2-5",
-  "/seedance-3-0",
-  "/seedream-5-5",
-  "/snapgen-ai",
-  "/tools",
-  "/toonbee-ai",
-  "/upscale-media",
-  "/upscayl",
-  "/vibes-ai",
-  "/video2x",
-  "/vidu-ai",
-  "/viewmax-ai",
-  "/viggle-ai",
-  "/vivago-ai-video",
-  "/waifu2x",
-] as const;
+export const GONE_LEGACY_PREFIXES = [] as const;
 
 const NON_PUBLIC_LOCALE_PREFIXES = new Set([
   "ar",
@@ -134,11 +76,7 @@ export function isGoneLegacyPath(pathname: string) {
   if (firstSegment && NON_PUBLIC_LOCALE_PREFIXES.has(firstSegment)) {
     return true;
   }
-  const normalizedPath = stripSupportedLocale(pathname);
-  return GONE_LEGACY_PREFIXES.some(
-    (legacyPath) =>
-      normalizedPath === legacyPath || normalizedPath.startsWith(`${legacyPath}/`),
-  );
+  return false;
 }
 
 export function isPhaseOneHiddenMarketingPath(pathname: string) {

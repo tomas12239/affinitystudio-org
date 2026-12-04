@@ -7,7 +7,7 @@ import UploadSection, {
   type ImageModelDisplayId,
   type ImageWorkspaceCopy,
 } from "@/components/blocks/upload-section";
-import { FreeImageEntry } from "@/components/sites/phototea-home/free-image-entry";
+import { FreeImageEntry } from "@/components/sites/affinity-studio/free-image-entry";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 import { applyExamplePrompt } from "@/lib/example-prompt";
@@ -139,7 +139,7 @@ export default function HomepageGeneratorTabs({
         className="pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-[radial-gradient(ellipse_at_top,rgba(167,241,117,0.12),transparent_64%)]"
       />
 
-      {/* Editorial floating art accents on ultra-wide desktop (affinity.studio inspired) */}
+      {/* Editorial floating art accents on ultra-wide desktop */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute left-4 top-12 hidden w-36 overflow-hidden rounded-2xl border border-white/10 opacity-45 shadow-2xl 2xl:block"

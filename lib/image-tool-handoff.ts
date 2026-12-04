@@ -15,7 +15,7 @@ export type ImageToolHandoff = {
   createdAt: number;
 };
 
-const STORAGE_KEY = "seed-imagine:image-tool-handoff:v1";
+const STORAGE_KEY = "affinitystudio:image-tool-handoff:v1";
 const HANDOFF_TTL_MS = 15 * 60 * 1000;
 
 function normalizeRemoteImageUrl(value: unknown) {

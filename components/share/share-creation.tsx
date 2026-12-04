@@ -3,11 +3,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import {
-  ArrowLeft,
   Check,
-  CircleCheckBig,
   Copy,
-  ExternalLink,
   Gift,
   Loader2,
   LockKeyhole,
@@ -16,7 +13,6 @@ import {
 } from "lucide-react";
 import {
   FaFacebookF,
-  FaRedditAlien,
   FaTelegramPlane,
   FaWhatsapp,
 } from "react-icons/fa";
@@ -34,10 +30,6 @@ import {
 import { cn } from "@/lib/utils";
 import { copyText } from "@/lib/copy-text";
 import { trackShareAnalyticsEvent } from "@/lib/analytics";
-import {
-  normalizeRedditPostUrl,
-  REDDIT_REWARD_CREDITS,
-} from "@/lib/reddit-reward-review";
 import { useAppContext } from "@/contexts/app";
 import type { CreateMediaShareInput, SharedMediaType } from "@/types/media-share";
 
@@ -57,7 +49,7 @@ type ShareCreationProps = {
   buttonLabel?: string;
 };
 
-const SESSION_NUDGE_COUNT_KEY = "seed-imagine:share-nudge-count:v1";
+const SESSION_NUDGE_COUNT_KEY = "affinitystudio:share-nudge-count:v1";
 const NUDGE_DURATION_MS = 8_000;
 
 function shortHash(value: string) {
@@ -103,11 +95,6 @@ export default function ShareCreation({
   const [creatingShare, setCreatingShare] = useState(false);
   const [copyComplete, setCopyComplete] = useState(false);
   const [entryPoint, setEntryPoint] = useState<ShareEntryPoint>("active_button");
-  const [redditDialogOpen, setRedditDialogOpen] = useState(false);
-  const [redditPostUrl, setRedditPostUrl] = useState("");
-  const [redditSubmitting, setRedditSubmitting] = useState(false);
-  const [redditSubmitted, setRedditSubmitted] = useState(false);
-  const [redditError, setRedditError] = useState("");
   const [desktopNudgePosition, setDesktopNudgePosition] = useState<{
     left: number;
     top: number;
@@ -116,7 +103,6 @@ export default function ShareCreation({
   const previousDownloadSignal = useRef(0);
   const actionViewedFor = useRef("");
   const sharePromiseRef = useRef<Promise<string> | null>(null);
-  const redditSubmitLockRef = useRef(false);
   const nudgeTimerRef = useRef<number | null>(null);
 
   const analyticsContext = useMemo(
@@ -132,7 +118,7 @@ export default function ShareCreation({
   );
 
   const assetNudgeKey = useMemo(
-    () => `seed-imagine:share-nudge:${mediaType}:${shortHash(mediaUrl)}`,
+    () => `affinitystudio:share-nudge:${mediaType}:${shortHash(mediaUrl)}`,
     [mediaType, mediaUrl],
   );
 
@@ -173,14 +159,10 @@ export default function ShareCreation({
   useEffect(() => {
     setDialogOpen(false);
     setNudgeOpen(false);
-    setRedditDialogOpen(false);
     setShareUrl("");
     setMessage(defaultMessage);
     setMessageEdited(false);
     setCopyComplete(false);
-    setRedditPostUrl("");
-    setRedditSubmitted(false);
-    setRedditError("");
     sharePromiseRef.current = null;
     if (nudgeTimerRef.current) window.clearTimeout(nudgeTimerRef.current);
   }, [defaultMessage, mediaUrl]);
@@ -420,104 +402,6 @@ export default function ShareCreation({
       });
     } catch {
       toast.error(<span>{t("sharing_unavailable")}</span>);
-    }
-  };
-
-  const openRedditTask = () => {
-    if (sessionStatus !== "authenticated") {
-      setDialogOpen(false);
-      setShowSignModal(true);
-      toast.error(<span>{t("reddit.sign_in_required")}</span>);
-      return;
-    }
-
-    setDialogOpen(false);
-    setRedditDialogOpen(true);
-    setRedditPostUrl("");
-    setRedditSubmitted(false);
-    setRedditError("");
-    void ensureShareUrl().catch(() => {
-      toast.error(<span>{t("prepare_failed")}</span>);
-    });
-  };
-
-  const handleOpenReddit = () => {
-    if (!shareUrl) return;
-    const target = new URL("https://www.reddit.com/submit");
-    target.searchParams.set("url", shareUrl);
-    target.searchParams.set("title", t("reddit.post_title"));
-    const opened = window.open(target.toString(), "_blank", "noopener,noreferrer");
-    if (!opened) window.location.assign(target.toString());
-  };
-
-  const handleCopyRedditShareText = async () => {
-    try {
-      const url = await ensureShareUrl();
-      await copyText(`${message.trim() || defaultMessage} ${url}`);
-      toast.success(<span>{t("reddit.share_text_copied")}</span>);
-    } catch {
-      toast.error(<span>{t("prepare_failed")}</span>);
-    }
-  };
-
-  const normalizedRedditUrl = normalizeRedditPostUrl(redditPostUrl);
-
-  const handleRedditSubmit = async () => {
-    if (redditSubmitLockRef.current) return;
-    if (!normalizedRedditUrl) {
-      setRedditError(t("reddit.url_invalid"));
-      return;
-    }
-
-    redditSubmitLockRef.current = true;
-    setRedditSubmitting(true);
-    setRedditError("");
-    try {
-      const preparedShareUrl = await ensureShareUrl();
-      const response = await fetch("/api/reddit-reward-review", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          redditUrl: normalizedRedditUrl,
-          shareUrl: preparedShareUrl,
-          mediaType,
-          modelLabel,
-          source,
-        }),
-      });
-      const result = (await response.json().catch(() => null)) as
-        | { success?: boolean; error?: string }
-        | null;
-
-      if (!response.ok || !result?.success) {
-        if (response.status === 401) {
-          setRedditDialogOpen(false);
-          setShowSignModal(true);
-          toast.error(<span>{t("reddit.sign_in_required")}</span>);
-          return;
-        }
-        if (response.status === 429) {
-          throw new Error("rate_limited");
-        }
-        if (response.status === 503) {
-          throw new Error("service_unavailable");
-        }
-        throw new Error(result?.error || "submission_failed");
-      }
-
-      setRedditSubmitted(true);
-    } catch (error) {
-      const message = error instanceof Error ? error.message : "submission_failed";
-      setRedditError(
-        message === "rate_limited"
-          ? t("reddit.rate_limited")
-          : message === "service_unavailable"
-            ? t("reddit.service_unavailable")
-            : t("reddit.submission_failed"),
-      );
-    } finally {
-      redditSubmitLockRef.current = false;
-      setRedditSubmitting(false);
     }
   };
 
@@ -781,243 +665,11 @@ export default function ShareCreation({
             ) : null}
           </div>
 
-          <div
-            data-testid="reddit-reward-sticky-footer"
-            className="z-10 shrink-0 border-t border-white/8 bg-[#101713] px-3 pb-[max(.75rem,env(safe-area-inset-bottom))] pt-2.5 shadow-[0_-18px_34px_rgba(5,10,7,.72)] sm:px-7 sm:pb-5 sm:pt-3"
-          >
-            <button
-              type="button"
-              data-testid="reddit-reward-entry"
-              disabled={creatingShare || sessionStatus === "loading"}
-              onClick={openRedditTask}
-              className="group flex min-h-[76px] w-full items-center gap-3 overflow-hidden rounded-[18px] border border-[#ff6838]/45 bg-[linear-gradient(112deg,rgba(255,91,40,.19),rgba(255,91,40,.07))] px-3 py-3 text-left shadow-[0_12px_28px_rgba(255,91,40,.08)] transition hover:border-[#ff7b50]/70 hover:bg-[linear-gradient(112deg,rgba(255,91,40,.24),rgba(255,91,40,.09))] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff8b65]/70 disabled:cursor-wait disabled:opacity-55 sm:px-4"
-            >
-              <span className="grid size-10 shrink-0 place-items-center rounded-full bg-[#fff7f2] text-[#ff5b28] shadow-[0_8px_20px_rgba(255,91,40,.18)]">
-                <FaRedditAlien className="size-5" aria-hidden="true" />
-              </span>
-              <span className="min-w-0 flex-1">
-                <span className="block text-[9px] font-black uppercase tracking-[0.15em] text-[#ff9d7c]">
-                  {t("reddit.featured_reward")}
-                </span>
-                <span className="mt-0.5 block text-sm font-black leading-5 text-white sm:text-base">
-                  {t("reddit.card_title", { credits: REDDIT_REWARD_CREDITS })}
-                </span>
-                <span className="mt-0.5 hidden text-[11px] leading-4 text-white/48 min-[360px]:block">
-                  {t("reddit.card_description")}
-                </span>
-              </span>
-              <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#ff5b28] text-[#271008] transition group-hover:translate-x-0.5 sm:hidden">
-                <ArrowLeft className="size-4 rotate-180" aria-hidden="true" />
-              </span>
-              <span className="hidden min-h-10 shrink-0 items-center gap-1 rounded-xl bg-[#ff5b28] px-3 text-xs font-black text-[#271008] sm:inline-flex">
-                {t("reddit.start_task")}
-                <ArrowLeft className="size-3.5 rotate-180" aria-hidden="true" />
-              </span>
-            </button>
-            <div className="mt-2 flex items-center justify-center gap-2 text-[11px] text-white/35">
+          <div className="z-10 shrink-0 border-t border-white/8 bg-[#101713] px-3 pb-[max(.75rem,env(safe-area-inset-bottom))] pt-2.5 sm:px-7 sm:pb-5 sm:pt-3">
+            <div className="flex items-center justify-center gap-2 text-[11px] text-white/35">
               <LockKeyhole className="size-3.5" aria-hidden="true" />
               <span>{t("prompt_hidden")}</span>
             </div>
-          </div>
-        </DialogContent>
-      </Dialog>
-
-      <Dialog open={redditDialogOpen} onOpenChange={setRedditDialogOpen}>
-        <DialogContent
-          data-testid="reddit-reward-dialog"
-          className="!bottom-2 left-2 right-2 !top-auto !flex !max-h-[calc(100dvh-1rem)] w-auto translate-x-0 !translate-y-0 flex-col gap-0 overflow-hidden rounded-[24px] border-white/10 bg-[#101713] p-0 text-white shadow-[0_32px_110px_rgba(0,0,0,.75)] sm:!bottom-auto sm:left-1/2 sm:right-auto sm:!top-1/2 sm:!max-h-[calc(100dvh-2rem)] sm:w-[min(560px,calc(100vw-2rem))] sm:max-w-none sm:-translate-x-1/2 sm:!-translate-y-1/2 sm:rounded-[26px]"
-          onOpenAutoFocus={(event) => {
-            event.preventDefault();
-            (event.currentTarget as HTMLElement | null)?.focus({ preventScroll: true });
-          }}
-        >
-          <div className="flex shrink-0 items-center gap-3 border-b border-white/8 px-4 py-3.5 pr-12 sm:px-6 sm:py-5 sm:pr-14">
-            {!redditSubmitted ? (
-              <button
-                type="button"
-                onClick={() => {
-                  setRedditDialogOpen(false);
-                  setDialogOpen(true);
-                }}
-                className="grid size-10 shrink-0 place-items-center rounded-full bg-white/[0.06] text-white/65 transition hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
-                aria-label={t("reddit.back_to_share")}
-              >
-                <ArrowLeft className="size-4" aria-hidden="true" />
-              </button>
-            ) : null}
-            <div className="min-w-0 flex-1">
-              <DialogTitle className="text-lg font-black tracking-[-0.025em] sm:text-xl">
-                <span>
-                  {redditSubmitted
-                    ? t("reddit.success_title")
-                    : t("reddit.dialog_title", { credits: REDDIT_REWARD_CREDITS })}
-                </span>
-              </DialogTitle>
-              <DialogDescription className="mt-1 text-xs text-white/45 sm:text-sm">
-                <span>{t("reddit.dialog_description")}</span>
-              </DialogDescription>
-            </div>
-            {!redditSubmitted ? (
-              <span className="hidden shrink-0 rounded-full border border-[#ff6b3c]/30 bg-[#ff5b28]/15 px-3 py-2 text-xs font-black text-[#ffac91] min-[380px]:inline-flex">
-                {t("reddit.credit_badge", { credits: REDDIT_REWARD_CREDITS })}
-              </span>
-            ) : null}
-          </div>
-
-          {redditSubmitted ? (
-            <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-7 text-center sm:px-8 sm:py-9">
-              <span className="mx-auto grid size-16 place-items-center rounded-full border border-emerald-300/30 bg-emerald-300/10 text-emerald-200 shadow-[0_0_0_9px_rgba(110,231,183,.04)]">
-                <CircleCheckBig className="size-8" aria-hidden="true" />
-              </span>
-              <h3 className="mt-5 text-xl font-black tracking-[-0.025em] sm:text-2xl">
-                <span>{t("reddit.success_title")}</span>
-              </h3>
-              <p className="mx-auto mt-2 max-w-sm text-sm leading-6 text-white/52">
-                <span>{t("reddit.success_description", { credits: REDDIT_REWARD_CREDITS })}</span>
-              </p>
-              <div className="mx-auto mt-6 max-w-sm rounded-2xl border border-white/8 bg-black/25 p-4 text-left text-xs">
-                <div className="flex items-center justify-between gap-4 text-white/42">
-                  <span>{t("reddit.status")}</span>
-                  <strong className="text-[#ffad92]">{t("reddit.pending_review")}</strong>
-                </div>
-                <div className="mt-3 flex items-center justify-between gap-4 text-white/42">
-                  <span>{t("reddit.reward")}</span>
-                  <strong className="text-white/80">{t("reddit.credit_badge", { credits: REDDIT_REWARD_CREDITS }).replace("+", "")}</strong>
-                </div>
-                <div className="mt-3 flex items-center justify-between gap-4 text-white/42">
-                  <span>{t("reddit.reddit_post")}</span>
-                  <a className="max-w-[60%] truncate font-bold text-white/75 underline decoration-white/20 underline-offset-2" href={normalizedRedditUrl || undefined} target="_blank" rel="noopener noreferrer">
-                    <span translate="no">reddit.com/…</span>
-                  </a>
-                </div>
-                <div className="mt-3 flex items-center justify-between gap-4 text-white/42">
-                  <span>{t("reddit.review_time")}</span>
-                  <strong className="text-right text-white/80">{t("reddit.review_timing")}</strong>
-                </div>
-              </div>
-              <p className="mt-4 text-xs leading-5 text-white/35">
-                <span>{t("reddit.keep_public")}</span>
-              </p>
-            </div>
-          ) : (
-            <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4 sm:px-6 sm:py-5">
-              <div className="flex items-center gap-3 rounded-2xl border border-[#ff6838]/40 bg-[#ff5b28]/[0.10] p-3.5 sm:p-4">
-                <span className="grid size-11 shrink-0 place-items-center rounded-full bg-[#fff7f2] text-[#ff5b28]">
-                  <FaRedditAlien className="size-6" aria-hidden="true" />
-                </span>
-                <span className="min-w-0">
-                  <span className="block text-sm font-black text-white sm:text-base">{t("reddit.hero_title")}</span>
-                  <span className="mt-1 block text-xs leading-5 text-white/48">{t("reddit.hero_description")}</span>
-                </span>
-              </div>
-
-              <div className="mt-5 grid grid-cols-[28px_minmax(0,1fr)] gap-3">
-                <span className="grid size-7 place-items-center rounded-lg border border-[#ff6838]/30 bg-[#ff5b28]/10 text-xs font-black text-[#ffad92]">1</span>
-                <div className="min-w-0">
-                  <h3 className="text-sm font-black"><span>{t("reddit.step_post_title")}</span></h3>
-                  <p className="mt-1 text-xs leading-5 text-white/42"><span>{t("reddit.step_post_description")}</span></p>
-                  <div className="mt-3 flex flex-wrap gap-2">
-                    <button
-                      type="button"
-                      disabled={!shareUrl || creatingShare}
-                      onClick={handleOpenReddit}
-                      className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-[#ff6838]/45 bg-[#ff5b28]/10 px-3 text-xs font-black text-[#ffb198] transition hover:bg-[#ff5b28]/15 disabled:cursor-wait disabled:opacity-45"
-                    >
-                      {creatingShare ? <Loader2 className="size-4 animate-spin" /> : <ExternalLink className="size-4" />}
-                      <span>{t("reddit.open_reddit")}</span>
-                    </button>
-                    <button
-                      type="button"
-                      disabled={creatingShare}
-                      onClick={() => void handleCopyRedditShareText()}
-                      className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-white/10 bg-white/[0.035] px-3 text-xs font-bold text-white/60 transition hover:bg-white/[0.07] hover:text-white disabled:cursor-wait disabled:opacity-45"
-                    >
-                      <Copy className="size-4" />
-                      <span>{t("reddit.copy_share_text")}</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-
-              <div className="mt-5 grid grid-cols-[28px_minmax(0,1fr)] gap-3">
-                <span className="grid size-7 place-items-center rounded-lg border border-[#ff6838]/30 bg-[#ff5b28]/10 text-xs font-black text-[#ffad92]">2</span>
-                <label className="min-w-0">
-                  <span className="block text-sm font-black">{t("reddit.step_paste_title")}</span>
-                  <span className="mt-1 block text-xs leading-5 text-white/42">{t("reddit.step_paste_description")}</span>
-                  <input
-                    data-testid="reddit-post-url-input"
-                    type="url"
-                    inputMode="url"
-                    autoCapitalize="none"
-                    autoCorrect="off"
-                    spellCheck={false}
-                    value={redditPostUrl}
-                    onChange={(event) => {
-                      setRedditPostUrl(event.target.value.slice(0, 2_048));
-                      setRedditError("");
-                    }}
-                    onBlur={() => {
-                      if (redditPostUrl && !normalizeRedditPostUrl(redditPostUrl)) {
-                        setRedditError(t("reddit.url_invalid"));
-                      }
-                    }}
-                    placeholder={t("reddit.url_placeholder")}
-                    className={cn(
-                      "mt-3 h-12 w-full rounded-xl border bg-black/30 px-3 text-sm text-white outline-none transition placeholder:text-white/22 focus:ring-2",
-                      redditError
-                        ? "border-red-400/55 focus:border-red-400/70 focus:ring-red-400/10"
-                        : normalizedRedditUrl
-                          ? "border-emerald-300/45 focus:border-emerald-300/60 focus:ring-emerald-300/10"
-                          : "border-white/10 focus:border-[#ff7b50]/55 focus:ring-[#ff5b28]/10",
-                    )}
-                    aria-invalid={Boolean(redditError)}
-                  />
-                  {normalizedRedditUrl && !redditError ? (
-                    <span className="mt-2 flex items-center gap-1.5 text-xs font-bold text-emerald-300">
-                      <Check className="size-3.5" aria-hidden="true" />
-                      <span>{t("reddit.url_valid")}</span>
-                    </span>
-                  ) : null}
-                  {redditError ? (
-                    <span role="alert" className="mt-2 block text-xs font-semibold leading-5 text-red-300">
-                      {redditError}
-                    </span>
-                  ) : null}
-                </label>
-              </div>
-            </div>
-          )}
-
-          <div
-            data-testid="reddit-submit-sticky-footer"
-            className="z-10 shrink-0 border-t border-white/8 bg-[#101713] px-4 pb-[max(.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-18px_34px_rgba(5,10,7,.72)] sm:px-6 sm:pb-5"
-          >
-            {redditSubmitted ? (
-              <button
-                type="button"
-                onClick={() => setRedditDialogOpen(false)}
-                className="min-h-12 w-full rounded-xl bg-gradient-to-r from-lime-300 to-emerald-300 px-4 text-sm font-black text-emerald-950 transition hover:brightness-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-200/70"
-              >
-                <span>{t("reddit.done")}</span>
-              </button>
-            ) : (
-              <>
-                <button
-                  type="button"
-                  data-testid="reddit-submit-button"
-                  disabled={redditSubmitting || creatingShare}
-                  onClick={() => void handleRedditSubmit()}
-                  className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#ff5b28] px-4 text-sm font-black text-[#271008] shadow-[0_12px_30px_rgba(255,91,40,.20)] transition hover:bg-[#ff7042] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffad92] disabled:cursor-wait disabled:opacity-55"
-                >
-                  {redditSubmitting ? <Loader2 className="size-4 animate-spin" aria-hidden="true" /> : null}
-                  <span>{redditSubmitting ? t("reddit.submitting") : t("reddit.submit")}</span>
-                  {!redditSubmitting ? <ArrowLeft className="size-4 rotate-180" aria-hidden="true" /> : null}
-                </button>
-                <p className="mt-2 text-center text-[10px] leading-4 text-white/30 sm:text-[11px]">
-                  <span>{t("reddit.terms")}</span>
-                </p>
-              </>
-            )}
           </div>
         </DialogContent>
       </Dialog>

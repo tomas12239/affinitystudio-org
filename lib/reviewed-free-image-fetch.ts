@@ -14,7 +14,7 @@ async function formFingerprint(form: FormData) {
   return Array.from(new Uint8Array(digest),byte=>byte.toString(16).padStart(2,'0')).join('');
 }
 export async function generateReviewedFreeImage(form: FormData) {
-  const key=`phototea:free-review:${await formFingerprint(form)}`;
+  const key=`affinitystudio:free-review:${await formFingerprint(form)}`;
   let saved: string | null = null;
   try { saved=sessionStorage.getItem(key); } catch {}
   const clientId = saved || pendingRequests.get(key) || crypto.randomUUID();

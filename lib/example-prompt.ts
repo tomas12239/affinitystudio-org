@@ -1,5 +1,5 @@
 export const APPLY_EXAMPLE_PROMPT_EVENT =
-  "seed-imagine:apply-example-prompt";
+  "affinitystudio:apply-example-prompt";
 
 export type ExamplePromptMedia = "image" | "video";
 

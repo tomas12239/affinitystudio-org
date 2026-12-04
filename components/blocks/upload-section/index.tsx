@@ -33,22 +33,17 @@ import downloadPhoto from "@/utils/downloadPhoto";
 import { useTranslations, useLocale } from "next-intl";
 import { useRouter } from "next/navigation";
 import { useSession } from "next-auth/react";
+import dynamic from "next/dynamic";
 import { useAppContext } from "@/contexts/app";
-import HomeVideoGenerator from "@/components/blocks/home-video-generator";
 import { isSelectedImageModel, selectedImageEndpoints, referenceLimit } from "@/lib/selected-image/catalog";
 import { useBatchImageGeneration } from "@/components/blocks/upload-section/batch-image-generation";
 import { trackAnalyticsEvent } from "@/lib/analytics";
-import { trackClarityEvent } from "@/lib/clarity-analytics";
 import {
   APPLY_EXAMPLE_PROMPT_EVENT,
   consumePendingExamplePrompt,
   readExamplePromptDetail,
 } from "@/lib/example-prompt";
 import type { StockImageClientResult } from "@/types/stock-image";
-import {
-  SEEDANCE_2_5_VIDEO_MODEL_ID,
-  SEED_FAST_VIDEO_MODEL_ID,
-} from "@/lib/video-model-config";
 import { MAX_GENERATION_IMAGE_BYTES, optimizeGenerationImage } from "@/lib/image-upload-client";
 import ImageResultActions, {
   type ImageToVideoHandoff,
@@ -60,6 +55,11 @@ import {
   type AppliedImageTemplate,
   type ImageStyleId,
 } from "@/components/blocks/upload-section/image-creation-aids";
+
+const HomeVideoGenerator = dynamic(
+  () => import("@/components/blocks/home-video-generator"),
+  { ssr: false },
+);
 
 type GenerationFailure = {
   errorCode: string;
@@ -224,7 +224,7 @@ export default function UploadSection({
   redirectToCreateOnStart = true,
   initialMedia = "video",
   initialImageModel = "nano-banana-2",
-  initialVideoModelId = SEED_FAST_VIDEO_MODEL_ID,
+  initialVideoModelId,
   imageOnly = false,
   hideMediaTabs = false,
   imageWorkspaceCopy,
@@ -260,10 +260,7 @@ export default function UploadSection({
   const submitWithRecovery = (url: string, init: RequestInit) => pendingGenerationFetch(url, init, user?.uuid);
   const { data: session } = useSession();
   const isPaidUser = Boolean(user?.credits?.is_recharged);
-  const resolvedInitialVideoModelId =
-    initialVideoModelId === SEED_FAST_VIDEO_MODEL_ID && isPaidUser
-      ? SEEDANCE_2_5_VIDEO_MODEL_ID
-      : initialVideoModelId;
+  const resolvedInitialVideoModelId = initialVideoModelId;
   const resolvedInitialMedia = imageOnly ? "image" : initialMedia;
   const initialImageReferences: UploadedImageReference[] =
     resolvedInitialMedia === "image" && initialReferenceUrl
@@ -308,18 +305,6 @@ export default function UploadSection({
     useState<StockImageClientResult | null>(null);
   const [generationFailure, setGenerationFailure] = useState<GenerationFailure | null>(null);
   const [generationProgress, setGenerationProgress] = useState<string>("");
-  const generatorViewTrackedRef = useRef<string | null>(null);
-
-  useEffect(() => {
-    if (!session?.user || !user?.uuid) return;
-    if (generatorViewTrackedRef.current === user.uuid) return;
-    generatorViewTrackedRef.current = user.uuid;
-    trackClarityEvent("generator_viewed", {
-      generatorType: "image_generator",
-      entryPoint: "homepage_generator",
-    });
-  }, [session?.user, user?.uuid]);
-
   useEffect(() => {
     setDownloadCompletedSignal(0);
   }, [generatedImage]);
@@ -1310,7 +1295,7 @@ export default function UploadSection({
 
           </div>}
           {/* 大卡片容器 */}
-          <Card className={`mx-auto w-full ${embedded ? "max-w-[1680px]" : "max-w-[1440px]"} rounded-2xl border border-white/10 bg-card/95 p-3 shadow-[0_24px_80px_rgba(0,0,0,0.55)] backdrop-blur-sm sm:rounded-3xl sm:bg-card/90 sm:backdrop-blur-xl ${activeTab === "video" ? "home-seedream-generator-card" : "home-bing-image-generator"}`}>
+          <Card className={`mx-auto w-full ${embedded ? "max-w-[1680px]" : "max-w-[1440px]"} rounded-2xl border border-white/10 bg-card/95 p-3 shadow-[0_24px_80px_rgba(0,0,0,0.55)] backdrop-blur-sm sm:rounded-3xl sm:bg-card/90 sm:backdrop-blur-xl ${activeTab === "video" ? "affinity-studio-media-card" : "affinity-studio-workbench"}`}>
             {activeTab === "video" ? (
               <HomeVideoGenerator
                 key={videoHandoff?.requestId || "default-video-generator"}
@@ -1828,7 +1813,6 @@ export default function UploadSection({
                     (batchItems.length > 0 || generatedImage))) && (
                   <div
                     className="home-image-creator__result"
-                    data-clarity-mask="true"
                   >
                     {generationFailure ? (
                       <FailurePreview />

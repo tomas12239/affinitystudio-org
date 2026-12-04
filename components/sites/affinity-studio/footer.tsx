@@ -148,7 +148,7 @@ export default function AffinityFooter() {
         </div>
       </div>
 
-      {/* Signature oversized obsidian studio watermark inspired by Affinity.studio */}
+      {/* Signature oversized obsidian studio watermark */}
       <div
         aria-hidden="true"
         className="pointer-events-none relative mx-auto max-w-[1440px] select-none overflow-hidden px-4 pb-2 pt-4"

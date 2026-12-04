@@ -5,7 +5,6 @@ import { buildCheckoutExitReturnUrl } from "@/lib/payment/checkout-exit-return";
 
 import {
   PAYMENT_ENTRY_VISIBILITY,
-  PAYPAL_ENTRY_VISIBLE,
 } from "@/lib/payment/checkout-visibility";
 
 import {
@@ -35,14 +34,7 @@ import {
 import { recoverCheckoutAttempt } from "@/lib/payment/checkout-recovery-client";
 import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
-import { ClinkPricingCheckout } from "@/components/clink/clink-pricing-checkout";
-import { DodoPricingCheckout } from "@/components/dodo/dodo-pricing-checkout";
 import { AnywayPricingCheckout } from "@/components/anyway/anyway-pricing-checkout";
-import { WaffoPricingCheckout } from "@/components/waffo/waffo-pricing-checkout";
-import {
-  PayPalPricingCheckout,
-  PayPalPricingProvider,
-} from "@/components/paypal/paypal-pricing-checkout";
 import {
   getPaymentProduct,
   getPricingOutputEstimates,
@@ -480,10 +472,6 @@ export default function PricingI18n({
   };
 
   return (
-    <PayPalPricingProvider
-      mode={group === "one-time" ? "order" : "subscription"}
-      enabled={Boolean(user)}
-    >
     <section id={sectionId ?? undefined} className="relative overflow-hidden bg-[#050505] pb-14 pt-5 text-white md:pb-20 md:pt-8">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(167,241,117,0.10),transparent_45%),linear-gradient(180deg,#050505_0%,#0d0c0b_54%,#050505_100%)]"></div>
       <div className="landing-wide-shell">
@@ -787,56 +775,10 @@ export default function PricingI18n({
                             )}
                           </Button>
                         )}
-                        {PAYPAL_ENTRY_VISIBLE && user && (
-                          <PayPalPricingCheckout
-                            mode={group === "one-time" ? "order" : "subscription"}
-                            productId={productInfo.product_id}
-                            isAuthenticated
-                            onRequireLogin={() => setShowSignModal(true)}
-                            analyticsContext={createCheckoutAnalyticsContext({
-                              ...(showPricingModal ? pricingModalContext : null),
-                              source:
-                                showPricingModal
-                                  ? pricingModalContext?.source || "pricing_modal"
-                                  : "pricing_page",
-                              pricing_surface: showPricingModal ? "modal" : "pricing_page",
-                              modal_variant: showPricingModal ? "default" : undefined,
-                              pricing_group: group,
-                              product_id: productInfo.product_id,
-                              payment_method: "paypal",
-                            })}
-                            amountMinor={productInfo.amount}
-                            currency={productInfo.currency}
-                          />
-                        )}
-                        <ClinkPricingCheckout productId={productInfo.product_id} />
-                        <DodoPricingCheckout
-                          productId={productInfo.product_id}
-                          amountMinor={productInfo.amount}
-                          currency={productInfo.currency}
-                          analyticsContext={createCheckoutAnalyticsContext({
-                            ...(showPricingModal ? pricingModalContext : null),
-                            source:
-                              showPricingModal
-                                ? pricingModalContext?.source || "pricing_modal"
-                                : "pricing_page",
-                            pricing_surface: showPricingModal ? "modal" : "pricing_page",
-                            modal_variant: showPricingModal ? "default" : undefined,
-                            pricing_group: group,
-                            product_id: productInfo.product_id,
-                            payment_method: "dodo",
-                          })}
-                        />
                         <AnywayPricingCheckout
                           productId={productInfo.product_id}
                           amountMinor={productInfo.amount}
                           currency={productInfo.currency}
-                        />
-                        <WaffoPricingCheckout
-                          productId={productInfo.product_id}
-                          isAuthenticated={Boolean(user)}
-                          onRequireLogin={() => setShowSignModal(true)}
-                          featured={Boolean(productInfo.is_featured)}
                         />
                       </div>
                       <div className="mt-3 rounded-xl border border-white/10 bg-black/15 px-3 py-2 text-center text-xs text-white/45">
@@ -881,11 +823,11 @@ export default function PricingI18n({
                         <div className="relative divide-y divide-white/[0.07] px-3">
                           {[
                             {
-                              label: t("enterprise_unlimited.nano_banana_2"),
+                              label: t("enterprise_unlimited.studio_fast"),
                               icon: ImageIcon,
                             },
                             {
-                              label: t("enterprise_unlimited.gpt_image_2"),
+                              label: t("enterprise_unlimited.studio_pro"),
                               icon: Sparkles,
                             },
                             {
@@ -945,8 +887,8 @@ export default function PricingI18n({
                             {t("comparison.image_models")}
                           </div>
                           {[
-                            t("models_included.nano_banana"),
-                            t("models_included.gpt_image_2"),
+                            t("models_included.studio_fast"),
+                            t("models_included.studio_pro"),
                             t("models_included.image_upscaler"),
                             t("models_included.watermark_remover"),
                             t("models_included.background_remover"),
@@ -1050,6 +992,5 @@ export default function PricingI18n({
         }
       `}</style>
     </section>
-    </PayPalPricingProvider>
   );
 }

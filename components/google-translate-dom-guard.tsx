@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 const GOOGLE_TRANSLATE_DOM_GUARD_KEY = Symbol.for(
-  "seed-imagine.google-translate-dom-guard",
+  "affinitystudio.google-translate-dom-guard",
 );
 
 function isNodeNotFoundError(error: unknown) {

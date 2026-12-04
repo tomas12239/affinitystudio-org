@@ -5,8 +5,8 @@ export function videoSources(preview:string, stored:string):VideoSource[] {
  if(preview && preview!==primary)sources.push({url:preview,stage:'provider'});
  try {
   // Keep the server proxy allowlist; never rewrite or append to signed URLs.
-  const origin = new URL(primary).origin;
-  if ([process.env.NEXT_PUBLIC_STORAGE_DOMAIN, 'https://pub-493b48089f3141ea8218e87f9282f46d.r2.dev'].filter(Boolean).includes(origin))
+  const hostname = new URL(primary).hostname.toLowerCase();
+  if (hostname.endsWith('.r2.dev'))
    sources.push({url:`/api/video-proxy?url=${encodeURIComponent(primary)}`,stage:'proxy'});
  }catch{}
  return sources;

@@ -2,7 +2,7 @@
 
 import type { VideoMode } from "@/lib/video-model-config";
 
-const DRAFT_PREFIX = "seed-imagine:video-generation-draft:v1:";
+const DRAFT_PREFIX = "affinitystudio:video-generation-draft:v1:";
 const DRAFT_TTL_MS = 2 * 60 * 60 * 1000;
 
 export type VideoGenerationDraft = {

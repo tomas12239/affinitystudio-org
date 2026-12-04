@@ -15,7 +15,7 @@ const MODELS = {
 };
 const FULL_MODEL_MAX_DOWNLOAD_MS = 30_000;
 const FULL_MODEL_ESTIMATE_AFTER_MS = 3_000;
-const MODEL_CACHE_DB = "upscayl-browser-models";
+const MODEL_CACHE_DB = "affinitystudio-browser-models";
 const MODEL_CACHE_STORE = "models";
 const MODEL_CACHE_VERSION = 1;
 const IMAGENET_MEAN = [0.485, 0.456, 0.406];

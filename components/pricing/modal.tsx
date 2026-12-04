@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import dynamic from "next/dynamic";
 import {
   Dialog,
   DialogContent,
@@ -18,10 +19,13 @@ import { Button } from "@/components/ui/button";
 import { useAppContext } from "@/contexts/app";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { useTranslations } from "next-intl";
-import PricingI18n from "@/components/blocks/pricing-i18n";
 import { X } from "lucide-react";
-import { preloadPayPalCardFields } from "@/components/paypal/three-entry/paypal-three-entry-sdk-provider";
 import { trackAnalyticsEvent } from "@/lib/analytics";
+
+const PricingI18n = dynamic(
+  () => import("@/components/blocks/pricing-i18n"),
+  { ssr: false },
+);
 
 export default function PricingModal() {
   const t = useTranslations();
@@ -29,16 +33,8 @@ export default function PricingModal() {
     showPricingModal,
     setShowPricingModal,
     pricingModalContext,
-    user,
   } = useAppContext();
   const isDesktop = useMediaQuery("(min-width: 768px)");
-
-  React.useEffect(() => {
-    if (!user) return;
-    void preloadPayPalCardFields().catch(() => {
-      // The visible checkout keeps its existing error handling and can retry.
-    });
-  }, [user]);
 
   React.useEffect(() => {
     if (!showPricingModal) return;

@@ -302,7 +302,7 @@ const IMAGE_TEMPLATES: ImageTemplate[] = [
     category: "Edit",
     title: "Restore Old Photo",
     description: "Repair damage without changing identity",
-    image: "/imgs/upscayl-v2/use-cases/old-photo.webp",
+    image: "/images/affinity-studio/ba/enh-portrait-after.webp",
     prompt:
       "Restore the reference photograph while preserving the people, identity, pose and original historical character. Remove scratches, dust, folds and fading; recover natural contrast and fine detail; keep skin and textures realistic without plastic smoothing or invented features. {subject}",
     fallbackSubject: "Use restrained, authentic colorization only when appropriate.",
@@ -686,7 +686,7 @@ const IMAGE_TEMPLATES: ImageTemplate[] = [
     category: "Edit",
     title: "Colorize Old Photo",
     description: "Historically restrained natural color",
-    image: "/imgs/upscayl-comparisons/vintage-photo-after.webp",
+    image: "/images/affinity-studio/ba/up-watch-after.webp",
     prompt:
       "Colorize the supplied historical photograph with restrained, period-appropriate color. Preserve faces, clothing, architecture, grain and original contrast; use believable skin tones and materials without changing composition or inventing modern details. {subject}",
     fallbackSubject: "Favor historically plausible muted colors.",
@@ -710,7 +710,7 @@ const IMAGE_TEMPLATES: ImageTemplate[] = [
     category: "Edit",
     title: "Photo Relighting",
     description: "Change light direction without changing content",
-    image: "/imgs/upscayl-v2/use-cases/face-enhancer.webp",
+    image: "/images/affinity-studio/studio-portrait.webp",
     prompt:
       "Relight the supplied image with {subject}. Keep identity, pose, objects and camera framing unchanged; rebuild highlights, cast shadows, bounce light and reflections coherently while retaining realistic material and skin texture.",
     fallbackSubject: "soft cinematic window light from the left",

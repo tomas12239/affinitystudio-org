@@ -5,7 +5,7 @@ importScripts("/models/background-remover/runtime/ort.wasm.min.js");
 const MODEL_URL =
   "https://pub-1e73368cc19442939402bbabeabf389b.r2.dev/browser-models/image-cleanup/migan_pipeline_v2.onnx";
 const MODEL_BYTE_LENGTH = 28_079_181;
-const MODEL_CACHE_DB = "upscayl-browser-models";
+const MODEL_CACHE_DB = "affinitystudio-browser-models";
 const MODEL_CACHE_STORE = "models";
 const MODEL_CACHE_VERSION = 1;
 

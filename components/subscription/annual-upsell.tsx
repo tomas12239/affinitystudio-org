@@ -237,7 +237,7 @@ export function AnnualUpsellProvider({ children }: { children: ReactNode }) {
           <div className="grid max-h-[calc(100dvh-40px)] overflow-y-auto sm:grid-cols-[.8fr_1fr]">
             <div className="relative overflow-hidden bg-[#003d31] p-6 text-[#d1fae5] sm:p-8">
               <p className="text-[10px] tracking-[.25em]">
-                <span>PHOTO TEA · ANNUAL</span>
+                <span>AFFINITYSTUDIO · ANNUAL</span>
               </p>
               <div
                 aria-hidden="true"
@@ -258,8 +258,8 @@ export function AnnualUpsellProvider({ children }: { children: ReactNode }) {
                 <p className="mb-3 rounded-md bg-amber-50 p-2 text-xs text-amber-800">
                   <span>
                     {zh
-                      ? "测试账号文案预览 · 不会扣款或修改 Stripe 订阅"
-                      : "Test account preview · No charge or Stripe subscription changes"}
+                      ? "测试账号文案预览 · 不会扣款或修改订阅"
+                      : "Test account preview · No charge or subscription changes"}
                   </span>
                 </p>
               )}

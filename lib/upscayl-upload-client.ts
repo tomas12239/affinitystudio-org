@@ -2,7 +2,7 @@
 import { readableUploadFile, uploadFileFingerprint } from "./upload-file-snapshot";
 import { fetchAssetUpload } from "@/lib/asset-upload-fetch";
 
-const CACHE_KEY = "seed-imagine:upscayl-upload-cache:v1";
+const CACHE_KEY = "affinitystudio:upscale-upload-cache:v1";
 const CACHE_TTL_MS = 30 * 60 * 1000;
 const MAX_CACHE_ENTRIES = 20;
 const CACHE_ENABLED =

@@ -23,7 +23,7 @@ function buildProviders(): Provider[] {
     process.env.AUTH_GOOGLE_ID || process.env.NEXT_PUBLIC_AUTH_GOOGLE_ID;
   const googleClientSecret = process.env.AUTH_GOOGLE_SECRET;
 
-  // Google One Tap Auth (aligned with Dola AI + strict audience verification)
+  // Google One Tap Auth (strict audience verification)
   if (
     googleClientId &&
     process.env.NEXT_PUBLIC_AUTH_GOOGLE_ONE_TAP_ENABLED !== "false"
@@ -106,7 +106,7 @@ function buildProviders(): Provider[] {
     );
   }
 
-  // Google OAuth (aligned with Dola AI: active whenever ID + Secret exist)
+  // Google OAuth (active whenever ID + Secret exist)
   if (
     googleClientId &&
     googleClientSecret &&

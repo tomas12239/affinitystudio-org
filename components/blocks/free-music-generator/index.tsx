@@ -49,7 +49,7 @@ interface LimitResponse {
 const ACE_STEP_SPACE = "ACE-Step/ACE-Step";
 const ACE_STEP_BASE_URL = "https://ace-step-ace-step.hf.space";
 const ACE_STEP_ENDPOINT = "/__call__";
-const ACTIVE_JOB_STORAGE_KEY = "seed-imagine:free-music-active-job";
+const ACTIVE_JOB_STORAGE_KEY = "affinitystudio:free-music-active-job";
 const MAX_MODEL_ATTEMPTS = 1;
 const MUSIC_GENERATION_TIMEOUT_MS = 4 * 60 * 1000;
 const PROMPT_MAX_LENGTH = 500;
@@ -481,7 +481,7 @@ export default function FreeMusicGenerator({ embedded = false }: { embedded?: bo
       const objectUrl = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = objectUrl;
-      link.download = `seed-imagine-free-music-${Date.now()}.${getFileExtension(audioUrl)}`;
+      link.download = `affinitystudio-free-music-${Date.now()}.${getFileExtension(audioUrl)}`;
       document.body.appendChild(link);
       link.click();
       link.remove();

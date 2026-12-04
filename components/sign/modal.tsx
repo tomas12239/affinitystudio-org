@@ -209,39 +209,39 @@ function ShowcasePanel() {
   const slides = [
     {
       model: "AffinityStudio Portrait",
-      image: "/imgs/snapseed-home/presets/portrait-golden-after.webp",
+      image: "/images/affinity-studio/studio-portrait.webp",
       backgroundSize: "cover",
       backgroundPosition: "center",
-      badge: t("sign_modal.showcase_gpt_badge", {
+      badge: t("sign_modal.showcase_studio_badge", {
         defaultMessage: "AffinityStudio Online",
       }),
-      title: t("sign_modal.showcase_gpt_title", {
+      title: t("sign_modal.showcase_studio_title", {
         defaultMessage: "Shape every detail",
       }),
-      description: t("sign_modal.showcase_gpt_description", {
+      description: t("sign_modal.showcase_studio_description", {
         defaultMessage:
           "Turn raw photos and prompts into polished, studio-grade visuals in seconds.",
       }),
     },
     {
-      model: "Street & Night",
-      image: "/imgs/snapseed-home/presets/tokyo-street-after.webp",
+      model: "Street & Color Grade",
+      image: "/images/affinity-studio/studio-street-grade.webp",
       backgroundSize: "cover",
       backgroundPosition: "center",
-      badge: t("sign_modal.showcase_seedance_badge", {
-        defaultMessage: "QR Presets",
+      badge: t("sign_modal.showcase_color_badge", {
+        defaultMessage: "Pixel Darkroom",
       }),
-      title: t("sign_modal.showcase_seedance_title", {
+      title: t("sign_modal.showcase_color_title", {
         defaultMessage: "Make every frame shine",
       }),
-      description: t("sign_modal.showcase_seedance_description", {
+      description: t("sign_modal.showcase_color_description", {
         defaultMessage:
-          "Apply cinematic film grading, HDR clarity, and one-click retouching right in your browser.",
+          "Apply balanced tonal curves, shadow recovery, and one-click retouching right in your browser.",
       }),
     },
     {
-      model: "Landscape & HDR",
-      image: "/imgs/snapseed-home/presets/coastal-cliff-after.webp",
+      model: "Architecture & 4K Upscale",
+      image: "/images/affinity-studio/studio-architecture.webp",
       backgroundSize: "cover",
       backgroundPosition: "center",
       badge: t("sign_modal.showcase_badge", {
@@ -252,7 +252,7 @@ function ShowcasePanel() {
       }),
       description: t("sign_modal.showcase_description", {
         defaultMessage:
-          "Edit, upscale, and generate crisp watermark-free photography in one workspace.",
+          "Edit, upscale, and export crisp watermark-free photography in one workspace.",
       }),
     },
   ];

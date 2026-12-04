@@ -1,7 +1,6 @@
 "use client";
 
 import { collectDeviceInfo } from "@/lib/device-info";
-import { trackClarityEvent } from "@/lib/clarity-analytics";
 
 export type AnalyticsValue = string | number | boolean;
 export type AnalyticsProps = Record<
@@ -28,122 +27,15 @@ export type CheckoutAnalyticsContext = {
   payment_method?: string;
 };
 
-type PlausibleOptions = {
-  props?: Record<string, AnalyticsValue>;
-  revenue?: { currency: string; amount: number };
-  interactive?: boolean;
-};
-
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void;
-    plausible?: {
-      (...args: [string, PlausibleOptions?]): void;
-      q?: unknown[][];
-    };
   }
 }
 
-const PURCHASE_STORAGE_KEY = "producer_ai_pending_purchase";
-const AUTH_SOURCE_COOKIE = "producer_ai_pending_auth_source";
-const SIGNUP_TRACKED_PREFIX = "producer_ai_signup_tracked_";
-
-function safeClarityToken(value: unknown, fallback = "unknown") {
-  if (
-    typeof value !== "string" &&
-    typeof value !== "number" &&
-    typeof value !== "boolean"
-  ) {
-    return fallback;
-  }
-  return (
-    String(value)
-      .trim()
-      .toLowerCase()
-      .replace(/[^a-z0-9_-]+/g, "_")
-      .replace(/^_+|_+$/g, "")
-      .slice(0, 100) || fallback
-  );
-}
-
-function safeGenerationId(value: unknown) {
-  if (typeof value !== "string") return undefined;
-  const id = value.trim();
-  return /^[a-zA-Z0-9_-]{1,128}$/.test(id) ? id : undefined;
-}
-
-function bridgeCanonicalClarityEvent(name: string, props: AnalyticsProps) {
-  const commonTags = {
-    generatorType: safeClarityToken(props.tool),
-    mode: safeClarityToken(props.mode),
-    model: safeClarityToken(props.model),
-    outputCount:
-      typeof props.output_count === "number" ? props.output_count : undefined,
-  };
-  const generationId = safeGenerationId(props.generation_id);
-  const errorCode = safeClarityToken(props.error_code);
-
-  if (name === "SignUpCompleted") {
-    trackClarityEvent(
-      "signup_completed",
-      {
-        signupMethod: safeClarityToken(props.provider),
-        entryPoint: safeClarityToken(props.source),
-      },
-      { prioritizeRecording: true },
-    );
-    return;
-  }
-
-  if (name === "GenerationStarted") {
-    trackClarityEvent(
-      "generation_started",
-      commonTags,
-      { prioritizeRecording: true },
-    );
-    return;
-  }
-
-  if (
-    name === "InsufficientCredits" ||
-    (name === "GenerationFailed" && errorCode === "insufficient_credits")
-  ) {
-    trackClarityEvent("insufficient_credits", {
-      ...commonTags,
-      generationId,
-      creditTier: safeClarityToken(props.credit_tier),
-    });
-    return;
-  }
-
-  if (name === "GenerationCompleted") {
-    trackClarityEvent("generation_succeeded", {
-      ...commonTags,
-      generationId,
-      completedCount:
-        typeof props.completed_count === "number"
-          ? props.completed_count
-          : undefined,
-      deliveryType: safeClarityToken(props.delivery_type),
-      providerFamily: safeClarityToken(
-        props.stock_provider || props.provider,
-      ),
-    });
-    return;
-  }
-
-  if (name === "GenerationFailed") {
-    trackClarityEvent(
-      "generation_failed",
-      {
-        ...commonTags,
-        generationId,
-        errorCode,
-      },
-      { prioritizeRecording: true },
-    );
-  }
-}
+const PURCHASE_STORAGE_KEY = "affinitystudio_pending_purchase";
+const AUTH_SOURCE_COOKIE = "affinitystudio_pending_auth_source";
+const SIGNUP_TRACKED_PREFIX = "affinitystudio_signup_tracked_";
 
 function cleanProps(props: AnalyticsProps = {}) {
   const cleaned: Record<string, AnalyticsValue> = {};
@@ -190,8 +82,6 @@ export function trackAnalyticsEvent(
 ) {
   if (typeof window === "undefined") return;
 
-  bridgeCanonicalClarityEvent(name, props);
-
   const mergedProps = cleanProps({ ...getBrowserContext(), ...props });
 
   if (typeof window.gtag === "function") {
@@ -201,14 +91,6 @@ export function trackAnalyticsEvent(
       gaParams.value = revenue.amount;
     }
     window.gtag("event", toGa4EventName(name), gaParams);
-  }
-
-  if (typeof window.plausible === "function") {
-    window.plausible(name, {
-      props: mergedProps,
-      revenue,
-      interactive: true,
-    });
   }
 }
 
@@ -312,7 +194,7 @@ export function trackSignUpCompletedOnce(user: {
     if (window.localStorage.getItem(storageKey) === "1") return;
     window.localStorage.setItem(storageKey, "1");
   } catch {
-    // Plausible unique conversions still limit most duplicate impact.
+    // Ignore storage errors in restricted browsers.
   }
 
   trackAnalyticsEvent("SignUpCompleted", {

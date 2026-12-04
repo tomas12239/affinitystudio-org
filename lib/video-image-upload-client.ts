@@ -3,7 +3,7 @@ import { readableUploadFile, uploadFileFingerprint } from "./upload-file-snapsho
 
 import { fetchAssetUpload } from "@/lib/asset-upload-fetch";
 
-const CACHE_KEY = "phototea:video-image-upload-cache:v1";
+const CACHE_KEY = "affinitystudio:image-upload-cache:v1";
 const CACHE_TTL_MS = 2 * 60 * 60 * 1000;
 const MAX_CACHE_ENTRIES = 30;
 

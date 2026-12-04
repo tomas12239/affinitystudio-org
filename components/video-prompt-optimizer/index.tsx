@@ -363,7 +363,7 @@ export function VideoPromptOptimizerDialogs({
             </div>
           </DialogHeader>
           {controller.result && (
-            <div className="flex min-h-0 flex-1 flex-col" data-clarity-mask="true">
+            <div className="flex min-h-0 flex-1 flex-col">
               <div className="min-h-0 flex-1 space-y-4 overflow-y-auto overflow-x-hidden px-4 py-4 overscroll-contain sm:px-7 sm:py-5">
                 <div className="grid gap-3 md:grid-cols-2">
                   {[["original", controller.result.originalPrompt], ["recommended", controller.result.optimizedPrompt]].map(([label, text]) => (

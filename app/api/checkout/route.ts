@@ -104,7 +104,7 @@ async function createCheckout(req: Request) {
         ) {
           previous = await stripe.checkout.sessions.create(
             detail.checkout_options,
-            { idempotencyKey: `phototea:checkout:${attempt.order_no}` },
+            { idempotencyKey: `affinitystudio:checkout:${attempt.order_no}` },
           );
           await updateOrderSession(
             attempt.order_no,
@@ -251,7 +251,7 @@ async function createCheckout(req: Request) {
     const session = await stripe.checkout.sessions.create(
       options,
       is_subscription && annualStorageReady()
-        ? { idempotencyKey: `phototea:checkout:${order_no}` }
+        ? { idempotencyKey: `affinitystudio:checkout:${order_no}` }
         : checkoutAttemptId
           ? { idempotencyKey: `checkout_${checkoutAttemptId}` }
           : undefined,

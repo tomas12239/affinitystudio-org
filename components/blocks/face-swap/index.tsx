@@ -27,7 +27,7 @@ type Job = {
 };
 const unresolved = (j: Job) => ["submitting", "unknown", "processing", "moderating"].includes(j.status) || (j.status === "completed" && !j.url);
 const needsPoll = (j: Job) => j.storagePending || (j.status === "completed" && !j.url) || unresolved(j) || (j.status === "failed" && ["pending", "failed"].includes(j.refund || ""));
-const storageKey = (owner: string) => `phototea:face-swap:v1:${owner}`;
+const storageKey = (owner: string) => `affinitystudio:face-swap:v1:${owner}`;
 const actionClass = "inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-white/15 px-4 py-2 text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-50";
 
 export default function FaceSwapGenerator({ locale, user, setUser, setShowSignModal, setShowPricingModal }: SelectedToolProps) {

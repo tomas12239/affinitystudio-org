@@ -794,7 +794,7 @@
     font-size: 0.6rem;
   }
 
-  .home-bing-image-generator .home-image-creator__tools {
+  .affinity-studio-workbench .home-image-creator__tools {
     display: flex !important;
     width: 100%;
     flex-wrap: wrap;
@@ -1252,7 +1252,7 @@
       background: rgb(148 163 184);
     }
 
-    /* Seedance's range is collapsed to its current duration value. */
+    /* Multi-frame range is collapsed to its current duration value. */
     .home-raphael-video-generator > section > .grid > .min-w-0 > .space-y-6 > div > div.rounded-2xl {
       display: flex;
       align-items: center;
@@ -2171,7 +2171,7 @@
 
 /* Homepage video references mirror the compact Raphael composer while the
  * existing component continues to own mode, upload, delete and per-model
- * limits. Seedance remains a multi-reference rail; Veo remains start/end. */
+ * limits. Multi-frame remains a multi-reference rail; Studio remains start/end. */
 .home-video-reference-launcher {
   display: inline-flex;
   flex-direction: column;
@@ -2539,19 +2539,19 @@
 }
 
 /* Bing-inspired image composer. This class is homepage-only. */
-.home-bing-image-generator {
+.affinity-studio-workbench {
   border: 0;
   background: transparent;
   padding: 0;
   box-shadow: none;
 }
 
-.home-bing-image-generator .home-image-creator {
+.affinity-studio-workbench .home-image-creator {
   grid-template-columns: minmax(0, 1fr);
   gap: 0.875rem;
 }
 
-.home-bing-image-generator .home-image-creator__controls {
+.affinity-studio-workbench .home-image-creator__controls {
   position: relative;
   margin: 0;
   overflow: visible;
@@ -2564,11 +2564,11 @@
   box-shadow: 0 24px 70px rgb(0 0 0 / 0.24);
 }
 
-.home-bing-image-generator .home-image-creator__controls > div:first-child {
+.affinity-studio-workbench .home-image-creator__controls > div:first-child {
   display: none;
 }
 
-.home-bing-image-generator .home-image-creator__prompt-panel {
+.affinity-studio-workbench .home-image-creator__prompt-panel {
   position: relative;
   display: grid;
   grid-template-columns: minmax(240px, 1fr) 140px 190px;
@@ -2577,11 +2577,11 @@
   margin: 0;
 }
 
-.home-bing-image-generator .home-image-creator__prompt-panel > label {
+.affinity-studio-workbench .home-image-creator__prompt-panel > label {
   display: none;
 }
 
-.home-bing-image-generator .home-image-creator__prompt {
+.affinity-studio-workbench .home-image-creator__prompt {
   grid-column: 1 / -1;
   grid-row: 1;
   display: block;
@@ -2599,13 +2599,13 @@
   outline: none;
 }
 
-.home-bing-image-generator .home-image-creator__prompt:focus-visible {
+.affinity-studio-workbench .home-image-creator__prompt:focus-visible {
   border-color: rgb(186 255 88 / 0.42);
   border-radius: 0.875rem;
   box-shadow: 0 0 0 3px rgb(186 255 88 / 0.055);
 }
 
-.home-bing-image-generator .home-image-creator__count {
+.affinity-studio-workbench .home-image-creator__count {
   position: absolute;
   top: 0.85rem;
   right: 0.9rem;
@@ -2618,8 +2618,8 @@
   font-variant-numeric: tabular-nums;
 }
 
-.home-bing-image-generator .home-image-creator__ratio,
-.home-bing-image-generator .home-image-output-count {
+.affinity-studio-workbench .home-image-creator__ratio,
+.affinity-studio-workbench .home-image-output-count {
   position: relative;
   z-index: 3;
   display: flex;
@@ -2633,32 +2633,32 @@
   transition: border-color 160ms ease, background 160ms ease;
 }
 
-.home-bing-image-generator .home-image-creator__ratio {
+.affinity-studio-workbench .home-image-creator__ratio {
   grid-column: 1;
   grid-row: 2;
 }
 
-.home-bing-image-generator .home-image-output-count {
+.affinity-studio-workbench .home-image-output-count {
   grid-column: 2;
   grid-row: 2;
 }
 
-.home-bing-image-generator .home-image-creator__ratio:hover,
-.home-bing-image-generator .home-image-creator__ratio:focus-within,
-.home-bing-image-generator .home-image-output-count:hover,
-.home-bing-image-generator .home-image-output-count:focus-within {
+.affinity-studio-workbench .home-image-creator__ratio:hover,
+.affinity-studio-workbench .home-image-creator__ratio:focus-within,
+.affinity-studio-workbench .home-image-output-count:hover,
+.affinity-studio-workbench .home-image-output-count:focus-within {
   border-color: rgb(186 255 88 / 0.25);
   background: rgb(186 255 88 / 0.07);
 }
 
-.home-bing-image-generator .home-image-creator__ratio > label,
-.home-bing-image-generator .home-image-output-count > legend,
-.home-bing-image-generator .home-image-output-count > p {
+.affinity-studio-workbench .home-image-creator__ratio > label,
+.affinity-studio-workbench .home-image-output-count > legend,
+.affinity-studio-workbench .home-image-output-count > p {
   display: none;
 }
 
-.home-bing-image-generator .home-image-creator__ratio > .grid,
-.home-bing-image-generator .home-image-output-count > .grid {
+.affinity-studio-workbench .home-image-creator__ratio > .grid,
+.affinity-studio-workbench .home-image-output-count > .grid {
   display: flex;
   width: 100%;
   min-width: 0;
@@ -2668,8 +2668,8 @@
   padding: 0;
 }
 
-.home-bing-image-generator .home-image-creator__ratio > .grid::after,
-.home-bing-image-generator .home-image-output-count > .grid::after {
+.affinity-studio-workbench .home-image-creator__ratio > .grid::after,
+.affinity-studio-workbench .home-image-output-count > .grid::after {
   content: "⌄";
   align-self: center;
   margin-left: auto;
@@ -2677,18 +2677,18 @@
   color: rgb(125 141 132);
 }
 
-.home-bing-image-generator .home-image-creator__ratio > .grid > button,
-.home-bing-image-generator .home-image-output-count label {
+.affinity-studio-workbench .home-image-creator__ratio > .grid > button,
+.affinity-studio-workbench .home-image-output-count label {
   display: none;
 }
 
-.home-bing-image-generator .home-image-creator__ratio > .grid > button.bg-primary,
-.home-bing-image-generator .home-image-output-count label:has(input:checked) {
+.affinity-studio-workbench .home-image-creator__ratio > .grid > button.bg-primary,
+.affinity-studio-workbench .home-image-output-count label:has(input:checked) {
   display: block;
 }
 
-.home-bing-image-generator .home-image-creator__ratio > .grid > button.bg-primary,
-.home-bing-image-generator .home-image-output-count label:has(input:checked) > span {
+.affinity-studio-workbench .home-image-creator__ratio > .grid > button.bg-primary,
+.affinity-studio-workbench .home-image-output-count label:has(input:checked) > span {
   height: 32px;
   min-width: 52px;
   border: 0;
@@ -2698,10 +2698,10 @@
   box-shadow: none;
 }
 
-.home-bing-image-generator .home-image-creator__ratio:hover::before,
-.home-bing-image-generator .home-image-creator__ratio:focus-within::before,
-.home-bing-image-generator .home-image-output-count:hover::before,
-.home-bing-image-generator .home-image-output-count:focus-within::before {
+.affinity-studio-workbench .home-image-creator__ratio:hover::before,
+.affinity-studio-workbench .home-image-creator__ratio:focus-within::before,
+.affinity-studio-workbench .home-image-output-count:hover::before,
+.affinity-studio-workbench .home-image-output-count:focus-within::before {
   content: "";
   position: absolute;
   bottom: calc(100% + 0.5rem);
@@ -2715,18 +2715,18 @@
   box-shadow: 0 22px 64px rgb(0 0 0 / 0.55);
 }
 
-.home-bing-image-generator .home-image-output-count:hover::before,
-.home-bing-image-generator .home-image-output-count:focus-within::before {
+.affinity-studio-workbench .home-image-output-count:hover::before,
+.affinity-studio-workbench .home-image-output-count:focus-within::before {
   right: 0;
   left: auto;
   width: 252px;
   height: 82px;
 }
 
-.home-bing-image-generator .home-image-creator__ratio:hover > label,
-.home-bing-image-generator .home-image-creator__ratio:focus-within > label,
-.home-bing-image-generator .home-image-output-count:hover > legend,
-.home-bing-image-generator .home-image-output-count:focus-within > legend {
+.affinity-studio-workbench .home-image-creator__ratio:hover > label,
+.affinity-studio-workbench .home-image-creator__ratio:focus-within > label,
+.affinity-studio-workbench .home-image-output-count:hover > legend,
+.affinity-studio-workbench .home-image-output-count:focus-within > legend {
   position: absolute;
   bottom: 105px;
   left: 0.9rem;
@@ -2736,15 +2736,15 @@
   font-size: 0.75rem;
 }
 
-.home-bing-image-generator .home-image-output-count:hover > legend,
-.home-bing-image-generator .home-image-output-count:focus-within > legend {
+.affinity-studio-workbench .home-image-output-count:hover > legend,
+.affinity-studio-workbench .home-image-output-count:focus-within > legend {
   bottom: 54px;
 }
 
-.home-bing-image-generator .home-image-creator__ratio:hover > .grid,
-.home-bing-image-generator .home-image-creator__ratio:focus-within > .grid,
-.home-bing-image-generator .home-image-output-count:hover > .grid,
-.home-bing-image-generator .home-image-output-count:focus-within > .grid {
+.affinity-studio-workbench .home-image-creator__ratio:hover > .grid,
+.affinity-studio-workbench .home-image-creator__ratio:focus-within > .grid,
+.affinity-studio-workbench .home-image-output-count:hover > .grid,
+.affinity-studio-workbench .home-image-output-count:focus-within > .grid {
   position: absolute;
   bottom: calc(100% + 0.9rem);
   left: 0.8rem;
@@ -2754,37 +2754,37 @@
   gap: 0.35rem;
 }
 
-.home-bing-image-generator .home-image-creator__ratio:hover > .grid,
-.home-bing-image-generator .home-image-creator__ratio:focus-within > .grid {
+.affinity-studio-workbench .home-image-creator__ratio:hover > .grid,
+.affinity-studio-workbench .home-image-creator__ratio:focus-within > .grid {
   grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
-.home-bing-image-generator .home-image-output-count:hover > .grid,
-.home-bing-image-generator .home-image-output-count:focus-within > .grid {
+.affinity-studio-workbench .home-image-output-count:hover > .grid,
+.affinity-studio-workbench .home-image-output-count:focus-within > .grid {
   right: 0.8rem;
   left: auto;
   width: 226px;
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
-.home-bing-image-generator .home-image-creator__ratio:hover > .grid::after,
-.home-bing-image-generator .home-image-creator__ratio:focus-within > .grid::after,
-.home-bing-image-generator .home-image-output-count:hover > .grid::after,
-.home-bing-image-generator .home-image-output-count:focus-within > .grid::after {
+.affinity-studio-workbench .home-image-creator__ratio:hover > .grid::after,
+.affinity-studio-workbench .home-image-creator__ratio:focus-within > .grid::after,
+.affinity-studio-workbench .home-image-output-count:hover > .grid::after,
+.affinity-studio-workbench .home-image-output-count:focus-within > .grid::after {
   display: none;
 }
 
-.home-bing-image-generator .home-image-creator__ratio:hover > .grid > button,
-.home-bing-image-generator .home-image-creator__ratio:focus-within > .grid > button,
-.home-bing-image-generator .home-image-output-count:hover label,
-.home-bing-image-generator .home-image-output-count:focus-within label {
+.affinity-studio-workbench .home-image-creator__ratio:hover > .grid > button,
+.affinity-studio-workbench .home-image-creator__ratio:focus-within > .grid > button,
+.affinity-studio-workbench .home-image-output-count:hover label,
+.affinity-studio-workbench .home-image-output-count:focus-within label {
   display: block;
 }
 
-.home-bing-image-generator .home-image-creator__ratio:hover > .grid > button,
-.home-bing-image-generator .home-image-creator__ratio:focus-within > .grid > button,
-.home-bing-image-generator .home-image-output-count:hover label > span,
-.home-bing-image-generator .home-image-output-count:focus-within label > span {
+.affinity-studio-workbench .home-image-creator__ratio:hover > .grid > button,
+.affinity-studio-workbench .home-image-creator__ratio:focus-within > .grid > button,
+.affinity-studio-workbench .home-image-output-count:hover label > span,
+.affinity-studio-workbench .home-image-output-count:focus-within label > span {
   width: 100%;
   min-width: 0;
   height: 40px;
@@ -2793,7 +2793,7 @@
   font-size: 0.7rem;
 }
 
-.home-bing-image-generator .home-image-creator__generate {
+.affinity-studio-workbench .home-image-creator__generate {
   position: absolute;
   right: 1rem;
   bottom: 1rem;
@@ -2808,11 +2808,11 @@
   box-shadow: 0 10px 28px rgb(186 255 88 / 0.13);
 }
 
-.home-bing-image-generator .home-image-creator__generate:hover {
+.affinity-studio-workbench .home-image-creator__generate:hover {
   background: linear-gradient(90deg, #c7ff76, #91f8c2);
 }
 
-.home-bing-image-generator .home-image-creator__result {
+.affinity-studio-workbench .home-image-creator__result {
   margin-top: 0.875rem;
   border: 1px solid rgb(255 255 255 / 0.08);
   border-radius: 1.25rem;
@@ -2821,23 +2821,23 @@
 }
 
 @media (max-width: 1023px) {
-  .home-bing-image-generator .home-image-creator__controls {
+  .affinity-studio-workbench .home-image-creator__controls {
     padding: 0.75rem;
   }
 
-  .home-bing-image-generator .home-image-creator__prompt-panel {
+  .affinity-studio-workbench .home-image-creator__prompt-panel {
     display: block;
   }
 
-  .home-bing-image-generator .home-image-creator__prompt {
+  .affinity-studio-workbench .home-image-creator__prompt {
     min-height: 148px;
     height: 148px;
     border-radius: 0.875rem;
     padding: 0.9rem 3.75rem 0.9rem 0.9rem;
   }
 
-  .home-bing-image-generator .home-image-creator__ratio,
-  .home-bing-image-generator .home-image-output-count {
+  .affinity-studio-workbench .home-image-creator__ratio,
+  .affinity-studio-workbench .home-image-output-count {
     display: block;
     height: auto;
     margin-top: 0.75rem;
@@ -2846,52 +2846,52 @@
     padding: 0;
   }
 
-  .home-bing-image-generator .home-image-creator__ratio > label,
-  .home-bing-image-generator .home-image-output-count > legend,
-  .home-bing-image-generator .home-image-output-count > p {
+  .affinity-studio-workbench .home-image-creator__ratio > label,
+  .affinity-studio-workbench .home-image-output-count > legend,
+  .affinity-studio-workbench .home-image-output-count > p {
     display: block;
     margin-bottom: 0.5rem;
   }
 
-  .home-bing-image-generator .home-image-output-count > p {
+  .affinity-studio-workbench .home-image-output-count > p {
     margin-top: 0.45rem;
     color: rgb(125 141 132);
     font-size: 0.72rem;
   }
 
-  .home-bing-image-generator .home-image-creator__ratio > .grid,
-  .home-bing-image-generator .home-image-output-count > .grid {
+  .affinity-studio-workbench .home-image-creator__ratio > .grid,
+  .affinity-studio-workbench .home-image-output-count > .grid {
     display: grid;
     gap: 0.4rem;
   }
 
-  .home-bing-image-generator .home-image-creator__ratio > .grid {
+  .affinity-studio-workbench .home-image-creator__ratio > .grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  .home-bing-image-generator .home-image-output-count > .grid {
+  .affinity-studio-workbench .home-image-output-count > .grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  .home-bing-image-generator .home-image-creator__ratio > .grid::after,
-  .home-bing-image-generator .home-image-output-count > .grid::after {
+  .affinity-studio-workbench .home-image-creator__ratio > .grid::after,
+  .affinity-studio-workbench .home-image-output-count > .grid::after {
     display: none;
   }
 
-  .home-bing-image-generator .home-image-creator__ratio > .grid > button,
-  .home-bing-image-generator .home-image-output-count label {
+  .affinity-studio-workbench .home-image-creator__ratio > .grid > button,
+  .affinity-studio-workbench .home-image-output-count label {
     display: block;
   }
 
-  .home-bing-image-generator .home-image-creator__ratio > .grid > button,
-  .home-bing-image-generator .home-image-output-count label > span {
+  .affinity-studio-workbench .home-image-creator__ratio > .grid > button,
+  .affinity-studio-workbench .home-image-output-count label > span {
     width: 100%;
     min-width: 0;
     height: 42px;
     border-radius: 0.65rem;
   }
 
-  .home-bing-image-generator .home-image-creator__generate {
+  .affinity-studio-workbench .home-image-creator__generate {
     position: static;
     width: 100%;
     height: 46px;
@@ -2974,7 +2974,7 @@
   color: white;
 }
 
-.home-bing-image-generator .home-image-creator__prompt {
+.affinity-studio-workbench .home-image-creator__prompt {
   padding-left: 7rem;
 }
 
@@ -3052,7 +3052,7 @@
   }
 
   /* Preserve the original per-model uploader structure:
-   * Seedance renders a multi-reference rail, while Veo renders named
+   * Multi-frame renders a multi-reference rail, while Studio renders named
    * start/end frame slots. Only their compact presentation changes here. */
   .home-seedream-video-generator
     > section
@@ -3814,7 +3814,7 @@
 /* Unified homepage image creator.
  * Interaction rhythm follows the local Bing/Seedream/DeepSeek creators while
  * the component continues to use this project's own generation handlers. */
-.home-bing-image-generator {
+.affinity-studio-workbench {
   overflow: visible;
   border-color: rgb(255 255 255 / 0.08);
   background:
@@ -3823,7 +3823,7 @@
   padding: 0.68rem !important;
 }
 
-.home-bing-image-generator .home-image-creator {
+.affinity-studio-workbench .home-image-creator {
   display: block;
   width: 100%;
 }
@@ -3868,7 +3868,7 @@
   background: rgb(0 0 0 / 0.32);
 }
 
-.home-bing-image-generator .home-image-creator__prompt {
+.affinity-studio-workbench .home-image-creator__prompt {
   width: 100%;
   height: 132px;
   min-height: 132px;
@@ -3883,12 +3883,12 @@
   box-shadow: none !important;
 }
 
-.home-bing-image-generator .home-image-creator__prompt:focus-visible {
+.affinity-studio-workbench .home-image-creator__prompt:focus-visible {
   outline: 0;
   box-shadow: none !important;
 }
 
-.home-bing-image-generator .home-image-creator__prompt::placeholder {
+.affinity-studio-workbench .home-image-creator__prompt::placeholder {
   color: rgb(203 213 225 / 0.84);
   opacity: 1;
 }
@@ -4015,7 +4015,7 @@
   box-shadow: 0 0 0 2px rgb(164 255 117 / 0.55);
 }
 
-.home-bing-image-generator
+.affinity-studio-workbench
   .home-image-creator__reference-stack
   .home-image-creator__reference-thumb {
   position: absolute;
@@ -4058,7 +4058,7 @@
   padding: 0.2rem;
 }
 
-.home-bing-image-generator
+.affinity-studio-workbench
   .home-image-creator__reference-rail.has-multiple-references.is-expanded
   .home-image-creator__reference-thumb {
   position: relative;
@@ -4068,7 +4068,7 @@
   transform: none;
 }
 
-.home-bing-image-generator
+.affinity-studio-workbench
   .home-image-creator__reference-rail.has-multiple-references.is-expanded
   .home-image-creator__reference-thumb:hover {
   z-index: 3;
@@ -4157,7 +4157,7 @@
   font-weight: 700;
 }
 
-.home-bing-image-generator .home-image-creator__references {
+.affinity-studio-workbench .home-image-creator__references {
   display: flex;
   min-width: 0;
   flex: 1 1 auto;
@@ -4167,7 +4167,7 @@
   padding: 0;
 }
 
-.home-bing-image-generator .home-image-creator__reference-thumb,
+.affinity-studio-workbench .home-image-creator__reference-thumb,
 .home-image-creator__reference-more {
   position: relative;
   width: 3.5rem;
@@ -4179,13 +4179,13 @@
   background: #090b09;
 }
 
-.home-bing-image-generator .home-image-creator__reference-thumb img {
+.affinity-studio-workbench .home-image-creator__reference-thumb img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.home-bing-image-generator .home-image-creator__reference-thumb > button {
+.affinity-studio-workbench .home-image-creator__reference-thumb > button {
   position: absolute;
   top: 0.2rem;
   right: 0.2rem;
@@ -4208,7 +4208,7 @@
     transform 150ms ease;
 }
 
-.home-bing-image-generator
+.affinity-studio-workbench
   .home-image-creator__reference-rail.has-multiple-references.is-expanded
   .home-image-creator__reference-thumb
   > button {
@@ -4216,7 +4216,7 @@
   pointer-events: auto;
 }
 
-.home-bing-image-generator .home-image-creator__reference-thumb > button:hover {
+.affinity-studio-workbench .home-image-creator__reference-thumb > button:hover {
   background: #ef4444;
   color: white;
   opacity: 1;
@@ -4581,7 +4581,7 @@
   opacity: 0.45;
 }
 
-.home-bing-image-generator .home-image-creator__generate {
+.affinity-studio-workbench .home-image-creator__generate {
   position: static;
   inset: auto;
   display: inline-flex;
@@ -4603,7 +4603,7 @@
   box-shadow: 0 12px 30px rgb(164 255 117 / 0.15);
 }
 
-.home-bing-image-generator .home-image-creator__generate:hover {
+.affinity-studio-workbench .home-image-creator__generate:hover {
   background: linear-gradient(100deg, #b6ff91, #82f5bd);
   box-shadow: 0 15px 36px rgb(164 255 117 / 0.22);
 }
@@ -4691,7 +4691,7 @@
   color: #caffab;
 }
 
-.home-bing-image-generator .home-image-creator__result {
+.affinity-studio-workbench .home-image-creator__result {
   min-height: 0;
   margin-top: 1rem;
   border: 1px solid rgb(255 255 255 / 0.08);
@@ -4890,7 +4890,7 @@
 }
 
 @media (max-width: 640px) {
-  .home-bing-image-generator {
+  .affinity-studio-workbench {
     padding: 0.6rem;
   }
 
@@ -4900,11 +4900,11 @@
   }
 
   .home-image-creator__prompt-wrap,
-  .home-bing-image-generator .home-image-creator__prompt {
+  .affinity-studio-workbench .home-image-creator__prompt {
     min-height: 220px;
   }
 
-  .home-bing-image-generator .home-image-creator__prompt {
+  .affinity-studio-workbench .home-image-creator__prompt {
     padding: 6.35rem 1rem 2.75rem;
     font-size: 0.9rem;
   }
@@ -4958,7 +4958,7 @@
     gap: 0.3rem;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-stack
     .home-image-creator__reference-thumb {
     width: 3.15rem;
@@ -4986,7 +4986,7 @@
     scroll-snap-type: x proximity;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-multiple-references.is-expanded
     .home-image-creator__reference-thumb {
     scroll-snap-align: start;
@@ -5011,7 +5011,7 @@
     padding-inline: 0.5rem;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-multiple-references.is-expanded
     .home-image-creator__reference-thumb
     > button {
@@ -5092,7 +5092,7 @@
     width: 100%;
   }
 
-  .home-bing-image-generator .home-image-creator__generate {
+  .affinity-studio-workbench .home-image-creator__generate {
     width: 100%;
     min-width: 0;
     justify-content: space-between;
@@ -5138,7 +5138,7 @@
     display: none;
   }
 
-  .home-bing-image-generator .home-image-creator__prompt {
+  .affinity-studio-workbench .home-image-creator__prompt {
     padding-left: 0.9rem;
   }
 
@@ -5705,7 +5705,7 @@ img:not([src]), img[src=""] {
   min-height: 2.25rem;
 }
 
-.home-seedream-generator-card {
+.affinity-studio-media-card {
   border: 0;
   background: transparent;
   padding: 0 !important;
@@ -6528,7 +6528,7 @@ img:not([src]), img[src=""] {
 
   /* Keep the original model-specific reference UI visible in the compact
    * homepage composer. The component still decides whether this is a
-   * Seedance reference rail or Veo start/end frames, including its real
+   * Multi-frame reference rail or Studio start/end frames, including its real
    * per-model upload limit. */
   .home-seedream-video-generator
     > section
@@ -6652,7 +6652,7 @@ img:not([src]), img[src=""] {
  * generator overrides so small-screen overflow fixes win the cascade.
  */
 @media (max-width: 640px) {
-  .home-bing-image-generator .home-image-creator__tools {
+  .affinity-studio-workbench .home-image-creator__tools {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) auto !important;
     align-items: stretch;
@@ -6661,7 +6661,7 @@ img:not([src]), img[src=""] {
     overflow: visible !important;
   }
 
-  .home-bing-image-generator .home-image-model-trigger {
+  .affinity-studio-workbench .home-image-model-trigger {
     width: 100% !important;
     min-width: 0 !important;
     max-width: none !important;
@@ -6669,13 +6669,13 @@ img:not([src]), img[src=""] {
     gap: 0.45rem;
   }
 
-  .home-bing-image-generator .home-image-model-trigger__name {
+  .affinity-studio-workbench .home-image-model-trigger__name {
     flex: 1 1 auto;
     min-width: 0;
     max-width: 100%;
   }
 
-  .home-bing-image-generator .home-image-model-badge {
+  .affinity-studio-workbench .home-image-model-badge {
     max-width: 3.25rem;
     overflow: hidden;
     padding-inline: 0.4rem;
@@ -6683,7 +6683,7 @@ img:not([src]), img[src=""] {
     white-space: nowrap;
   }
 
-  .home-bing-image-generator .home-image-creator__settings-trigger {
+  .affinity-studio-workbench .home-image-creator__settings-trigger {
     width: auto !important;
     min-width: 5.9rem !important;
     max-width: 8rem !important;
@@ -6692,15 +6692,15 @@ img:not([src]), img[src=""] {
     gap: 0.35rem;
   }
 
-  .home-bing-image-generator .home-image-creator__settings-trigger > span {
+  .affinity-studio-workbench .home-image-creator__settings-trigger > span {
     gap: 0.25rem;
   }
 
-  .home-bing-image-generator .home-image-creator__settings-trigger > i {
+  .affinity-studio-workbench .home-image-creator__settings-trigger > i {
     margin-inline: 0;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references {
     right: 0.65rem !important;
     left: 0.65rem !important;
@@ -6712,15 +6712,15 @@ img:not([src]), img[src=""] {
     scrollbar-width: none;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references::-webkit-scrollbar {
     display: none;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-stack,
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-multiple-references.is-expanded
     .home-image-creator__reference-stack {
     width: max-content !important;
@@ -6729,7 +6729,7 @@ img:not([src]), img[src=""] {
     overflow: visible !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-add-card {
     width: 3.05rem !important;
@@ -6740,7 +6740,7 @@ img:not([src]), img[src=""] {
     pointer-events: auto !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-total {
     position: sticky !important;
@@ -6833,11 +6833,11 @@ img:not([src]), img[src=""] {
 }
 
 @media (max-width: 420px) {
-  .home-bing-image-generator .home-image-model-badge {
+  .affinity-studio-workbench .home-image-model-badge {
     display: none;
   }
 
-  .home-bing-image-generator .home-image-creator__settings-trigger {
+  .affinity-studio-workbench .home-image-creator__settings-trigger {
     min-width: 5.35rem !important;
     max-width: 6.8rem !important;
   }
@@ -6896,14 +6896,14 @@ img:not([src]), img[src=""] {
 /* Mobile generator fixes: keep upload add buttons reachable and keep the
  * image model selector compact. These are presentation-only overrides. */
 @media (max-width: 640px) {
-  .home-bing-image-generator .home-image-creator__tools {
+  .affinity-studio-workbench .home-image-creator__tools {
     grid-template-columns: minmax(0, max-content) auto !important;
     justify-content: start !important;
     align-items: center !important;
     overflow: visible !important;
   }
 
-  .home-bing-image-generator .home-image-model-trigger {
+  .affinity-studio-workbench .home-image-model-trigger {
     width: auto !important;
     min-width: 0 !important;
     max-width: min(9.75rem, 44vw) !important;
@@ -6912,12 +6912,12 @@ img:not([src]), img[src=""] {
     gap: 0.34rem !important;
   }
 
-  .home-bing-image-generator .home-image-model-logo {
+  .affinity-studio-workbench .home-image-model-logo {
     width: 1.62rem !important;
     height: 1.62rem !important;
   }
 
-  .home-bing-image-generator .home-image-model-trigger__name {
+  .affinity-studio-workbench .home-image-model-trigger__name {
     flex: 1 1 auto !important;
     min-width: 0 !important;
     max-width: 5.7rem !important;
@@ -6926,18 +6926,18 @@ img:not([src]), img[src=""] {
     white-space: nowrap !important;
   }
 
-  .home-bing-image-generator .home-image-model-trigger__chevron {
+  .affinity-studio-workbench .home-image-model-trigger__chevron {
     width: 0.78rem !important;
     height: 0.78rem !important;
   }
 
-  .home-bing-image-generator .home-image-creator__settings-trigger {
+  .affinity-studio-workbench .home-image-creator__settings-trigger {
     min-width: 5.65rem !important;
     max-width: 7.1rem !important;
     flex: 0 0 auto !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references {
     left: 0.65rem !important;
     right: 0.65rem !important;
@@ -6953,15 +6953,15 @@ img:not([src]), img[src=""] {
     scrollbar-width: none;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references::-webkit-scrollbar {
     display: none;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-stack,
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-multiple-references.is-expanded
     .home-image-creator__reference-stack {
     position: relative !important;
@@ -6975,10 +6975,10 @@ img:not([src]), img[src=""] {
     padding: 0 !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-thumb,
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-multiple-references.is-expanded
     .home-image-creator__reference-thumb {
     position: relative !important;
@@ -6991,7 +6991,7 @@ img:not([src]), img[src=""] {
     transform: none !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-add-card {
     width: 2.9rem !important;
@@ -7003,7 +7003,7 @@ img:not([src]), img[src=""] {
     pointer-events: auto !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-total {
     position: sticky !important;
@@ -7014,11 +7014,11 @@ img:not([src]), img[src=""] {
 }
 
 @media (max-width: 420px) {
-  .home-bing-image-generator .home-image-model-trigger {
+  .affinity-studio-workbench .home-image-model-trigger {
     max-width: min(8.6rem, 41vw) !important;
   }
 
-  .home-bing-image-generator .home-image-model-trigger__name {
+  .affinity-studio-workbench .home-image-model-trigger__name {
     max-width: 4.65rem !important;
   }
 }
@@ -7402,7 +7402,7 @@ img:not([src]), img[src=""] {
     height: 0.3rem !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) 2.9rem auto !important;
@@ -7412,15 +7412,15 @@ img:not([src]), img[src=""] {
     padding: 0.12rem 0.2rem 0.25rem 0 !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references:not(:has(.home-image-creator__reference-add-card)) {
     grid-template-columns: minmax(0, 1fr) auto !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-stack,
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-multiple-references.is-expanded
     .home-image-creator__reference-stack {
     width: auto !important;
@@ -7432,13 +7432,13 @@ img:not([src]), img[src=""] {
     scrollbar-width: none;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-stack::-webkit-scrollbar {
     display: none;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-add-card {
     grid-column: 2;
@@ -7448,7 +7448,7 @@ img:not([src]), img[src=""] {
     margin: 0 !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references
     .home-image-creator__reference-total {
     position: static !important;
@@ -7458,7 +7458,7 @@ img:not([src]), img[src=""] {
     box-shadow: none !important;
   }
 
-  .home-bing-image-generator
+  .affinity-studio-workbench
     .home-image-creator__reference-rail.has-references:not(:has(.home-image-creator__reference-add-card))
     .home-image-creator__reference-total {
     grid-column: 2;
@@ -7526,7 +7526,7 @@ img:not([src]), img[src=""] {
 
 /* Keep the AI Image aids above the historic responsive cascade. */
 @media (max-width: 640px) {
-  .home-bing-image-generator .home-image-creator__tools {
+  .affinity-studio-workbench .home-image-creator__tools {
     display: flex !important;
     width: 100%;
     flex-wrap: wrap !important;

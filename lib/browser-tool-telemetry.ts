@@ -31,10 +31,10 @@ let fallbackAnonymousId: string | undefined;
 function anonymousId() {
   if (fallbackAnonymousId) return fallbackAnonymousId;
   try {
-    const stored = sessionStorage.getItem("phototea-browser-tool-id");
+    const stored = sessionStorage.getItem("affinitystudio-browser-tool-id");
     if (stored && /^[0-9a-f-]{36}$/i.test(stored)) return stored;
     fallbackAnonymousId = crypto.randomUUID();
-    sessionStorage.setItem("phototea-browser-tool-id", fallbackAnonymousId);
+    sessionStorage.setItem("affinitystudio-browser-tool-id", fallbackAnonymousId);
     return fallbackAnonymousId;
   } catch {
     fallbackAnonymousId = crypto.randomUUID();

@@ -30,7 +30,7 @@ async function request(r: ImageGeneration): Promise<Task> {
   const response = await fetch(`${origin}/v1/tasks${id ? '/' + encodeURIComponent(id) : ''}`, {
     method: id ? 'GET' : 'POST', redirect: 'manual', signal: AbortSignal.timeout(20_000),
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json',
-      'Idempotency-Key': r.uuid.length <= 113 ? `phototea-image:${r.uuid}` : `phototea-image:${createHash("sha256").update(r.uuid).digest("hex")}` },
+      'Idempotency-Key': r.uuid.length <= 113 ? `affinitystudio-image:${r.uuid}` : `affinitystudio-image:${createHash("sha256").update(r.uuid).digest("hex")}` },
     ...(id ? {} : { body: JSON.stringify({ model: p.hubModel, input: {
       prompt: p.generationPrompt || p.prompt, imageUrls: p.publicImageUrls, aspectRatio: p.aspectRatio,
       ...(!p.tool ? { imageSize: p.imageSize } : {}),

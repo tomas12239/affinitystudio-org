@@ -119,7 +119,7 @@ export default function CookieConsentBanner({
                 {t('settings.analytics.description')}
               </p>
               <div className="flex items-center justify-between">
-                <span className="text-sm">Google Analytics, Microsoft Clarity, Plausible</span>
+                <span className="text-sm">Google Analytics 4 (anonymized traffic &amp; performance)</span>
                 <label className="relative inline-flex items-center cursor-pointer">
                   <input
                     type="checkbox"

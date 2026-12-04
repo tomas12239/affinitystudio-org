@@ -17,7 +17,6 @@ import useOneTapLogin from "@/hooks/useOneTapLogin";
 import { useSession } from "next-auth/react";
 import { captureFirstTouchAttribution } from "@/lib/first-touch-attribution";
 import { collectDeviceInfo } from "@/lib/device-info";
-import { reportBrandMigrationSignin } from "@/lib/brand-migration-client";
 import {
   createCheckoutAnalyticsContext,
   inferPricingSource,
@@ -168,7 +167,6 @@ export const AppContextProvider = ({ children }: { children: ReactNode }) => {
     if (session && session.user) {
       fetchUserInfo();
       reportUtmSourceIfNeed();
-      reportBrandMigrationSignin();
     }
   }, [session]);
 

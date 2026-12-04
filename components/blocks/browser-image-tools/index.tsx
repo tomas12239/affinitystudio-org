@@ -321,7 +321,7 @@ export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = url;
-      link.download = `phototea-${mode}-${item.file.name.replace(/\.[^.]+$/, "")}.${mode === "upscale" ? item.outputFormat || format : "png"}`;
+      link.download = `affinitystudio-${mode}-${item.file.name.replace(/\.[^.]+$/, "")}.${mode === "upscale" ? item.outputFormat || format : "png"}`;
       link.click();
       window.setTimeout(() => URL.revokeObjectURL(url), 1000);
     } catch { toast.error(t("processing_failed")); }

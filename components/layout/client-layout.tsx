@@ -5,24 +5,15 @@ import CheckoutLanguageCapture from "@/components/analytics/checkout-language-ca
 
 import { ensureTrialDeviceCookie } from "@/lib/trial-device-client";
 import { captureFirstTouchAttribution } from "@/lib/first-touch-attribution";
-import { reportBrandMigrationArrival } from "@/lib/brand-migration-client";
 
-import { ReactNode, useState } from "react";
-import dynamic from "next/dynamic";
+import { ReactNode, useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import CookieConsentBanner from "@/components/cookie/cookie-consent";
 import ConditionalAnalytics from "@/components/analytics/conditional-analytics";
 import LanguageSwitcherPrompt from "@/components/locale/language-switcher-prompt";
 import { useCookieConsent } from "@/hooks/useCookieConsent";
-import { useEffect } from "react";
 import { useLocale } from "next-intl";
-import { CacheKey } from "@/services/constant";
 import CheckoutExitOffer from "@/components/pricing/checkout-exit-offer";
-
-const EnterpriseUnlimitedEntrySequence = dynamic(
-  () => import("@/components/sign/enterprise-unlimited-entry-sequence"),
-  { ssr: false },
-);
 
 const PROMOTION_DEFER_MS = 8_000;
 
@@ -112,7 +103,6 @@ function ClientLayoutContent({
   useEffect(() => {
     try {
       captureFirstTouchAttribution();
-      reportBrandMigrationArrival();
     } catch {}
   }, []);
 
