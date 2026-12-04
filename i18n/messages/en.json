@@ -108,7 +108,9 @@
     "startCta": "Start Editing",
     "signIn": "Sign In",
     "credits_remaining": "{count} credits",
-    "credits": "Credits"
+    "credits": "Credits",
+    "get_more_credits_title": "Claim 30 Free AI Credits",
+    "get_more_credits_desc": "Sign in to unlock starter credits for prompt retouching and 4K exports."
   },
   "sign_modal": {
     "sign_in_title": "Sign In",
@@ -1419,5 +1421,46 @@
       "email": "support@affinitystudio.org",
       "copyright": "© 2026 AffinityStudio (affinitystudio.org). All rights reserved."
     }
+  },
+  "mobile_starter_pricing_modal": {
+    "choose_title": "Keep creating",
+    "choose_description": "Choose how you want to pay",
+    "plan_selector_label": "Payment plan",
+    "monthly_option": "Monthly",
+    "one_time_option": "One-time",
+    "monthly_plan_name": "Monthly",
+    "monthly_usage": "{credits} credits",
+    "one_time_plan_name": "One-time",
+    "one_time_usage": "{credits} credits",
+    "best_value": "Best value",
+    "per_month": "/ month",
+    "once": "once",
+    "credits": "{credits} credits",
+    "cancel_anytime": "Cancel anytime",
+    "never_expires": "Never expires",
+    "continue_monthly": "Continue with Monthly",
+    "continue_one_time": "Continue with One-time",
+    "view_more_plans": "View all plans",
+    "back": "Back",
+    "payment_title": "Complete your payment",
+    "payment_description": "Choose a secure payment method",
+    "selected_plan": "Selected plan",
+    "processing": "Processing…",
+    "pay_by_card": "Pay by Card",
+    "checkout_failed": "Payment could not be started. Please try again.",
+    "secure_subscription": "Secure payment · Cancel anytime",
+    "secure_one_time": "Secure one-time payment",
+    "purchase_type": "Purchase type",
+    "subscription_option": "Subscription",
+    "billing_period": "Billing period",
+    "billing_monthly": "Monthly",
+    "billing_yearly": "Yearly",
+    "per_year": "/ year",
+    "charged_monthly": "{amount} charged monthly",
+    "charged_yearly": "{amount} charged yearly",
+    "charged_once": "{amount} charged once",
+    "credits_label": "Available credits",
+    "other_payment_methods": "Other payment methods",
+    "included_title": "What's included"
   }
 }

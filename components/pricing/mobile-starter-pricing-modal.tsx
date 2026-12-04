@@ -5,13 +5,10 @@ import { buildCheckoutExitReturnUrl } from "@/lib/payment/checkout-exit-return";
 
 import {
   PAYMENT_ENTRY_VISIBILITY,
-  PAYPAL_ENTRY_VISIBLE,
 } from "@/lib/payment/checkout-visibility";
 
 import { productData } from "@/components/blocks/pricing-i18n";
-import MobilePayPalCheckout from "@/components/pricing/mobile-paypal-checkout";
 import { AnywayPricingCheckout } from "@/components/anyway/anyway-pricing-checkout";
-import { WaffoPricingCheckout } from "@/components/waffo/waffo-pricing-checkout";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -25,18 +22,15 @@ import { recoverCheckoutAttempt } from "@/lib/payment/checkout-recovery-client";
 import { getPricingOutputEstimates } from "@/lib/payment/catalog";
 import {
   Check,
-  ChevronDown,
   CreditCard,
   Gem,
   Loader2,
   ShieldCheck,
   Sparkles,
-  WalletCards,
 } from "lucide-react";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import {
-  type ComponentType,
   useCallback,
   useEffect,
   useMemo,
@@ -74,25 +68,6 @@ type LocalizedPlan = {
   features?: string[];
 };
 
-type MobilePayPalProps = {
-  productId: string;
-  mode: "order" | "subscription";
-  locale: string;
-  isAuthenticated: boolean;
-  onRequireLogin: () => void;
-  walletLabel: string;
-  variant?: "full" | "wallet-only";
-  amountMinor?: number;
-  currency?: string;
-  pricingGroup?: string;
-  productName?: string;
-  credits?: number;
-  interval?: string;
-  validMonths?: number | null;
-};
-
-const PayPalCheckout =
-  MobilePayPalCheckout as ComponentType<MobilePayPalProps>;
 const CATALOG = productData as unknown as Record<
   PricingGroup,
   readonly PricingProduct[]
@@ -212,7 +187,6 @@ export default function MobileStarterPricingModal() {
     useState<SubscriptionPeriod>(DEFAULT_SUBSCRIPTION_PERIOD);
   const [selectedPlanIndex, setSelectedPlanIndex] = useState(0);
   const [isLoading, setIsLoading] = useState(false);
-  const [showPayPal, setShowPayPal] = useState(false);
   const stripeRedirectPendingRef = useRef(false);
 
   const activeGroup: PricingGroup =
@@ -293,7 +267,6 @@ export default function MobileStarterPricingModal() {
         setPurchaseType(DEFAULT_PURCHASE_TYPE);
         setSubscriptionPeriod(DEFAULT_SUBSCRIPTION_PERIOD);
         setSelectedPlanIndex(0);
-        setShowPayPal(false);
         resetCheckoutState();
       }
     },
@@ -305,13 +278,11 @@ export default function MobileStarterPricingModal() {
       type === "one-time" ? "one-time" : DEFAULT_SUBSCRIPTION_PERIOD;
     setPurchaseType(type);
     setSelectedPlanIndex(defaultPlanIndex(eligibleProducts(group)));
-    setShowPayPal(false);
   };
 
   const selectSubscriptionPeriod = (period: SubscriptionPeriod) => {
     setSubscriptionPeriod(period);
     setSelectedPlanIndex(defaultPlanIndex(eligibleProducts(period)));
-    setShowPayPal(false);
   };
 
   const handleStripeCheckout = async () => {
@@ -347,8 +318,6 @@ export default function MobileStarterPricingModal() {
   const features = Array.isArray(selectedLocalizedPlan?.features)
     ? selectedLocalizedPlan.features
     : [];
-  const paypalMode =
-    activeGroup === "one-time" ? "order" : "subscription";
 
   return (
     <Dialog open={showPricingModal} onOpenChange={handleOpenChange}>
@@ -431,8 +400,7 @@ export default function MobileStarterPricingModal() {
                       key={product.product_id}
                       onClick={() => {
                         setSelectedPlanIndex(index);
-                        setShowPayPal(false);
-                      }}
+                                      }}
                       type="button"
                     >
                       <span className="block truncate text-xs font-black text-white">
@@ -497,51 +465,6 @@ export default function MobileStarterPricingModal() {
               </div>
             </div>
 
-            {PAYPAL_ENTRY_VISIBLE && (
-            <section className="mt-4">
-              <span className="mb-2 block text-[10px] font-black uppercase tracking-[0.16em] text-zinc-500">
-                {t("other_payment_methods")}
-              </span>
-              <button
-                aria-expanded={showPayPal}
-                className="flex min-h-[52px] w-full items-center justify-between rounded-xl border border-white/12 bg-white/[0.045] px-3 text-start"
-                onClick={() => setShowPayPal((open) => !open)}
-                type="button"
-              >
-                <span className="flex min-w-0 items-center gap-3">
-                  <WalletCards className="h-5 w-5 shrink-0 text-[#4da7ff]" />
-                  <span className="truncate text-sm font-black text-white">
-                    <span translate="no">PayPal</span>
-                    <span className="font-bold text-zinc-500">
-                      {" "} / <span translate="no">PayPal Credit</span>
-                    </span>
-                  </span>
-                </span>
-                <ChevronDown className={`h-4 w-4 shrink-0 text-zinc-500 ${showPayPal ? "rotate-180" : ""}`} />
-              </button>
-              {showPayPal && (
-                <div className="mt-3 rounded-xl border border-white/10 bg-white p-3 text-zinc-950">
-                  <PayPalCheckout
-                    amountMinor={selectedProduct.amount}
-                    credits={selectedProduct.credits}
-                    currency={selectedProduct.currency}
-                    interval={selectedProduct.interval}
-                    isAuthenticated={Boolean(user)}
-                    locale={locale}
-                    mode={paypalMode}
-                    onRequireLogin={requireLogin}
-                    pricingGroup={activeGroup}
-                    productId={selectedProduct.product_id}
-                    productName={selectedProduct.product_name}
-                    validMonths={selectedProduct.valid_months}
-                    variant="full"
-                    walletLabel={t("pay_paypal")}
-                  />
-                </div>
-              )}
-            </section>
-            )}
-
             <section className="mt-4 rounded-[18px] border border-white/10 bg-white/[0.025] p-4">
               <span className="flex items-center gap-2 text-sm font-black text-white">
                 <Check className="h-4 w-4 text-emerald-400" />
@@ -591,12 +514,6 @@ export default function MobileStarterPricingModal() {
               productId={selectedProduct.product_id}
               amountMinor={selectedProduct.amount}
               currency={selectedProduct.currency}
-            />
-            <WaffoPricingCheckout
-              productId={selectedProduct.product_id}
-              isAuthenticated={Boolean(user)}
-              onRequireLogin={requireLogin}
-              featured={Boolean(selectedProduct.is_featured)}
             />
               <div className="mt-1.5 flex items-center justify-center gap-1.5 text-center text-[10px] font-medium text-zinc-500">
                 <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-400" />
