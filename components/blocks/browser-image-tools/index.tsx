@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { getBrowserUpscaleConcurrency, getBrowserUpscaleInputPixelLimit, getBrowserUpscalePlan, upscaleImageInBrowser, type BrowserUpscaleFormat, type BrowserUpscaleScale } from "@/lib/browser-image-upscaler";
 import { removeBackgroundLocally, removeWatermarkLocally } from "@/lib/browser-tool-workers";
 import { recordBrowserToolEvent } from "@/lib/browser-tool-telemetry";
+import { trackAnalyticsEvent } from "@/lib/analytics";
 import CutoutEditor from "./cutout-editor";
 
 export type BrowserToolMode = "upscale" | "background" | "watermark";
@@ -277,6 +278,13 @@ export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
       recordBrowserToolEvent({ ...common, eventType: "processing_completed", modelTier, runtimeWarm,
         outputWidth: width, outputHeight: height, outputBytes: blob.size,
         durationMs: Math.round(performance.now() - started) });
+      trackAnalyticsEvent("browser_tool_completed", {
+        tool: mode,
+        model_tier: modelTier,
+        scale: mode === "upscale" ? actualScale : undefined,
+        output_format: mode === "upscale" ? format : "png",
+        duration_ms: Math.round(performance.now() - started),
+      });
       return true;
     } catch (error) {
       const message = error instanceof Error ? error.message.toLowerCase() : "";
@@ -323,6 +331,10 @@ export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
       link.href = url;
       link.download = `affinitystudio-${mode}-${item.file.name.replace(/\.[^.]+$/, "")}.${mode === "upscale" ? item.outputFormat || format : "png"}`;
       link.click();
+      trackAnalyticsEvent("browser_tool_downloaded", {
+        tool: mode,
+        output_format: mode === "upscale" ? item.outputFormat || format : "png",
+      });
       window.setTimeout(() => URL.revokeObjectURL(url), 1000);
     } catch { toast.error(t("processing_failed")); }
   };

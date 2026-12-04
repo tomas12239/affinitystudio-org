@@ -118,7 +118,7 @@ export async function POST(req: Request) {
 
     const baseUrl = resolveReturnBaseUrl(req);
     const successUrl = `${baseUrl}/pay-success/${encodeURIComponent(orderNo)}`;
-    const cancelUrl = `${baseUrl}/#pricing`;
+    const cancelUrl = `${baseUrl}/pricing/`;
 
     const {
       product: anywayProduct,

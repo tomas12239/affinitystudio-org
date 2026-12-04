@@ -1,9 +1,6 @@
 import bundleAnalyzer from "@next/bundle-analyzer";
 import createNextIntlPlugin from "next-intl/plugin";
 import mdx from "@next/mdx";
-import { buildSelectedTool } from "./scripts/build-selected-tool.mjs";
-
-await buildSelectedTool();
 
 const withBundleAnalyzer = bundleAnalyzer({
   enabled: process.env.ANALYZE === "true",
@@ -28,7 +25,9 @@ const nextConfig = {
       process.env.NEXT_PUBLIC_BASE_URL ?? "https://www.affinitystudio.org",
     NEXT_PUBLIC_PROJECT_NAME:
       process.env.NEXT_PUBLIC_PROJECT_NAME ?? "AffinityStudio",
-    NEXT_PUBLIC_AUTH_GOOGLE_ID: process.env.NEXT_PUBLIC_AUTH_GOOGLE_ID ?? "",
+    NEXT_PUBLIC_AUTH_GOOGLE_ID:
+      process.env.NEXT_PUBLIC_AUTH_GOOGLE_ID ||
+      "26739465338-hi315nui84qjuv9upe4ahoe3pr8h1slt.apps.googleusercontent.com",
     NEXT_PUBLIC_AUTH_GOOGLE_ENABLED:
       process.env.NEXT_PUBLIC_AUTH_GOOGLE_ENABLED ?? "true",
     NEXT_PUBLIC_AUTH_GOOGLE_ONE_TAP_ENABLED:
@@ -54,6 +53,7 @@ const nextConfig = {
   compress: true,
   pageExtensions: ["ts", "tsx", "js", "jsx", "md", "mdx"],
   images: {
+    unoptimized: true,
     remotePatterns: [
       { protocol: "https", hostname: "www.affinitystudio.org" },
       { protocol: "https", hostname: "affinitystudio.org" },

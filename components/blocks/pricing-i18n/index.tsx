@@ -779,6 +779,14 @@ export default function PricingI18n({
                           productId={productInfo.product_id}
                           amountMinor={productInfo.amount}
                           currency={productInfo.currency}
+                          featured={Boolean(plan.is_featured)}
+                          pricingGroup={group}
+                          pricingSurface={showPricingModal ? "modal" : "pricing_page"}
+                          source={
+                            showPricingModal
+                              ? pricingModalContext?.source || "pricing_modal"
+                              : "pricing_page"
+                          }
                         />
                       </div>
                       <div className="mt-3 rounded-xl border border-white/10 bg-black/15 px-3 py-2 text-center text-xs text-white/45">

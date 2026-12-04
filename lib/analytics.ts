@@ -34,6 +34,7 @@ declare global {
 }
 
 const PURCHASE_STORAGE_KEY = "affinitystudio_pending_purchase";
+const PURCHASE_TRACKED_PREFIX = "affinitystudio_purchase_tracked_";
 const AUTH_SOURCE_COOKIE = "affinitystudio_pending_auth_source";
 const SIGNUP_TRACKED_PREFIX = "affinitystudio_signup_tracked_";
 
@@ -247,43 +248,68 @@ export function trackPendingPurchaseFromReturn() {
   const url = new URL(window.location.href);
   if (url.searchParams.get("payment_success") !== "true") return;
 
+  const orderNo = (url.searchParams.get("order_no") || "").trim();
+  const queryAmountRaw = Number(url.searchParams.get("amount"));
+  const queryCurrency = (url.searchParams.get("currency") || "").trim().toUpperCase();
+  const queryProductId = (url.searchParams.get("product_id") || "").trim();
+
   try {
-    const raw = window.sessionStorage.getItem(PURCHASE_STORAGE_KEY);
-    if (!raw) return;
-    const purchase = JSON.parse(raw) as PendingPurchase & { stored_at?: number };
-    if (
-      !Number.isFinite(purchase.amount_minor) ||
-      !purchase.currency ||
-      (purchase.stored_at &&
-        Date.now() - purchase.stored_at > 24 * 60 * 60 * 1000)
-    ) {
-      return;
+    if (orderNo) {
+      const dedupeKey = `${PURCHASE_TRACKED_PREFIX}${orderNo}`;
+      if (window.localStorage.getItem(dedupeKey) === "1") {
+        return;
+      }
+      window.localStorage.setItem(dedupeKey, "1");
     }
+
+    const raw = window.sessionStorage.getItem(PURCHASE_STORAGE_KEY);
+    let purchase: (PendingPurchase & { stored_at?: number }) | null = null;
+    if (raw) {
+      const parsed = JSON.parse(raw) as PendingPurchase & { stored_at?: number };
+      if (
+        Number.isFinite(parsed.amount_minor) &&
+        parsed.currency &&
+        (!parsed.stored_at || Date.now() - parsed.stored_at <= 24 * 60 * 60 * 1000)
+      ) {
+        purchase = parsed;
+      }
+    }
+
+    const amountMinor = purchase?.amount_minor ?? (Number.isFinite(queryAmountRaw) && queryAmountRaw > 0 ? queryAmountRaw : NaN);
+    const resolvedCurrency = (purchase?.currency || queryCurrency || "USD").toUpperCase();
+    if (!Number.isFinite(amountMinor) || amountMinor <= 0) return;
 
     trackAnalyticsEvent(
       "Purchase",
       {
-        source: purchase.source,
-        reason: purchase.reason,
-        tool: purchase.tool,
-        pricing_surface: purchase.pricing_surface,
-        modal_variant: purchase.modal_variant,
-        pricing_group: purchase.pricing_group,
-        product_id: purchase.product_id,
-        payment_method: purchase.payment_method,
+        transaction_id: orderNo || undefined,
+        source: purchase?.source || "pay_success_return",
+        reason: purchase?.reason,
+        tool: purchase?.tool,
+        pricing_surface: purchase?.pricing_surface,
+        modal_variant: purchase?.modal_variant,
+        pricing_group: purchase?.pricing_group,
+        product_id: purchase?.product_id || queryProductId || undefined,
+        payment_method: purchase?.payment_method || "anyway",
       },
       {
-        currency: purchase.currency.toUpperCase(),
-        amount: purchase.amount_minor / 100,
+        currency: resolvedCurrency,
+        amount: amountMinor / 100,
       },
     );
   } catch {
     // Ignore malformed or unavailable storage.
   } finally {
-    window.sessionStorage.removeItem(PURCHASE_STORAGE_KEY);
+    try {
+      window.sessionStorage.removeItem(PURCHASE_STORAGE_KEY);
+    } catch {
+      // Ignore storage cleanup errors.
+    }
     url.searchParams.delete("payment_success");
+    url.searchParams.delete("order_no");
     url.searchParams.delete("amount");
     url.searchParams.delete("currency");
+    url.searchParams.delete("product_id");
     window.history.replaceState(
       {},
       "",

@@ -56,21 +56,21 @@ export default function SignModal() {
       defaultMessage: `${NEW_USER_TRIAL_CREDITS} free starter credits when you sign in (3 AI photo edits)`,
     }),
     t("sign_modal.benefit_video_models", {
-      defaultMessage: "Edit photos & create visuals with top AI models",
+      defaultMessage: "Edit photos & create visuals with studio AI models",
     }),
     t("sign_modal.benefit_image_models", {
-      defaultMessage: "Download watermark-free images in full quality",
+      defaultMessage: "Download watermark-free images in full resolution",
     }),
     t("sign_modal.benefit_library", {
-      defaultMessage: "Save and manage every creation in your library",
+      defaultMessage: "Save and manage every creation in your cloud library",
     }),
   ];
 
   return (
     <Dialog open={showSignModal} onOpenChange={setShowSignModal}>
       <DialogContent
-        overlayClassName="bg-slate-950/45 backdrop-blur-xs"
-        className="max-h-[calc(100dvh-20px)] w-[calc(100vw-20px)] max-w-[440px] gap-0 overflow-y-auto rounded-[24px] border border-slate-200 bg-white p-0 text-slate-900 shadow-[0_28px_90px_rgba(15,23,42,0.18)] sm:w-[calc(100vw-32px)] sm:rounded-[28px] lg:grid lg:min-h-[640px] lg:max-w-[1040px] lg:grid-cols-[0.92fr_1.08fr] lg:overflow-hidden [&>button]:right-4 [&>button]:top-4 [&>button]:z-30 [&>button]:grid [&>button]:size-9 [&>button]:place-items-center [&>button]:rounded-full [&>button]:bg-slate-100 [&>button]:text-slate-600 [&>button]:opacity-100 [&>button]:ring-0 [&>button:hover]:bg-slate-200 [&>button:hover]:text-slate-950"
+        overlayClassName="bg-black/75 backdrop-blur-sm"
+        className="max-h-[calc(100dvh-20px)] w-[calc(100vw-20px)] max-w-[440px] gap-0 overflow-y-auto rounded-[24px] border border-white/15 bg-[#121110] p-0 text-[#f5f2eb] shadow-[0_32px_100px_rgba(0,0,0,0.65)] sm:w-[calc(100vw-32px)] sm:rounded-[28px] lg:grid lg:min-h-[640px] lg:max-w-[1040px] lg:grid-cols-[0.92fr_1.08fr] lg:overflow-hidden [&>button]:right-4 [&>button]:top-4 [&>button]:z-30 [&>button]:grid [&>button]:size-9 [&>button]:place-items-center [&>button]:rounded-full [&>button]:bg-white/10 [&>button]:text-[#d8d3ca] [&>button]:opacity-100 [&>button]:ring-0 [&>button:hover]:bg-white/20 [&>button:hover]:text-white"
       >
         <DialogHeader className="sr-only">
           <DialogTitle>
@@ -88,20 +88,20 @@ export default function SignModal() {
 
         <ShowcasePanel />
 
-        <section className="relative flex min-h-0 flex-col justify-center overflow-hidden bg-white px-6 pb-6 pt-8 sm:px-10 sm:pb-9 sm:pt-10 lg:px-12 lg:pb-10 lg:pt-12">
+        <section className="relative flex min-h-0 flex-col justify-center overflow-hidden bg-[#121110] px-6 pb-6 pt-8 sm:px-10 sm:pb-9 sm:pt-10 lg:px-12 lg:pb-10 lg:pt-12">
           <header className="relative flex items-start gap-4 pr-9 sm:gap-5">
-            <div className="mt-1 grid size-11 shrink-0 place-items-center rounded-2xl bg-green-700 text-white shadow-sm sm:size-12">
+            <div className="mt-1 grid size-11 shrink-0 place-items-center rounded-2xl bg-[#a7f175] text-[#0c100b] shadow-[0_0_24px_rgba(167,241,117,0.28)] sm:size-12">
               <Sparkles className="size-6 sm:size-7" strokeWidth={2.4} />
             </div>
             <div>
-              <p className="mb-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-green-700">
+              <p className="mb-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#a7f175]">
                 <span>
                   {t("sign_modal.eyebrow", {
                     defaultMessage: "Create without limits",
                   })}
                 </span>
               </p>
-              <h2 className="max-w-md text-[28px] font-black leading-[1.08] tracking-[-0.03em] text-slate-950 sm:text-[34px] lg:text-[38px]">
+              <h2 className="max-w-md text-[28px] font-black leading-[1.08] tracking-[-0.03em] text-[#f5f2eb] sm:text-[34px] lg:text-[38px]">
                 <span>
                   {t("sign_modal.welcome_title", {
                     defaultMessage: "Welcome to AffinityStudio",
@@ -111,7 +111,7 @@ export default function SignModal() {
             </div>
           </header>
 
-          <div className="relative mt-6 flex flex-wrap items-center gap-x-2.5 gap-y-2 text-sm text-slate-600 sm:mt-8 sm:text-base">
+          <div className="relative mt-6 flex flex-wrap items-center gap-x-2.5 gap-y-2 text-sm text-[#c4bfb6] sm:mt-8 sm:text-base">
             <span>
               {t("sign_modal.countdown_prefix", {
                 defaultMessage: "Sign in within",
@@ -121,7 +121,7 @@ export default function SignModal() {
               aria-live="polite"
               aria-label={`${minutes} minutes ${seconds} seconds`}
               translate="no"
-              className="rounded-xl border border-green-200 bg-green-50 px-3.5 py-1.5 font-mono text-lg font-black tracking-[0.14em] text-green-800"
+              className="rounded-xl border border-[#a7f175]/35 bg-[#a7f175]/10 px-3.5 py-1.5 font-mono text-lg font-black tracking-[0.14em] text-[#a7f175]"
             >
               <span>{minutes}</span>
               <span aria-hidden="true"> : </span>
@@ -137,12 +137,12 @@ export default function SignModal() {
           <ul className="relative mt-6 space-y-3.5 sm:mt-7 sm:space-y-4">
             {benefits.map((benefit) => (
               <li
-                className="grid grid-cols-[24px_minmax(0,1fr)] items-start gap-3 text-sm font-semibold leading-6 text-slate-800 sm:grid-cols-[28px_minmax(0,1fr)] sm:gap-3.5 sm:text-[15px]"
+                className="grid grid-cols-[24px_minmax(0,1fr)] items-start gap-3 text-sm font-semibold leading-6 text-[#ebe6de] sm:grid-cols-[28px_minmax(0,1fr)] sm:gap-3.5 sm:text-[15px]"
                 key={benefit}
               >
                 <span
                   aria-hidden="true"
-                  className="mt-0.5 grid size-6 place-items-center rounded-full bg-green-100 text-green-700 sm:size-7"
+                  className="mt-0.5 grid size-6 place-items-center rounded-full bg-[#a7f175]/15 text-[#a7f175] sm:size-7"
                 >
                   <Check className="size-3.5 sm:size-4" strokeWidth={3} />
                 </span>
@@ -151,23 +151,23 @@ export default function SignModal() {
             ))}
           </ul>
 
-          <div className="relative my-6 flex items-center gap-3 text-center text-xs font-medium text-slate-400 sm:my-7 sm:text-sm">
-            <span className="h-px flex-1 bg-slate-200" />
+          <div className="relative my-6 flex items-center gap-3 text-center text-xs font-medium text-[#8e8980] sm:my-7 sm:text-sm">
+            <span className="h-px flex-1 bg-white/10" />
             <Sparkles
               aria-hidden="true"
-              className="size-4 shrink-0 text-green-700"
+              className="size-4 shrink-0 text-[#a7f175]"
             />
-            <span className="text-slate-500">
+            <span className="text-[#aba69d]">
               {t("sign_modal.one_account", {
-                defaultMessage: "One account. Every creative model.",
+                defaultMessage: "One studio account. Every photo workflow.",
               })}
             </span>
-            <span className="h-px flex-1 bg-slate-200" />
+            <span className="h-px flex-1 bg-white/10" />
           </div>
 
           <AuthButtons />
 
-          <p className="relative mt-5 text-center text-[11px] leading-5 text-slate-500 sm:text-xs">
+          <p className="relative mt-5 text-center text-[11px] leading-5 text-[#9c978e] sm:text-xs">
             <span>
               {t("sign_modal.disclaimer", {
                 defaultMessage: "By continuing, you agree to our",
@@ -175,7 +175,7 @@ export default function SignModal() {
             </span>{" "}
             <Link
               href="/terms-of-service"
-              className="font-medium text-slate-700 underline decoration-slate-300 underline-offset-4 transition hover:text-green-700"
+              className="font-medium text-[#e4dfd7] underline decoration-white/25 underline-offset-4 transition hover:text-[#a7f175]"
             >
               <span>
                 {t("sign_modal.terms", {
@@ -186,7 +186,7 @@ export default function SignModal() {
             <span>{t("sign_modal.and", { defaultMessage: "and" })}</span>{" "}
             <Link
               href="/privacy-policy"
-              className="font-medium text-slate-700 underline decoration-slate-300 underline-offset-4 transition hover:text-green-700"
+              className="font-medium text-[#e4dfd7] underline decoration-white/25 underline-offset-4 transition hover:text-[#a7f175]"
             >
               <span>
                 {t("sign_modal.privacy", {
@@ -272,7 +272,7 @@ function ShowcasePanel() {
       aria-label={t("sign_modal.showcase_region_label", {
         defaultMessage: "Featured AffinityStudio photography",
       })}
-      className="relative hidden min-h-[640px] overflow-hidden border-r border-slate-200 bg-slate-100 lg:block"
+      className="relative hidden min-h-[640px] overflow-hidden border-r border-white/10 bg-[#090908] lg:block"
     >
       {slides.map((item, index) => (
         <div
@@ -289,9 +289,9 @@ function ShowcasePanel() {
           }}
         />
       ))}
-      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(15,23,42,0.02)_25%,rgba(15,23,42,0.22)_58%,rgba(15,23,42,0.82)_100%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(9,9,8,0.12)_20%,rgba(9,9,8,0.45)_58%,rgba(9,9,8,0.92)_100%)]" />
       <div className="absolute inset-x-0 bottom-0 p-8">
-        <span className="inline-flex rounded-full bg-white/95 px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-green-800 shadow-xs">
+        <span className="inline-flex rounded-full bg-[#a7f175] px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#0c100b] shadow-xs">
           <span>{slide.badge}</span>
         </span>
         <h3 className="mt-3.5 text-[28px] font-black leading-tight tracking-[-0.03em] text-white">
@@ -317,8 +317,8 @@ function ShowcasePanel() {
                 className={cn(
                   "block h-1 rounded-full transition-colors duration-300",
                   index === activeSlide
-                    ? "bg-white"
-                    : "bg-white/35 group-hover:bg-white/60"
+                    ? "bg-[#a7f175]"
+                    : "bg-white/30 group-hover:bg-white/55"
                 )}
               />
               <span
@@ -348,7 +348,7 @@ function AuthButtons({ className }: React.ComponentProps<"div">) {
     <div className={cn("relative w-full space-y-3", className)}>
       {availableProviders.google && (
         <Button
-          className="flex min-h-[50px] w-full items-center justify-center gap-3 rounded-xl border-0 bg-green-700 px-5 py-3 text-[15px] font-bold text-white shadow-sm transition hover:bg-green-800 sm:text-base"
+          className="flex min-h-[50px] w-full items-center justify-center gap-3 rounded-xl border-0 bg-[#a7f175] px-5 py-3 text-[15px] font-bold text-[#0c100b] shadow-[0_14px_32px_rgba(167,241,117,0.22)] transition hover:bg-[#baf690] sm:text-base"
           disabled={Boolean(signingProvider)}
           onClick={() => {
             if (signingProvider) return;
@@ -369,7 +369,7 @@ function AuthButtons({ className }: React.ComponentProps<"div">) {
             {signingProvider === "google"
               ? t("sign_modal.signing_in")
               : t("sign_modal.google_sign_in", {
-                  defaultMessage: "Sign in with Google",
+                  defaultMessage: "Continue with Google",
                 })}
           </span>
         </Button>
@@ -377,7 +377,7 @@ function AuthButtons({ className }: React.ComponentProps<"div">) {
 
       {availableProviders.github && (
         <Button
-          className="flex min-h-[48px] w-full items-center justify-center gap-3 rounded-xl border border-slate-200 bg-white px-5 py-3 font-bold text-slate-800 transition hover:bg-slate-50"
+          className="flex min-h-[48px] w-full items-center justify-center gap-3 rounded-xl border border-white/15 bg-white/[0.06] px-5 py-3 font-bold text-[#f5f2eb] transition hover:bg-white/[0.12]"
           disabled={Boolean(signingProvider)}
           onClick={() => {
             if (signingProvider) return;

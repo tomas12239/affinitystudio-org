@@ -22,10 +22,8 @@ import {
 } from "@/components/ui/dropdown-menu";
 // import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Image as ImageIcon, Sparkles, Loader2, X, Zap, AlertTriangle, RotateCcw, Video, ChevronDown, MonitorSmartphone, Images, Plus, ArrowUp, Minimize2, Clock3, Coins, Check } from "lucide-react";
+import { Image as ImageIcon, Sparkles, Loader2, X, Zap, AlertTriangle, RotateCcw, Video, ChevronDown, MonitorSmartphone, Images, Plus, ArrowUp, Minimize2, Clock3, Coins, Check, Wand2, Layers } from "lucide-react";
 import { useRef, useState, useEffect, type CSSProperties } from "react";
-import { FcGoogle } from "react-icons/fc";
-import { SiOpenai } from "react-icons/si";
 import { useScrollAnimation } from "@/components/hooks/useScrollAnimation";
 import { useTypewriterPlaceholder } from "@/components/hooks/useTypewriterPlaceholder";
 import { toast } from "sonner";
@@ -165,9 +163,9 @@ function ImageModelLogo({
   return (
     <span className="home-image-model-logo" aria-hidden="true">
       {provider === "google" ? (
-        <FcGoogle />
+        <Wand2 className="h-4 w-4 text-[#a7f175]" />
       ) : provider === "openai" ? (
-        <SiOpenai />
+        <Layers className="h-4 w-4 text-[#38bdf8]" />
       ) : provider === "qwen" ? (
         <Sparkles className="h-4 w-4 text-[#a7f175]" />
       ) : (
