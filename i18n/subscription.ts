@@ -1,21 +1,20 @@
 import englishMessages from "@/i18n/messages/subscription/en.json";
+import { normalizeLocale } from "@/i18n/locale";
+import { loadLocaleAssetJson } from "@/lib/i18n-asset-loader";
 
 export type SubscriptionCopy = typeof englishMessages;
 
 export async function getSubscriptionCopy(
   locale?: string,
 ): Promise<SubscriptionCopy> {
-  const normalizedLocale = locale?.toLowerCase() || "en";
+  const safeLocale = normalizeLocale(locale);
 
-  if (normalizedLocale === "en") {
+  if (safeLocale === "en") {
     return englishMessages;
   }
 
-  try {
-    return (
-      await import(`@/i18n/messages/subscription/${normalizedLocale}.json`)
-    ).default as SubscriptionCopy;
-  } catch {
-    return englishMessages;
-  }
+  const localized = await loadLocaleAssetJson<SubscriptionCopy>(
+    `subscription/${safeLocale}.json`,
+  );
+  return localized ?? englishMessages;
 }

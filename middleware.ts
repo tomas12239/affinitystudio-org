@@ -108,6 +108,6 @@ export const config = {
   matcher: [
     "/",
     "/(en|fr|de|es|pt|it|nl|pl|sv|da|tr|ru|ja|ko|ar)/:path*",
-    "/((?!llms\\.txt|llms-full\\.txt|robots\\.txt|sitemap\\.xml|api/|_next|_vercel|.*\\..*).*)",
+    "/((?!llms\\.txt|llms-full\\.txt|robots\\.txt|sitemap\\.xml|api/|_i18n/|_next|_vercel|.*\\..*).*)",
   ],
 };

@@ -1,4 +1,5 @@
-import { normalizeLocale, type AppLocale } from "@/i18n/locale";
+import { normalizeLocale } from "@/i18n/locale";
+import { loadLocaleAssetJson } from "@/lib/i18n-asset-loader";
 import type { ToolPageCopy } from "@/components/sites/affinity-studio/tool-page-shell";
 import type { LegalPageCopy } from "@/components/sites/affinity-studio/legal-page-shell";
 import type { IntlMessages } from "@/components/blocks/homepage-generator-tabs";
@@ -84,17 +85,21 @@ export type LegalSharedCopy = {
   links: { href: string; label: string }[];
 };
 
-async function safeLoad<T>(
+async function loadFromAssetOrEnglish<T>(
   locale: string | undefined,
-  loader: (loc: AppLocale) => Promise<{ default: T }>,
-  fallback: () => Promise<{ default: T }>,
+  assetDir: string,
+  loadEnglish: () => Promise<{ default: T }>,
 ): Promise<T> {
   const safeLoc = normalizeLocale(locale);
-  try {
-    return (await loader(safeLoc)).default;
-  } catch {
-    return (await fallback()).default;
+  if (safeLoc !== "en") {
+    const localized = await loadLocaleAssetJson<T>(
+      `${assetDir}/${safeLoc}.json`,
+    );
+    if (localized) {
+      return localized;
+    }
   }
+  return (await loadEnglish()).default;
 }
 
 export async function loadToolCopy(
@@ -103,27 +108,27 @@ export async function loadToolCopy(
 ): Promise<ToolPageCopy> {
   switch (slug) {
     case "ai-background-remover":
-      return safeLoad(
+      return loadFromAssetOrEnglish(
         locale,
-        (loc) => import(`@/i18n/messages/tools/ai-background-remover/${loc}.json`),
+        "tools/ai-background-remover",
         () => import("@/i18n/messages/tools/ai-background-remover/en.json"),
       );
     case "ai-object-remover":
-      return safeLoad(
+      return loadFromAssetOrEnglish(
         locale,
-        (loc) => import(`@/i18n/messages/tools/ai-object-remover/${loc}.json`),
+        "tools/ai-object-remover",
         () => import("@/i18n/messages/tools/ai-object-remover/en.json"),
       );
     case "ai-photo-upscaler":
-      return safeLoad(
+      return loadFromAssetOrEnglish(
         locale,
-        (loc) => import(`@/i18n/messages/tools/ai-photo-upscaler/${loc}.json`),
+        "tools/ai-photo-upscaler",
         () => import("@/i18n/messages/tools/ai-photo-upscaler/en.json"),
       );
     case "ai-photo-enhancer":
-      return safeLoad(
+      return loadFromAssetOrEnglish(
         locale,
-        (loc) => import(`@/i18n/messages/tools/ai-photo-enhancer/${loc}.json`),
+        "tools/ai-photo-enhancer",
         () => import("@/i18n/messages/tools/ai-photo-enhancer/en.json"),
       );
   }
@@ -132,9 +137,9 @@ export async function loadToolCopy(
 export async function loadPricingCopy(
   locale: string | undefined,
 ): Promise<PricingPageCopy> {
-  return safeLoad(
+  return loadFromAssetOrEnglish(
     locale,
-    (loc) => import(`@/i18n/messages/pricing/${loc}.json`),
+    "pricing",
     () => import("@/i18n/messages/pricing/en.json"),
   );
 }
@@ -142,9 +147,9 @@ export async function loadPricingCopy(
 export async function loadAboutCopy(
   locale: string | undefined,
 ): Promise<AboutPageCopy> {
-  return safeLoad(
+  return loadFromAssetOrEnglish(
     locale,
-    (loc) => import(`@/i18n/messages/about/${loc}.json`),
+    "about",
     () => import("@/i18n/messages/about/en.json"),
   );
 }
@@ -152,9 +157,9 @@ export async function loadAboutCopy(
 export async function loadContactCopy(
   locale: string | undefined,
 ): Promise<ContactPageCopy> {
-  return safeLoad(
+  return loadFromAssetOrEnglish(
     locale,
-    (loc) => import(`@/i18n/messages/contact/${loc}.json`),
+    "contact",
     () => import("@/i18n/messages/contact/en.json"),
   );
 }
@@ -162,9 +167,9 @@ export async function loadContactCopy(
 export async function loadLegalShared(
   locale: string | undefined,
 ): Promise<LegalSharedCopy> {
-  return safeLoad(
+  return loadFromAssetOrEnglish(
     locale,
-    (loc) => import(`@/i18n/messages/legal/${loc}.json`),
+    "legal",
     () => import("@/i18n/messages/legal/en.json"),
   );
 }
@@ -175,27 +180,27 @@ export async function loadLegalDocCopy(
 ): Promise<LegalPageCopy> {
   switch (doc) {
     case "privacy":
-      return safeLoad(
+      return loadFromAssetOrEnglish(
         locale,
-        (loc) => import(`@/i18n/messages/legal/privacy/${loc}.json`),
+        "legal/privacy",
         () => import("@/i18n/messages/legal/privacy/en.json"),
       );
     case "terms":
-      return safeLoad(
+      return loadFromAssetOrEnglish(
         locale,
-        (loc) => import(`@/i18n/messages/legal/terms/${loc}.json`),
+        "legal/terms",
         () => import("@/i18n/messages/legal/terms/en.json"),
       );
     case "refund-policy":
-      return safeLoad(
+      return loadFromAssetOrEnglish(
         locale,
-        (loc) => import(`@/i18n/messages/legal/refund-policy/${loc}.json`),
+        "legal/refund-policy",
         () => import("@/i18n/messages/legal/refund-policy/en.json"),
       );
     case "cookie-policy":
-      return safeLoad(
+      return loadFromAssetOrEnglish(
         locale,
-        (loc) => import(`@/i18n/messages/legal/cookie-policy/${loc}.json`),
+        "legal/cookie-policy",
         () => import("@/i18n/messages/legal/cookie-policy/en.json"),
       );
   }
@@ -204,10 +209,9 @@ export async function loadLegalDocCopy(
 export async function loadFreeImageMessages(
   locale: string | undefined,
 ): Promise<{ generator: IntlMessages }> {
-  const data = await safeLoad<{ generator: IntlMessages }>(
+  const data = await loadFromAssetOrEnglish<{ generator: IntlMessages }>(
     locale,
-    (loc) =>
-      import(`@/i18n/messages/AI-Image/Free-Image-Generator/${loc}.json`),
+    "AI-Image/Free-Image-Generator",
     () => import("@/i18n/messages/AI-Image/Free-Image-Generator/en.json"),
   );
   return { generator: data.generator };

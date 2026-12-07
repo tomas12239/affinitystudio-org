@@ -90,6 +90,13 @@ const nextConfig = {
         : "no-store, max-age=0";
     return [
       {
+        source: "/_i18n/:path*",
+        headers: [
+          { key: "Cache-Control", value: staticCacheControl },
+          { key: "X-Robots-Tag", value: "noindex, nofollow" },
+        ],
+      },
+      {
         source: "/_tools/:path*",
         headers: [{ key: "Cache-Control", value: staticCacheControl }],
       },
