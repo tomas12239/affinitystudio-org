@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Chi è Affinity Studio — Editor Foto IA Online nel Browser",
+    "description": "Scopri come AffinityStudio progetta strumenti di fotoritocco IA rapidi e indipendenti nel browser: architettura, tutela della privacy e nota di indipendenza."
+  },
+  "hero": {
+    "badge": "Chi è AffinityStudio",
+    "h1": "Una camera oscura browser indipendente pensata per il vero fotoritocco",
+    "subtitle": "AffinityStudio (affinitystudio.org) riunisce fotoritocco IA guidato da prompt, color grading pixel in locale, scontorni alfa puliti e aumento risoluzione 4K in una sola scheda veloce."
+  },
+  "glance": [
+    {
+      "label": "Piattaforma",
+      "value": "Web App 100% Browser (Nessun installer desktop)"
+    },
+    {
+      "label": "Architettura",
+      "value": "Canvas HTML5 lato client + Modelli IA Cloud"
+    },
+    {
+      "label": "Indipendenza",
+      "value": "Non affiliato a Serif (Europe) Ltd. o Canva Pty Ltd."
+    },
+    {
+      "label": "Assistenza",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Perché abbiamo creato AffinityStudio",
+      "paragraphs": [
+        "Gran parte del lavoro fotografico quotidiano — scontornare un prodotto per il catalogo, recuperare un ritratto sottoesposto, portare in 4K un ritaglio per un banner o rifinire il contrasto prima del lancio — non giustifica l'apertura di una suite desktop da diversi gigabyte.",
+        "AffinityStudio punta su flussi web diretti e curati. Ogni schermata adotta un'interfaccia scura da camera oscura, così colori e luci restano fedeli all'occhio e ogni strumento è a un clic di distanza."
+      ]
+    },
+    {
+      "heading": "Cosa gira in locale e cosa nel cloud",
+      "paragraphs": [
+        "Le regolazioni di Pixel Lab (esposizione, contrasto, saturazione, temperatura colore, vignettatura, nitidezza e ritaglio) lavorano direttamente nel canvas del tuo browser con risposta immediata e senza consumare crediti.",
+        "Il fotoritocco generativo, il recupero luce da prompt e la super-risoluzione 4K vengono elaborati tramite modelli cloud su connessione HTTPS crittografata, con isolamento rigoroso per account e conteggio trasparente dei crediti."
+      ]
+    },
+    {
+      "heading": "Servizio indipendente e nota sui marchi",
+      "paragraphs": [
+        "AffinityStudio (https://www.affinitystudio.org) è un editor foto IA online indipendente. Non siamo affiliati, approvati, autorizzati né sponsorizzati da Serif (Europe) Ltd. o Canva Pty Ltd., e non ospitiamo, distribuiamo o modifichiamo pacchetti software desktop Affinity.",
+        "Eventuali riferimenti a suite creative desktop nelle tabelle comparative hanno puro scopo descrittivo, per aiutare i creator a scegliere l'ambiente più adatto tra fotoritocco RGB via browser e stampa CMYK desktop."
+      ]
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Home",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Chi siamo",
+    "heroImageAlt": "Architettura della camera oscura browser indipendente Affinity Studio",
+    "atAGlance": "In sintesi",
+    "ctaTitle": "Pronto a provare lo spazio di lavoro nel browser?",
+    "ctaSubtitle": "Apri Pixel Lab o avvia un fotoritocco IA da prompt senza installare nulla.",
+    "ctaButton": "Apri Affinity Studio"
+  }
+}

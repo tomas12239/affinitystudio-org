@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Om Affinity Studio — AI Billedredigering Online i Browseren",
+    "description": "Læs hvordan AffinityStudio bygger hurtig, uafhængig AI billedredigering online — vores arkitektur, privatlivsgrænser og oplysning om uafhængighed."
+  },
+  "hero": {
+    "badge": "Om AffinityStudio",
+    "h1": "Et uafhængigt mørkekammer i browseren bygget til rigtigt fotoarbejde",
+    "subtitle": "AffinityStudio (affinitystudio.org) samler promptstyret AI-retouchering, lokal pixelgradering, ren fritlægning og 4K-billedopskalering i én hurtig browserfane."
+  },
+  "glance": [
+    {
+      "label": "Platform",
+      "value": "100 % webapp i browseren (ingen installation)"
+    },
+    {
+      "label": "Kerneteknologi",
+      "value": "Lokal HTML5 Canvas + multi-model cloud-AI"
+    },
+    {
+      "label": "Uafhængighed",
+      "value": "Ikke tilknyttet Serif Europe eller Canva"
+    },
+    {
+      "label": "Support",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Derfor byggede vi AffinityStudio",
+      "paragraphs": [
+        "De fleste daglige billedopgaver — at fritlægge et produktfoto, redde et undereksponeret portræt, opskalere et stramt udsnit til et topbanner eller rette kontrast før en lancering — retfærdiggør ikke at starte en flere gigabyte stor desktop-pakke.",
+        "AffinityStudio fokuserer på direkte, velfungerende web-arbejdsgange. Hver skærm bruger en rolig mørk arbejdsflade, så farver og toner bedømmes præcist, mens værktøjerne altid er ét klik væk."
+      ]
+    },
+    {
+      "heading": "Hvad der kører lokalt vs. i skyen",
+      "paragraphs": [
+        "Justeringer i Pixel Lab (eksponering, kontrast, farvemætning, varme, vignet, skarphed og beskæring) kører direkte i browserens canvas med øjeblikkelig respons og uden brug af kontokreditter.",
+        "Tung generativ retouchering, promptstyret lyssætning og 4K-superopløsning kører via krypteret HTTPS gennem billedmodeller i skyen med streng kontoisolering og gennemsigtigt kreditregnskab."
+      ]
+    },
+    {
+      "heading": "Uafhængig tjeneste og varemærkeoplysning",
+      "paragraphs": [
+        "AffinityStudio (https://www.affinitystudio.org) er en uafhængig webbaseret AI-billedredigerer. Vi er ikke tilknyttet, godkendt af, autoriseret af eller sponsoreret af Serif (Europe) Ltd. eller Canva Pty Ltd., og vi hverken hoster, distribuerer eller ændrer desktop-softwaren Affinity.",
+        "Eventuelle henvisninger til desktop-suiter i sammenligningstabeller er udelukkende beskrivende, så skabere kan vælge det rigtige værktøj til RGB-webredigering over for CMYK-trykproduktion på computeren."
+      ]
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Forside",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Om os",
+    "heroImageAlt": "Arkitektur for Affinity Studio — uafhængigt mørkekammer i browseren",
+    "atAGlance": "Kort overblik",
+    "ctaTitle": "Klar til at afprøve arbejdsfeltet i browseren?",
+    "ctaSubtitle": "Åbn Pixel Lab eller kør en promptredigering helt uden softwareinstallation.",
+    "ctaButton": "Åbn Affinity Studio"
+  }
+}

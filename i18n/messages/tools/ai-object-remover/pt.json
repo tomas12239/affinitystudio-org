@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Remover Objetos e Marcas d'Água de Fotos IA | AffinityStudio",
+    "description": "Apague fios elétricos, turistas, pessoas, manchas e bagunça com o AffinityStudio para remover objetos de foto IA online. Retoque inteligente no navegador sem instalar programa."
+  },
+  "hero": {
+    "badge": "Preenchimento contextual IA",
+    "h1": "Remover Objetos de Foto IA com o Affinity Studio",
+    "subtitle": "Passe o pincel para apagar objeto, fios elétricos, turistas ao fundo, cones, cabos ou bagunça e reconstrua céu, pedra, textura de madeira e sombras com naturalidade."
+  },
+  "beforeAfter": {
+    "eyebrow": "Resultados reais de remoção",
+    "title": "Antes e depois ao remover objetos de foto IA no Affinity Studio",
+    "subtitle": "Arraste o controle em cada cena para ver como a IA apaga distrações mantendo arquitetura, sombras naturais e veios da madeira intactos.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Fios e postes",
+        "beforeLabel": "Com fios",
+        "afterLabel": "Apagado limpo",
+        "title": "Apagar fios elétricos e postes do céu",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Remove fios pretos cruzados e postes sob um céu de fim de tarde litorâneo preservando cada telhado de terracota e janela."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Pessoas e cones",
+        "beforeLabel": "Com distrações",
+        "afterLabel": "Apagado limpo",
+        "title": "Limpeza de turistas ao fundo e cones de sinalização",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Apaga pedestres e cones laranjas de um pátio ensolarado de calcário mantendo contínuos os arcos de luz arquitetônica."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Interiores e mesas",
+        "beforeLabel": "Mesa com cabos",
+        "afterLabel": "Apagado limpo",
+        "title": "Apagar cabos USB, carregadores e copos descartáveis",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Limpa fios emaranhados, fontes e copos sobre uma mesa de carvalho reconstruindo os veios contínuos da madeira."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Quem usa esta ferramenta",
+    "title": "Quem usa o Affinity Studio para remover objetos de foto IA",
+    "subtitle": "Criado para fotógrafos, equipes de imóveis e criadores que querem fotos limpas sem as manchas repetidas do carimbo manual.",
+    "personas": [
+      {
+        "badge": "Imóveis",
+        "title": "Fotógrafos imobiliários e corretores",
+        "description": "Equipes que limpam fotos de imóveis e ambientes internos apagando cabos de TV, lixeiras, painéis de alarme e placas temporárias antes de anunciar.",
+        "outcome": "Entrega ambientes impecáveis sem precisar refazer as fotos"
+      },
+      {
+        "badge": "Viagem e editorial",
+        "title": "Fotógrafos de viagem e arquitetura",
+        "description": "Fotógrafos em externa apagando fios elétricos, cones e pedestres de ruas históricas e monumentos.",
+        "outcome": "Devolve linhas arquitetônicas limpas e horizontes livres"
+      },
+      {
+        "badge": "Comercial",
+        "title": "Produtores de produto e interiores",
+        "description": "Equipes de lifestyle removendo pés de tripé, fitas, marcas de café e embalagens em fotos de catálogo.",
+        "outcome": "Reconstrói madeira, mármore e linho com textura contínua"
+      },
+      {
+        "badge": "Criadores",
+        "title": "Criadores de conteúdo e redes sociais",
+        "description": "Pessoas limpando poeira, datas gravadas ou intrusos acidentais no fundo de fotos do próprio acervo.",
+        "outcome": "Transforma fotos quase perfeitas em imagens principais limpas"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Como apagar objetos indesejados de uma foto em três passos",
+    "items": [
+      {
+        "number": "01",
+        "title": "Carregue sua foto na área de limpeza",
+        "description": "Solte qualquer arquivo JPG, PNG ou WebP na ferramenta acima e ajuste o tamanho do pincel ao elemento que deseja apagar."
+      },
+      {
+        "number": "02",
+        "title": "Pinte um pouco além da borda do objeto",
+        "description": "Cubra também a sombra projetada e uma margem estreita em volta para que a IA mescle as superfícies vizinhas sem marcas."
+      },
+      {
+        "number": "03",
+        "title": "Aplique o preenchimento inteligente e baixe",
+        "description": "Confira a área reconstruída com zoom, faça uma segunda passada rápida em cruzamentos se precisar e baixe seu PNG limpo."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Por que escolher o Affinity Studio",
+    "title": "Por que escolher o Affinity Studio para apagar objetos com IA",
+    "intro": "O carimbo tradicional repete padrões óbvios em céus, pisos de pedra e mesas de madeira. O Affinity Studio cria pixels novos coerentes com a perspectiva direto no navegador.",
+    "items": [
+      {
+        "title": "Sem padrões repetidos de carimbo",
+        "description": "Reconstrói degradês naturais de céu, placas de pedra e veios de madeira sem manchas copiadas."
+      },
+      {
+        "title": "Respeita direção de sombras e geometria",
+        "description": "Interpreta a luz ambiente para manter fiéis arcos, reflexos de janelas e quinas de móveis."
+      },
+      {
+        "title": "100% da nitidez preservada fora do pincel",
+        "description": "Apenas a área pintada é reconstruída; rostos, sujeitos principais e detalhes finos permanecem intactos."
+      },
+      {
+        "title": "Limpeza rápida em múltiplas passadas sem instalar programa",
+        "description": "Apague fios diagonais finos ou cones grandes em segundos no navegador, sem abrir programas pesados."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Remoção contextual IA vs ferramenta carimbo manual",
+    "leftTitle": "Remover Objetos IA AffinityStudio",
+    "leftPoints": [
+      "Gera textura inédita em paredes, folhagens e céus",
+      "Acompanha automaticamente variações locais de brilho",
+      "Uma passada de pincel para fios, placas e bagunça",
+      "Funciona direto no navegador sem instalação"
+    ],
+    "rightTitle": "Ferramenta carimbo manual",
+    "rightPoints": [
+      "Costuma deixar marcas repetitivas visíveis em céus e concreto",
+      "Obriga a coletar vários pontos e ajustar dureza o tempo todo",
+      "Mais lento em sombras sobrepostas e linhas diagonais",
+      "Mais útil apenas para duplicar padrões geométricos exatos"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Avaliações de usuários",
+    "title": "O que criadores dizem sobre nossa ferramenta de apagar objetos IA",
+    "subtitle": "Como fotógrafos imobiliários, de viagem e produtores limpam fotos sem marcas de carimbo.",
+    "items": [
+      {
+        "quote": "Toda rua histórica tem fios cruzando o céu no pôr do sol. Uma única passada apagou o poste e os cabos sem borrar os telhados.",
+        "author": "Marco Bellini",
+        "role": "Fotógrafo de arquitetura e viagens",
+        "workflow": "Remoção de fios em ruas"
+      },
+      {
+        "quote": "Fotografamos trinta apartamentos mobiliados por mês. Limpar cabos de TV, fontes e etiquetas direto no navegador cortou nossa pós-produção pela metade.",
+        "author": "Rachel Kim",
+        "role": "Editora líder, Brightspace Listings",
+        "workflow": "Limpeza de interiores imobiliários"
+      },
+      {
+        "quote": "Um turista passou bem debaixo do arco ensolarado no instante exato da luz. O Affinity Studio apagou tanto a pessoa quanto os cones laranjas sem deixar vestígio.",
+        "author": "Tomasz Nowak",
+        "role": "Produtor de locações editorial",
+        "workflow": "Limpeza de pessoas em pátios"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Respeite direitos autorais e licenças",
+    "body": "Remova textos, datas ou marcas apenas de fotografias próprias ou com permissão explícita de edição. O AffinityStudio proíbe usar ferramentas de limpeza para retirar marcas d'água de bancos de imagens sem licença."
+  },
+  "limits": {
+    "title": "Limites transparentes para ter em mente",
+    "points": [
+      "Apagar um objeto enorme cobrindo mais de 40% de um rosto complexo ou letreiro detalhado pode exigir edição guiada por prompt no Editor de fotos IA principal.",
+      "Pinte sempre a sombra projetada pelo objeto junto com o próprio objeto para não sobrar uma sombra solta."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Por que devo pintar um pouco fora da borda do objeto que quero apagar?",
+      "answer": "Incluir uma margem fina remove halos de cor e sombras projetadas, entregando pixels vizinhos limpos para o modelo reconstruir a área."
+    },
+    {
+      "question": "Posso apagar vários objetos indesejados na mesma foto?",
+      "answer": "Sim. Você pode pintar vários itens pequenos de uma vez ou fazer passadas em sequência para elementos cruzados, como fios passando por telhados."
+    },
+    {
+      "question": "Remover um objeto reduz a nitidez do restante da foto?",
+      "answer": "Não. Os pixels fora da área pintada ficam intactos, preservando a nitidez original do restante da imagem."
+    },
+    {
+      "question": "E se eu quiser substituir o objeto por outro em vez de apenas apagar?",
+      "answer": "Use o Editor de fotos IA online principal do Affinity Studio na página inicial e descreva o novo objeto em um prompt simples."
+    }
+  ]
+}

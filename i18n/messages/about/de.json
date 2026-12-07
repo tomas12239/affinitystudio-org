@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Über Affinity Studio — KI-Bildbearbeitung im Browser",
+    "description": "Erfahren Sie, wie AffinityStudio schnelle, unabhängige KI-Bildbearbeitung direkt im Browser entwickelt – Architektur, Datenschutzgrenzen und Unabhängigkeitshinweis."
+  },
+  "hero": {
+    "badge": "Über AffinityStudio",
+    "h1": "Eine unabhängige Browser-Dunkelkammer für echte Fotoarbeit",
+    "subtitle": "AffinityStudio (affinitystudio.org) vereint Prompt-gestützte KI-Retusche, lokale Pixel-Farbkorrektur, sauberes Freistellen und 4K-Upscaling in einem schnellen Web-Tab."
+  },
+  "glance": [
+    {
+      "label": "Plattform",
+      "value": "100 % Web-App im Browser (ohne Desktop-Installer)"
+    },
+    {
+      "label": "Technologie",
+      "value": "Lokales HTML5 Canvas + Multi-Modell Cloud-KI"
+    },
+    {
+      "label": "Unabhängigkeit",
+      "value": "Nicht verbunden mit Serif Europe oder Canva"
+    },
+    {
+      "label": "Support-Kontakt",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Warum wir AffinityStudio entwickelt haben",
+      "paragraphs": [
+        "Für die meisten täglichen Fotoaufgaben – Hintergrund bei einem Produktfoto entfernen, ein unterbelichtetes Porträt retten, einen engen Zuschnitt auf 4K für ein Banner vergrößern oder Kontraste vor einem Launch feinjustieren – lohnt sich das Starten einer mehrgigabytegroßen Desktop-Suite nicht.",
+        "AffinityStudio konzentriert sich auf direkte, präzise Web-Workflows. Jede Ansicht nutzt eine ruhige Obsidian-Dunkelkammer-Oberfläche, damit Farben und Tonwerte für das Auge akkurat bleiben und alle Werkzeuge nur einen Klick entfernt sind."
+      ]
+    },
+    {
+      "heading": "Was lokal im Browser und was in der Cloud läuft",
+      "paragraphs": [
+        "Anpassungen im Pixel Lab (Belichtung, Kontrast, Sättigung, Farbtemperatur, Vignette, Klarheit und Zuschnitt) laufen direkt in Ihrem Browser-Canvas mit sofortiger Reaktion und ohne Credit-Verbrauch.",
+        "Rechenintensive generative Retusche, Prompt-gestützte Neuausleuchtung und 4K-Super-Resolution laufen über verschlüsselte HTTPS-Verbindungen auf Cloud-Bildmodellen – mit strikter Kontotrennung und transparenter Credit-Abrechnung."
+      ]
+    },
+    {
+      "heading": "Unabhängiger Dienst & Markenhinweis",
+      "paragraphs": [
+        "AffinityStudio (https://www.affinitystudio.org) ist ein unabhängiger webbasierter KI-Fotoeditor. Wir stehen in keiner Verbindung zu Serif (Europe) Ltd. oder Canva Pty Ltd., werden von diesen weder unterstützt noch gesponsert und hosten, verteilen oder modifizieren keinerlei Desktop-Softwarepakete von Affinity.",
+        "Verweise auf Desktop-Kreativsuiten in Vergleichstabellen dienen ausschließlich der sachlichen Einordnung, damit Kreative zwischen schneller RGB-Webbearbeitung und klassischer CMYK-Druckvorstufe am Desktop die passende Umgebung wählen können."
+      ]
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Startseite",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Über uns",
+    "heroImageAlt": "Unabhängige Browser-Dunkelkammer-Architektur von Affinity Studio",
+    "atAGlance": "Auf einen Blick",
+    "ctaTitle": "Bereit, den Browser-Arbeitsplatz zu testen?",
+    "ctaSubtitle": "Öffnen Sie das Pixel Lab oder starten Sie eine Prompt-Bearbeitung ganz ohne Desktop-Installation.",
+    "ctaButton": "Affinity Studio öffnen"
+  }
+}

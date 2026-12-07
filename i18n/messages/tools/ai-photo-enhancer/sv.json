@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "AI Fotoförbättrare Online — Ljus, Färg och Retusch | AffinityStudio",
+    "description": "Balansera ljus, rädda underexponerade porträtt och korrigera vitbalans med AffinityStudio AI fotoförbättrare online. Promptstyrd bildredigering i webbläsaren."
+  },
+  "hero": {
+    "badge": "Prompt- och tonmörkrum",
+    "h1": "Affinity Studio — AI Fotoförbättrare Online",
+    "subtitle": "Lyft mörka underexponerade skuggor, neutralisera gulstick från inomhusbelysning och förvandla disiga mulna foton till krispigt redaktionellt ljus direkt i webbläsaren."
+  },
+  "beforeAfter": {
+    "eyebrow": "Verkliga ljus- och färgresultat",
+    "title": "Se verkliga före- och efterresultat med Affinity Studio AI fotoförbättrare",
+    "subtitle": "Dra över varje bildpar för att granska naturlig porträttbelysning, exakt dagsljusvitbalans och stämningsfull skymningsgradering för arkitektur.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Porträttbelysning",
+        "beforeLabel": "Mörk råbild",
+        "afterLabel": "Studioförbättrad",
+        "title": "Från underexponerat loftporträtt till varmt huvudljus",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Lyfter tunga skuggor från en mulen dag med varmt riktat fönsterljus samtidigt som ansiktsdrag, ögon och kashmirtextur förblir autentiska."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "Vitbalanskorrigering",
+        "beforeLabel": "Gulstick från lampor",
+        "afterLabel": "Dagsljuston",
+        "title": "Från murrigt kaféljus till rent redaktionellt dagsljus",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Tar bort tungt gult inomhusstick så att vit keramik ser ren ut och frasiga gyllene bakverk lyfter med krispigt naturligt djup."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Stämning & kontrast",
+        "beforeLabel": "Platt mulet dis",
+        "afterLabel": "Skymningsförbättrad",
+        "title": "Från disig kustvilla till krispig gyllene skymning",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Rensar bort urtvättat kustdis och skapar djupa skuggor, varmt interiörsken och skarpa arkitektoniska betonglinjer."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Vem som använder verktyget",
+    "title": "Vem som använder Affinity Studio AI fotoförbättrare",
+    "subtitle": "Byggt för kreatörer och team som vill ha realistisk ljusräddning och ren färggradering — aldrig överdrivna auto-HDR-filter.",
+    "personas": [
+      {
+        "badge": "Porträtt",
+        "title": "Event- och redaktionella porträttfotografer",
+        "description": "Fotografer som räddar mörka inomhuslokaler, mulna fönsterporträtt och blandljus med bibehållna naturliga hudtoner och ansiktsuttryck.",
+        "outcome": "Balanserar riktat huvudljus utan att tappa ansiktets äkthet"
+      },
+      {
+        "badge": "Restaurang & mat",
+        "title": "Restauranger, kaféer och matvarumärken",
+        "description": "Matstylister och marknadsförare som korrigerar skarpt gult glödljus eller grönt lysrörsljus på menyer och inlägg i sociala medier.",
+        "outcome": "Återställer aptitretande naturlig dagsljusvitbalans med en prompt"
+      },
+      {
+        "badge": "Arkitektur",
+        "title": "Fastighets- och arkitektbyråer",
+        "description": "Fastighetsmarknadsförare som förvandlar gråmulna exteriörbilder till skarpa skymningsbilder i gyllene timmen med inbjudande fönsterljus.",
+        "outcome": "Gör platta väderdagar till skymningsbilder i magasinskvalitet"
+      },
+      {
+        "badge": "Marknadsföring",
+        "title": "Grundare och innehållsteam",
+        "description": "Företagare som fotar bakom-kulisserna-porträtt och produktnyheter med mobilen och snabbt vill få en enhetlig visuell nivå.",
+        "outcome": "Lyfter vardagsbilder till polerad redaktionell varumärkesnivå"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Så förbättrar du ljus och färg i dina foton i tre steg",
+    "items": [
+      {
+        "number": "01",
+        "title": "Ladda upp din referensbild",
+        "description": "Släpp ett underexponerat porträtt, ett mörkt produktfoto eller en disig utomhusbild i Affinity Studios promptredigerare ovan."
+      },
+      {
+        "number": "02",
+        "title": "Välj ett förval eller skriv exakt vägledning",
+        "description": "Beskriv önskat ljus, vitbalans, skärpedjup eller ytfinish — håll instruktionen konkret så bevaras motivets identitet."
+      },
+      {
+        "number": "03",
+        "title": "Generera, jämför och exportera rent resultat",
+        "description": "Jämför den förbättrade bilden sida vid sida mot originalet och ladda ner din färdiga högupplösta fil."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Därför väljer användare Affinity Studio",
+    "title": "Därför ska du välja Affinity Studio som AI fotoförbättrare",
+    "intro": "Enkla autoförbättringsknappar drar upp färgmättnad och kontrast blint så att himlar bränner ut och hud blir orange. Affinity Studio förstår bildens ljus semantiskt.",
+    "items": [
+      {
+        "title": "Riktad ljussättning, inte konstgjord HDR",
+        "description": "Lyfter mörka motiv och rensar bort dis separat utan att krossa djupa skuggor eller bränna ut ljusa fönster."
+      },
+      {
+        "title": "Korrekt neutral vitbalans",
+        "description": "Tar bort murrigt gul- eller grönstick från inomhuslampor samtidigt som mat, trä och hud behåller sin naturliga värme."
+      },
+      {
+        "title": "Kreativ styrning på vanlig svenska eller engelska",
+        "description": "Be om mjukt fönsterkantljus, varmt skymningssken eller ren studiokontrast utan att behöva brottas med tjugo tonkurvor."
+      },
+      {
+        "title": "Flexibelt verktygsfält med flera modeller",
+        "description": "Växla mellan olika AI-bildmodeller eller kliv in i lokala Pixel Lab när du vill styra exponering och beskärning manuellt."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Promptstyrd AI-fotoförbättring jämfört med enkla snabbfilter",
+    "leftTitle": "AffinityStudio AI Fotoförbättrare",
+    "leftPoints": [
+      "Justerar förgrundsmotiv och bakgrund oberoende av varandra",
+      "Förstår riktade önskemål som ”dämpa fönsterblänk” eller ”neutralisera gulstick”",
+      "Bevarar naturliga skuggor och optiskt skärpedjup",
+      "Stöder flera AI-bildmodeller i en och samma arbetsyta"
+    ],
+    "rightTitle": "Generiska autofilter med ett klick",
+    "rightPoints": [
+      "Lägger en rak global kurva som bränner ut himmel och övermättar hud",
+      "Kan inte rätta till riktat blänk, dåligt rumsbelysning eller ojämna skuggor",
+      "Gör ofta att alla foton ser likadana och överskärpta ut",
+      "Saknar semantisk kontroll över ljusets riktning"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Användaromdömen",
+    "title": "Vad kreatörer säger om vår AI fotoförbättrare",
+    "subtitle": "Ärlig återkoppling från porträttfotografer, matmarknadsförare och arkitektstudior.",
+    "items": [
+      {
+        "quote": "Vår fotografering av kustvillan i mulet väder såg helt livlös ut direkt ur kameran. En enda skymningsförbättring tände interiörglaset och sparade en ny flygresa för omtagning.",
+        "author": "Claire Henderson",
+        "role": "Marknadschef inom arkitektur",
+        "workflow": "Mulet dagsljus till skymningston"
+      },
+      {
+        "quote": "Kafébelysningen gav alltid vår vita keramik ett murrigt gulstick. Att korrigera vitbalansen och samtidigt hålla croissanten frasigt gyllene tog under en minut.",
+        "author": "Mateo Alvarez",
+        "role": "Kreativ ledare, Roast & Crumb",
+        "workflow": "Vitbalans för restaurang & mat"
+      },
+      {
+        "quote": "När man skriver att ansiktsdragen ska hållas orörda och bara lyfter riktat fönsterljus kommer porträttet tillbaka som om det vore fotat med riktig studioblixt.",
+        "author": "Priya Nair",
+        "role": "Företags- och grundarfotograf",
+        "workflow": "Naturlig porträttbelysning"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Prompttips för realistisk fotoretusch",
+    "body": "Förankra alltid din prompt i vad som ska vara oförändrat — till exempel: ”Behåll personens ansikte, pose och tröja identiska; lyft mörka skuggor med varmt riktat fönsterljus och ren neutral vitbalans.”"
+  },
+  "limits": {
+    "title": "Ärliga begränsningar att känna till",
+    "points": [
+      "Molnbaserad AI-fotoförbättring använder kontokrediter per körning; använd kostnadsfria Pixel Lab på startsidan när du bara behöver manuella reglage för ljusstyrka, kontrast eller beskärning.",
+      "För dokumentära eller journalistiska bilder med strikta krav på obearbetat original rekommenderar vi enbart grundläggande manuell exponeringsjustering."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Hur skiljer sig AI fotoförbättraren från Pixel Lab?",
+      "answer": "Pixel Lab körs lokalt på din enhet med omedelbara manuella reglage (exponering, kontrast, färgtemperatur, mättnad och beskärning). AI fotoförbättraren använder generativa bildmodeller för att ljussätta om scener, korrigera färgstick och återskapa detaljer via textinstruktioner."
+    },
+    {
+      "question": "Kan jag själv välja vilken AI-modell som bearbetar mitt foto?",
+      "answer": "Ja. Modellväljaren i arbetsytan låter dig byta mellan våra bildredigeringsmodeller direkt i verktygsfältet."
+    },
+    {
+      "question": "Fungerar fotoförbättringen för både porträtt och produktbilder?",
+      "answer": "Ja. Du kan ladda upp studioporträtt, produktfoton, interiörer eller resebilder i formaten JPG, PNG eller WebP."
+    },
+    {
+      "question": "Hur undviker jag att någons ansiktsdrag ändras under förbättringen?",
+      "answer": "Ange tydligt i prompten att ansiktsstruktur, uttryck och kläder ska bevaras oförändrade medan endast ljus, exponering, färgbalans eller bakgrund justeras."
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 
 import { CreditCard, Loader2 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
 import { toast } from "sonner";
 
 import { Button } from "@/components/ui/button";
@@ -47,6 +48,8 @@ export function AnywayPricingCheckout({
   source?: string;
 }) {
   const { user, setShowSignModal } = useAppContext();
+  const locale = useLocale();
+  const t = useTranslations("pricing");
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [loading, setLoading] = useState(false);
   const attemptRef = useRef<string | undefined>(undefined);
@@ -84,7 +87,10 @@ export function AnywayPricingCheckout({
     }
     if (enabled === false) {
       toast.info(
-        "Card checkout is being activated for AffinityStudio. Your free starter AI credits are ready to use right now.",
+        t("checkout_activating", {
+          defaultMessage:
+            "Card checkout is being activated for AffinityStudio. Your free starter AI credits are ready to use right now.",
+        }),
       );
       return;
     }
@@ -112,6 +118,7 @@ export function AnywayPricingCheckout({
         body: JSON.stringify({
           product_id: productId,
           checkout_attempt_id: checkoutAttemptId,
+          locale,
         }),
       });
       const payload = (await response.json()) as CheckoutResponse;
@@ -192,8 +199,11 @@ export function AnywayPricingCheckout({
       )}
       <span>
         {loading
-          ? "Opening checkout…"
-          : buttonLabel || "Continue to Checkout"}
+          ? t("opening_checkout", { defaultMessage: "Opening checkout…" })
+          : buttonLabel ||
+            t("continue_to_checkout", {
+              defaultMessage: "Continue to Checkout",
+            })}
       </span>
       {!loading && <span translate="no">· {amount}</span>}
     </Button>

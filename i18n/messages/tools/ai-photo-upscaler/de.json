@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "KI Bild-Upscaler 4K Online — Bildqualität verbessern | AffinityStudio",
+    "description": "Bilder 2x bis 4x per KI vergrößern ohne Qualitätsverlust. AffinityStudio verbessert Bildqualität, entfernt JPEG-Artefakte und liefert gestochen scharfe 4K-Exporte im Browser."
+  },
+  "hero": {
+    "badge": "Super-Resolution-Engine",
+    "h1": "Affinity Studio — KI Bild-Upscaler 4K & Bildqualität verbessern",
+    "subtitle": "Vergrößern Sie komprimierte Web-Thumbnails, zugeschnittene Porträts und Produkt-Makros auf 4K-Schärfe – mit klaren Kanten, lesbarer Typografie und echter Fototextur."
+  },
+  "beforeAfter": {
+    "eyebrow": "Echte 4K-Super-Resolution",
+    "title": "Vorher & Nachher: Bildqualität mit Affinity Studio 4K-Upscaler verbessern",
+    "subtitle": "Ziehen Sie jeden Trenner, um stark komprimierte Ausgangsbilder mit der gestochen scharfen 4K-Detailrekonstruktion an Uhrenstahl, Porträts und Keramik zu vergleichen.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "4x Produkt-Makro",
+        "beforeLabel": "Niedrige Auflösung",
+        "afterLabel": "4K Hochskaliert",
+        "title": "Chronographen-Zifferblatt & gebürsteter Stahl",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Rekonstruiert gestochen scharfe gravierte Ziffern, gebürstete Titanfasen und feine Ledernähte aus einem blockigen 200-px-Ausschnitt."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Porträt-Schärfe",
+        "beforeLabel": "Weicher Ausschnitt",
+        "afterLabel": "4K Hochskaliert",
+        "title": "Augenglanz, Wimpern & Fischgrät-Wolle",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Schärft Augendetails, einzelne Wimpern und gewebte Wolle nach, ohne Haut wie künstliches Wachs glattzubügeln."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Textur & Druckvorstufe",
+        "beforeLabel": "Komprimiertes JPEG",
+        "afterLabel": "4K Hochskaliert",
+        "title": "Steinzeug-Glasur & rohes Leinen-Gewebe",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "Beseitigt JPEG-Kompressionsrauschen und stellt feine Keramiksprenkel sowie Leinenfäden für scharfen Retina-Shop-Zoom wieder her."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Für wen dieses Tool gedacht ist",
+    "title": "Wer mit Affinity Studio Bilder per KI auf 4K hochskaliert",
+    "subtitle": "Entwickelt für Teams, die kleine, komprimierte oder stark zugeschnittene Bilder erhalten und unter Zeitdruck knackscharfe High-DPI-Visuals liefern müssen.",
+    "personas": [
+      {
+        "badge": "Merchandising",
+        "title": "E-Commerce- & Marktplatz-Manager",
+        "description": "Shop-Teams, die kleine Lieferanten-Vorschaubilder in zoombare 2000-px+-Produktbilder verwandeln, die Amazon- und Shopify-Vorgaben erfüllen.",
+        "outcome": "Beendet Ablehnungen wegen unscharfer Zoom-Bilder in Alt-Katalogen"
+      },
+      {
+        "badge": "Druck & Verlag",
+        "title": "Print-Designer & Redaktionsstudios",
+        "description": "Layouter, die Magazinseiten, Poster und Verpackungs-Mockups aus knappen Ausschnitten oder 1K-Konzeptbildern druckreif aufbereiten.",
+        "outcome": "Liefert sauberen Mikrokontrast ohne weiße Überschärfungs-Ränder"
+      },
+      {
+        "badge": "KI-Workflows",
+        "title": "AI Art Directors & Konzept-Designer",
+        "description": "Kreative, die 1K-KI-Produktszenen und Hero-Visuals auf 4K-Webbanner skalieren und dabei Typografie und Filmkorn natürlich halten.",
+        "outcome": "Macht schnelle 1K-Entwürfe zu scharfen Retina-Widescreen-Bannern"
+      },
+      {
+        "badge": "Archiv",
+        "title": "Fotografen & Familien-Archivare",
+        "description": "Fotografen, die entfernte Tele-Ausschnitte retten, sowie Familien, die per Messenger komprimierte oder gescannte Erinnerungsfotos vor dem Rahmen aufwerten.",
+        "outcome": "Stellt klare Konturen wieder her und bewahrt echtes Filmkorn"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Bildauflösung in drei Schritten per KI verbessern",
+    "items": [
+      {
+        "number": "01",
+        "title": "Kleines, zugeschnittenes oder komprimiertes Bild laden",
+        "description": "Ziehen Sie Ihre JPG-, PNG- oder WebP-Datei in den Upscaler oben. Besonders effektiv bei 400–1200 px großen Motiven für hochauflösende Displays."
+      },
+      {
+        "number": "02",
+        "title": "KI-Super-Resolution-Detailrekonstruktion ausführen",
+        "description": "Der Upscaler entfernt zunächst JPEG-Blockartefakte und rekonstruiert feinen Mikrokontrast an Stoffen, Linsen, Metallteilen und Gesichtszügen."
+      },
+      {
+        "number": "03",
+        "title": "1:1-Kantenschärfe prüfen und herunterladen",
+        "description": "Kontrollieren Sie die feinen Details in voller Ansicht und laden Sie eine saubere 4K-Datei für Onlineshops, Hero-Banner oder Kunstdrucke herunter."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Warum Affinity Studio wählen",
+    "title": "Warum Affinity Studio beim 4K-Upscaling überzeugt",
+    "intro": "Gewöhnliches bikubisches Vergrößern zieht unscharfe Pixel nur größer, während aggressive Schärfe-Filter Wachshaut und weiße Halos erzeugen. Affinity Studio stellt authentische Fototextur wieder her.",
+    "items": [
+      {
+        "title": "Entrauscht JPEG-Kompression vor dem Vergrößern",
+        "description": "Entfernt blockige Messenger-Artefakte zuerst, damit Kompressionsfehler nicht in den fertigen 4K-Export mitvergrößert werden."
+      },
+      {
+        "title": "Natürliche Haut- und Stoff-Authentizität",
+        "description": "Erhält echte Hautporen, gewebte Fischgrät-Wolle und Keramiksprenkel statt übertriebener KI-Glättung."
+      },
+      {
+        "title": "2x bis 4x Vergrößerung in jedem Browser",
+        "description": "Nutzen Sie Cloud-GPU-Super-Resolution direkt auf Laptop oder Tablet – ganz ohne lokales VRAM oder Desktop-Upscaler-Installation."
+      },
+      {
+        "title": "Nahtlos kombinierbar mit Freistellen & Retusche",
+        "description": "Skalieren Sie kleine Produktfotos zuerst hoch und wechseln Sie im selben Studio direkt zum Hintergrund-Entferner oder KI Foto-Verbesserer."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "KI-Super-Resolution vs. klassische bikubische Vergrößerung",
+    "leftTitle": "AffinityStudio KI Upscaler",
+    "leftPoints": [
+      "Beseitigt JPEG-Kompressionsblöcke vor der Kanten-Rekonstruktion",
+      "Bewahrt echte Stoffwebung, Haarsträhnen und Metall-Glanzlichter",
+      "Läuft direkt im Browser mit sofortiger Vorschau",
+      "Ideal für 2x–4x Qualitätssteigerung bei Fotos und Design-Renderings"
+    ],
+    "rightTitle": "Standard-Vergrößerung (Bikubisch)",
+    "rightPoints": [
+      "Streckt bestehende Unschärfe und vergrößert Kompressionsartefakte mit",
+      "Erzeugt treppenförmige Diagonalen und verwaschene Textkanten",
+      "Erfordert manuelles Unscharf-Maskieren mit Risiko weißer Ränder",
+      "Nur für minimale Größenanpassungen unter 15 % geeignet"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Nutzerstimmen",
+    "title": "Das sagen Kreative zum 4K Bild-Upscaler",
+    "subtitle": "Rückmeldungen von Merchandising-Leitern, Uhrenhändlern und Art Directors aus dem produktiven Einsatz.",
+    "items": [
+      {
+        "quote": "Unser Uhrenlieferant lieferte nur 600-px-Katalogbilder. Affinity Studio hat Ziffernblatt und gebürstete Lünette so sauber wiederhergestellt, dass der Desktop-Zoom überzeugt.",
+        "author": "Oliver Grant",
+        "role": "Digital Merchandising Lead",
+        "workflow": "Luxusuhren-Katalog in 4K"
+      },
+      {
+        "quote": "Die meisten KI-Upscaler machen aus Strickware und Haut glänzendes CGI. Hier blieben Fischgrätmantel und Lichtreflexe im Auge wirklich fotografisch.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Editorial-Retuscheurin",
+        "workflow": "Rettung enger Porträt-Ausschnitte"
+      },
+      {
+        "quote": "Ich skaliere jede Woche 1K-Konzepte auf scharfe 4K-Landingpage-Banner. Kein lauter GPU-Lüfter, jedes Mal saubere PNG-Downloads.",
+        "author": "Kenji Takahashi",
+        "role": "Freier Produktdesigner",
+        "workflow": "Retina-Web-Hero-Banner"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Stark verwackelte Aufnahmen nicht blind über-skalieren",
+    "body": "KI-Upscaling glänzt bei kleinen, scharfen Bildern und JPEG-komprimierten Dateien. Bei extremer Bewegungsunschärfe oder völlig defokussierten Gesichtern kombinieren Sie das Hochskalieren mit einem behutsamen Restaurierungs-Prompt im KI Foto-Verbesserer."
+  },
+  "limits": {
+    "title": "Ehrliche Grenzen im Überblick",
+    "points": [
+      "Super-Resolution kann unlesbare mikroskopische Schrift (z. B. entfernte Kennzeichen oder 4-px-Text) nicht faktentreu erraten.",
+      "Die Ausgabe erfolgt als standardisiertes sRGB-PNG/WebP für digitale Medien und RGB-Druckworkflows."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie stark kann Affinity Studio mein Foto vergrößern?",
+      "answer": "Je nach Ausgangsauflösung lassen sich Fotos sauber um das 2- bis 4-Fache bis hin zu hochauflösenden 4K-Displaymaßen vergrößern."
+    },
+    {
+      "question": "Lässt das KI-Upscaling Haut zu glatt oder künstlich wirken?",
+      "answer": "Unsere Pipeline zielt auf Kompressionsbereinigung und Kantenschärfe statt auf übertriebene Beauty-Filter, sodass natürliches Korn und Hauttextur erhalten bleiben."
+    },
+    {
+      "question": "Soll ich den Hintergrund vor oder nach dem Hochskalieren entfernen?",
+      "answer": "Bei sehr kleinen Bildern (< 600 px) empfiehlt sich zuerst das Hochskalieren, damit der Hintergrund-Entferner schärfere Objektkanten erkennt."
+    },
+    {
+      "question": "Kann ich alte gescannte Familienfotos hochskalieren?",
+      "answer": "Ja. Scannen Sie mit der höchsten nativen optischen DPI-Auflösung und nutzen Sie anschließend den Upscaler oder KI Foto-Verbesserer gegen weiches Korn und Schleier."
+    }
+  ]
+}

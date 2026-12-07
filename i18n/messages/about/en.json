@@ -48,5 +48,15 @@
         "Any references to desktop creative suites on comparison tables are strictly descriptive so creators can pick the right environment for RGB web editing versus desktop CMYK print workflows."
       ]
     }
-  ]
+  ],
+  "ui": {
+    "breadcrumbHome": "Home",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "About",
+    "heroImageAlt": "Affinity Studio independent browser darkroom architecture",
+    "atAGlance": "At a Glance",
+    "ctaTitle": "Ready to test the browser workbench?",
+    "ctaSubtitle": "Open Pixel Lab or run a prompt edit with zero desktop setup.",
+    "ctaButton": "Open Affinity Studio"
+  }
 }

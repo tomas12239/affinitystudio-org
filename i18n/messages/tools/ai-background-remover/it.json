@@ -1,0 +1,194 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "Rimuovere Sfondo Immagine IA Online — PNG Trasparente | AffinityStudio",
+    "description": "Scontorna ritratti, capelli ricci e prodotti con bordi alfa nitidi usando AffinityStudio per rimuovere sfondo immagine IA online. PNG trasparenti subito nel browser."
+  },
+  "hero": {
+    "badge": "Studio Scontorno Alfa",
+    "h1": "Affinity Studio — Rimuovere Sfondo Immagine IA Online",
+    "subtitle": "Separa ritratti, capelli ricci, flaconi in vetro e prodotti commerciali da sfondi affollati in un solo passaggio, poi esporta PNG trasparenti puliti direttamente dal browser."
+  },
+  "beforeAfter": {
+    "eyebrow": "Risultati reali di scontorno",
+    "title": "Guarda i risultati reali Prima e Dopo per togliere lo sfondo alle foto con Affinity Studio",
+    "subtitle": "Trascina il divisore su ogni esempio per verificare la precisione del canale alfa attorno a calzature, capelli ricci in controluce e flaconi in vetro ambrato.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "Calzature E-Commerce",
+        "beforeLabel": "Banco da lavoro",
+        "afterLabel": "PNG trasparente",
+        "title": "Da banco da lavoro affollato a scontorno prodotto nitido",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Elimina attrezzi, scaffali e pareti in mattoni rispettando la trama in mesh e le suole in gomma, così la sneaker è pronta per qualsiasi banner e-commerce."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Scontorno Capelli e Ritratti",
+        "beforeLabel": "Strada con caffè",
+        "afterLabel": "PNG trasparente",
+        "title": "Rimuovere sfondo da ritratti con capelli ricci su bokeh fitto",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Conserva i riccioli illuminati in controluce e i revers in lana sartoriale ripulendo con naturalezza le strade affollate sullo sfondo."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Vetro e Cosmetica",
+        "beforeLabel": "Piano bagno",
+        "afterLabel": "PNG trasparente",
+        "title": "Separazione alfa per flacone di profumo sfaccettato",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "Scontorna profili netti in vetro e tappi in ottone spazzolato separandoli in pochi secondi da specchi, asciugamani e vasetti."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Chi usa questo strumento",
+    "title": "Chi usa Affinity Studio per scontornare immagini con l'IA",
+    "subtitle": "Progettato per chi pubblica immagini pulite ogni giorno e non può dedicare 15 minuti di tracciato manuale con lo strumento penna a ogni fotografia.",
+    "personas": [
+      {
+        "badge": "E-Commerce",
+        "title": "Venditori Shopify, Amazon ed Etsy",
+        "description": "Gestori di negozi online e cataloghi che fotografano i nuovi arrivi sul tavolo di lavoro e devono scontornare prodotti per e-commerce conformi ai marketplace.",
+        "outcome": "Pubblica gallerie SKU su fondo bianco o brandizzato in pochi minuti"
+      },
+      {
+        "badge": "Fotografia",
+        "title": "Fotografi di ritratti e foto aziendali",
+        "description": "Fotografi in studio e in esterno che uniformano i ritratti del team scattati in uffici diversi su un unico fondale coerente.",
+        "outcome": "Mantiene le ciocche sottili naturali senza fastidiosi aloni bianchi"
+      },
+      {
+        "badge": "Design",
+        "title": "Brand designer e social media manager",
+        "description": "Creativi che realizzano copertine YouTube, caroselli pubblicitari, lookbook e presentazioni e cercano soggetti in PNG trasparente immediati.",
+        "outcome": "Inserisce asset con trasparenza pulita direttamente in Figma o Canva"
+      },
+      {
+        "badge": "Rivendita e Retail",
+        "title": "Reseller di sneaker, moda e vintage",
+        "description": "Venditori indipendenti che mettono in vendita calzature, borse e pezzi da collezione da casa senza dover allestire una sala posa permanente.",
+        "outcome": "Trasforma foto scattate in casa in immagini da catalogo pulite"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Come rimuovere lo sfondo da un'immagine in tre passaggi",
+    "items": [
+      {
+        "number": "01",
+        "title": "Carica una foto JPG, PNG o WebP",
+        "description": "Trascina una foto prodotto, un ritratto o una grafica nel canvas qui sopra. Un buon contrasto di luce lungo i contorni assicura una maschera alfa ancora più precisa."
+      },
+      {
+        "number": "02",
+        "title": "Verifica capelli, vetro e contorni del soggetto",
+        "description": "La nostra pipeline di scontorno nel browser separa il soggetto in primo piano da ambienti complessi mantenendo morbidezza e naturalezza sui bordi."
+      },
+      {
+        "number": "03",
+        "title": "Scarica il PNG trasparente o cambia scena",
+        "description": "Salva un vero file PNG con canale alfa per cataloghi e presentazioni, oppure porta il soggetto scontornato nell'editor Affinity Studio per creare un nuovo fondale."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Perché scegliere Affinity Studio",
+    "title": "Perché scegliere Affinity Studio per togliere lo sfondo alle foto",
+    "intro": "Le app generiche di scontorno tagliano via le ciocche più fini o lasciano contorni seghettati attorno ai tessuti scuri. Affinity Studio unisce scontorno alfa preciso e flusso di lavoro immediato nel browser.",
+    "items": [
+      {
+        "title": "Sfumatura alfa reale su capelli e tessuti",
+        "description": "Le transizioni morbide preservano riccioli, colletti in pelliccia e trame tessili invece di creare maschere binarie rigide e dentellate."
+      },
+      {
+        "title": "Zero filigrane sulle esportazioni trasparenti",
+        "description": "Scarica file PNG trasparenti puliti, pronti per vetrine commerciali, creatività pubblicitarie e presentazioni per i clienti."
+      },
+      {
+        "title": "Passaggio diretto alla creazione di scene IA",
+        "description": "Continua a lavorare nella stessa scheda del browser quando vuoi appoggiare la sneaker o il flacone scontornato su pietra, lino o un set con luce da studio."
+      },
+      {
+        "title": "Nessun plugin desktop né configurazione GPU",
+        "description": "Funziona in modo fluido su Chrome, Safari, Firefox ed Edge su qualsiasi portatile senza installare suite pesanti da vari gigabyte."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Scontorno IA nel browser vs tracciato manuale con strumento penna",
+    "leftTitle": "Scontorno Browser AffinityStudio",
+    "leftPoints": [
+      "Genera un canale alfa PNG trasparente in pochi secondi",
+      "Gestisce con pulizia ciocche di capelli sottili e bordi morbidi",
+      "Zero software desktop da scaricare né configurazioni driver GPU",
+      "Passaggio immediato alla sostituzione sfondo con l'IA"
+    ],
+    "rightTitle": "Mascheratura manuale con tracciati desktop",
+    "rightPoints": [
+      "Richiede da 5 a 20 minuti di tracciato Bézier accurato per ogni foto",
+      "Resta preferibile quando per la stampa servono tracciati vettoriali al pixel",
+      "Richiede licenza locale di una suite creativa e workstation dedicata",
+      "Più indicata per lavori di packaging stampato su misura"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Recensioni utenti",
+    "title": "Cosa dicono i creator del nostro strumento per rimuovere lo sfondo IA",
+    "subtitle": "Esperienze reali di gestori catalogo, ritoccatori di ritratti e brand designer che scontornano foto nel browser.",
+    "items": [
+      {
+        "quote": "Abbiamo caricato quaranta varianti colore di calzature scattate sul banco del laboratorio e avevamo i PNG trasparenti pronti per Shopify prima di pranzo. I bordi della suola sono rimasti nitidissimi.",
+        "author": "Hannah Lindqvist",
+        "role": "Fondatrice, Nordic Sole Studio",
+        "workflow": "Scontorno calzature e-commerce"
+      },
+      {
+        "quote": "I capelli ricci sono quasi sempre il punto in cui gli strumenti online cedono. Affinity Studio ha preservato i riccioli in controluce permettendomi di uniformare il team remoto su un fondale antracite pulito.",
+        "author": "Devon Brooks",
+        "role": "Fotografo di brand",
+        "workflow": "Uniformazione ritratti aziendali"
+      },
+      {
+        "quote": "Preparo le presentazioni di campagna su un Chromebook in viaggio. Poter scontornare flaconi di profumo in vetro senza aprire una suite desktop ci ha fatto risparmiare due ore sul brief di lancio.",
+        "author": "Camila Ortega",
+        "role": "Senior Visual Designer",
+        "workflow": "Presentazioni e pitch di campagna"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Consiglio per vetri traslucidi e superfici riflettenti",
+    "body": "Il vetro trasparente e il fumo sottile lasciano trasparire i colori dello sfondo attraverso il materiale stesso. Per flaconi molto riflettenti, fotografa prima davanti a una parete grigio neutro, scontorna qui la silhouette e rifinisci i riflessi in Migliora Foto IA."
+  },
+  "limits": {
+    "title": "Limiti chiari da tenere presenti",
+    "points": [
+      "Il formato di esportazione è PNG trasparente RGB; non vengono esportati tracciati vettoriali SVG né tracciati di ritaglio TIFF in CMYK.",
+      "Immagini a risoluzione molto bassa (< 300 px di larghezza) o fortemente mosse possono lasciare bordi morbidi: esegui prima l'upscale 4K per contorni più netti."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Affinity Studio mantiene la vera trasparenza quando rimuove lo sfondo?",
+      "answer": "Sì. Le aree rimosse vengono salvate con un reale canale alfa trasparente in formato PNG, così puoi sovrapporre il soggetto a qualsiasi colore o layout grafico."
+    },
+    {
+      "question": "Posso sostituire lo sfondo rimosso con una scena da studio personalizzata?",
+      "answer": "Sì. Passa allo spazio di lavoro Editor Foto IA in homepage, carica il soggetto scontornato e descrivi esattamente la superficie e l'illuminazione desiderate."
+    },
+    {
+      "question": "Viene aggiunta una filigrana sugli scontorni PNG trasparenti?",
+      "answer": "Nessuna filigrana promozionale viene applicata sulle esportazioni standard dello strumento di rimozione sfondo nel browser."
+    },
+    {
+      "question": "Quali dimensioni di immagine offrono lo scontorno più pulito?",
+      "answer": "Le fotografie tra 800 px e 4000 px sul lato lungo in formato JPG, PNG o WebP garantiscono i bordi più precisi per capelli e prodotti."
+    }
+  ]
+}

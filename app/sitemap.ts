@@ -1,13 +1,28 @@
 import { MetadataRoute } from "next";
-import { BASE_URL } from "@/lib/seo";
+import { locales } from "@/i18n/locale";
+import { buildCanonical, buildHreflang } from "@/lib/seo";
 import { PHASE_ONE_PUBLIC_PATHS } from "@/lib/phase-one-routes";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = BASE_URL.replace(/\/+$/, "");
+// Authoritative release date of current 15-locale static & localized content
+const CONTENT_LAST_MODIFIED = "2026-12-07";
 
-  // Do not emit lastModified until it can be sourced from reliable content
-  // modification data. An inaccurate date is worse than omitting the field.
-  return PHASE_ONE_PUBLIC_PATHS.map((pathname) => ({
-    url: `${baseUrl}${pathname === "/" ? "" : pathname}/`,
-  }));
+export default function sitemap(): MetadataRoute.Sitemap {
+  const entries: MetadataRoute.Sitemap = [];
+
+  for (const pathname of PHASE_ONE_PUBLIC_PATHS) {
+    const cleanPath = pathname === "/" ? "" : pathname;
+    const languages = buildHreflang(cleanPath);
+
+    for (const locale of locales) {
+      entries.push({
+        url: buildCanonical(locale, cleanPath),
+        lastModified: CONTENT_LAST_MODIFIED,
+        alternates: {
+          languages,
+        },
+      });
+    }
+  }
+
+  return entries;
 }

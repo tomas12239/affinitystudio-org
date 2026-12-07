@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Cennik Affinity Studio — Darmowy Start i Plany Pro",
+    "description": "Porównaj darmowe narzędzia w przeglądarce, miesięczne lub roczne plany Pro oraz jednorazowe pakiety kredytów w Affinity Studio. Przejrzyste ceny bez zobowiązań."
+  },
+  "hero": {
+    "badge": "Przejrzyste rozliczenia pracowni",
+    "h1": "Prosty cennik edytora zdjęć AI Affinity Studio",
+    "subtitle": "Zacznij od darmowego Pixel Lab w przeglądarce i startowych kredytów, a dopiero przy większej liczbie zleceń wybierz plan cykliczny lub jednorazowy pakiet kredytów."
+  },
+  "guarantees": [
+    {
+      "title": "Jasne naliczanie kredytów",
+      "description": "Każda edycja AI w chmurze pokazuje dokładny koszt w kredytach przed kliknięciem start — zero ukrytych dopłat."
+    },
+    {
+      "title": "Anulowanie w każdej chwili",
+      "description": "Zarządzaj subskrypcją lub wyłącz odnawianie jednym kliknięciem prosto z zakładki Moja subskrypcja."
+    },
+    {
+      "title": "Prawa do użytku komercyjnego",
+      "description": "Płatne eksporty są czyste i pozbawione znaku wodnego — gotowe do sklepów, kampanii klientów i publikacji w sieci."
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Strona główna",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Cennik",
+    "ledgerAriaLabel": "Przegląd rozliczania kredytów pracowni",
+    "ledgerImageAlt": "Przejrzyste rozliczanie kredytów i cennik roczny Affinity Studio",
+    "guaranteesAriaLabel": "Gwarancje rozliczeniowe"
+  }
+}

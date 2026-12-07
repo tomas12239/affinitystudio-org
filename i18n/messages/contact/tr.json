@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Affinity Studio Destek ve Faturalandırma İletişimi",
+    "description": "Hesap erişimi, ödeme veya iade talepleri, teknik hata bildirimleri ve gizlilik başvuruları için support@affinitystudio.org adresinden AffinityStudio desteğine ulaşın."
+  },
+  "hero": {
+    "badge": "Doğrudan İnsan Desteği",
+    "h1": "Affinity Studio Destek ile İletişime Geçin",
+    "subtitle": "Hesabınız, kredileriniz, ödeme makbuzlarınız veya belirli bir fotoğraf düzenlemesi hakkında sorunuz mu var? Destek ekibimize doğrudan yazın, bir iş günü içinde dönüş yapalım."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "Pazartesi – Cuma, 09:00 – 18:00 UTC (iş günlerinde genellikle 24 saat içinde yanıt).",
+  "channels": [
+    {
+      "title": "Faturalandırma, Krediler ve İade Talepleri",
+      "tag": "Öncelikli Ödeme",
+      "description": "Fatura makbuzu, abonelik yenileme desteği veya iade incelemesi mi gerekiyor? Kredi defterinizi hemen doğrulayabilmemiz için giriş yaptığınız hesap e-postasını, sipariş numaranızı ve satın alma tarihini paylaşın.",
+      "actionHint": "Konu satırı ipucu: Faturalandırma / Sipariş #<numara>"
+    },
+    {
+      "title": "Teknik Sorunlar ve Başarısız İşlemler",
+      "tag": "Mühendislik Masası",
+      "description": "Bir görsel yüklemesi takıldıysa, arka plan dekupe kenarı kaçırdıysa veya tarayıcı sekmesi hata verdiyse kullandığınız tarayıcı sürümünü (Chrome, Safari, Firefox, Edge), yaklaşık UTC saatini ve aracın URL adresini ekleyin.",
+      "actionHint": "Konu satırı ipucu: Teknik Sorun — <araç adı>"
+    },
+    {
+      "title": "Gizlilik, Veri Silme ve Telif Hakkı",
+      "tag": "Güven ve Uyumluluk",
+      "description": "Hesap silme talebinde bulunmak, GDPR veya CCPA kapsamında kişisel verilerinizi dışa aktarmak ya da barındırılan içerik hakkında telif hakkı / DMCA bildirimi iletmek için ilgili hesap veya içeriği net biçimde belirterek support@affinitystudio.org adresine yazın.",
+      "actionHint": "Konu satırı ipucu: Gizlilik Talebi veya Yasal Bildirim"
+    }
+  ],
+  "checklistTitle": "Talebinizi tek yanıtta çözebilmemiz için eklemeniz gerekenler",
+  "checklistItems": [
+    "AffinityStudio'ya giriş yapmak için kullandığınız tam Google hesabı e-posta adresi.",
+    "Kullandığınız sayfa veya araç (Yapay Zeka Foto Düzenleyici, Arka Plan Silme, Nesne Silme, 4K Netleştirme veya Fiyatlandırma).",
+    "Ödeme soruları için: satın alma tarihi, plan veya kredi paketi adı ve Siparişlerim sayfasındaki sipariş numarası.",
+    "Görsel veya yükleme hataları için: dosya formatı (JPG/PNG/WebP), yaklaşık dosya boyutu ve masaüstü mü mobil mi kullandığınız."
+  ],
+  "ui": {
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "İletişim",
+    "heroImageAlt": "Affinity Studio doğrudan destek kanalları ve yanıt süresi",
+    "channelsTitle": "Destek taleplerini nasıl yönlendiriyoruz",
+    "quickLinksTitle": "Hızlı politika ve ödeme bağlantıları",
+    "quickLinksBody": "7 günlük iade süremizi, gizlilik ve veri silme koşullarımızı veya abonelik paketlerini mi arıyorsunuz? Yazmadan önce ilgili sayfayı doğrudan inceleyebilirsiniz.",
+    "pricingLink": "Fiyatlandırma ve Krediler",
+    "refundLink": "İade Politikası",
+    "privacyLink": "Gizlilik Politikası",
+    "termsLink": "Kullanım Koşulları"
+  }
+}

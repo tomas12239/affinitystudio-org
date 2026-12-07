@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "Mejorar Calidad y Aumentar Resolución de Imagen 4K IA | AffinityStudio",
+    "description": "Mejora la calidad de imagen IA 4K y amplía fotos 2x o 4x sin bordes borrosos en AffinityStudio. Recupera nitidez para tiendas online, banners e impresión sin instalar software."
+  },
+  "hero": {
+    "badge": "Motor de superresolución 4K",
+    "h1": "Mejorar Calidad y Aumentar Resolución de Imagen 4K IA",
+    "subtitle": "Amplía miniaturas borrosas, recortes de retrato y fotos macro de producto hasta claridad 4K manteniendo bordes nítidos, tipografía legible y textura fotográfica auténtica."
+  },
+  "beforeAfter": {
+    "eyebrow": "Resultados reales de superresolución",
+    "title": "Antes y después al mejorar calidad de imagen IA 4K en Affinity Studio",
+    "subtitle": "Desliza cada comparador para ver cómo recuperamos detalle 4K desde entradas comprimidas en acero de relojería, retratos y cerámica artesanal.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "Macro comercial 4x",
+        "beforeLabel": "Entrada baja res.",
+        "afterLabel": "Mejorado a 4K",
+        "title": "Recuperación de esfera de cronógrafo y acero cepillado",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Reconstruye numerales grabados muy nítidos, biseles de titanio cepillado y costuras de cuero desde un recorte pixelado de 200 px."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Nitidez de retrato",
+        "beforeLabel": "Recorte blando",
+        "afterLabel": "Mejorado a 4K",
+        "title": "Brillo en el iris, pestañas y lana en espiga",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Aumenta la nitidez de ojos, pestañas individuales y tejido de lana sin alisar la piel ni dejar aspecto de cera."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Textura e impresión",
+        "beforeLabel": "JPEG comprimido",
+        "afterLabel": "Mejorado a 4K",
+        "title": "Esmalte moteado de gres y trama de lino crudo",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "Elimina el ruido de compresión JPEG y restaura el moteado fino de la cerámica y las fibras del mantel para zoom en pantallas retina."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Quién usa esta herramienta",
+    "title": "Quién usa Affinity Studio para mejorar calidad de imagen IA 4K",
+    "subtitle": "Creado para equipos que reciben fotos pequeñas, comprimidas o muy recortadas y deben publicar visuales nítidos en alta resolución con plazos ajustados.",
+    "personas": [
+      {
+        "badge": "Catálogo",
+        "title": "Responsables de e-commerce y marketplaces",
+        "description": "Equipos que amplían miniaturas pequeñas de proveedores a imágenes de más de 2000 px listas para el zoom de Amazon y Shopify.",
+        "outcome": "Evita rechazos por baja resolución en catálogos antiguos"
+      },
+      {
+        "badge": "Impresión y editorial",
+        "title": "Diseñadores de imprenta y estudios editoriales",
+        "description": "Maquetadores que preparan revistas, pósteres y mockups de packaging a partir de recortes cerrados o bocetos IA de 1K.",
+        "outcome": "Microcontraste limpio listo para imprimir sin halos blancos"
+      },
+      {
+        "badge": "Flujos IA",
+        "title": "Directores de arte y creadores de conceptos IA",
+        "description": "Diseñadores que amplían escenas generadas en 1K hasta banners 4K conservando la legibilidad y el grano superficial natural.",
+        "outcome": "Convierte borradores 1K en cabeceras 4K nítidas"
+      },
+      {
+        "badge": "Archivo",
+        "title": "Fotógrafos y archivos familiares",
+        "description": "Fotógrafos que rescatan recortes lejanos con teleobjetivo y familias que mejoran fotos antiguas escaneadas o comprimidas por mensajería.",
+        "outcome": "Recupera contornos claros respetando el grano original"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Cómo aumentar la resolución de una foto en tres pasos",
+    "items": [
+      {
+        "number": "01",
+        "title": "Sube una imagen pequeña, recortada o comprimida",
+        "description": "Arrastra tu archivo JPG, PNG o WebP al lienzo superior. Funciona especialmente bien en fotos de 400 px a 1200 px pensadas para pantallas de alta densidad."
+      },
+      {
+        "number": "02",
+        "title": "Ejecuta la recuperación de detalle por superresolución",
+        "description": "El motor limpia los bloques de compresión JPEG y reconstruye microcontraste nítido en tejidos, ópticas, metales y rasgos faciales."
+      },
+      {
+        "number": "03",
+        "title": "Inspecciona al 100% y descarga en 4K",
+        "description": "Comprueba la claridad de los bordes finos y descarga tu imagen en alta resolución sin marca de agua para tiendas online, banners o copias impresas."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Por qué elegir Affinity Studio",
+    "title": "Por qué elegir Affinity Studio para mejorar calidad de imagen IA 4K",
+    "intro": "El redimensionado bicúbico clásico solo agranda píxeles borrosos, mientras que los filtros agresivos pintan piel plástica y halos duros. Affinity Studio devuelve textura fotográfica real.",
+    "items": [
+      {
+        "title": "Limpia la compresión JPEG antes de ampliar",
+        "description": "Elimina primero los bloques y artefactos de mensajería para que el ruido no se amplifique al exportar a 4K."
+      },
+      {
+        "title": "Autenticidad en piel y tejidos",
+        "description": "Conserva poros naturales, lana en espiga y motas de cerámica artesanal en vez de sobrealisar la escena."
+      },
+      {
+        "title": "Ampliación 2x y 4x desde cualquier navegador",
+        "description": "Aprovecha superresolución GPU en la nube desde portátil o tableta sin VRAM local ni programas de escritorio."
+      },
+      {
+        "title": "Encaja con recorte de fondo y retoque IA",
+        "description": "Aumenta primero la resolución de fotos pequeñas y pasa enseguida a Quitar fondo IA o Mejorar fotos online en el mismo estudio."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Superresolución IA 4K frente a ampliación bicúbica clásica",
+    "leftTitle": "Mejora de calidad 4K AffinityStudio",
+    "leftPoints": [
+      "Elimina bloques de compresión JPEG antes de reconstruir bordes nítidos",
+      "Conserva la trama textil, hebras de cabello y brillos metálicos",
+      "Funciona directo en el navegador con vista previa inmediata",
+      "Ideal para ampliaciones 2x–4x en fotografía y renders"
+    ],
+    "rightTitle": "Ampliación bicúbica estándar",
+    "rightPoints": [
+      "Estira el desenfoque existente y agranda el ruido de compresión",
+      "Genera diagonales dentadas y contornos de texto borrosos",
+      "Exige máscaras de enfoque manuales que añaden halos blancos",
+      "Solo aceptable para pequeños ajustes inferiores al 15%"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opiniones de usuarios",
+    "title": "Qué dicen los creadores sobre nuestra mejora de calidad 4K IA",
+    "subtitle": "Comentarios reales de responsables de catálogo, relojerías y directores de arte que amplían imágenes de producción.",
+    "items": [
+      {
+        "quote": "El proveedor de relojes solo nos envió miniaturas de 600 px. Affinity Studio devolvió los números de la esfera y el acero cepillado con claridad suficiente para el zoom de tienda.",
+        "author": "Oliver Grant",
+        "role": "Responsable de merchandising digital",
+        "workflow": "Catálogo de relojes en 4K"
+      },
+      {
+        "quote": "Casi todas las herramientas IA convierten la lana y la piel en plástico brillante. Aquí el abrigo de espiga y los reflejos de los ojos se ven totalmente fotográficos.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Retocadora editorial",
+        "workflow": "Recuperación de recortes de retrato"
+      },
+      {
+        "quote": "Lo uso cada semana para llevar conceptos de 1K hasta banners 4K sin ruido de ventiladores en el portátil y con descargas PNG limpias.",
+        "author": "Kenji Takahashi",
+        "role": "Diseñador de producto independiente",
+        "workflow": "Banners web retina"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Evita sobre-ampliar tomas muy movidas",
+    "body": "La superresolución IA brilla en fotos nítidas pero pequeñas o comprimidas en JPEG. Si una foto está muy trepidada o totalmente fuera de foco, combínala con una restauración suave por prompt en Mejorar fotos online IA."
+  },
+  "limits": {
+    "title": "Límites reales que conviene conocer",
+    "points": [
+      "La superresolución no puede inventar con exactitud texto microscópico ilegible (como matrículas lejanas o rótulos de 4 px).",
+      "Los archivos se entregan en PNG/WebP sRGB estándar para flujos digitales y de impresión RGB."
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cuánto puede aumentar Affinity Studio la resolución de mi foto?",
+      "answer": "Según la resolución inicial, puedes ampliar imágenes con claridad 2x o 4x hasta dimensiones 4K listas para pantallas de alta definición."
+    },
+    {
+      "question": "¿Mejorar la calidad con IA dejará la piel demasiado lisa o artificial?",
+      "answer": "Nuestro motor prioriza limpiar la compresión y definir los bordes en lugar de aplicar suavizados agresivos, conservando el grano y la textura natural de la piel."
+    },
+    {
+      "question": "¿Conviene quitar el fondo antes o después de aumentar la resolución?",
+      "answer": "En imágenes muy pequeñas (< 600 px), aumenta primero la resolución a 4K para que la herramienta de quitar fondo trace bordes mucho más precisos."
+    },
+    {
+      "question": "¿Puedo mejorar fotos familiares antiguas escaneadas?",
+      "answer": "Sí. Escanea con la máxima resolución óptica disponible y utiliza nuestra herramienta 4K o Mejorar fotos online IA para limpiar velo y compresión."
+    }
+  ]
+}

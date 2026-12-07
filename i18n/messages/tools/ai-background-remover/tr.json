@@ -1,0 +1,194 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "Yapay Zeka Arka Plan Silme & Kaldırma Online — Şeffaf PNG | AffinityStudio",
+    "description": "AffinityStudio ile online fotoğraf arka plan kaldırma ve dekupe: saç teli, portre ve e-ticaret ürün fotoğrafı arka plan silme yapay zeka aracıyla şeffaf PNG alın."
+  },
+  "hero": {
+    "badge": "Şeffaf Dekupe Stüdyosu",
+    "h1": "Affinity Studio — Yapay Zeka Arka Plan Silme & Kaldırma",
+    "subtitle": "Portreleri, kıvırcık saç tellerini, cam şişeleri ve e-ticaret ürün fotoğraflarını tek adımda dağınık arka planlardan ayırın; temiz şeffaf PNG dosyalarını doğrudan tarayıcınızdan indirin."
+  },
+  "beforeAfter": {
+    "eyebrow": "Gerçek Dekupe Sonuçları",
+    "title": "Affinity Studio Arka Plan Silme Öncesi ve Sonrası Sonuçlarını Görün",
+    "subtitle": "Ayakkabı kenarları, kıvırcık portre saçları ve yansımalı kehribar cam şişelerdeki gerçek şeffaf PNG dekupe kalitesini incelemek için ayırıcıyı kaydırın.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "E-Ticaret Ayakkabı",
+        "beforeLabel": "Atölye Sahnesi",
+        "afterLabel": "Şeffaf PNG",
+        "title": "Dağınık Tezgahtan Temiz Ürün Dekupesine",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Örgü yüzey ve kauçuk taban etrafındaki aletleri, rafları ve tuğla duvarı tertemiz ayırarak spor ayakkabıyı her mağaza banner'ına hazır hale getirir."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Saç Teli ve Portre Dekupe",
+        "beforeLabel": "Kafe Sokağı",
+        "afterLabel": "Şeffaf PNG",
+        "title": "Yoğun Bokeh Önünde Kıvırcık Saç Dekupesi",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Kalabalık Avrupa sokağı arka planını tamamen temizlerken arkadan ışık alan ince saç tellerini ve yün ceket yakalarını yumuşak geçişle korur."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Cam ve Kozmetik",
+        "beforeLabel": "Makyaj Masası",
+        "afterLabel": "Şeffaf PNG",
+        "title": "Kesimli Parfüm Şişesi Şeffaf Arka Plan Kaldırma",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "Keskin cam omuzları ve fırçalanmış pirinç kapağı saniyeler içinde aynalardan, havlulardan ve bakım kavanozlarından ayırır."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Bu Aracı Kimler Kullanıyor",
+    "title": "Affinity Studio Arka Plan Kaldırma Aracını Kimler Kullanıyor",
+    "subtitle": "Her fotoğraf için 15 dakika elle kalem aracıyla çizim yapacak vakti olmayan, her gün temiz görsel teslim eden ekipler için tasarlandı.",
+    "personas": [
+      {
+        "badge": "E-Ticaret",
+        "title": "Trendyol, Shopify, Amazon ve Etsy Satıcıları",
+        "description": "Yeni stoklarını masa üstünde veya atölyede çeken mağaza sahipleri ve katalog ekipleri, hızlı e-ticaret ürün fotoğrafı arka plan kaldırma için kullanıyor.",
+        "outcome": "Dakikalar içinde pazaryerine uygun beyaz veya markalı ürün galerileri"
+      },
+      {
+        "badge": "Fotoğrafçılık",
+        "title": "Kurumsal Portre ve Vesikalık Fotoğrafçıları",
+        "description": "Farklı ofislerde çekilen ekip portrelerini tek bir tutarlı kurumsal fon rengi üzerinde birleştiren stüdyo ve saha fotoğrafçıları.",
+        "outcome": "Beyaz hale bırakmadan doğal saç teli ve portre dekupe şeffaf PNG"
+      },
+      {
+        "badge": "Tasarım",
+        "title": "Marka ve Sosyal Medya Tasarımcıları",
+        "description": "YouTube kapakları, reklam karuselleri, lookbook ve sunum slaytları için anında şeffaf PNG öznelere ihtiyaç duyan kreatif tasarımcılar.",
+        "outcome": "Temiz alfa kanallı görselleri doğrudan Figma veya Canva'ya sürükleyin"
+      },
+      {
+        "badge": "İkinci El ve Perakende",
+        "title": "Sneaker, Giyim ve Vintage Satıcıları",
+        "description": "Sonsuz fonlu stüdyo kiralamadan ev ortamında çektiği ayakkabı, çanta ve koleksiyon ürünlerini listeleyen bağımsız satıcılar.",
+        "outcome": "Gündelik oda fotoğraflarını profesyonel katalog karelerine dönüştürür"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Üç adımda fotoğraf arka planı nasıl kaldırılır",
+    "items": [
+      {
+        "number": "01",
+        "title": "JPG, PNG veya WebP fotoğrafınızı yükleyin",
+        "description": "Ürün fotoğrafını, portreyi veya grafiği yukarıdaki çalışma alanına sürükleyin. Kenarlarda net ışık kontrastı en keskin dekupe maskesini verir."
+      },
+      {
+        "number": "02",
+        "title": "Saç, cam ve ürün kenarlarını kontrol edin",
+        "description": "Tarayıcı tabanlı dekupe motorumuz ön plandaki özneyi karmaşık oda ve stüdyo arka planlarından ayırırken kenar yumuşaklığını doğal tutar."
+      },
+      {
+        "number": "03",
+        "title": "Şeffaf PNG indirin veya yeni arka plan oluşturun",
+        "description": "Mağaza listeleri ve sunumlar için gerçek alfa kanallı şeffaf PNG indirin ya da dekupe özneyi Affinity Studio'ya taşıyıp özel stüdyo sahnesi kurgulayın."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Neden Affinity Studio",
+    "title": "Arka Plan Silme ve Dekupe İçin Neden Affinity Studio",
+    "intro": "Sıradan tek tık arka plan silme uygulamaları ince saç tellerini keser ya da koyu kıyafetlerin etrafında pürüzlü beyaz çerçeve bırakır. Affinity Studio, hassas alfa dekupeyi anında tarayıcı stüdyosuyla birleştirir.",
+    "items": [
+      {
+        "title": "Saç ve kumaşta gerçek yumuşak alfa geçişi",
+        "description": "Sert testere kenarlı ikili maskeler yerine kıvırcık saçları, kürk yakaları ve dokuma kumaşları doğal geçişle korur."
+      },
+      {
+        "title": "Şeffaf PNG çıktılarında sıfır filigran",
+        "description": "Ticari mağazalar, ücretli reklam kreatifleri ve müşteri sunumları için tamamen temiz ve filigransız şeffaf PNG dosyaları indirin."
+      },
+      {
+        "title": "Yapay zeka sahne üretimine doğrudan geçiş",
+        "description": "Dekupe ettiğiniz ayakkabıyı veya parfüm şişesini taş, keten ya da stüdyo ışığı üzerine yerleştirmek istediğinizde aynı sekmeden devam edin."
+      },
+      {
+        "title": "Masaüstü eklentisi veya GPU kurulumu yok",
+        "description": "Gigabaytlarca masaüstü yazılım kurmadan herhangi bir dizüstü bilgisayarda Chrome, Safari, Firefox ve Edge içinde akıcı çalışır."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Otomatik tarayıcı yapay zeka dekupesi ve elle kalem aracıyla maskeleme",
+    "leftTitle": "AffinityStudio Tarayıcı Dekupesi",
+    "leftPoints": [
+      "Saniyeler içinde gerçek alfa kanallı şeffaf PNG oluşturur",
+      "İnce saç tellerini ve yumuşak kürk kenarlarını temizce ayırır",
+      "Program indirme veya ekran kartı sürücüsü kurulumu gerektirmez",
+      "Yapay zeka arka plan değiştirme aracına anında aktarılır"
+    ],
+    "rightTitle": "Masaüstünde Elle Yol (Pen Tool) Maskeleme",
+    "rightPoints": [
+      "Görsel başına 5–20 dakika titiz Bezier çizimi gerektirir",
+      "Matbaada piksel hassasiyetinde vektör kesim yolu zorunlu olduğunda idealdir",
+      "Yerel tasarım paketi lisansı ve güçlü iş istasyonu ister",
+      "Özel ambalaj baskı işleri için ayrılması daha verimlidir"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Kullanıcı Yorumları",
+    "title": "Üreticiler Arka Plan Kaldırma Aracımız Hakkında Ne Diyor",
+    "subtitle": "Tarayıcıda günlük dekupe yapan katalog yöneticileri, portre rötuş uzmanları ve marka tasarımcılarının gerçek iş akışı yorumları.",
+    "items": [
+      {
+        "quote": "Atölye tezgahımızda çekilen kırk yeni ayakkabı rengini yükledik ve öğle yemeğinden önce Shopify için şeffaf PNG'ler hazırdı. Taban kenarları jilet gibi temiz kaldı.",
+        "author": "Hannah Lindqvist",
+        "role": "Kurucu, Nordic Sole Studio",
+        "workflow": "E-Ticaret Ayakkabı Dekupesi"
+      },
+      {
+        "quote": "Kıvırcık saç genellikle online arka plan silme araçlarının tökezlediği yerdir. Affinity Studio arkadan aydınlanan bukleleri korudu, tüm uzaktan ekibi tek antrasit fona yerleştirdim.",
+        "author": "Devon Brooks",
+        "role": "Marka Fotoğrafçısı",
+        "workflow": "Kurumsal Ekip Portre Uyumu"
+      },
+      {
+        "quote": "Seyahat ederken kampanya sunumlarımı Chromebook üzerinde hazırlıyorum. Masaüstü yazılım açmadan cam parfüm şişelerini temizce dekupe edebilmek lansman sunumumuzda iki saat kazandırdı.",
+        "author": "Camila Ortega",
+        "role": "Kıdemli Görsel Tasarımcı",
+        "workflow": "Kampanya ve Teklif Sunumları"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Karmaşık yarı saydam cam şişeler için ipucu",
+    "body": "Şeffaf cam ve ince duman, arka plan rengini kendi yüzeyinden geçirir. Yansımalı cam ürünlerde önce nötr gri bir fon önünde çekim yapın, burada dekupeyi alın ve yansımaları Yapay Zeka Fotoğraf İyileştirme aracında cilalayın."
+  },
+  "limits": {
+    "title": "Akılda tutulması gereken dürüst sınırlar",
+    "points": [
+      "Çıktı formatı RGB şeffaf PNG'dir; vektör SVG yolları veya CMYK TIFF kesim yolları dışa aktarılmaz.",
+      "Çok düşük çözünürlüklü (< 300 px genişlikte) ve yoğun hareket bulanıklığı içeren fotoğraflarda kenarlar yumuşak kalabilir; daha keskin hatlar için önce 4K netleştirme uygulayın."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Affinity Studio yapay zeka arka plan kaldırma aracı tam şeffaflığı koruyor mu?",
+      "answer": "Evet. Silinen alanlar PNG formatında gerçek alfa şeffaflık kanalıyla kaydedilir; böylece özneyi dilediğiniz arka plan rengi veya tasarım tuvali üzerine yerleştirebilirsiniz."
+    },
+    {
+      "question": "Kaldırdığım arka planın yerine özel bir stüdyo sahnesi koyabilir miyim?",
+      "answer": "Evet. Ana sayfadaki Yapay Zeka Foto Düzenleyici çalışma alanına geçin, dekupe görselinizi yükleyin ve istediğiniz zemin ile ışık atmosferini tarif edin."
+    },
+    {
+      "question": "Şeffaf PNG dekupe çıktılarında filigran ekleniyor mu?",
+      "answer": "Hayır. Tarayıcı arka plan kaldırma aracından alınan standart şeffaf PNG çıktılarında hiçbir marka filigranı bulunmaz."
+    },
+    {
+      "question": "En temiz kenar dekupesi için hangi görsel boyutları en iyi sonucu verir?",
+      "answer": "JPG, PNG veya WebP formatında uzun kenarı 800 px ile 4000 px arasındaki fotoğraflar en temiz saç teli ve ürün siluetlerini verir."
+    }
+  ]
+}

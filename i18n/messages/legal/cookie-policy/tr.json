@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Çerez Politikası — AffinityStudio Gizlilik Kontrolleri",
+    "description": "AffinityStudio tarafından kullanılan zorunlu kimlik doğrulama, tercih ve isteğe bağlı analitik çerezleri ile onay ayarlarınızı nasıl yöneteceğinizi öğrenin."
+  },
+  "h1": "Çerez Politikası",
+  "intro": "Bu Çerez Politikası, AffinityStudio'nun (https://www.affinitystudio.org) oturumları güvenli tutmak, çalışma alanı tercihlerini hatırlamak ve bölgesel onay seçimlerinize saygı göstermek için çerezleri ve yerel tarayıcı depolamasını nasıl kullandığını açıklar.",
+  "glance": [
+    {
+      "label": "Zorunlu Çerezler",
+      "value": "Google OAuth oturum açma, CSRF koruması ve güvenli ödeme için gereklidir."
+    },
+    {
+      "label": "Tercih Depolama",
+      "value": "Stüdyo modunuzu, onay seçiminizi ve yarım kalan taslaklarınızı hatırlar."
+    },
+    {
+      "label": "İsteğe Bağlı Analitik",
+      "value": "AEA/Birleşik Krallık ziyaretçileri için açık onay verilene kadar kapalı kalır."
+    },
+    {
+      "label": "Kontrol Sizde",
+      "value": "Tercihlerinizi dilediğiniz zaman /cookie-settings/ sayfasından veya tarayıcınızdan güncelleyin."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Kesinlikle Zorunlu Çerezler",
+      "paragraphs": [
+        "Zorunlu çerezler temel güvenlik ve hesap işlevlerini yürütür — şifreli NextAuth oturum belirteçleri, CSRF doğrulama çerezleri, ödeme adımı sürekliliği ve deneme suistimali önleme buna dahildir. Editör bu çerezler olmadan oturum doğrulayamadığı ve siteler arası istek sahteciliğini engelleyemediği için giriş yaptığınızda veya ücretli özellikleri kullandığınızda zorunlu çerezler etkin kalır."
+      ]
+    },
+    {
+      "heading": "2. Çalışma Alanı Tercih Depolaması",
+      "paragraphs": [
+        "Çerez onay seçiminizi hatırlamak, oturum açma yönlendirmeleri sırasında tamamlanmamış komut taslaklarını korumak ve sayfa yenilemeleri boyunca arayüz tercihlerini tutarlı tutmak için hafif tarayıcı çerezleri ve localStorage kayıtları kullanırız."
+      ]
+    },
+    {
+      "heading": "3. İsteğe Bağlı Analitik Çerezler",
+      "paragraphs": [
+        "Yapılandırıldığında ve onay verdiğinizde, toplu analitik verileri hangi düzenleme araçlarının yavaş yüklendiğini veya hata aldığını görmemize yardımcı olur. Avrupa Ekonomik Alanı ve Birleşik Krallık'tan gelen ziyaretçilere açıkça onay vermedikleri sürece isteğe bağlı analitik betikleri asla yüklenmez."
+      ]
+    },
+    {
+      "heading": "4. Çerez Tercihlerinizi Yönetme",
+      "paragraphs": [
+        "İsteğe bağlı çerez onayınızı istediğiniz zaman Çerez Ayarları sayfamızdan (/cookie-settings/) güncelleyebilir veya geri çekebilir ya da tarayıcınızın gizlilik ayarlarından çerezleri temizleyebilirsiniz. Gizlilik sorularınız için support@affinitystudio.org adresine yazabilirsiniz."
+      ]
+    }
+  ]
+}

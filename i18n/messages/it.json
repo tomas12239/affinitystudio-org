@@ -1,0 +1,1607 @@
+{
+  "checkoutReturn": {
+    "eyebrow": "UN PICCOLO REGALO PER TE",
+    "title": "Offerta speciale riservata a te!",
+    "description": "Copia il codice sconto qui sotto e inseriscilo al checkout per ottenere il risparmio. Valido su abbonamenti mensili, annuali e pacchetti una tantum.",
+    "badge": "-10%",
+    "couponLabel": "IL TUO CODICE SCONTO",
+    "copyButton": "Copia codice sconto",
+    "copied": "Codice sconto copiato",
+    "copyFailed": "Copia non riuscita. Seleziona e copia il codice qui sopra.",
+    "continue": "Applica lo sconto e paga ora",
+    "checkoutHint": "10% di sconto sul primo pagamento. Inserisci il codice al checkout.",
+    "dismiss": "Magari più tardi",
+    "error": "Non siamo riusciti a riaprire il checkout. Riprova."
+  },
+  "my_invites": {
+    "invite_code": "Il tuo codice invito",
+    "copy_invite_link": "Copia link di invito",
+    "invite_tip": "Condividi il tuo link di invito con gli amici.",
+    "invite_balance": "Saldo premi",
+    "total_invite_count": "Inviti totali",
+    "total_paid_count": "Inviti convertiti",
+    "total_award_amount": "Premi totali",
+    "update_invite_code": "Aggiorna codice invito",
+    "update_invite_code_tip": "Scegli un codice personalizzato per il tuo link di invito.",
+    "update_invite_button": "Salva codice invito"
+  },
+  "feedback": {
+    "title": "Invia feedback",
+    "description": "Raccontaci la tua esperienza con AffinityStudio.",
+    "placeholder": "Condividi un suggerimento o segnala un problema...",
+    "rating_tip": "Com'è stata la tua esperienza?",
+    "contact_tip": "Contattaci",
+    "loading": "Invio in corso...",
+    "submit": "Invia feedback"
+  },
+  "share_creation": {
+    "button_label": "Condividi",
+    "default_message": "Ho creato questa immagine con l'IA: che te ne pare? ✨",
+    "dialog_title": "Condividi la tua creazione",
+    "dialog_description": "Invia il risultato a un amico o invitalo a provare l'editor.",
+    "close": "Chiudi",
+    "reward_eyebrow": "Premio una tantum",
+    "reward_title": "Ottieni 1 immagine gratis",
+    "reward_description": "Condividi la tua creazione per sbloccarla",
+    "reward_after_sharing": "Dopo la condivisione",
+    "reward_badge": "1 immagine gratis",
+    "preparing_link": "Preparazione del link",
+    "ready_to_share": "Pronto per la condivisione",
+    "creation_preview": "Anteprima creazione",
+    "media_image": "Immagine",
+    "media_video": "Video",
+    "message_label": "Messaggio",
+    "message_aria": "Messaggio di condivisione",
+    "share_via": "Condividi su",
+    "share_on_x": "Condividi su X",
+    "share_on_facebook": "Condividi su Facebook",
+    "share_on_whatsapp": "Condividi su WhatsApp",
+    "share_on_telegram": "Condividi su Telegram",
+    "copy_share_link": "Copia link",
+    "copy_link": "Copia link",
+    "copied": "Copiato",
+    "share_link_copied": "Link di condivisione copiato.",
+    "more_sharing_options": "Altre opzioni di condivisione",
+    "prompt_hidden": "Prompt nascosto",
+    "download_complete": "Download completato",
+    "nudge_title": "Condividi una volta. Ottieni 1 immagine gratis.",
+    "nudge_description": "Condividi questa creazione per sbloccare la tua immagine gratuita.",
+    "nudge_mobile_title": "1 immagine gratis",
+    "nudge_mobile_description": "Condividi questa creazione per sbloccare un'altra immagine gratis.",
+    "nudge_primary": "Condividi e ottieni gratis",
+    "nudge_mobile_primary": "Condividi e sblocca",
+    "not_now": "Non ora",
+    "close_share_suggestion": "Chiudi suggerimento di condivisione",
+    "prepare_failed": "Impossibile preparare il link di condivisione. Riprova.",
+    "sharing_unavailable": "Condivisione temporaneamente non disponibile. Riprova."
+  },
+  "metadata": {
+    "title": "Affinity Studio — Editor Foto IA Online e Fotoritocco IA",
+    "description": "Affinity Studio è un editor foto IA online indipendente per fotoritocco IA da prompt, pixel grading, scontorno sfondo PNG, rimozione oggetti e aumento risoluzione 4K.",
+    "keywords": "Affinity Studio, editor foto IA online, fotoritocco IA, modificare foto con IA nel browser, rimuovere sfondo immagine IA, rimuovere oggetti da foto IA, aumentare risoluzione immagine 4K IA, migliorare qualità foto IA"
+  },
+  "auth_error": {
+    "title": "Accesso non completato",
+    "description": "Google non è riuscito a completare l'accesso. Riprova: il tuo account e i tuoi crediti sono al sicuro.",
+    "retry_google": "Riprova con Google",
+    "retrying": "Apertura di Google...",
+    "back_home": "Torna alla home",
+    "error_code": "Codice errore: {code}",
+    "hint": "Se il problema persiste, chiudi le altre schede di accesso Google e riparti da questa pagina."
+  },
+  "user": {
+    "sign_in": "Accedi",
+    "sign_out": "Esci",
+    "credits": "Crediti",
+    "api_keys": "Chiavi API",
+    "my_orders": "I miei ordini",
+    "user_center": "Area personale",
+    "admin_system": "Pannello admin"
+  },
+  "header": {
+    "brand": "AffinityStudio",
+    "tools": "Strumenti Studio",
+    "studio": "Spazio di lavoro",
+    "pricing": "Prezzi",
+    "about": "Chi siamo",
+    "contact": "Contatti",
+    "startCta": "Inizia a modificare",
+    "signIn": "Accedi",
+    "credits_remaining": "{count} crediti",
+    "credits": "Crediti",
+    "get_more_credits_title": "Riscatta 30 crediti IA gratuiti",
+    "get_more_credits_desc": "Accedi per sbloccare i crediti iniziali per fotoritocco IA da prompt ed esportazioni in 4K."
+  },
+  "sign_modal": {
+    "sign_in_title": "Accedi",
+    "sign_in_description": "Accedi al tuo account",
+    "bonus_banner": "Accedi ora e ricevi crediti gratuiti!",
+    "sign_up_title": "Registrati",
+    "sign_up_description": "Crea un account",
+    "email_title": "Email",
+    "email_placeholder": "Inserisci il tuo indirizzo email",
+    "password_title": "Password",
+    "password_placeholder": "Inserisci la tua password",
+    "forgot_password": "Password dimenticata?",
+    "or": "Oppure",
+    "continue": "Continua",
+    "no_account": "Non hai ancora un account?",
+    "email_sign_in": "Accedi con Email",
+    "google_sign_in": "Accedi con Google",
+    "github_sign_in": "Accedi con GitHub",
+    "signing_in": "Accesso in corso...",
+    "eyebrow": "Crea senza limiti",
+    "welcome_title": "Benvenuto su AffinityStudio",
+    "countdown_prefix": "Accedi entro",
+    "countdown_suffix": "per sbloccare:",
+    "benefit_free_credits": "150 crediti gratuiti al momento dell'accesso",
+    "benefit_video_models": "Ritocca ritratti e prodotti con l'Editor Foto IA",
+    "benefit_image_models": "Scarica immagini senza filigrana alla massima qualità",
+    "benefit_library": "Salva e gestisci ogni creazione nella tua libreria",
+    "one_account": "Un unico account. Tutti i modelli creativi.",
+    "showcase_region_label": "Creazioni in evidenza con modelli IA",
+    "showcase_select_model": "Mostra esempio {model}",
+    "showcase_badge": "Laboratorio Foto IA",
+    "showcase_title": "Crea senza limiti",
+    "showcase_description": "Modifica, aumenta la risoluzione in 4K ed esporta foto nitide senza filigrana in un unico spazio di lavoro.",
+    "close_title": "Chiudi",
+    "cancel_title": "Annulla",
+    "features_title": "Perché sceglierci?",
+    "feature_ai_tools": "Generazione e fotoritocco IA di immagini",
+    "feature_quality": "Esportazione HD fino alla risoluzione 4K",
+    "feature_speed": "Elaborazione rapida sui modelli supportati",
+    "feature_secure": "Accesso sicuro, nessuna carta di credito richiesta",
+    "feature_download": "Download immediati",
+    "feature_updates": "Nuovi modelli aggiunti regolarmente",
+    "disclaimer": "Continuando, accetti i nostri",
+    "terms": "Termini di servizio",
+    "and": "e l'",
+    "privacy": "Informativa sulla privacy",
+    "showcase_studio_badge": "AffinityStudio Online",
+    "showcase_studio_title": "Cura ogni singolo dettaglio",
+    "showcase_studio_description": "Trasforma scatti grezzi e prompt in immagini da studio pronte alla pubblicazione in pochi secondi.",
+    "showcase_color_badge": "Camera Oscura Pixel",
+    "showcase_color_title": "Valorizza ogni inquadratura",
+    "showcase_color_description": "Applica curve tonali equilibrate, recupero delle ombre e fotoritocco IA rapido direttamente nel browser."
+  },
+  "hero": {
+    "kicker": "Camera Oscura Browser Indipendente · Zero Installazione Desktop",
+    "title": "Affinity Studio — Editor Foto IA Online",
+    "titleLead": "Affinity Studio",
+    "titleAccent": "Editor foto IA online",
+    "subtitle": "Correggi le luci tramite prompt, calibra i colori sul canvas Pixel Lab in tempo reale, rimuovi sfondi o elementi indesiderati ed esporta immagini nitide in 4K direttamente dal browser.",
+    "primaryCta": "Apri lo Studio Online",
+    "secondaryCta": "Scopri i prezzi",
+    "badges": [
+      "Nessun software da installare",
+      "Fotoritocco IA & Pixel Lab",
+      "Scontorno e Gomma Istantanei",
+      "Esportazione 4K non distruttiva"
+    ]
+  },
+  "upload": {
+    "reference_limit": "Puoi caricare fino a {count} immagini",
+    "model_qwen_image": "Qwen Image",
+    "model_seedream_5_flash": "Seedream 5.0 Flash",
+    "model_qwen_image_desc": "Modello base per generazione e modifica su singola immagine",
+    "model_seedream_5_flash_desc": "Generazione conveniente e ritocco su immagini di riferimento",
+    "qwen_single_reference": "Qwen Image supporta una sola immagine di riferimento. Rimuovi quelle in eccesso prima di selezionarlo.",
+    "file_read_error": "Impossibile leggere l'immagine. Prova a caricarla di nuovo.",
+    "title": "Modifica e genera foto con AffinityStudio",
+    "description": "Inserisci un prompt di fotoritocco IA o carica una foto, scegli modello e stile ed esporta immagini ad alta risoluzione direttamente nel browser.",
+    "change": "Clicca per modificare il prompt",
+    "prompt": "Descrivi il ritocco fotografico o l'immagine che vuoi creare",
+    "formats": "Esportazione: JPG, PNG, WEBP fino a risoluzione 4K",
+    "style_label": "Stile",
+    "style_placeholder": "Scegli uno stile...",
+    "elements_label": "Istruzioni aggiuntive (facoltative)",
+    "elements_placeholder": "es. luce cinematografica, stile editoriale, sfondo prodotto, colori specifici...",
+    "generating": "AffinityStudio sta elaborando la tua immagine...",
+    "generate_button": "Genera immagine",
+    "result_title": "La tua immagine generata",
+    "ai_complete": "Elaborazione completata",
+    "download": "Scarica immagine",
+    "placeholder_title": "Anteprima AffinityStudio",
+    "placeholder_text": "Inserisci un prompt o carica una foto per iniziare",
+    "sample_title": "Esempio di risultato",
+    "sample_desc": "La tua immagine elaborata apparirà qui",
+    "sample_tip": "Clicca sull'immagine per ingrandire • Scorri o usa le frecce per vederne altre",
+    "error_selection": "Inserisci prima un prompt e seleziona uno stile",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Descrivi cosa vuoi creare o ritoccare... es. 'Paesaggio alpino al tramonto, luce calda cinematografica, 4K'",
+    "smart_expansion": "Espansione intelligente",
+    "number_of_images_label": "Numero di immagini",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "image_style_label": "Stile immagine",
+    "image_style_placeholder": "Scegli uno stile...",
+    "additional_details_label": "Dettagli extra (facoltativi)",
+    "additional_details_placeholder": "es. illuminazione, atmosfera, composizione o palette cromatica...",
+    "generate_with_studio": "Genera immagine",
+    "generate_with_ai_editor": "Genera immagine",
+    "generating_text": "Generazione...",
+    "credits_per_gen": "{count} crediti",
+    "tab_edit": "Editor Foto IA",
+    "tab_t2i": "Testo in Immagine",
+    "t2i_coming": "La modalità Testo in Immagine è pronta. Descrivi qualsiasi scena e AffinityStudio la realizzerà.",
+    "generated_image_title": "Immagine generata",
+    "enter_prompt_error": "Inserisci un prompt",
+    "upload_image_required": "Carica un'immagine",
+    "login_required": "Accedi per avviare la generazione",
+    "progress_start": "L'IA sta analizzando la tua richiesta...",
+    "progress_15s": "Circa 15 secondi rimanenti...",
+    "progress_40s": "Circa 40 secondi rimanenti...",
+    "progress_creating": "L'IA sta creando la tua immagine...",
+    "progress_almost": "Quasi pronto, attendi un istante...",
+    "preview_processing_title": "L'IA sta creando la tua immagine...",
+    "preview_processing_desc": "Attendi il completamento dell'elaborazione...",
+    "preview_processing_tip": "Elaborazione rapida in corso",
+    "single_image_duration_fixed": "I video Studio Fast da singola immagine hanno durata fissa di 8 secondi.",
+    "single_image_fast_only": "La conversione da singola immagine a video supporta solo Studio Fast. Seleziona Fast o carica un fotogramma finale.",
+    "upload_image_label": "Carica immagine",
+    "upload_image_click_text": "Clicca per caricare o trascina una foto qui",
+    "upload_image_formats": "Supporta JPG, PNG, WEBP, massimo 10 MB",
+    "upload_image_alt": "Anteprima immagine caricata",
+    "remove_image": "Rimuovi immagine",
+    "image_uploaded": "Caricata: {filename}",
+    "aspect_ratio_label": "Proporzioni",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "3_2": "3:2",
+      "2_3": "2:3",
+      "5_4": "5:4",
+      "4_5": "4:5",
+      "21_9": "21:9",
+      "auto": "Auto"
+    },
+    "download_success": "Download completato!",
+    "download_failed": "Download non riuscito",
+    "stock_image_match_success": "Foto con licenza corrispondente pronta.",
+    "reference_images": "Immagini di riferimento",
+    "max_images": "Puoi caricare fino a 10 immagini",
+    "add_image_progress": "Aggiungi immagine {count}/{max}",
+    "generation_success": "Generazione completata!",
+    "generation_failed": "Generazione non riuscita",
+    "generation_failed_retry": "Generazione non riuscita, riprova",
+    "file_type_error": "Seleziona un file immagine valido",
+    "file_size_error": "La dimensione dell'immagine non può superare i 10 MB",
+    "upload_success": "Caricamento completato!",
+    "unknown_filename": "Sconosciuto",
+    "api_errors": {
+      "missing_prompt": "Inserisci un prompt.",
+      "prompt_required": "Il prompt è obbligatorio per avviare la generazione",
+      "image_required": "È necessario caricare un'immagine per questa modalità",
+      "invalid_data_url": "Formato dati immagine non valido",
+      "fetch_image_failed": "Impossibile recuperare l'immagine",
+      "no_image_generated": "Nessuna immagine generata",
+      "invalid_response": "Struttura della risposta non valida",
+      "no_image_found": "Nessuna immagine trovata nella risposta",
+      "no_image_data": "Nessun dato immagine nella risposta",
+      "upload_failed": "Caricamento immagine non riuscito",
+      "authentication_required": "Accedi per generare un video.",
+      "insufficient_credits": "Crediti insufficienti",
+      "daily_limit_exceeded": "Limite giornaliero superato",
+      "generation_failed": "Impossibile generare l'immagine",
+      "api_key_missing": "Chiave API non configurata",
+      "unexpected_output_format": "Formato di output imprevisto dal modello IA",
+      "replicate_api_error": "Errore API Replicate",
+      "prompt_too_long_for_image_model": "Questo prompt è troppo lungo. Accorcialo e riprova.",
+      "prompt_too_long_for_video_model": "Questo prompt è troppo lungo per il modello video selezionato. Accorcialo e concentrati su una scena chiara.",
+      "prompt_too_complex_for_video_model": "Questo prompt è troppo complesso per il modello video selezionato. Concentrati su una sola scena chiara.",
+      "prompt_public_figure_not_supported": "I prompt con personaggi pubblici non sono supportati da questo modello video.",
+      "prompt_copyrighted_brand_not_supported": "Personaggi o marchi protetti da copyright non sono supportati da questo modello video.",
+      "prompt_adult_content_not_supported": "I contenuti per adulti o espliciti non sono supportati.",
+      "prompt_sexualized_minor_not_supported": "I contenuti sessualizzati che coinvolgono minori o persone di età ambigua non sono supportati.",
+      "prompt_hateful_content_not_supported": "I contenuti di odio o denigratori non sono supportati.",
+      "prompt_sensitive_document_not_supported": "Le richieste di alterazione di documenti d'identità, passaporti, patenti o documenti sensibili non sono supportate.",
+      "first_last_frames_require_two_images": "La modalità fotogramma iniziale/finale richiede 2 immagini valide. Caricale entrambe e riprova.",
+      "generation_provider_temporarily_failed_refunded": "Il servizio video è temporaneamente non disponibile. I tuoi crediti sono stati riaccreditati.",
+      "generation_provider_failed_refunded": "Generazione video non riuscita. I tuoi crediti sono stati riaccreditati.",
+      "generation_provider_invalid_response_refunded": "Il servizio video ha restituito un risultato non valido. I tuoi crediti sono stati riaccreditati.",
+      "generation_processing_failed_refunded": "Elaborazione video non riuscita. I tuoi crediti sono stati riaccreditati.",
+      "generation_failed_refunded": "Generazione video non riuscita. I tuoi crediti sono stati riaccreditati.",
+      "credit_rules_query_failed": "Impossibile calcolare il costo del video. Riprova.",
+      "video_concurrency_limit": "Hai otto video in elaborazione negli ultimi 15 minuti. Attendi che uno termini o riprova tra poco.",
+      "video_concurrency_limit_action": "Vedi i miei video",
+      "unsupported_audio_format": "Questo formato audio non è supportato dal modello Studio IA selezionato. Carica un file supportato e riprova.",
+      "trial_video_in_progress": "Il tuo video gratuito è ancora in elaborazione. Attendi il completamento prima di avviarne un altro.",
+      "trial_video_limit_reached": "La prova video gratuita è terminata. Puoi comunque usare i crediti residui per creare immagini.",
+      "prompt_nsfw_not_supported": "Questa richiesta potrebbe contenere nudità o contenuti sessuali espliciti. Riscrivila descrivendo un'immagine sicura.",
+      "edit_image_required": "Carica almeno un'immagine prima di usare la modalità modifica.",
+      "too_many_images": "Hai caricato troppe immagini. Rimuovine alcune e riprova."
+    },
+    "paywall_title": "Crediti esauriti. Passa a un piano per continuare: con i piani annuali risparmi il 50%.",
+    "paywall_redirecting": "Reindirizzamento ai prezzi...",
+    "model_version_label": "Versione modello",
+    "model_nano_banana_2": "Nano Banana 2",
+    "model_nano_banana_2_desc": "Dettagli più nitidi e generazione immagini versatile",
+    "model_nano_banana_pro": "Nano Banana Pro",
+    "model_nano_banana_pro_desc": "Qualità premium per immagini curate e pronte alla produzione",
+    "model_nano_banana": "Nano Banana",
+    "model_nano_banana_desc": "Generazione e fotoritocco rapidi e affidabili",
+    "model_gpt_image_2": "GPT Image 2",
+    "model_gpt_image_2_desc": "Testi leggibili e creazione immagini ad alta precisione",
+    "model_credits": "{count} crediti",
+    "model_estimated_time": "≈ {count}s",
+    "model_tag_new": "Nuovo",
+    "model_tag_pro": "Pro",
+    "model_tag_fast": "Veloce",
+    "model_tag_hot": "TOP",
+    "output_count_label": "Numero di output",
+    "output_count_option": "{count} immagine/i",
+    "output_count_cost": "Costo: {credits} crediti",
+    "batch_results": "Risultati batch",
+    "batch_progress": "{completed} di {total} completate",
+    "batch_download": "Scarica tutto",
+    "batch_download_item": "Scarica immagine",
+    "batch_download_complete": "Scaricate {count} immagine/i.",
+    "batch_download_failed": "Alcune immagini non sono state scaricate. Riprova.",
+    "batch_regenerate": "Rigenera",
+    "batch_retry_failed": "Riprova generazione",
+    "batch_finished": "Elaborazione batch completata.",
+    "batch_item_generating": "Generazione…",
+    "batch_item_failed": "Generazione fallita",
+    "batch_status_unavailable": "Connessione interrotta. Ricontrolla il risultato.",
+    "batch_fast_mode": "Modalità veloce",
+    "batch_view_image": "Visualizza a dimensione intera",
+    "batch_image_actions_hint": "Scarica o rigenera questa immagine. Altre azioni saranno disponibili presto.",
+    "batch_more_actions_soon": "Altre azioni immagine in arrivo",
+    "progress_analyzing": "L'IA sta analizzando la tua richiesta...",
+    "generating_magic": "Creazione della tua immagine...",
+    "progress_complete": "Generazione completata!",
+    "generation_timeout": "Tempo scaduto per la generazione, riprova",
+    "skip_queue_hint": "Passa a un piano superiore per saltare la coda ed elaborare più velocemente",
+    "skip_queue_cta": "Passa a Pro",
+    "failure_preview": {
+      "title": "Generazione non riuscita",
+      "refund_note": "I crediti di questo tentativo sono stati riaccreditati automaticamente.",
+      "retry_button": "Riprova generazione",
+      "messages": {
+        "generation_timeout_refunded": "La generazione ha superato il tempo limite dopo i tentativi automatici. Riprova.",
+        "generation_policy_refunded": "Il prompt o l'immagine potrebbero non rispettare le norme sui contenuti. Modificali e riprova.",
+        "generation_image_format_refunded": "Impossibile elaborare l'immagine. Prova a rigenerarla.",
+        "generation_failed_refunded": "Si è verificato un problema durante la generazione. Riprova."
+      }
+    },
+    "prompt_optimizer_button": "Ottimizza con IA",
+    "prompt_optimizer_title": "Verifica prompt ottimizzato",
+    "prompt_optimizer_expand": "Espanso per le impostazioni video selezionate",
+    "prompt_optimizer_condense": "Sintetizzato per la durata selezionata",
+    "prompt_optimizer_polish": "Rifinito per le impostazioni video selezionate",
+    "prompt_optimizer_original": "Originale",
+    "prompt_optimizer_recommended": "Consigliato",
+    "prompt_optimizer_characters": "caratteri",
+    "prompt_optimizer_changes": "Modifiche applicate",
+    "prompt_optimizer_warnings": "Richiede attenzione",
+    "prompt_optimizer_keep_original": "Mantieni originale",
+    "prompt_optimizer_use": "Usa prompt ottimizzato",
+    "prompt_optimizer_applied": "Prompt ottimizzato applicato",
+    "prompt_optimizer_failed": "Impossibile ottimizzare questo prompt. Riprova.",
+    "prompt_optimizer_timeout": "Ottimizzazione del prompt scaduta. Riprova.",
+    "prompt_optimizer_hint_expand": "Aggiungi dettagli su movimento e inquadratura per risultati più coerenti.",
+    "prompt_optimizer_hint_multiscene": "Rilevate più scene. Ottimizza con IA può adattarle alla durata scelta.",
+    "prompt_optimizer_hint_condense": "Questo prompt potrebbe essere troppo articolato per la durata scelta. Ottimizza con IA può sintetizzarlo.",
+    "prompt_preflight_title": "Ottimizzare questo prompt?",
+    "prompt_preflight_description": "Questo prompt potrebbe contenere più dettagli di quanti la durata video scelta possa mostrare con precisione. Puoi ottimizzarlo prima oppure generarlo così com'è.",
+    "prompt_preflight_generate_original": "Genera originale"
+  },
+  "pricing": {
+    "title": "Piani e Crediti Affinity Studio",
+    "description": "Usa Pixel Lab in locale gratis oppure aggiungi crediti IA cloud per fotoritocco da prompt, scontorno alfa e aumento risoluzione 4K.",
+    "marketing_banner": {
+      "title_line_1": "Risparmia il 50% sui piani annuali",
+      "title_line_2": "Editor Foto IA Affinity Studio",
+      "models": "Fotoritocco da prompt, Pixel Lab, scontorno sfondo, rimozione oggetti e upscaler 4K",
+      "description": "tutto in un'unica scheda del browser."
+    },
+    "value_banner": {
+      "title": "I piani annuali Affinity Studio partono da {price}/mese",
+      "description": "Dimezza la spesa con una riserva annuale di crediti sempre pronta per i tuoi shooting"
+    },
+    "models_included": {
+      "title": "Incluso negli account Affinity Studio a pagamento",
+      "image_upscaler": "Motore Super-Resolution 4K",
+      "watermark_remover": "Gomma Oggetti Contestuale",
+      "background_remover": "Scontorno Sfondo Alfa",
+      "studio_fast": "Modello Fotoritocco Rapido",
+      "studio_pro": "Modello Studio Alta Fedeltà"
+    },
+    "countdown": {
+      "title": "L'offerta a tempo termina tra:",
+      "subtitle": "Non perdere il nostro sconto migliore dell'anno!",
+      "hours": "ore",
+      "minutes": "min",
+      "seconds": "sec",
+      "limited_offer": "Offerta limitata",
+      "black_friday_special": "Solo {count} posti rimasti",
+      "save_50_annual": "Risparmia il 50% sui piani annuali"
+    },
+    "annual_badge": {
+      "title": "Risparmia il 50% con la fatturazione annuale",
+      "save_tag": "Risparmia 50%"
+    },
+    "yearly_credits": "{count} crediti/anno",
+    "credits": "crediti",
+    "credits_included": "Crediti inclusi",
+    "monthly_suffix": "/mese",
+    "yearly_suffix": "/anno",
+    "per_month": "/mese",
+    "save_percent": "Risparmia {percent}%",
+    "discount_label": "Paghi {payPercent}% · Risparmi {savePercent}%",
+    "checkout_reassurance": "Checkout crittografato · Disdici quando vuoi · Conteggio crediti trasparente per ogni modifica",
+    "output_estimate": {
+      "label": "Volume stimato in studio",
+      "images": "Circa {count} fotoritocchi IA cloud",
+      "image_note": "Un ritocco standard utilizza 10 crediti per esecuzione"
+    },
+    "comparison": {
+      "credits_month": "{count} crediti mensili",
+      "credits_year": "{count} crediti annuali",
+      "credits_once": "{count} crediti senza scadenza",
+      "image_generations": "Circa {count} elaborazioni studio",
+      "save_vs_monthly": "Risparmi {amount} con il piano annuale",
+      "no_recurring": "Ricarica singola · nessun rinnovo",
+      "core_features": "Funzionalità dello studio",
+      "image_models": "Motori camera oscura inclusi",
+      "full_access": "Incluso",
+      "most_popular": "Piano studio consigliato"
+    },
+    "enterprise_unlimited": {
+      "top_badge": "Suite Studio Pro",
+      "eyebrow": "Camera oscura ad alto volume",
+      "title": "Suite Produzione Affinity Studio",
+      "enterprise_only": "Solo Enterprise",
+      "subtitle": "Gestisci scontorni ad alta frequenza, upscaling 4K e fotoritocco da prompt con la massima fluidità.",
+      "unlimited": "Illimitato",
+      "background_remover": "Scontorno Sfondo Alfa",
+      "image_upscaler": "Upscaler Foto 4K",
+      "one_image": "1 immagine per generazione",
+      "fair_use": "Si applica la politica di uso corretto",
+      "studio_fast": "Motore Fotoritocco Prompt",
+      "studio_pro": "Modello Studio Editoriale"
+    },
+    "billing": {
+      "monthly": "Abbonamento mensile · disattiva il rinnovo quando preferisci.",
+      "yearly": "{amount} addebitati una volta all'anno · crediti utilizzabili per tutti i 12 mesi.",
+      "one_time": "Pagamento unico · il saldo crediti resta nel tuo account senza scadenza."
+    },
+    "cost_per_100_credits_label": "Ogni 100 crediti",
+    "credit_pack": {
+      "credits": "{count} crediti",
+      "never_expires": "Senza scadenza"
+    },
+    "cancel_anytime": "Disdici quando vuoi",
+    "one_time_description": "Ricarica crediti solo quando aumentano le consegne ai clienti: il saldo resta attivo a tempo indeterminato.",
+    "manage_subscription_prefix": "Cambia piano o interrompi il rinnovo automatico in qualsiasi momento da",
+    "manage_subscription_link": "Il mio abbonamento",
+    "header": {
+      "benefits": {
+        "start_free": "Crediti iniziali inclusi",
+        "cancel_anytime": "Riaccredito automatico in caso di errore",
+        "secure_payment": "Pagamento crittografato con carta"
+      }
+    },
+    "plan_countdown": {
+      "label": "Offerta a tempo"
+    },
+    "countdown_bar": {
+      "limited_offer": "Offerta limitata",
+      "spots_left": "Solo {count} posti rimasti",
+      "annual_off": "50% di sconto sull'annuale"
+    },
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Annuale",
+        "description": "Paghi il 50%",
+        "label": "Risparmia 50%"
+      },
+      {
+        "name": "monthly",
+        "title": "Mensile",
+        "description": "Flessibile mese per mese"
+      },
+      {
+        "name": "one-time",
+        "title": "Una tantum",
+        "description": "Acquisto singolo"
+      }
+    ],
+    "paywall_notice": "Aggiungi crediti AffinityStudio per continuare il fotoritocco IA cloud e le esportazioni in 4K.",
+    "save_50": "Risparmia 50%",
+    "plans": [
+      {
+        "title": "Basic",
+        "description": "Pensato per creator indipendenti con ritocchi fotografici settimanali",
+        "price": "$14.90",
+        "original_price": "",
+        "unit": "/mese",
+        "group": "monthly",
+        "features_title": "Incluso in Basic Mensile",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Coda GPU cloud standard",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Scegli Basic",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Ideale per fotografi professionisti e venditori e-commerce",
+        "price": "$39.90",
+        "original_price": "",
+        "unit": "/mese",
+        "group": "monthly",
+        "label": "Più scelto",
+        "features_title": "Incluso in Pro Mensile",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Instradamento GPU cloud prioritario per ritocchi più rapidi",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Scegli Pro",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Progettato per redazioni catalogo ad alto volume e agenzie",
+        "price": "$79.90",
+        "original_price": "",
+        "unit": "/mese",
+        "group": "monthly",
+        "features_title": "Incluso in Enterprise Mensile",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Corsia GPU studio di fascia massima",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Scegli Enterprise",
+        "tip": ""
+      },
+      {
+        "title": "Basic",
+        "description": "Piano annuale a metà prezzo per la pulizia fotografica quotidiana",
+        "price": "$7.45",
+        "original_price": "$14.90",
+        "unit": "/mese",
+        "group": "yearly",
+        "features_title": "Incluso in Basic Annuale",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Coda GPU cloud standard",
+          "Riserva annuale di crediti subito disponibile per 12 mesi",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Attiva Basic Annuale",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Miglior costo per modifica per fotografi e designer operativi",
+        "price": "$19.95",
+        "original_price": "$39.90",
+        "unit": "/mese",
+        "group": "yearly",
+        "label": "Miglior valore",
+        "features_title": "Incluso in Pro Annuale",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Instradamento GPU cloud prioritario per ritocchi più rapidi",
+          "Riserva annuale di crediti subito disponibile per 12 mesi",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Attiva Pro Annuale",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Massima capacità annuale per studi fotografici e team creativi",
+        "price": "$39.95",
+        "original_price": "$79.90",
+        "unit": "/mese",
+        "group": "yearly",
+        "features_title": "Incluso in Enterprise Annuale",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Corsia GPU studio di fascia massima",
+          "Riserva annuale di crediti subito disponibile per 12 mesi",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Attiva Enterprise Annuale",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Starter",
+        "description": "Ricarica singola flessibile per shooting occasionali",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Incluso nel Pacchetto Starter",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Coda GPU cloud standard",
+          "Saldo senza scadenza e zero addebiti ricorrenti",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Acquista Starter",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Growth",
+        "description": "Riserva di crediti scelta per lanci prodotto ricorrenti",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Miglior valore",
+        "features_title": "Incluso nel Pacchetto Growth",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Instradamento GPU cloud prioritario per ritocchi più rapidi",
+          "Saldo senza scadenza e zero addebiti ricorrenti",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Acquista Growth",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Professional",
+        "description": "Ampia riserva di crediti pensata per grandi lotti di fotoritocco",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Incluso nel Pacchetto Professional",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Instradamento GPU cloud prioritario per ritocchi più rapidi",
+          "Saldo senza scadenza e zero addebiti ricorrenti",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Acquista Pro",
+        "tip": ""
+      },
+      {
+        "title": "Pacchetto Business",
+        "description": "Grande riserva crediti per agenzie senza abbonamento mensile",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Incluso nel Pacchetto Business",
+        "features": [
+          "Esportazioni pulite PNG, JPG e WebP senza filigrana",
+          "Camera oscura nel browser senza distrazioni",
+          "Diritti completi di utilizzo commerciale sulle esportazioni",
+          "Download in risoluzione nativa 4K senza compressione",
+          "Corsia GPU studio di fascia massima",
+          "Saldo senza scadenza e zero addebiti ricorrenti",
+          "Riaccredito automatico dei crediti in caso di errore"
+        ],
+        "button_title": "Acquista Business",
+        "tip": ""
+      }
+    ],
+    "paywall_title": "Crediti cloud esauriti — scegli un piano annuale per risparmiare il 50%.",
+    "payment": {},
+    "plans_badge": "Piani Affinity Studio",
+    "opening_checkout": "Apertura checkout…",
+    "continue_to_checkout": "Vai al checkout",
+    "checkout_activating": "Il checkout con carta è in fase di attivazione su AffinityStudio. I tuoi crediti IA iniziali gratuiti sono già pronti all'uso."
+  },
+  "faq": {
+    "title": "Domande frequenti su Affinity Studio Editor Foto IA",
+    "subtitle": "Risposte chiare su indipendenza del servizio, privacy dei file, limiti di risoluzione e funzionamento dei crediti.",
+    "items": [
+      {
+        "question": "Affinity Studio è affiliato a Serif o all'app desktop Affinity di Canva?",
+        "answer": "No. Affinity Studio (affinitystudio.org) è un editor foto IA online indipendente gestito separatamente da Serif (Europe) Ltd. e Canva Pty Ltd. Non distribuiamo né ospitiamo pacchetti di installazione desktop Affinity."
+      },
+      {
+        "question": "Posso usare Affinity Studio online senza scaricare alcun programma?",
+        "answer": "Sì. Ogni strumento — fotoritocco IA da prompt, color grading locale in Pixel Lab, rimozione sfondo immagine IA, cancellazione oggetti e aumento risoluzione 4K — funziona direttamente nei moderni browser desktop e mobile."
+      },
+      {
+        "question": "Quali funzioni dell'editor foto IA si possono provare gratis?",
+        "answer": "Pixel Lab nel browser (esposizione, contrasto, temperatura colore, saturazione, ritaglio ed esportazione PNG) lavora in locale senza consumare crediti, mentre i nuovi account autenticati ricevono crediti iniziali per provare il fotoritocco IA cloud e l'upscaler 4K."
+      },
+      {
+        "question": "Quali formati e dimensioni di immagine sono supportati?",
+        "answer": "Affinity Studio accetta foto RGB standard nei formati JPG, PNG e WebP fino a 10 MB per caricamento. I risultati vengono esportati in PNG o WebP ad alta risoluzione senza filigrane forzate sulle esportazioni locali o a pagamento."
+      },
+      {
+        "question": "Mantengo la proprietà delle foto modificate in Affinity Studio?",
+        "answer": "Sì. Conservi tutti i diritti sulle fotografie originali caricate su Affinity Studio e sui file elaborati che esporti, nel rispetto della legge applicabile e dei nostri Termini di servizio."
+      },
+      {
+        "question": "Quali sono i limiti reali del fotoritocco IA via browser?",
+        "answer": "Affinity Studio nasce per fotografia RGB, immagini e-commerce, ritratti e iterazione creativa rapida. Non supporta profili di separazione stampa CMYK, impaginazione editoriale multipagina né modifica nativa multilivello di file .af o .psd."
+      },
+      {
+        "question": "Come funzionano abbonamenti, pacchetti crediti e disdette?",
+        "answer": "Puoi scegliere tra abbonamenti mensili/annuali o pacchetti di crediti una tantum senza rinnovo automatico. Gli abbonamenti si possono disdire in qualsiasi momento dal pannello di fatturazione e le richieste di rimborso idonee seguono la nostra Politica di rimborso."
+      },
+      {
+        "question": "Come posso contattare l'assistenza se una generazione fallisce o i crediti non tornano?",
+        "answer": "Scrivi a support@affinitystudio.org indicando l'email del tuo account Affinity Studio e l'orario approssimativo. Le elaborazioni server non riuscite non addebitano crediti e il nostro team risponde entro un giorno lavorativo."
+      }
+    ]
+  },
+  "home_pricing_preview": {
+    "label": "Prezzi",
+    "title": "Prezzi chiari e trasparenti",
+    "description": "Inizia con i crediti gratuiti, poi scegli il piano adatto al tuo ritmo di fotoritocco IA.",
+    "view_pricing": "Vedi i prezzi"
+  },
+  "footer": {
+    "features": "Funzionalità",
+    "pricing": "Prezzi",
+    "faq": "FAQ",
+    "about": "Chi siamo",
+    "refund_policy": "Politica di rimborso",
+    "brand_description": "AffinityStudio è un editor foto IA online indipendente per fotoritocco da prompt, scontorno sfondo PNG, rimozione oggetti e aumento risoluzione 4K.",
+    "copyright": "© 2026 AffinityStudio (affinitystudio.org). Tutti i diritti riservati.",
+    "product": "Strumenti",
+    "background_remover": "Rimuovi Sfondo IA",
+    "object_remover": "Rimuovi Oggetti IA",
+    "photo_upscaler": "Upscaler Foto 4K IA",
+    "photo_enhancer": "Migliora Foto IA",
+    "legal": "Note legali",
+    "privacy_policy": "Informativa sulla privacy",
+    "terms_of_service": "Termini di servizio",
+    "cookie_policy": "Informativa sui cookie"
+  },
+  "my_credits": {
+    "title": "I miei crediti",
+    "left_tip": "Crediti residui: {left_credits}",
+    "no_credits": "Nessun movimento crediti trovato",
+    "recharge": "Ricarica",
+    "table": {
+      "trans_no": "N. transazione",
+      "trans_type": "Tipo",
+      "credits": "Crediti",
+      "updated_at": "Aggiornato il"
+    }
+  },
+  "my_orders": {
+    "title": "I miei ordini",
+    "description": "Consulta la cronologia dei tuoi ordini",
+    "no_orders": "Nessun ordine trovato",
+    "table": {
+      "order_no": "N. ordine",
+      "email": "Email",
+      "product_name": "Prodotto",
+      "amount": "Importo",
+      "paid_at": "Pagato il"
+    }
+  },
+  "my_images": {
+    "title": "Le mie immagini e video",
+    "no_images": "Nessuna immagine generata finora",
+    "download": "Scarica",
+    "downloading": "Download in corso...",
+    "copy": "Copia",
+    "generation_date": "Creata il",
+    "theme": "Stile",
+    "elements": "Dettagli generazione",
+    "credits_used": "Crediti usati",
+    "status": "Stato"
+  },
+  "common": {
+    "loading": "Caricamento...",
+    "error": "Qualcosa è andato storto",
+    "try_again": "Riprova",
+    "success": "Operazione riuscita!",
+    "cancel": "Annulla",
+    "confirm": "Conferma",
+    "save": "Salva",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "view": "Visualizza",
+    "download": "Scarica",
+    "upload": "Carica",
+    "search": "Cerca",
+    "filter": "Filtra",
+    "sort": "Ordina",
+    "next": "Avanti",
+    "previous": "Indietro",
+    "close": "Chiudi"
+  },
+  "cookie": {
+    "common": {
+      "cancel": "Annulla"
+    },
+    "banner": {
+      "title": "🍪 Informativa sui cookie",
+      "description": "Utilizziamo i cookie per migliorare la tua esperienza e analizzare il traffico del sito. Puoi gestire le preferenze in qualsiasi momento.",
+      "privacy_link": "Informativa sulla privacy",
+      "accept_all": "Accetta tutti",
+      "reject_all": "Rifiuta facoltativi",
+      "settings": "Gestisci cookie",
+      "saved": "✓ Preferenze salvate"
+    },
+    "settings": {
+      "title": "Impostazioni cookie",
+      "description": "Gestisci le tue preferenze sui cookie. Puoi aggiornarle in qualsiasi momento.",
+      "necessary": {
+        "title": "Cookie necessari",
+        "description": "Questi cookie sono indispensabili per il corretto funzionamento del sito e non possono essere disattivati.",
+        "always_enabled": "Sempre attivi",
+        "purposes": [
+          "Autenticazione utente e gestione della sessione",
+          "Sicurezza e protezione della piattaforma",
+          "Funzionalità di base e navigazione tra le pagine",
+          "Salvataggio delle tue preferenze"
+        ]
+      },
+      "analytics": {
+        "title": "Cookie analitici",
+        "description": "Ci aiutano a capire come viene utilizzato il sito per migliorare prestazioni e strumenti.",
+        "services": [
+          "Google Analytics 4: misurazione anonimizzata del traffico e delle prestazioni del sito"
+        ],
+        "data_collected": "Dati raccolti: visualizzazioni di pagina, durata della sessione, mappe di clic, info dispositivo (anonimizzati)"
+      },
+      "marketing": {
+        "title": "Cookie di marketing",
+        "description": "Utilizzati per mostrare annunci e contenuti promozionali pertinenti.",
+        "purposes": [
+          "Google Ads e campagne sui social media",
+          "Retargeting e suggerimenti personalizzati",
+          "Misurazione dell'efficacia pubblicitaria",
+          "Integrazione con i social media"
+        ],
+        "retention": "Conservazione dei dati: fino a 365 giorni. Puoi revocare il consenso in qualsiasi momento."
+      },
+      "save_settings": "Salva impostazioni",
+      "reset_all": "Ripristina tutti i cookie",
+      "info": {
+        "title": "Scopri di più",
+        "points": [
+          "Le tue preferenze sui cookie vengono salvate per 365 giorni",
+          "Puoi modificare queste impostazioni o cancellare i cookie dal browser in qualsiasi momento",
+          "Disattivare alcuni cookie può influire su alcune funzionalità del sito",
+          "Per domande consulta la nostra {privacyLink} o contatta l'assistenza"
+        ]
+      }
+    }
+  },
+  "pricing_faq": {
+    "title": "Domande su fatturazione e crediti",
+    "subtitle": "Risposte dirette su piani AffinityStudio, consumo dei crediti e disdette.",
+    "questions": [
+      {
+        "question": "Come vengono calcolati i crediti cloud di AffinityStudio?",
+        "answer": "Le regolazioni locali in Pixel Lab girano nel tuo browser a costo zero. Il fotoritocco IA da prompt e la super-risoluzione 4K scalano un numero fisso di crediti, sempre indicato accanto al pulsante Avvia prima di iniziare."
+      },
+      {
+        "question": "Cosa succede se un'elaborazione foto IA va in errore?",
+        "answer": "Se la nostra pipeline cloud non riesce a consegnare un'immagine completa, i crediti prenotati rientrano automaticamente nel tuo saldo AffinityStudio."
+      },
+      {
+        "question": "Posso cambiare o disdire l'abbonamento in seguito?",
+        "answer": "Sì. Apri Il mio abbonamento nella dashboard dell'account per interrompere il rinnovo automatico in qualsiasi momento. I crediti residui restano utilizzabili fino al termine del periodo già pagato."
+      },
+      {
+        "question": "Quali metodi di pagamento sono accettati al checkout?",
+        "answer": "Accettiamo le principali carte di credito e debito tramite checkout HTTPS crittografato. I dati della carta sono gestiti esclusivamente dal nostro partner di pagamento e non vengono mai salvati sui server AffinityStudio."
+      },
+      {
+        "question": "I pacchetti di crediti una tantum hanno una scadenza?",
+        "answer": "No. I crediti acquistati tramite i pacchetti Starter, Growth, Professional o Business restano disponibili sul tuo account senza scadenza e senza alcun rinnovo ricorrente."
+      }
+    ]
+  },
+  "seo_breadcrumbs": {
+    "aria_label": "Percorso di navigazione",
+    "home": "Home",
+    "category": "Strumenti IA"
+  },
+  "checkout_exit_offer": {
+    "close": "Chiudi",
+    "title": "Hai risparmiato {amount} su questo ordine",
+    "expires": "prima della scadenza dell'offerta",
+    "discount": "Il tuo risparmio",
+    "limited_offer": "Offerta a tempo limitato",
+    "leaving_expires": "Scade se esci dalla pagina",
+    "continue_checkout": "Continua al checkout",
+    "decline": "No grazie, rinuncio allo sconto",
+    "expired": "Offerta scaduta",
+    "checkout_failed": "Impossibile riaprire il checkout. Riprova."
+  },
+  "browser_tools": {
+    "upscale_tab": "Upscaler 4K",
+    "background_tab": "Rimuovi Sfondo",
+    "watermark_tab": "Rimuovi Oggetti",
+    "upscale_title": "Upscaler Immagini IA",
+    "background_title": "Rimuovi Sfondo Immagine",
+    "watermark_title": "Cancella Elementi e Filigrane",
+    "upscale_description": "Aumenta la risoluzione 2× o 4× direttamente nel browser, anche in batch.",
+    "background_description": "Ottieni uno scontorno PNG trasparente con un modello IA eseguito nel browser.",
+    "watermark_description": "Passa il pennello sull'elemento indesiderato e lascia che il modello IA ricostruisca l'area nel browser.",
+    "free_badge": "Strumento browser gratuito",
+    "privacy_note": "L'immagine resta sul tuo dispositivo. Nessun accesso né crediti richiesti.",
+    "upload_label": "Clicca o trascina un'immagine",
+    "upload_hint": "PNG, JPG o WebP · fino a 12 MB",
+    "file_type_error": "Scegli un'immagine PNG, JPG o WebP.",
+    "file_size_error": "L'immagine non deve superare {size} MB.",
+    "image_too_large": "Le dimensioni dell'immagine sono troppo elevate per questo strumento browser.",
+    "upscale_hint": "Ingrandimento IA 2×. Supporta immagini fino a 4 megapixel.",
+    "brush_hint": "Pennella solo sopra l'elemento o la filigrana nell'immagine originale.",
+    "brush_size": "Dimensione pennello",
+    "clear_selection": "Cancella selezione",
+    "select_watermark": "Seleziona prima l'area da rimuovere.",
+    "process_button": "Elabora immagine",
+    "loading_model": "Caricamento modello locale…",
+    "processing": "Elaborazione sul tuo dispositivo…",
+    "zero_credits": "0 crediti · nessun account richiesto",
+    "original": "Originale",
+    "result": "Risultato",
+    "preview_empty": "Carica un'immagine per visualizzare l'anteprima",
+    "result_empty": "Aggiungi immagini per vedere qui i risultati.",
+    "download": "Scarica PNG",
+    "complete": "Immagine pronta per il download",
+    "processing_failed": "Impossibile elaborare l'immagine. Prova con un file più leggero o un altro browser.",
+    "image_open_failed": "Impossibile aprire questa immagine. Riprova a selezionarla oppure salvala in JPG o PNG e ricaricala.",
+    "memory_failed": "Questa immagine richiede più memoria. Prova l'ingrandimento 2× o chiudi altre app e riprova.",
+    "batch_limit": "Puoi aggiungere fino a {max} immagini alla volta.",
+    "batch_file": "File",
+    "batch_status": "Stato",
+    "batch_action": "Azioni",
+    "batch_partial": "{completed} di {total} immagini completate. Riprova quelle fallite.",
+    "retry_failed": "Riprova fallite",
+    "clear_all": "Svuota tutto",
+    "drop_title": "Trascina qui le immagini o sfoglia i file",
+    "drop_hint": "PNG, JPG o WebP · fino a {size} MB ciascuna · max {max} immagini per lotto",
+    "add_images": "Aggiungi immagini",
+    "selected_count": "{count, plural, one {1 immagine selezionata} other {# immagini selezionate}}",
+    "max_batch": "Max {max}",
+    "edit_mask": "Modifica selezione",
+    "mark_watermark": "Evidenzia area",
+    "remove_image": "Rimuovi immagine",
+    "status_ready": "Pronta",
+    "status_queued": "In coda",
+    "status_processing": "In elaborazione",
+    "status_completed": "Completata",
+    "status_failed": "Fallita",
+    "resolution": "Risoluzione",
+    "processing_mode": "Modalità elaborazione",
+    "local_zero": "Locale · 0 crediti",
+    "output_format": "Formato output",
+    "upscale_private": "Ingrandimento browser {scale}× · ingresso massimo {megapixels} MP su questo dispositivo.",
+    "background_fill": "Sfondo al download",
+    "transparent": "Trasparente",
+    "white": "Bianco",
+    "black": "Nero",
+    "background_model_hint": "Il modello gira nel tuo browser. I dispositivi con poca memoria usano una versione più leggera.",
+    "process_batch": "Elabora immagini",
+    "results_title": "Risultati",
+    "results_description": "Le immagini elaborate appariranno qui. Scaricale singolarmente o tutte insieme.",
+    "download_all": "Scarica tutto",
+    "completed_summary": "{completed} di {total} completate",
+    "refine_cutout": "Rifinisci bordi",
+    "retry": "Riprova",
+    "close": "Chiudi",
+    "undo_mask": "Annulla",
+    "clear_mask": "Pulisci",
+    "save_mask": "Salva selezione",
+    "refine_description": "Pennella per cancellare aree superflue o ripristinare parti mancanti.",
+    "erase": "Cancella",
+    "restore": "Ripristina",
+    "apply": "Applica modifiche",
+    "upscale_auto_fit": "Le immagini molto grandi usano automaticamente un output adattato a questo dispositivo. Il file originale resta intatto.",
+    "upscale_fit_notice": "Output adattato a {width} × {height} (circa {scale}× rispetto all'originale).",
+    "upscale_reduced_notice": "Questo output è più piccolo dell'originale. Usa un computer per ottenere dimensioni maggiori."
+  },
+  "mediaRecovery": {
+    "failed": "Immagine temporaneamente non disponibile.",
+    "reload": "Ricarica immagine",
+    "videoFailed": "Video temporaneamente non disponibile.",
+    "reloadVideo": "Ricarica video"
+  },
+  "submissionRecovery": {
+    "pending": "La richiesta precedente non è ancora stata confermata. Verificala prima di avviare una nuova generazione.",
+    "check": "Verifica richiesta precedente",
+    "checking": "Verifica in corso…",
+    "stop": "Interrompi verifica",
+    "stopWarning": "L'operazione originale potrebbe comunque concludersi e scalare crediti. Interrompere la verifica? Una nuova generazione potrebbe generare un secondo addebito.",
+    "rejected": "La richiesta originale è stata respinta. Puoi riprovare."
+  },
+  "affinityHome": {
+    "modesSection": {
+      "eyebrow": "Camera Oscura Browser Unificata",
+      "title": "Quattro modalità di fotoritocco IA in Affinity Studio senza cambiare app",
+      "subtitle": "Tieni la foto originale in un'unica scheda del browser passando dal fotoritocco IA da prompt al color grading in Pixel Lab, allo scontorno trasparente e al recupero dettagli 4K.",
+      "modes": [
+        {
+          "id": "prompt",
+          "label": "Studio Prompt IA",
+          "accent": "lime",
+          "headline": "Editor foto IA da prompt per luci, sfondi e dettagli di scena",
+          "description": "Carica qualsiasi foto JPG, PNG o WebP e descrivi in linguaggio naturale le modifiche desiderate. Mantieni fisionomia, grana della pelle e ombre di contatto realistiche correggendo luci dure o ambienti disordinati.",
+          "bullets": [
+            "Fotoritocco IA locale e globale guidato da istruzioni in italiano o inglese",
+            "Illuminazione da ritratto e fondali studio coerenti con il soggetto",
+            "Confronto rapido prima/dopo prima del download"
+          ],
+          "image": "/images/affinity-studio/studio-portrait.webp",
+          "imageAlt": "Ritratto fotografico da studio ritoccato con l'editor foto IA online Affinity Studio",
+          "ctaLabel": "Apri Migliora Foto IA",
+          "ctaHref": "/ai-photo-enhancer/"
+        },
+        {
+          "id": "pixel",
+          "label": "Pixel Lab",
+          "accent": "cyan",
+          "headline": "Color grading lato client con esposizione, contrasto e ritaglio in tempo reale",
+          "description": "Regola luminosità, contrasto, saturazione, temperatura colore, vignettatura, nitidezza e proporzioni direttamente su canvas HTML5 nel browser. Zero attese di caricamento per correzioni tonali immediate e PNG impeccabili.",
+          "bullets": [
+            "Cursori istantanei per esposizione, bilanciamento del bianco e micro-contrasto",
+            "Ripristino non distruttivo e tendina di confronto dal vivo",
+            "Passaggio con un clic alla coda prompt dell'editor foto IA"
+          ],
+          "image": "/images/affinity-studio/studio-editorial-workspace.webp",
+          "imageAlt": "Monitor di color grading all'interno della camera oscura Pixel Lab di Affinity Studio",
+          "ctaLabel": "Apri Pixel Lab qui sopra",
+          "ctaHref": "/#studio"
+        },
+        {
+          "id": "cutout",
+          "label": "Scontorno & Gomma",
+          "accent": "violet",
+          "headline": "Rimuovere sfondo immagine IA con bordi puliti e cancellare elementi indesiderati",
+          "description": "Scontorna prodotti e-commerce, ritratti e grafiche su PNG trasparente oppure elimina cavi elettrici, cartelli e disturbi sullo sfondo preservando la grana fotografica naturale.",
+          "bullets": [
+            "Scontorno fine su capelli ricci e profili netti di prodotto",
+            "Rimozione oggetti e imperfezioni guidata dal pennello",
+            "Esportazione PNG trasparente pronta per schede prodotto e presentazioni"
+          ],
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Macinacaffè in alluminio spazzolato e tazza in ceramica scontornati su pietra travertino",
+          "ctaLabel": "Prova Rimuovi Sfondo IA",
+          "ctaHref": "/ai-background-remover/"
+        },
+        {
+          "id": "upscale",
+          "label": "Upscale 4K",
+          "accent": "amber",
+          "headline": "Aumentare risoluzione immagine 4K IA senza aloni né effetto plastica",
+          "description": "Ingrandisci miniature compresse, ritagli morbidi di ritratti e macro di prodotto di 2x o 4x recuperando micro-texture autentiche su tessuti, metallo, vetro e scritte.",
+          "bullets": [
+            "Ingrandimento 2x e 4x per banner web, cataloghi e stampa",
+            "Riduzione degli artefatti JPEG con nitidezza calibrata sui bordi",
+            "Mantiene intatta la grana fotografica naturale"
+          ],
+          "image": "/images/affinity-studio/studio-macro.webp",
+          "imageAlt": "Dettaglio macro di obiettivo fotografico valorizzato dall'upscaler 4K IA di Affinity Studio",
+          "ctaLabel": "Prova Upscaler 4K IA",
+          "ctaHref": "/ai-photo-upscaler/"
+        }
+      ]
+    },
+    "bentoSection": {
+      "eyebrow": "Perché scegliere Affinity Studio",
+      "title": "Perché scegliere Affinity Studio come Editor Foto IA Online",
+      "subtitle": "Costruito intorno ai reali colli di bottiglia della post-produzione, non su filtri appariscenti: scontorni alfa puliti, fisica della luce credibile e costi in crediti prevedibili.",
+      "cards": [
+        {
+          "tone": "dark",
+          "tag": "01 · Fotoritocco IA",
+          "title": "Fotoritocco IA controllato che rispetta la texture originale",
+          "body": "Descrivi interventi mirati in Affinity Studio — ammorbidire ombre dure da finestra, correggere dominanti gialle al tungsteno o eliminare pieghe dal fondale — senza trasformare ritratti veri in illustrazioni di plastica.",
+          "image": "/images/affinity-studio/studio-fashion-retouch.webp",
+          "imageAlt": "Ritratto editoriale di moda con texture pelle preservata e luce di contorno nitida",
+          "href": "/ai-photo-enhancer/",
+          "linkLabel": "Scopri Migliora Foto IA"
+        },
+        {
+          "tone": "cream",
+          "tag": "02 · Scontorno Prodotti",
+          "title": "Scontornare prodotti per e-commerce, cataloghi e presentazioni",
+          "body": "Usa Affinity Studio per separare metallo satinato, ceramiche e vetro da stanze caotiche in un solo passaggio. Scarica file PNG con trasparenza pulita o posiziona il soggetto su un nuovo piedistallo da studio.",
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Fotografia commerciale di prodotto su travertino dopo scontorno sfondo IA",
+          "href": "/ai-background-remover/",
+          "linkLabel": "Apri Rimuovi Sfondo IA"
+        },
+        {
+          "tone": "cream",
+          "tag": "03 · Pulizia Elementi",
+          "title": "Cancellare elementi da foto di architettura e viaggio con prospettiva fedele",
+          "body": "Elimina cavi aerei, cartelli d'uscita, turisti o macchie sul sensore dentro Affinity Studio. Il riempimento contestuale ricostruisce cemento, pareti soleggiate e ombre sottili senza giunzioni.",
+          "image": "/images/affinity-studio/studio-architecture.webp",
+          "imageAlt": "Studio architettonico minimalista in cemento ripulito da elementi di disturbo",
+          "href": "/ai-object-remover/",
+          "linkLabel": "Apri Rimuovi Oggetti IA"
+        },
+        {
+          "tone": "dark",
+          "tag": "04 · Recupero 4K",
+          "title": "Recupero dettagli 4K nitido per scatti notturni e ritagli stretti",
+          "body": "Porta ritagli editoriali stretti e scatti crepuscolari rumorosi a una nitidezza pronta alla stampa. Affinity Studio bilancia chiarezza e profondità delle ombre senza aloni bianchi sui contrasti.",
+          "image": "/images/affinity-studio/studio-street-grade.webp",
+          "imageAlt": "Ritratto al crepuscolo ripulito dal rumore e bilanciato in Affinity Studio",
+          "href": "/ai-photo-upscaler/",
+          "linkLabel": "Apri Upscaler 4K IA"
+        }
+      ]
+    },
+    "whoUsesSection": {
+      "eyebrow": "Chi usa Affinity Studio",
+      "title": "Chi sceglie Affinity Studio per modificare foto con IA nel browser",
+      "subtitle": "Pensato per team e creator indipendenti che pubblicano immagini commerciali ogni giorno senza appesantire il computer con suite desktop.",
+      "personas": [
+        {
+          "badge": "E-Commerce",
+          "title": "Negozi online e gestori catalogo",
+          "description": "Venditori Shopify, Amazon ed Etsy che scontornano nuovi articoli scattati sul tavolo, eliminano il disordine e ingrandiscono le foto fornitore in 4K pronte per lo zoom.",
+          "outcome": "Pubblica schede prodotto pulite in pochi minuti",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Apri Rimuovi Sfondo"
+        },
+        {
+          "badge": "Fotografia",
+          "title": "Fotografi di ritratti e commerciali",
+          "description": "Professionisti che recuperano volti in controluce, cancellano cavi elettrici dalle strade e applicano color grading rapido in Pixel Lab da qualsiasi portatile.",
+          "outcome": "Salva scatti con luce difficile senza suite pesanti",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Apri Migliora Foto"
+        },
+        {
+          "badge": "Design & Social",
+          "title": "Brand designer e content creator",
+          "description": "Creativi che progettano inserzioni, copertine e lookbook affidandosi a un editor foto IA online per ottenere PNG trasparenti e visual editoriali nitidi.",
+          "outcome": "PNG senza filigrana pronti per Figma e slide",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Apri Upscaler 4K"
+        },
+        {
+          "badge": "Immobiliare & Brand",
+          "title": "Agenzie immobiliari e founder",
+          "description": "Team immobiliari, hospitality e startup che rimuovono cavi, coni stradali e foschia grigia trasformando foto in loco in immagini pronte al lancio.",
+          "outcome": "Annunci nitidi e visual di lancio in tempi rapidi",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Apri Rimuovi Oggetti"
+        }
+      ]
+    },
+    "manifestoSection": {
+      "quote": "Il software non dovrebbe mai mettersi tra te e l'immagine. Progettiamo strumenti da camera oscura nativi nel browser che rispettano dettaglio, grana e intenzione del fotografo.",
+      "attribution": "Principio ingegneristico Affinity Studio",
+      "role": "Editor Foto IA Online Indipendente · affinitystudio.org",
+      "specs": [
+        {
+          "label": "Formati supportati",
+          "value": "JPG · PNG · WebP",
+          "detail": "Caricamento drag-and-drop diretto fino a 10 MB per fotografia"
+        },
+        {
+          "label": "Ambiente di lavoro",
+          "value": "100% Browser",
+          "detail": "Funziona su Chrome, Safari, Firefox ed Edge su macOS, Windows o Chromebook"
+        },
+        {
+          "label": "Trasparenza costi",
+          "value": "Inizio gratis + Crediti",
+          "detail": "Pixel Lab gratuito nel browser più crediti trasparenti e piani disdicibili quando vuoi"
+        }
+      ]
+    },
+    "beforeAfterSection": {
+      "eyebrow": "Prima e Dopo",
+      "title": "Risultati reali Prima e Dopo con Affinity Studio Editor Foto IA",
+      "subtitle": "Trascina il divisore per verificare dal vivo lo scontorno con trasparenza alfa, la rimozione cavi aerei, l'aumento risoluzione 4K e il recupero luce nei ritratti.",
+      "items": [
+        {
+          "id": "bg-sneaker",
+          "title": "Da banco da lavoro a scontorno prodotto trasparente",
+          "toolTag": "Rimuovi Sfondo IA",
+          "beforeLabel": "Scena originale",
+          "afterLabel": "PNG trasparente",
+          "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+          "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+          "caption": "Affinity Studio scontorna con precisione calzature da banchi artigianali affollati, generando PNG trasparenti pronti per qualsiasi vetrina e-commerce.",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Prova Rimuovi Sfondo"
+        },
+        {
+          "id": "obj-wires",
+          "title": "Rimozione cavi elettrici e pali su strada costiera",
+          "toolTag": "Rimuovi Oggetti IA",
+          "beforeLabel": "Con cavi",
+          "afterLabel": "Cancellato",
+          "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+          "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+          "caption": "L'inpainting contestuale elimina grovigli di cavi aerei e pali lasciando intatte le sfumature del tramonto e i tetti in terracotta.",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Prova Rimuovi Oggetti"
+        },
+        {
+          "id": "up-watch",
+          "title": "Aumento risoluzione 4x su quadrante cronografo e acciaio",
+          "toolTag": "Upscaler Foto 4K IA",
+          "beforeLabel": "Ritaglio bassa ris.",
+          "afterLabel": "Upscale 4K",
+          "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+          "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+          "caption": "Affinity Studio ricostruisce numeri incisi sul quadrante, zigrinature metalliche e cuciture in pelle a partire da un ritaglio compresso.",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Prova Upscaler 4K"
+        },
+        {
+          "id": "enh-portrait",
+          "title": "Ritratto sottoesposto trasformato con luce chiave calda",
+          "toolTag": "Migliora Foto IA",
+          "beforeLabel": "Scatto scuro",
+          "afterLabel": "Ritocco Studio",
+          "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+          "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+          "caption": "Affinity Studio apre le ombre piatte da cielo coperto con una luce direzionale calda preservando i lineamenti reali e la trama del cashmere.",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Prova Migliora Foto"
+        }
+      ]
+    },
+    "reviewsSection": {
+      "eyebrow": "Recensioni utenti",
+      "title": "Cosa dicono i creator su Affinity Studio",
+      "subtitle": "Testimonianze dirette di founder e-commerce, fotografi e designer che usano la nostra camera oscura online ogni giorno.",
+      "items": [
+        {
+          "quote": "Avere scontorno sfondo, rimozione cavi, aumento risoluzione 4K e Pixel Lab in una sola scheda del browser ha sostituito tre abbonamenti separati per il nostro piccolo team e-commerce.",
+          "author": "Elena Vance",
+          "role": "Co-fondatrice, Atelier Vance Goods",
+          "workflow": "Flusso completo catalogo"
+        },
+        {
+          "quote": "Ho messo alla prova l'editor foto IA su ritratti clienti scattati in un pomeriggio piovoso. Ha aperto la luce dalla finestra in modo naturale senza plastificare la pelle.",
+          "author": "Marcus Reid",
+          "role": "Fotografo ritrattista commerciale",
+          "workflow": "Recupero luce e ritocco ritratti"
+        },
+        {
+          "quote": "Non dover installare nulla fa davvero la differenza quando lavoro in viaggio dal portatile. Ho rimosso cavi sullo sfondo, portato un ritaglio in 4K ed esportato PNG puliti in cinque minuti.",
+          "author": "Kenji Watanabe",
+          "role": "Product Marketing Designer",
+          "workflow": "Visual hero per lanci prodotto"
+        }
+      ]
+    },
+    "workflowSection": {
+      "eyebrow": "Come funziona",
+      "title": "Tre passaggi diretti dallo scatto grezzo al file finito",
+      "subtitle": "Niente download da gigabyte, aggiornamenti driver GPU o menu di livelli interminabili per ottenere fotografie curate.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Carica una foto o scegli la modalità studio",
+          "description": "Apri lo spazio di lavoro Affinity Studio qui sopra e trascina un file JPG, PNG o WebP — oppure parti da un prompt per comporre un nuovo concept visivo."
+        },
+        {
+          "number": "02",
+          "title": "Guida il fotoritocco IA o rifinisci col pennello",
+          "description": "Scrivi istruzioni semplici nell'editor foto IA Affinity Studio, calibra esposizione e ritaglio in Pixel Lab oppure evidenzia oggetti e sfondi per uno scontorno preciso."
+        },
+        {
+          "number": "03",
+          "title": "Confronta ed esporta in alta risoluzione",
+          "description": "Controlla i bordi fini in scala reale dentro Affinity Studio, cambia modello se necessario e scarica immagini PNG o WebP senza filigrana pronte alla pubblicazione."
+        }
+      ],
+      "comparisonTitle": "Confronto trasparente: Affinity Studio online vs suite desktop",
+      "comparisonSubtitle": "Scegli lo strumento giusto per il tuo lavoro. Ecco dove il nostro editor foto IA nel browser fa risparmiare tempo e dove le app desktop native restano insostituibili.",
+      "comparisonColumns": [
+        "Esigenza di lavoro",
+        "Affinity Studio (Web)",
+        "Suite creative desktop",
+        "App filtri su smartphone"
+      ],
+      "comparisonRows": [
+        [
+          "Avvio e dispositivi supportati",
+          "Scheda immediata su macOS, Windows, Linux e Chromebook",
+          "Installazione da vari GB e GPU locale consigliata",
+          "App da store mobile con limiti di schermo ridotto"
+        ],
+        [
+          "Fotoritocco IA da prompt e pulizia",
+          "Editing da prompt multi-modello, scontorno e 4K integrati",
+          "Spesso richiede plugin extra a pagamento o piani cloud",
+          "Solo preset fissi; ritocco strutturale limitato"
+        ],
+        [
+          "Stampa CMYK complessa / DTP multipagina",
+          "Ideale per web RGB, e-commerce e fotografia digitale",
+          "Progettate per prestampa CMYK e libri da 200 pagine",
+          "Non supportato"
+        ],
+        [
+          "Struttura dei prezzi",
+          "Strumenti pixel gratuiti + piani a crediti trasparenti",
+          "Abbonamento completo ricorrente o licenza fissa",
+          "Piani gratuiti pieni di pubblicità e filigrane invasive"
+        ]
+      ]
+    },
+    "faqSection": {
+      "eyebrow": "Domande e confini chiari",
+      "title": "Domande frequenti su Affinity Studio Editor Foto IA",
+      "subtitle": "Risposte chiare su indipendenza del servizio, privacy dei file, limiti di risoluzione e funzionamento dei crediti.",
+      "items": [
+        {
+          "question": "Affinity Studio è affiliato a Serif o all'app desktop Affinity di Canva?",
+          "answer": "No. Affinity Studio (affinitystudio.org) è un editor foto IA online indipendente gestito separatamente da Serif (Europe) Ltd. e Canva Pty Ltd. Non distribuiamo né ospitiamo pacchetti di installazione desktop Affinity."
+        },
+        {
+          "question": "Posso usare Affinity Studio online senza scaricare alcun programma?",
+          "answer": "Sì. Ogni strumento — fotoritocco IA da prompt, color grading locale in Pixel Lab, rimozione sfondo immagine IA, cancellazione oggetti e aumento risoluzione 4K — funziona direttamente nei moderni browser desktop e mobile."
+        },
+        {
+          "question": "Quali funzioni dell'editor foto IA si possono provare gratis?",
+          "answer": "Pixel Lab nel browser (esposizione, contrasto, temperatura colore, saturazione, ritaglio ed esportazione PNG) lavora in locale senza consumare crediti, mentre i nuovi account autenticati ricevono crediti iniziali per provare il fotoritocco IA cloud e l'upscaler 4K."
+        },
+        {
+          "question": "Quali formati e dimensioni di immagine sono supportati?",
+          "answer": "Affinity Studio accetta foto RGB standard nei formati JPG, PNG e WebP fino a 10 MB per caricamento. I risultati vengono esportati in PNG o WebP ad alta risoluzione senza filigrane forzate sulle esportazioni locali o a pagamento."
+        },
+        {
+          "question": "Mantengo la proprietà delle foto modificate in Affinity Studio?",
+          "answer": "Sì. Conservi tutti i diritti sulle fotografie originali caricate su Affinity Studio e sui file elaborati che esporti, nel rispetto della legge applicabile e dei nostri Termini di servizio."
+        },
+        {
+          "question": "Quali sono i limiti reali del fotoritocco IA via browser?",
+          "answer": "Affinity Studio nasce per fotografia RGB, immagini e-commerce, ritratti e iterazione creativa rapida. Non supporta profili di separazione stampa CMYK, impaginazione editoriale multipagina né modifica nativa multilivello di file .af o .psd."
+        },
+        {
+          "question": "Come funzionano abbonamenti, pacchetti crediti e disdette?",
+          "answer": "Puoi scegliere tra abbonamenti mensili/annuali o pacchetti di crediti una tantum senza rinnovo automatico. Gli abbonamenti si possono disdire in qualsiasi momento dal pannello di fatturazione e le richieste di rimborso idonee seguono la nostra Politica di rimborso."
+        },
+        {
+          "question": "Come posso contattare l'assistenza se una generazione fallisce o i crediti non tornano?",
+          "answer": "Scrivi a support@affinitystudio.org indicando l'email del tuo account Affinity Studio e l'orario approssimativo. Le elaborazioni server non riuscite non addebitano crediti e il nostro team risponde entro un giorno lavorativo."
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "Editor foto IA online indipendente per fotoritocco da prompt, color grading pixel, scontorno sfondo trasparente, rimozione oggetti e upscaling 4K.",
+      "disclaimer": "Studio web indipendente: AffinityStudio (affinitystudio.org) non è affiliato, approvato né sponsorizzato da Serif (Europe) Ltd. o Canva Pty Ltd.",
+      "email": "support@affinitystudio.org",
+      "copyright": "© 2026 AffinityStudio (affinitystudio.org). Tutti i diritti riservati."
+    },
+    "h1Accent": "Editor Foto IA",
+    "studioTabs": {
+      "image": "Editor Foto IA",
+      "canvas": "Pixel Lab",
+      "background": "Togli Sfondo",
+      "watermark": "Cancella Oggetti",
+      "upscale": "Upscale 4K",
+      "freeImage": "Studio IA Gratis"
+    },
+    "quickPromptsLabel": "Preset studio:",
+    "quickPrompts": [
+      {
+        "label": "Luce di contorno studio",
+        "prompt": "Bilancia le ombre con una luce di contorno direzionale da studio preservando la texture naturale della pelle, i dettagli dei vestiti e la grana fotografica autentica"
+      },
+      {
+        "label": "Piedistallo in travertino",
+        "prompt": "Posiziona il prodotto su un piano pulito in pietra travertino calda davanti a una parete studio neutra con morbide ombre di contatto realistiche"
+      },
+      {
+        "label": "Cancella cavi e disturbi",
+        "prompt": "Rimuovi cavi elettrici, cartelli e disordine sullo sfondo in modo invisibile preservando la prospettiva architettonica e le ombre diurne"
+      },
+      {
+        "label": "Bilanciamento bianco neutro",
+        "prompt": "Neutralizza la dominante gialla da interni, recupera i dettagli nelle ombre e affina il micro-contrasto in modo pulito senza aloni HDR artificiali"
+      }
+    ],
+    "beforeLabel": "Prima",
+    "afterLabel": "Dopo",
+    "openTool": "Apri strumento",
+    "starsAria": "5 stelle su 5",
+    "pricingPreview": {
+      "eyebrow": "Piani Studio Trasparenti",
+      "title": "Inizia gratis su Affinity Studio, aggiungi crediti solo quando servono",
+      "subtitle": "Usa Pixel Lab nel browser a costo zero, oppure scegli un abbonamento o un pacchetto crediti senza scadenza per fotoritocco IA cloud e upscaling 4K.",
+      "starter": {
+        "badge": "Camera Oscura Gratuita",
+        "title": "Accesso Starter",
+        "price": "$0",
+        "unit": "/ strumenti locali",
+        "features": [
+          "Color grading locale illimitato in Pixel Lab ed esportazioni PNG",
+          "Crediti iniziali gratuiti all'accesso con Google",
+          "Nessuna installazione desktop richiesta"
+        ],
+        "cta": "Apri Pixel Lab Gratis"
+      },
+      "pro": {
+        "badge": "Più scelto · Risparmia 50% all'anno",
+        "title": "Studio Pro",
+        "price": "$9.95",
+        "unit": "/ mese fatturato annualmente",
+        "features": [
+          "12.000 crediti annuali per editor foto IA e fotoritocco",
+          "Priorità su scontorno alfa, rimozione oggetti e upscale 4K",
+          "Esportazioni commerciali senza filigrana · disdici quando vuoi"
+        ],
+        "cta": "Confronta tutti i piani"
+      },
+      "packs": {
+        "badge": "Ricariche a consumo",
+        "title": "Pacchetti crediti una tantum",
+        "price": "$4.99",
+        "unit": "pacchetto base · nessun rinnovo",
+        "features": [
+          "Crediti senza scadenza da 150 a 5.000 per pacchetto",
+          "Validi su tutti gli strumenti IA di Affinity Studio",
+          "Pagamento singolo sicuro senza addebiti ricorrenti"
+        ],
+        "cta": "Vedi pacchetti crediti"
+      }
+    }
+  },
+  "mobile_starter_pricing_modal": {
+    "choose_title": "Continua a creare",
+    "choose_description": "Scegli come preferisci pagare",
+    "plan_selector_label": "Piano di pagamento",
+    "monthly_option": "Mensile",
+    "one_time_option": "Una tantum",
+    "monthly_plan_name": "Mensile",
+    "monthly_usage": "{credits} crediti",
+    "one_time_plan_name": "Una tantum",
+    "one_time_usage": "{credits} crediti",
+    "best_value": "Miglior valore",
+    "per_month": "/ mese",
+    "once": "una tantum",
+    "credits": "{credits} crediti",
+    "cancel_anytime": "Disdici quando vuoi",
+    "never_expires": "Senza scadenza",
+    "continue_monthly": "Continua con Mensile",
+    "continue_one_time": "Continua con Una tantum",
+    "view_more_plans": "Vedi tutti i piani",
+    "back": "Indietro",
+    "payment_title": "Completa il pagamento",
+    "payment_description": "Scegli un metodo di pagamento sicuro",
+    "selected_plan": "Piano selezionato",
+    "processing": "Elaborazione…",
+    "pay_by_card": "Paga con carta",
+    "checkout_failed": "Impossibile avviare il pagamento. Riprova.",
+    "secure_subscription": "Pagamento sicuro · Disdici quando vuoi",
+    "secure_one_time": "Pagamento unico sicuro",
+    "purchase_type": "Tipo di acquisto",
+    "subscription_option": "Abbonamento",
+    "billing_period": "Ciclo di fatturazione",
+    "billing_monthly": "Mensile",
+    "billing_yearly": "Annuale",
+    "per_year": "/ anno",
+    "charged_monthly": "{amount} addebitati ogni mese",
+    "charged_yearly": "{amount} addebitati ogni anno",
+    "charged_once": "{amount} addebitati una sola volta",
+    "credits_label": "Crediti disponibili",
+    "other_payment_methods": "Altri metodi di pagamento",
+    "included_title": "Cosa è incluso"
+  },
+  "affinityNav": {
+    "primaryNavLabel": "Navigazione principale",
+    "studioTools": "Strumenti Studio",
+    "pricing": "Prezzi",
+    "about": "Chi siamo",
+    "contact": "Contatti",
+    "openStudio": "Apri Studio",
+    "openStudioWorkbench": "Apri spazio di lavoro",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "tools": {
+      "bgLabel": "Rimuovi Sfondo IA",
+      "bgDesc": "Scontorno PNG trasparente per ritratti e prodotti",
+      "objLabel": "Rimuovi Oggetti IA",
+      "objDesc": "Cancella cavi, turisti, macchie ed elementi indesiderati",
+      "upLabel": "Upscaler Foto 4K IA",
+      "upDesc": "Aumenta la risoluzione 2x–4x per web e stampa",
+      "enhLabel": "Migliora Foto IA",
+      "enhDesc": "Recupero luce, colori e bilanciamento da prompt"
+    }
+  },
+  "affinityFooter": {
+    "tagline": "Editor foto IA online indipendente per fotoritocco da prompt, color grading pixel, scontorno sfondo, rimozione oggetti e aumento risoluzione 4K.",
+    "independence": "Servizio web indipendente: AffinityStudio (affinitystudio.org) non è affiliato, approvato né sponsorizzato da Serif (Europe) Ltd. o Canva Pty Ltd.",
+    "colTools": "Strumenti Studio",
+    "colPlatform": "Piattaforma",
+    "colLegal": "Legale e Fiducia",
+    "aiPhotoEditor": "Editor Foto IA",
+    "pricingCreditPacks": "Prezzi e Pacchetti Crediti",
+    "aboutAffinityStudio": "Chi è AffinityStudio",
+    "contactSupport": "Contatta l'assistenza",
+    "cookieSettings": "Impostazioni cookie",
+    "copyright": "© 2026 AffinityStudio (www.affinitystudio.org). Tutti i diritti riservati.",
+    "supportLine": "Editor Foto IA Browser · Assistenza: support@affinitystudio.org"
+  },
+  "toolShell": {
+    "home": "Home",
+    "brand": "Affinity Studio",
+    "stepWorkflow": "Flusso passo dopo passo",
+    "studioCraftNote": "Consiglio da camera oscura",
+    "honestScope": "Ambito e limiti trasparenti",
+    "faqTitle": "Domande frequenti",
+    "continueTitle": "Continua dentro Affinity Studio",
+    "continueSubtitle": "Passa senza interruzioni da uno strumento di fotoritocco IA all'altro nella stessa sessione.",
+    "openFullWorkbench": "Apri spazio di lavoro completo",
+    "starsAria": "5 stelle su 5",
+    "toolNames": {
+      "ai-background-remover": "Rimuovi Sfondo IA",
+      "ai-object-remover": "Rimuovi Oggetti IA",
+      "ai-photo-upscaler": "Upscaler Foto 4K IA",
+      "ai-photo-enhancer": "Migliora Foto IA"
+    }
+  },
+  "pixelLab": {
+    "badge": "Camera Oscura Pixel · 0 crediti",
+    "reset": "Ripristina",
+    "histogram": "Istogramma RGB dal vivo",
+    "presets": {
+      "neutralRaw": "Neutro Raw",
+      "obsidianEditorial": "Ossidiana Editoriale",
+      "warmDaylight": "Luce Diurna Calda",
+      "monochromeFilm": "Pellicola Monocromatica",
+      "coolArchitectural": "Architettura Fredda",
+      "softPortrait": "Ritratto Morbido"
+    },
+    "sliders": {
+      "exposure": "Esposizione",
+      "contrast": "Contrasto",
+      "highlights": "Alte luci",
+      "shadows": "Ombre",
+      "clarity": "Chiarezza",
+      "saturation": "Saturazione",
+      "warmth": "Temperatura",
+      "tint": "Tinta",
+      "vignette": "Vignettatura",
+      "grain": "Grana pellicola"
+    },
+    "transformCrop": "Trasforma e Ritaglia",
+    "originalRatio": "Originale",
+    "quality": "Qualità",
+    "uploadPhoto": "Carica foto",
+    "exportLabel": "Esporta {format}",
+    "sendToAi": "Continua con Fotoritocco IA da prompt",
+    "sampleFrames": "Scatti di esempio:",
+    "samples": {
+      "portrait": "Ritratto Studio",
+      "product": "Prodotto Espresso",
+      "architecture": "Arco in Cemento"
+    },
+    "splitCurtain": "Tendina confronto",
+    "viewingOriginal": "Visualizzi l'originale",
+    "holdOriginal": "Tieni premuto: Originale",
+    "originalBadge": "Originale",
+    "gradedBadge": "Ritoccata",
+    "footerNote": "Camera oscura browser non distruttiva con istogramma live, tendina confronto, ritaglio ed esportazione multiformato — zero caricamento cloud."
+  }
+}

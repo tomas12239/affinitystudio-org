@@ -1,0 +1,33 @@
+{
+  "lastUpdated": "3. december 2026",
+  "atAGlanceLabel": "Kort overblik",
+  "relatedTitle": "Relaterede tillids- og juridiske politikker",
+  "supportEmail": "support@affinitystudio.org",
+  "links": [
+    {
+      "href": "/privacy-policy/",
+      "label": "Privatlivspolitik"
+    },
+    {
+      "href": "/terms-of-service/",
+      "label": "Servicevilkår"
+    },
+    {
+      "href": "/refund-policy/",
+      "label": "Refusionspolitik"
+    },
+    {
+      "href": "/cookie-policy/",
+      "label": "Cookiepolitik"
+    },
+    {
+      "href": "/contact/",
+      "label": "Kontakt support"
+    }
+  ],
+  "lastUpdatedLabel": "Sidst opdateret:",
+  "needClarification": "Brug for en uddybning? Skriv direkte til vores supportteam.",
+  "breadcrumbHome": "Forside",
+  "breadcrumbBrand": "Affinity Studio",
+  "visualSummarySuffix": "Visuelt overblik fra AffinityStudio"
+}

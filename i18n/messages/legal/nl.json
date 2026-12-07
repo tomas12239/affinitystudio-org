@@ -1,0 +1,33 @@
+{
+  "lastUpdated": "3 december 2026",
+  "atAGlanceLabel": "In één oogopslag",
+  "relatedTitle": "Gerelateerde juridische en privacyrichtlijnen",
+  "supportEmail": "support@affinitystudio.org",
+  "links": [
+    {
+      "href": "/privacy-policy/",
+      "label": "Privacybeleid"
+    },
+    {
+      "href": "/terms-of-service/",
+      "label": "Gebruiksvoorwaarden"
+    },
+    {
+      "href": "/refund-policy/",
+      "label": "Terugbetalingsbeleid"
+    },
+    {
+      "href": "/cookie-policy/",
+      "label": "Cookiebeleid"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact & Support"
+    }
+  ],
+  "lastUpdatedLabel": "Laatst bijgewerkt:",
+  "needClarification": "Toch nog vragen? Mail rechtstreeks naar ons supportteam.",
+  "breadcrumbHome": "Home",
+  "breadcrumbBrand": "Affinity Studio",
+  "visualSummarySuffix": "visuele samenvatting AffinityStudio"
+}

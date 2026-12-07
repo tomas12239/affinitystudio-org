@@ -98,6 +98,16 @@ export default function HomepageGeneratorTabs({
   const t = useTranslations();
   const resolvedTitle = title || t("hero.title");
   const resolvedDescription = description || t("hero.subtitle");
+  const h1Accent = t("affinityHome.h1Accent", {
+    defaultMessage: "AI Photo Editor",
+  });
+  const quickPromptsLabel = t("affinityHome.quickPromptsLabel", {
+    defaultMessage: "Studio presets:",
+  });
+  const rawQuickPrompts = t.raw("affinityHome.quickPrompts");
+  const quickPrompts = Array.isArray(rawQuickPrompts)
+    ? (rawQuickPrompts as { label: string; prompt: string }[])
+    : QUICK_STUDIO_PROMPTS;
   const [mode, setMode] = useState<HomeGeneratorMode>(initialMode);
   const [freeVisited, setFreeVisited] = useState(false);
 
@@ -183,7 +193,7 @@ export default function HomepageGeneratorTabs({
               Affinity Studio
             </span>{" "}
             <em className="font-serif italic text-[#a7f175] not-italic sm:italic">
-              AI Photo Editor
+              {h1Accent}
             </em>
           </h1>
 
@@ -268,9 +278,9 @@ export default function HomepageGeneratorTabs({
         {mode === "image" && (
           <div className="mx-auto mt-3.5 flex max-w-5xl flex-wrap items-center justify-center gap-2">
             <span className="text-xs font-semibold text-[#8f8a82]">
-              <span>Studio presets:</span>
+              <span>{quickPromptsLabel}</span>
             </span>
-            {QUICK_STUDIO_PROMPTS.map((item) => (
+            {quickPrompts.map((item) => (
               <button
                 key={item.label}
                 type="button"

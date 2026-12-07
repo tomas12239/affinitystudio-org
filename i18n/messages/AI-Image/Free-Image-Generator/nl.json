@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "Gratis AI Afbeelding Generator & Editor Zonder Account",
+    "description": "Genereer en bewerk AI-afbeeldingen gratis online. Geen account, geen login, geen betaling. Test prompts, bewerk foto's, wissel van formaat en download direct.",
+    "keywords": "gratis AI afbeelding generator, online AI foto editor gratis, AI afbeeldingen maken zonder login, tekst naar afbeelding gratis, gratis AI generator"
+  },
+  "nav": {
+    "title": "Gratis AI Afbeelding Generator",
+    "short_title": "Gratis AI Beeld",
+    "standard_title": "AI Beeld"
+  },
+  "generator": {
+    "badge": "Gratis AI Beeld",
+    "hero_title": "Gratis AI Afbeelding Generator & Editor Zonder Account",
+    "description": "Maak direct gratis AI-afbeeldingen, zonder registratie of betaling.",
+    "panel_title": "Tekst naar Beeld",
+    "panel_description": "Van prompt naar afbeelding met reservemodellen.",
+    "model_label": "Model",
+    "model_placeholder": "Kies een model",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Beschrijf de afbeelding die je wilt genereren...",
+    "aspect_ratio_label": "Beeldverhouding",
+    "aspect_ratios": {
+      "1_1": "Vierkant (1:1)",
+      "9_16": "Staand (9:16)",
+      "16_9": "Liggend (16:9)"
+    },
+    "fixed_ratio_note": "Dit model gebruikt een eigen vast uitvoerformaat.",
+    "generate_button": "Afbeelding genereren",
+    "generating_button": "Genereren...",
+    "success": "Afbeelding succesvol gegenereerd!",
+    "result_title": "Jouw gegenereerde afbeelding",
+    "model_used": "Gemaakt met {model}",
+    "result_loading_title": "Afbeelding genereren...",
+    "result_loading": "Het gratis model heeft op drukke momenten soms een korte opstart- of wachttijd nodig.",
+    "hf": {
+      "guest_status": "Gast-GPU · 2 min/dag",
+      "guest_summary": "Koppel Hugging Face voor meer dagelijkse GPU-tijd en hogere prioriteit in de wachtrij.",
+      "failure_connect_prompt": "Koppel Hugging Face om verder te genereren met je eigen GPU-quotum.",
+      "connected_as": "HF gekoppeld · @{username}",
+      "connected_summary": "Je Hugging Face GPU-quotum en wachtrijprioriteit zijn actief.",
+      "connect_button": "Koppel HF",
+      "connected_button": "HF Gekoppeld",
+      "connecting": "Verbinden...",
+      "disconnect": "Loskoppelen",
+      "loading_connected": "Je eigen Hugging Face GPU-quotum wordt gebruikt",
+      "loading_guest": "Gasttoegang via Hugging Face GPU wordt gebruikt",
+      "connected_success": "Hugging Face succesvol gekoppeld.",
+      "disconnected_success": "Hugging Face losgekoppeld.",
+      "connection_failed": "Koppelen met Hugging Face is mislukt. Probeer het opnieuw.",
+      "popup_blocked": "Sta pop-ups toe om je Hugging Face-account te koppelen.",
+      "not_configured": "De Hugging Face-koppeling is nog niet geconfigureerd."
+    },
+    "download": "Downloaden",
+    "new_image": "Nieuwe afbeelding",
+    "errors": {
+      "prompt_required": "Vul een prompt in.",
+      "prompt_too_long": "Kort je prompt iets in.",
+      "generation_failed": "Genereren mislukt. Wissel van model en probeer opnieuw.",
+      "quota": "Gratis capaciteit is tijdelijk op. Probeer het later opnieuw.",
+      "busy": "De modellen hebben het druk. Kies een ander model of probeer later opnieuw.",
+      "nsfw": "Pas je prompt aan en probeer opnieuw.",
+      "timeout": "Het model start nog op. Probeer zo opnieuw of kies een ander model.",
+      "network": "Verbinding verbroken. Controleer je netwerk en probeer opnieuw.",
+      "model_unavailable": "Dit model is gewijzigd. Kies een ander model.",
+      "image_parse": "Kon de afbeelding niet lezen. Upload opnieuw of kies een ander model.",
+      "download_failed": "Download mislukt. Probeer het opnieuw.",
+      "image_required": "Upload een afbeelding om te bewerken.",
+      "image_type": "Gebruik PNG, JPG of WebP.",
+      "image_too_large": "Afbeelding moet kleiner zijn dan 8 MB.",
+      "hf_connection_expired": "Je Hugging Face-koppeling is verlopen. Koppel HF opnieuw en probeer nog eens.",
+      "hf_quota_exhausted": "Je Hugging Face GPU-quotum is voor nu op. Wacht op de reset of ga verder als gast.",
+      "daily_limit_exceeded": "De 10 gratis generaties van vandaag zijn verbruikt. Upgrade om door te gaan."
+    },
+    "tabs": {
+      "text_to_image": "Tekst naar Beeld",
+      "ai_image_editor": "AI Foto Editor"
+    },
+    "editor_panel_description": "Upload een afbeelding en vertel de AI wat je wilt aanpassen.",
+    "editor_image_label": "Referentieafbeelding",
+    "editor_image_upload_text": "Klik om een foto te uploaden en te bewerken",
+    "editor_prompt_placeholder": "Beschrijf de bewerking, stijl of aanpassing die je wilt...",
+    "editor_hint": "Gebruik het editortabblad voor snelle promptbewerkingen, stijltests en kleine aanpassingen zonder inloggen.",
+    "editor_button": "Afbeelding genereren",
+    "image_formats": "PNG, JPG of WEBP, tot 8 MB"
+  },
+  "how_it_works": {
+    "title": "Zo gebruik je de Gratis AI Afbeelding Generator",
+    "description": "Typ een prompt, kies een beeldverhouding en maak binnen seconden een AI-afbeelding.",
+    "steps": {
+      "prompt": {
+        "title": "Schrijf je prompt",
+        "description": "Vertel de AI wat je wilt zien. Benoem onderwerp, stijl, sfeer en belangrijke details."
+      },
+      "generate": {
+        "title": "Kies een formaat en genereer",
+        "description": "Selecteer vierkant, staand of liggend. Klik op genereren en het gratis model maakt je afbeelding."
+      },
+      "download": {
+        "title": "Download het resultaat",
+        "description": "Bekijk het beeld, download je bestand of pas de prompt aan voor een nieuwe variant."
+      }
+    }
+  },
+  "features": {
+    "title": "Waarom deze Gratis AI Afbeelding Generator gebruiken",
+    "description": "Maak binnen seconden AI-afbeeldingen uit tekst — zonder login, zonder betaling en zonder drempels.",
+    "features": {
+      "no_account": {
+        "title": "Geen account nodig",
+        "description": "Start direct met genereren. Geen e-mailadres, geen wachtwoord en geen betaalkaart vereist."
+      },
+      "multi_model": {
+        "title": "Altijd een alternatief model",
+        "description": "Als één gratis route druk is, schakelt de generator automatisch door zodat je kunt blijven maken."
+      },
+      "fast_previews": {
+        "title": "Snelle beeldtests",
+        "description": "Test vlot verschillende onderwerpen, stijlen en kleurpaletten tot het beeld exact klopt."
+      },
+      "aspect_ratios": {
+        "title": "Handige beeldverhoudingen",
+        "description": "Genereer vierkante, staande of liggende beelden afgestemd op het kanaal waar je ze gebruikt."
+      }
+    }
+  },
+  "cta": {
+    "title": "Wil je een stabielere creatieve werkruimte?",
+    "description": "Voor opgeslagen geschiedenis, hoogwaardige modellen en een complete fotobewerkingsflow kies je voor AffinityStudio.",
+    "button": "Open AffinityStudio"
+  },
+  "faq": {
+    "title": "Veelgestelde vragen over de Gratis AI Afbeelding Generator",
+    "description": "Snelle antwoorden over het gratis genereren van AI-afbeeldingen zonder in te loggen.",
+    "cta_title": "Klaar om een afbeelding te genereren?",
+    "cta_description": "Typ een prompt, kies een formaat en maak direct gratis een afbeelding.",
+    "cta_button": "Afbeelding genereren",
+    "questions": [
+      {
+        "question": "Is deze AI afbeelding generator echt gratis?",
+        "answer": "Ja, volledig gratis. Open de pagina, typ een prompt en begin meteen met genereren zonder login of betaalverplichting."
+      },
+      {
+        "question": "Heb ik een account nodig?",
+        "answer": "Helemaal niet. Vul een prompt in en klik op genereren — geen e-mailadres, geen wachtwoord en geen account nodig."
+      },
+      {
+        "question": "Kan ik ook een bestaande foto bewerken?",
+        "answer": "Zeker. Schakel over naar het tabblad AI Foto Editor, upload een PNG, JPG of WEBP en vertel de AI wat je wilt aanpassen."
+      },
+      {
+        "question": "Waarom mislukte het genereren van mijn afbeelding?",
+        "answer": "Gratis modellen kunnen op drukke uren vol zitten, of je prompt kan door veiligheidsfilters zijn tegengehouden. Formuleer de prompt opnieuw of wissel van model."
+      },
+      {
+        "question": "Wat schrijf ik het best in mijn prompt?",
+        "answer": "Omschrijf duidelijk wat je voor je ziet: onderwerp, fotostijl, belichting, kleuren en specifieke details voor het scherpste resultaat."
+      }
+    ]
+  }
+}

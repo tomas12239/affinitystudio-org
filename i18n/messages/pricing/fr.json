@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Tarifs Affinity Studio — Accès Gratuit & Forfaits Pro",
+    "description": "Comparez les outils navigateur gratuits d'Affinity Studio, les abonnements Pro mensuels ou annuels et les packs de crédits sans expiration. Tarification claire et sans engagement imposé."
+  },
+  "hero": {
+    "badge": "Facturation studio transparente",
+    "h1": "Des tarifs simples pour la retouche photo IA Affinity Studio",
+    "subtitle": "Démarrez avec nos outils pixel gratuits dans le navigateur et vos crédits offerts, puis passez à un abonnement créateur ou à un pack de crédits à l'unité uniquement quand vos volumes augmentent."
+  },
+  "guarantees": [
+    {
+      "title": "Décompte de crédits limpide",
+      "description": "Chaque retouche photo IA cloud affiche son coût exact en crédits avant de cliquer — aucun frais de dépassement caché."
+    },
+    {
+      "title": "Résiliable à tout moment",
+      "description": "Gérez ou annulez vos abonnements récurrents en un clic directement depuis votre espace Mon abonnement."
+    },
+    {
+      "title": "Droits d'exploitation commerciale",
+      "description": "Les exports payants sont livrés nets et sans filigrane pour vos boutiques en ligne, campagnes clients et publications web."
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Accueil",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Tarifs",
+    "ledgerAriaLabel": "Aperçu du suivi des crédits studio",
+    "ledgerImageAlt": "Suivi transparent des crédits et tarifs annuels Affinity Studio",
+    "guaranteesAriaLabel": "Garanties de facturation"
+  }
+}

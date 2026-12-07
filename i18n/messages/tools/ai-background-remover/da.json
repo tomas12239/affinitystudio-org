@@ -1,0 +1,194 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "Fjern Baggrund fra Billede AI Online — Gennemsigtig PNG | AffinityStudio",
+    "description": "Fritlæg portrætter, krøllet hår og produktbilleder med skarpe alfakanter. Fjern baggrund fra billede med AI online i AffinityStudio og hent gennemsigtig PNG."
+  },
+  "hero": {
+    "badge": "Studie til fritlægning & alfakanal",
+    "h1": "Affinity Studio — Fjern Baggrund fra Billede med AI",
+    "subtitle": "Fritlæg portrætter, krøllet hår, glas og produktbilleder fra rodede baggrunde i ét trin, og eksporter rene gennemsigtige PNG-filer direkte i browseren."
+  },
+  "beforeAfter": {
+    "eyebrow": "Ægte fritlægningsresultater",
+    "title": "Se ægte før- og efterresultater når du fjerner baggrund med Affinity Studio",
+    "subtitle": "Træk skyderen på hvert eksempel for at tjekke skarpe gennemsigtige alfakanter omkring sko, krøllet portræthår og reflekterende ravfarvet glas.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "Webshop & fodtøj",
+        "beforeLabel": "Værkstedsbænk",
+        "afterLabel": "Gennemsigtig PNG",
+        "title": "Fra rodet arbejdsbænk til knivskarp produktfritlægning",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Fjerner værktøj, hylder og murstensvæg helt rent langs strikket mesh og gummisål, så skoen kan lægges direkte på ethvert butiksbanner."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Hår- & portrætfritlægning",
+        "beforeLabel": "Cafégade",
+        "afterLabel": "Gennemsigtig PNG",
+        "title": "Fritlægning af krøllet hår mod livlig bokeh-baggrund",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Bevarer fine modlysbelyste krøller og skarpe uldrevers, mens travle europæiske gadebaggrunde fjernes helt rent."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Glas & kosmetik",
+        "beforeLabel": "Badeværelsesbord",
+        "afterLabel": "Gennemsigtig PNG",
+        "title": "Facetteret parfumeflaske med ren alfaseparering",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "Skiller skarpe glaskanter og børstede messinglåg fra spejle, håndklæder og hudplejekrukker på få sekunder."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Hvem bruger dette værktøj",
+    "title": "Hvem bruger Affinity Studio til at fjerne baggrund fra billede med AI",
+    "subtitle": "Bygget til teams og skabere, der leverer skarpt billedmateriale hver dag og ikke har tid til 15 minutters manuel fritlægning med penværktøj pr. foto.",
+    "personas": [
+      {
+        "badge": "E-handel",
+        "title": "Shopify-, Amazon- og webshopejere",
+        "description": "Butiksejere og katalogmedarbejdere, der fotograferer nye varer på arbejdsborde og hurtigt skal fritlægge produktbilleder til webshop og markedspladser.",
+        "outcome": "Leverer ensartede hvide eller brandede produktgallerier på få minutter"
+      },
+      {
+        "badge": "Fotografi",
+        "title": "Portræt- og erhvervsfotografer",
+        "description": "Studie- og on-location-fotografer, der samler medarbejderportrætter taget på forskellige kontorer på én ensartet baggrundstone.",
+        "outcome": "Bevarer fine hårstrå uden hårde hvide kanter"
+      },
+      {
+        "badge": "Design",
+        "title": "Brand- og SoMe-designere",
+        "description": "Grafikere der samler YouTube-thumbnails, annoncekarruseller, lookbooks og præsentationer og straks skal bruge gennemsigtige PNG-motiver.",
+        "outcome": "Træk rene alfafiler direkte ind i Figma eller Canva"
+      },
+      {
+        "badge": "Gensalg & detail",
+        "title": "Forhandlere af sneakers, tøj og vintage",
+        "description": "Selvstændige sælgere, der fotograferer udvalgt fodtøj, tasker og samlerobjekter derhjemme uden at leje fast fotostudie.",
+        "outcome": "Forvandler almindelige hverdagsfotos til skarpe katalogbilleder"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Sådan fjerner du baggrund fra et billede i tre trin",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload et foto i JPG, PNG eller WebP",
+        "description": "Træk et produktbillede, portræt eller grafik ind i arbejdsfeltet ovenfor. Tydelig lyskontrast langs kanterne giver den skarpeste alfamaske."
+      },
+      {
+        "number": "02",
+        "title": "Tjek hår, glas og produktkonturer",
+        "description": "Vores browserbaserede fritlægning skiller forgrundsmotivet fra komplekse studie- eller indendørsmiljøer med naturligt bløde kanter."
+      },
+      {
+        "number": "03",
+        "title": "Download gennemsigtig PNG eller skift scene",
+        "description": "Gem en ægte PNG med gennemsigtig alfakanal til webshops og præsentationer, eller send motivet videre i Affinity Studio til en ny studiebaggrund."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Derfor vælger brugere Affinity Studio",
+    "title": "Derfor skal du vælge Affinity Studio til AI-fritlægning og baggrundsfjernelse",
+    "intro": "Simple ét-klik-apps klipper ofte fint hår af eller efterlader hakkede hvide rande om mørkt tøj. Affinity Studio kombinerer præcis alfamaskering med direkte billedredigering i browseren.",
+    "items": [
+      {
+        "title": "Ægte alfagraduering ved hår og stof",
+        "description": "Bløde kantovergange bevarer realistiske krøller, pelskanter og vævede tekstiler i stedet for grove trappekanter."
+      },
+      {
+        "title": "Ingen vandmærker på gennemsigtige eksporter",
+        "description": "Download rene gennemsigtige PNG-filer klar til webshops, betalte annoncer og kundepræsentationer."
+      },
+      {
+        "title": "Direkte videre til AI-genererede baggrunde",
+        "description": "Fortsæt redigeringen i samme browserfane, når du vil placere en fritlagt sko eller flaske på natursten, hør eller i blødt studielys."
+      },
+      {
+        "title": "Ingen tunge programmer eller GPU-opsætning",
+        "description": "Kører flydende i Chrome, Safari, Firefox og Edge på enhver bærbar computer uden at installere store desktop-pakker."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Automatisk AI-fritlægning i browseren vs. manuel fritlægning med penværktøj",
+    "leftTitle": "AffinityStudio Browser-fritlægning",
+    "leftPoints": [
+      "Opretter en gennemsigtig PNG med alfakanal på få sekunder",
+      "Håndterer fine hårstrå og bløde pelskanter rent",
+      "Ingen softwareinstallation eller lokale GPU-drivere",
+      "Øjeblikkelig overgang til AI-udskiftning af baggrund"
+    ],
+    "rightTitle": "Manuel kurvefritlægning på desktop",
+    "rightPoints": [
+      "Kræver 5–20 minutters omhyggelig Bézier-tegning pr. billede",
+      "Stærk når pixel-præcise vektorstier er et fast krav til tryk",
+      "Kræver lokal programlicens og kraftig arbejdsstation",
+      "Bedst forbeholdt specialopgaver inden for emballagetryk"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Brugeranmeldelser",
+    "title": "Hvad skabere siger om vores AI-baggrundsfjerner",
+    "subtitle": "Ærlig feedback fra webshopejere, portrætretouchører og branddesignere, der fritlægger billeder i browseren.",
+    "items": [
+      {
+        "quote": "Vi uploadede fyrre nye skofarver fotograferet på vores arbejdsbænk og havde gennemsigtige PNG'er klar til Shopify inden frokost. Sålkanterne stod knivskarpt.",
+        "author": "Hannah Lindqvist",
+        "role": "Stifter, Nordic Sole Studio",
+        "workflow": "Fritlæg produktbilleder til webshop"
+      },
+      {
+        "quote": "Krøllet hår er normalt dér, hvor online fritlægningsværktøjer fejler. Affinity Studio beholdt de modlysbelyste krøller, så jeg kunne placere hele vores remote-team på én ren mørkegrå baggrund.",
+        "author": "Devon Brooks",
+        "role": "Brandfotograf",
+        "workflow": "Ensartede medarbejderportrætter"
+      },
+      {
+        "quote": "Jeg bygger kampagnepræsentationer på en Chromebook på farten. At kunne fritlægge parfumeflasker i glas helt rent uden et desktop-program sparede to timer på lanceringen.",
+        "author": "Camila Ortega",
+        "role": "Senior visuel designer",
+        "workflow": "Kampagne- og pitchpræsentationer"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Tip til gennemsigtigt og reflekterende glas",
+    "body": "Klart glas og tynd røg lader baggrundsfarven skinne igennem selve materialet. Ved vanskeligt glas anbefales det at fotografere mod en neutral grå væg, fritlægge silhuetten her og finpudse refleksionerne i vores AI fotoforbedring."
+  },
+  "limits": {
+    "title": "Ærlige grænser at have in mente",
+    "points": [
+      "Eksportformatet er RGB gennemsigtig PNG; vektor-SVG-stier og CMYK TIFF-fritlægningsbaner eksporteres ikke.",
+      "Meget lavtopløste billeder (< 300 px bredde) med kraftig bevægelsesuskarphed kan give blødere kanter; opskaler billedet først for skarpere konturer."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Bevarer Affinity Studio ægte gennemsigtighed, når baggrunden fjernes?",
+      "answer": "Ja. Fjernede områder gemmes med en ægte gennemsigtig alfakanal i PNG-format, så du kan placere motivet på enhver farve eller designflade."
+    },
+    {
+      "question": "Kan jeg erstatte den fjernede baggrund med en ny studiescene?",
+      "answer": "Ja. Skift til AI billedredigerings-arbejdsfeltet på forsiden, upload dit motiv, og beskriv præcis den overflade og belysning du ønsker."
+    },
+    {
+      "question": "Tilføjes der vandmærke på gennemsigtige fritlægninger?",
+      "answer": "Nej. Der sættes intet vandmærke på standardeksporter fra vores browserbaserede baggrundsfjerner."
+    },
+    {
+      "question": "Hvilken billedopløsning giver de skarpeste kanter?",
+      "answer": "Fotos mellem 800 px og 4000 px på den længste led i JPG, PNG eller WebP giver den reneste fritlægning omkring både hår og produkter."
+    }
+  ]
+}

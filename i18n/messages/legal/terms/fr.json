@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Conditions d'utilisation — AffinityStudio Éditeur Photo IA",
+    "description": "Consultez les Conditions d'utilisation d'AffinityStudio : mention d'indépendance, droits de propriété sur vos photos, règles d'usage acceptable, crédits et limites de responsabilité."
+  },
+  "h1": "Conditions d'utilisation",
+  "intro": "En accédant à AffinityStudio (https://www.affinitystudio.org) ou en utilisant nos services, vous acceptez les présentes Conditions d'utilisation. Merci de lire attentivement notre mention d'indépendance, nos règles de contenu et nos modalités de facturation.",
+  "glance": [
+    {
+      "label": "Studio indépendant",
+      "value": "AffinityStudio est un service indépendant, non affilié à Serif (Europe) Ltd. ni à Canva Pty Ltd."
+    },
+    {
+      "label": "Propriété du contenu",
+      "value": "Vous conservez la propriété de vos photos importées et de vos visuels retouchés."
+    },
+    {
+      "label": "Usage acceptable",
+      "value": "Aucun contenu illicite, usurpation non consentie ni suppression frauduleuse de filigranes tiers."
+    },
+    {
+      "label": "Support facturation",
+      "value": "Abonnements résiliables à tout moment ; écrivez à support@affinitystudio.org pour toute assistance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Mention d'indépendance du service",
+      "paragraphs": [
+        "AffinityStudio (affinitystudio.org) est une plateforme web indépendante de retouche photo IA. AffinityStudio n'est ni affilié à, ni approuvé par, ni sponsorisé par, ni officiellement lié à Serif (Europe) Ltd. ou Canva Pty Ltd., et ne fournit ni ne distribue les logiciels de bureau Affinity."
+      ]
+    },
+    {
+      "heading": "2. Éligibilité et responsabilité du compte",
+      "paragraphs": [
+        "Vous devez être âgé d'au moins 13 ans (ou avoir atteint l'âge minimal de consentement numérique dans votre pays) pour utiliser AffinityStudio. Vous êtes responsable de l'accès au compte Google associé à votre session ainsi que de l'ensemble des retouches et consommations de crédits initiées depuis votre compte."
+      ]
+    },
+    {
+      "heading": "3. Propriété des fichiers importés et des exports",
+      "paragraphs": [
+        "Vous conservez tous les droits de propriété intellectuelle que vous détenez déjà sur les photographies que vous importez. Sous réserve du respect des présentes Conditions et du droit applicable, AffinityStudio vous cède tous les droits éventuels sur les images retouchées générées à partir de vos prompts et fichiers, y compris l'usage commercial pour les forfaits payants et les exports locaux.",
+        "Vous accordez à AffinityStudio une licence technique limitée et temporaire exclusivement destinée à héberger, traiter et transmettre vos images et prompts afin d'exécuter vos demandes et d'assurer la sécurité de la plateforme."
+      ]
+    },
+    {
+      "heading": "4. Usages interdits et règles de sécurité",
+      "paragraphs": [
+        "Vous vous engagez à ne pas importer ni générer de contenus illégaux, d'images intimes non consenties, de matériel d'exploitation de mineurs, d'usurpations trompeuses à visée frauduleuse, de logiciels malveillants ou d'images portant atteinte aux droits d'auteur ou marques de tiers.",
+        "Vous vous engagez également à ne pas retirer les filigranes protégés d'images de banques sans licence, à ne pas contourner nos limites techniques ni automatiser la création massive de comptes pour détourner les crédits de départ."
+      ]
+    },
+    {
+      "heading": "5. Crédits, abonnements et disponibilité",
+      "paragraphs": [
+        "Les outils IA cloud consomment des crédits selon le tarif affiché dans l'interface du studio. Les tâches serveur en échec sont conçues pour ne pas débiter de crédits ou sont recréditées après vérification. Bien que nous visions une haute disponibilité, les modèles d'inférence IA et infrastructures tierces peuvent connaître des interruptions ou latences ponctuelles ; le service est fourni « en l'état » et « selon disponibilité »."
+      ]
+    },
+    {
+      "heading": "6. Limitation de responsabilité et contact",
+      "paragraphs": [
+        "Dans la limite maximale permise par la loi, la responsabilité cumulée totale d'AffinityStudio découlant de l'utilisation du service ne saurait excéder le montant total des sommes que vous avez versées à AffinityStudio au cours des douze (12) mois précédant la réclamation. Toute question relative aux présentes Conditions peut être adressée à support@affinitystudio.org."
+      ]
+    }
+  ]
+}

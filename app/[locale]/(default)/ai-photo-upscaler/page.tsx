@@ -1,6 +1,7 @@
 import BrowserImageTool from "@/components/blocks/browser-image-tools";
 import ToolPageShell from "@/components/sites/affinity-studio/tool-page-shell";
-import copy from "@/i18n/messages/tools/ai-photo-upscaler/en.json";
+import { loadToolCopy } from "@/lib/i18n-loaders";
+import { normalizeLocale } from "@/i18n/locale";
 import { buildPageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -9,8 +10,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadToolCopy("ai-photo-upscaler", safeLocale);
   return buildPageMetadata({
-    locale,
+    locale: safeLocale,
     pathname: "/ai-photo-upscaler",
     title: copy.meta.title,
     description: copy.meta.description,
@@ -19,9 +22,17 @@ export async function generateMetadata({
   });
 }
 
-export default function AiPhotoUpscalerPage() {
+export default async function AiPhotoUpscalerPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadToolCopy("ai-photo-upscaler", safeLocale);
   return (
     <ToolPageShell
+      locale={safeLocale}
       copy={copy}
       workbench={<BrowserImageTool mode="upscale" />}
     />

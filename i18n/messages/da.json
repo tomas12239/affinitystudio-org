@@ -1,0 +1,1607 @@
+{
+  "checkoutReturn": {
+    "eyebrow": "EN LILLE GAVE TIL DIG",
+    "title": "Særtilbud kun til dig!",
+    "description": "Kopiér rabatkoden herunder, og indtast den ved betaling for at få din rabat. Gælder måneds-, års- og engangspakker.",
+    "badge": "10 % RABAT",
+    "couponLabel": "DIN RABATKODE",
+    "copyButton": "Kopiér rabatkode",
+    "copied": "Rabatkode kopieret",
+    "copyFailed": "Kunne ikke kopiere. Markér og kopiér koden ovenfor.",
+    "continue": "Brug rabat og betal nu",
+    "checkoutHint": "10 % rabat på din første betaling. Indtast koden ved betaling.",
+    "dismiss": "Måske senere",
+    "error": "Vi kunne ikke genåbne betalingssiden. Prøv venligst igen."
+  },
+  "my_invites": {
+    "invite_code": "Din invitationskode",
+    "copy_invite_link": "Kopiér invitationslink",
+    "invite_tip": "Del dit invitationslink med venner og kolleger.",
+    "invite_balance": "Belønningssaldo",
+    "total_invite_count": "Invitationer i alt",
+    "total_paid_count": "Betalende henvisninger",
+    "total_award_amount": "Samlede belønninger",
+    "update_invite_code": "Opdatér invitationskode",
+    "update_invite_code_tip": "Vælg en personlig kode til dit invitationslink.",
+    "update_invite_button": "Gem invitationskode"
+  },
+  "feedback": {
+    "title": "Send feedback",
+    "description": "Fortæl os om din oplevelse med AffinityStudio.",
+    "placeholder": "Del din feedback eller beskriv et problem...",
+    "rating_tip": "Hvordan var din oplevelse?",
+    "contact_tip": "Kontakt os",
+    "loading": "Sender...",
+    "submit": "Send feedback"
+  },
+  "share_creation": {
+    "button_label": "Del",
+    "default_message": "Jeg har lavet dette med AI — hvad synes du? ✨",
+    "dialog_title": "Del dit resultat",
+    "dialog_description": "Send dit billede til en ven eller invitér dem til at prøve AI billedredigering selv.",
+    "close": "Luk",
+    "reward_eyebrow": "Engangsbelønning",
+    "reward_title": "Få 1 gratis billede",
+    "reward_description": "Del dit resultat for at låse det op",
+    "reward_after_sharing": "Efter deling",
+    "reward_badge": "Få 1 gratis billede",
+    "preparing_link": "Forbereder dit link",
+    "ready_to_share": "Klar til deling",
+    "creation_preview": "Forhåndsvisning af resultat",
+    "media_image": "Billede",
+    "media_video": "Video",
+    "message_label": "Besked",
+    "message_aria": "Delingsbesked",
+    "share_via": "Del via",
+    "share_on_x": "Del på X",
+    "share_on_facebook": "Del på Facebook",
+    "share_on_whatsapp": "Del på WhatsApp",
+    "share_on_telegram": "Del på Telegram",
+    "copy_share_link": "Kopiér delingslink",
+    "copy_link": "Kopiér link",
+    "copied": "Kopieret",
+    "share_link_copied": "Delingslink kopieret.",
+    "more_sharing_options": "Flere delingsmuligheder",
+    "prompt_hidden": "Prompt skjult",
+    "download_complete": "Download fuldført",
+    "nudge_title": "Del én gang. Få 1 gratis billede.",
+    "nudge_description": "Del dette resultat for at låse dit gratis billede op.",
+    "nudge_mobile_title": "Få 1 gratis billede",
+    "nudge_mobile_description": "Del dette resultat og få ét ekstra billede gratis.",
+    "nudge_primary": "Del og få gratis billede",
+    "nudge_mobile_primary": "Del og lås op",
+    "not_now": "Ikke nu",
+    "close_share_suggestion": "Luk delingsforslag",
+    "prepare_failed": "Vi kunne ikke forberede delingslinket. Prøv igen.",
+    "sharing_unavailable": "Deling er midlertidigt utilgængelig. Prøv venligst igen."
+  },
+  "metadata": {
+    "title": "Affinity Studio — AI Billedredigering Online",
+    "description": "Affinity Studio er uafhængig AI billedredigering online i browseren: prompt-retouchering, pixel-farvegradering, fjern baggrund fra billede AI (fritlæg PNG), fjern objekter og AI billedopskalering 4K.",
+    "keywords": "Affinity Studio, AI billedredigering online, rediger billeder med AI i browseren, fjern baggrund fra billede AI, fritlæg, fjern objekter fra billede AI, AI billedopskalering 4K, AI fotoforbedring"
+  },
+  "auth_error": {
+    "title": "Login blev ikke fuldført",
+    "description": "Google kunne ikke afslutte dette loginforsøg. Prøv igen — din konto og dine kreditter er helt sikre.",
+    "retry_google": "Prøv Google igen",
+    "retrying": "Åbner Google...",
+    "back_home": "Tilbage til forsiden",
+    "error_code": "Fejlkode: {code}",
+    "hint": "Hvis fejlen fortsætter, så luk ekstra Google-loginfaner og prøv igen fra denne side."
+  },
+  "user": {
+    "sign_in": "Log ind",
+    "sign_out": "Log ud",
+    "credits": "Kreditter",
+    "api_keys": "API-nøgler",
+    "my_orders": "Mine ordrer",
+    "user_center": "Kontocenter",
+    "admin_system": "Administration"
+  },
+  "header": {
+    "brand": "AffinityStudio",
+    "tools": "Studieværktøjer",
+    "studio": "Arbejdsfelt",
+    "pricing": "Priser",
+    "about": "Om os",
+    "contact": "Kontakt",
+    "startCta": "Start redigering",
+    "signIn": "Log ind",
+    "credits_remaining": "{count} kreditter",
+    "credits": "Kreditter",
+    "get_more_credits_title": "Hent 30 gratis AI-kreditter",
+    "get_more_credits_desc": "Log ind og få startkreditter til prompt-retouchering og 4K-eksport."
+  },
+  "sign_modal": {
+    "sign_in_title": "Log ind",
+    "sign_in_description": "Log ind på din konto",
+    "bonus_banner": "Log ind nu og få gratis kreditter!",
+    "sign_up_title": "Opret konto",
+    "sign_up_description": "Opret en ny konto",
+    "email_title": "E-mail",
+    "email_placeholder": "Indtast din e-mailadresse",
+    "password_title": "Adgangskode",
+    "password_placeholder": "Indtast din adgangskode",
+    "forgot_password": "Glemt adgangskode?",
+    "or": "Eller",
+    "continue": "Fortsæt",
+    "no_account": "Har du ikke en konto endnu?",
+    "email_sign_in": "Log ind med e-mail",
+    "google_sign_in": "Log ind med Google",
+    "github_sign_in": "Log ind med GitHub",
+    "signing_in": "Logger ind...",
+    "eyebrow": "Skab uden grænser",
+    "welcome_title": "Velkommen til AffinityStudio",
+    "countdown_prefix": "Log ind inden for",
+    "countdown_suffix": "for at låse op for:",
+    "benefit_free_credits": "150 gratis kreditter når du logger ind",
+    "benefit_video_models": "Rediger portrætter og produktbilleder med AI billedredigering",
+    "benefit_image_models": "Download billeder i fuld kvalitet helt uden vandmærke",
+    "benefit_library": "Gem og administrér hvert eneste resultat i dit bibliotek",
+    "one_account": "Én konto. Alle kreative AI-modeller.",
+    "showcase_region_label": "Udvalgte AI-resultater",
+    "showcase_select_model": "Vis eksempel fra {model}",
+    "showcase_badge": "AI Fotolaboratorium",
+    "showcase_title": "Skab uden grænser",
+    "showcase_description": "Rediger, opskaler til 4K og eksporter skarpe billeder uden vandmærke i ét samlet arbejdsfelt.",
+    "close_title": "Luk",
+    "cancel_title": "Annuller",
+    "features_title": "Derfor vælger skabere os",
+    "feature_ai_tools": "AI-billedredigering og billedgenerering i browseren",
+    "feature_quality": "Høj opløsning helt op til 4K",
+    "feature_speed": "Hurtig behandling på tværs af understøttede modeller",
+    "feature_secure": "Sikkert login, intet betalingskort krævet",
+    "feature_download": "Øjeblikkelig download",
+    "feature_updates": "Nye AI-modeller tilføjes løbende",
+    "disclaimer": "Ved at fortsætte accepterer du vores",
+    "terms": "Servicevilkår",
+    "and": "og",
+    "privacy": "Privatlivspolitik",
+    "showcase_studio_badge": "AffinityStudio Online",
+    "showcase_studio_title": "Finpuds hver detalje",
+    "showcase_studio_description": "Forvandl råfotos og prompts til polerede studiebilleder på få sekunder.",
+    "showcase_color_badge": "Pixel-mørkekammer",
+    "showcase_color_title": "Få hvert billede til at stå skarpt",
+    "showcase_color_description": "Brug balancerede tonekurver, skyggeløft og ét-klik-retouchering direkte i din browser."
+  },
+  "hero": {
+    "kicker": "Uafhængigt mørkekammer i browseren · Ingen installation",
+    "title": "Affinity Studio — AI Billedredigering Online",
+    "titleLead": "Affinity Studio",
+    "titleAccent": "AI billedredigering online",
+    "subtitle": "Justér lys med prompts, finpuds farver live i Pixel Lab, fjern baggrund eller forstyrrende objekter, og eksporter skarpe 4K-billeder direkte fra browseren.",
+    "primaryCta": "Åbn studie-arbejdsfelt",
+    "secondaryCta": "Se priser",
+    "badges": [
+      "Ingen softwareinstallation",
+      "Prompt- & Pixel-mørkekammer",
+      "Hurtig fritlægning & viskelæder",
+      "Ikke-destruktiv 4K-eksport"
+    ]
+  },
+  "upload": {
+    "reference_limit": "Du kan uploade op til {count} billeder",
+    "model_qwen_image": "Qwen Image",
+    "model_seedream_5_flash": "Seedream 5.0 Flash",
+    "model_qwen_image_desc": "Basismodel til billedgenerering og redigering af enkeltbilleder",
+    "model_seedream_5_flash_desc": "Prisvenlig generering og retouchering med referencebilleder",
+    "qwen_single_reference": "Qwen Image understøtter ét referencebillede. Fjern ekstra billeder, før du vælger denne model.",
+    "file_read_error": "Billedet kunne ikke indlæses. Prøv at uploade det igen.",
+    "title": "Rediger & generér billeder med AffinityStudio",
+    "description": "Skriv en retoucheringsprompt eller upload et foto, vælg en studiemodel og stil, og eksporter billeder i fuld opløsning direkte i browseren.",
+    "change": "Klik for at ændre prompt",
+    "prompt": "Beskriv den billedredigering eller det billede, du vil skabe",
+    "formats": "Eksport: JPG, PNG, WEBP op til 4K-opløsning",
+    "style_label": "Stil",
+    "style_placeholder": "Vælg en stil...",
+    "elements_label": "Ekstra instrukser (valgfrit)",
+    "elements_placeholder": "f.eks. filmisk lys, minimalistisk produktbaggrund, bestemte farvetoner...",
+    "generating": "AffinityStudio genererer dit billede...",
+    "generate_button": "Generér billede",
+    "result_title": "Dit genererede billede",
+    "ai_complete": "AffinityStudio færdig",
+    "download": "Download billede",
+    "placeholder_title": "AffinityStudio forhåndsvisning",
+    "placeholder_text": "Indtast en prompt eller upload et billede for at komme i gang",
+    "sample_title": "Eksempelresultat",
+    "sample_desc": "Dit genererede billede vises her",
+    "sample_tip": "Klik på billedet for fuld størrelse • Stryg eller brug piletaster for at se flere",
+    "error_selection": "Indtast først en prompt og vælg en stil",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Beskriv hvad du vil skabe... f.eks. 'Et roligt bjerglandskab ved solnedgang, filmisk lys, 4K'",
+    "smart_expansion": "Smart udvidelse",
+    "number_of_images_label": "Antal billeder",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "image_style_label": "Billedstil",
+    "image_style_placeholder": "Vælg en stil...",
+    "additional_details_label": "Ekstra detaljer (valgfrit)",
+    "additional_details_placeholder": "f.eks. belysning, stemning, komposition eller farvepalette...",
+    "generate_with_studio": "Generér billede",
+    "generate_with_ai_editor": "Generér billede",
+    "generating_text": "Genererer...",
+    "credits_per_gen": "{count} kreditter",
+    "tab_edit": "AI Billedredigering",
+    "tab_t2i": "Tekst til billede",
+    "t2i_coming": "Tekst til billede er klar. Beskriv en hvilken som helst scene, så skaber AffinityStudio den.",
+    "generated_image_title": "Genereret billede",
+    "enter_prompt_error": "Indtast venligst en prompt",
+    "upload_image_required": "Upload venligst et billede",
+    "login_required": "Log ind for at starte generering",
+    "progress_start": "AI analyserer din forespørgsel...",
+    "progress_15s": "Cirka 15 sekunder tilbage...",
+    "progress_40s": "Cirka 40 sekunder tilbage...",
+    "progress_creating": "AI skaber dit billede...",
+    "progress_almost": "Næsten færdig, vent venligst et øjeblik...",
+    "preview_processing_title": "AI skaber dit billede...",
+    "preview_processing_desc": "Vent venligst mens genereringen kører...",
+    "preview_processing_tip": "Hurtig generering er i gang",
+    "single_image_duration_fixed": "Studio Fast-videoer fra ét billede har en fast længde på 8 sekunder.",
+    "single_image_fast_only": "Billede-til-video med ét billede understøtter kun Studio Fast. Vælg Fast eller upload et slutbillede.",
+    "upload_image_label": "Upload billede",
+    "upload_image_click_text": "Klik for at uploade eller træk et billede hertil",
+    "upload_image_formats": "Understøtter JPG, PNG og WEBP, maks. 10 MB",
+    "upload_image_alt": "Forhåndsvisning af uploadet billede",
+    "remove_image": "Fjern billede",
+    "image_uploaded": "Uploadet: {filename}",
+    "aspect_ratio_label": "Billedformat",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "3_2": "3:2",
+      "2_3": "2:3",
+      "5_4": "5:4",
+      "4_5": "4:5",
+      "21_9": "21:9",
+      "auto": "Auto"
+    },
+    "download_success": "Downloadet!",
+    "download_failed": "Download mislykkedes",
+    "stock_image_match_success": "Et matchende licenseret foto er klar.",
+    "reference_images": "Referencebilleder",
+    "max_images": "Du kan uploade op til 10 billeder",
+    "add_image_progress": "Tilføj billede {count}/{max}",
+    "generation_success": "Genereret!",
+    "generation_failed": "Generering mislykkedes",
+    "generation_failed_retry": "Generering mislykkedes, prøv venligst igen",
+    "file_type_error": "Vælg venligst en gyldig billedfil",
+    "file_size_error": "Billedet må højst være 10 MB",
+    "upload_success": "Uploadet!",
+    "unknown_filename": "Ukendt",
+    "api_errors": {
+      "missing_prompt": "Indtast venligst en prompt.",
+      "prompt_required": "Der kræves en prompt for at generere",
+      "image_required": "Denne tilstand kræver et uploadet billede",
+      "invalid_data_url": "Ugyldigt billeddataformat",
+      "fetch_image_failed": "Kunne ikke hente billedet",
+      "no_image_generated": "Intet billede blev genereret",
+      "invalid_response": "Ugyldig svarstruktur",
+      "no_image_found": "Intet billede fundet i svaret",
+      "no_image_data": "Ingen billeddata i svaret",
+      "upload_failed": "Billedupload mislykkedes",
+      "authentication_required": "Log ind for at generere en video.",
+      "insufficient_credits": "Ikke nok kreditter",
+      "daily_limit_exceeded": "Daglig grænse nået",
+      "generation_failed": "Kunne ikke generere billedet",
+      "api_key_missing": "API-nøgle er ikke konfigureret",
+      "unexpected_output_format": "Uventet outputformat fra AI-modellen",
+      "replicate_api_error": "Replicate API-fejl",
+      "prompt_too_long_for_image_model": "Denne prompt er for lang. Forkort den venligst og prøv igen.",
+      "prompt_too_long_for_video_model": "Denne prompt er for lang til den valgte videomodel. Forkort den og fokusér på én tydelig scene.",
+      "prompt_too_complex_for_video_model": "Denne prompt er for kompleks til den valgte videomodel. Fokusér venligst på én tydelig scene.",
+      "prompt_public_figure_not_supported": "Prompts med offentlige personer understøttes ikke af denne videomodel.",
+      "prompt_copyrighted_brand_not_supported": "Ophavsretsbeskyttede figurer eller varemærker understøttes ikke af denne videomodel.",
+      "prompt_adult_content_not_supported": "Voksen- eller eksplicit indhold understøttes ikke.",
+      "prompt_sexualized_minor_not_supported": "Seksualiseret indhold med mindreårige eller unge med uklar alder er strengt forbudt.",
+      "prompt_hateful_content_not_supported": "Hadefuldt eller nedværdigende indhold understøttes ikke.",
+      "prompt_sensitive_document_not_supported": "Forespørgsler om at ændre ID-kort, pas, kørekort eller andre følsomme dokumenter understøttes ikke.",
+      "first_last_frames_require_two_images": "Start-/slutbillede-tilstand kræver 2 gyldige billeder. Upload begge billeder og prøv igen.",
+      "generation_provider_temporarily_failed_refunded": "Videotjenesten er midlertidigt utilgængelig. Dine kreditter er blevet returneret.",
+      "generation_provider_failed_refunded": "Videogenerering mislykkedes. Dine kreditter er blevet returneret.",
+      "generation_provider_invalid_response_refunded": "Videotjenesten returnerede et ugyldigt resultat. Dine kreditter er blevet returneret.",
+      "generation_processing_failed_refunded": "Videobehandling mislykkedes. Dine kreditter er blevet returneret.",
+      "generation_failed_refunded": "Videogenerering mislykkedes. Dine kreditter er blevet returneret.",
+      "credit_rules_query_failed": "Kunne ikke beregne videoprisen. Prøv venligst igen.",
+      "video_concurrency_limit": "Du har allerede otte videoer under behandling inden for de seneste 15 minutter. Vent på, at én bliver færdig, eller prøv igen om lidt.",
+      "video_concurrency_limit_action": "Se mine videoer",
+      "unsupported_audio_format": "Dette lydformat understøttes ikke af den valgte Studio AI-model. Upload en understøttet fil og prøv igen.",
+      "trial_video_in_progress": "Din gratis prøvevideo genereres stadig. Vent på, at den er færdig, før du starter en ny.",
+      "trial_video_limit_reached": "Din gratis videoprøve er brugt. Du kan stadig bruge dine resterende kreditter til at lave billeder.",
+      "prompt_nsfw_not_supported": "Denne forespørgsel kan indeholde nøgenhed eller eksplicit seksuelt indhold. Omskriv den til et sikkert motiv.",
+      "edit_image_required": "Upload mindst ét billede, før du bruger redigeringstilstanden.",
+      "too_many_images": "Du har uploadet for mange billeder. Fjern nogle stykker og prøv igen."
+    },
+    "paywall_title": "Ikke nok kreditter. Opgradér for at fortsætte — spar 50 % på årsabonnementer.",
+    "paywall_redirecting": "Viderestiller til priser...",
+    "model_version_label": "Modelversion",
+    "model_nano_banana_2": "Nano Banana 2",
+    "model_nano_banana_2_desc": "Skarpere detaljer og fleksibel billedgenerering",
+    "model_nano_banana_pro": "Nano Banana Pro",
+    "model_nano_banana_pro_desc": "Topkvalitet til polerede, produktionsklare billeder",
+    "model_nano_banana": "Nano Banana",
+    "model_nano_banana_desc": "Hurtig og stabil billedgenerering og retouchering",
+    "model_gpt_image_2": "GPT Image 2",
+    "model_gpt_image_2_desc": "Skarp tekstgengivelse og præcis billedkomposition",
+    "model_credits": "{count} kreditter",
+    "model_estimated_time": "≈ {count} sek.",
+    "model_tag_new": "Ny",
+    "model_tag_pro": "Pro",
+    "model_tag_fast": "Hurtig",
+    "model_tag_hot": "POPULÆR",
+    "output_count_label": "Antal billeder",
+    "output_count_option": "{count} billede(r)",
+    "output_count_cost": "Kreditpris: {credits} kreditter",
+    "batch_results": "Batch-resultater",
+    "batch_progress": "{completed} af {total} færdige",
+    "batch_download": "Download alle",
+    "batch_download_item": "Download billede",
+    "batch_download_complete": "Downloadede {count} billede(r).",
+    "batch_download_failed": "Nogle billeder kunne ikke downloades. Prøv igen.",
+    "batch_regenerate": "Generér igen",
+    "batch_retry_failed": "Prøv generering igen",
+    "batch_finished": "Batch-behandling afsluttet.",
+    "batch_item_generating": "Genererer…",
+    "batch_item_failed": "Generering mislykkedes",
+    "batch_status_unavailable": "Forbindelsen blev afbrudt. Tjek resultatet igen.",
+    "batch_fast_mode": "Hurtig tilstand",
+    "batch_view_image": "Se billede i fuld størrelse",
+    "batch_image_actions_hint": "Download eller generér dette billede igen. Flere handlinger kommer snart.",
+    "batch_more_actions_soon": "Flere billedhandlinger på vej",
+    "progress_analyzing": "AI analyserer din forespørgsel...",
+    "generating_magic": "Skaber dit billede...",
+    "progress_complete": "Generering fuldført!",
+    "generation_timeout": "Genereringen fik timeout, prøv venligst igen",
+    "skip_queue_hint": "Opgradér for at springe køen over og få hurtigere generering",
+    "skip_queue_cta": "Opgradér nu",
+    "failure_preview": {
+      "title": "Generering mislykkedes",
+      "refund_note": "Kreditterne for dette forsøg er automatisk blevet returneret.",
+      "retry_button": "Prøv generering igen",
+      "messages": {
+        "generation_timeout_refunded": "Genereringen fik timeout efter automatiske genforsøg. Prøv venligst igen.",
+        "generation_policy_refunded": "Prompten eller billedet overholder muligvis ikke vores indholdsregler. Tilpas og prøv igen.",
+        "generation_image_format_refunded": "Billedet kunne ikke behandles. Prøv venligst at generere igen.",
+        "generation_failed_refunded": "Noget gik galt under genereringen. Prøv venligst igen."
+      }
+    },
+    "prompt_optimizer_button": "AI-optimering",
+    "prompt_optimizer_title": "Gennemse optimeret prompt",
+    "prompt_optimizer_expand": "Udvidet til de valgte videoindstillinger",
+    "prompt_optimizer_condense": "Strammet ind til den valgte varighed",
+    "prompt_optimizer_polish": "Finpudset til de valgte videoindstillinger",
+    "prompt_optimizer_original": "Original",
+    "prompt_optimizer_recommended": "Anbefalet",
+    "prompt_optimizer_characters": "tegn",
+    "prompt_optimizer_changes": "Hvad der blev ændret",
+    "prompt_optimizer_warnings": "Kræver opmærksomhed",
+    "prompt_optimizer_keep_original": "Behold original",
+    "prompt_optimizer_use": "Brug optimeret prompt",
+    "prompt_optimizer_applied": "Optimeret prompt anvendt",
+    "prompt_optimizer_failed": "Kunne ikke optimere denne prompt. Prøv venligst igen.",
+    "prompt_optimizer_timeout": "Prompt-optimeringen fik timeout. Prøv venligst igen.",
+    "prompt_optimizer_hint_expand": "Tilføj bevægelses- og kameradetaljer for mere forudsigelige resultater.",
+    "prompt_optimizer_hint_multiscene": "Flere scener fundet. AI-optimering kan tilpasse dem til den valgte varighed.",
+    "prompt_optimizer_hint_condense": "Denne prompt kan være for omfattende til den valgte varighed. AI-optimering kan forkorte den.",
+    "prompt_preflight_title": "Optimér denne prompt?",
+    "prompt_preflight_description": "Denne prompt indeholder muligvis flere detaljer, end den valgte videovarighed kan vise pålideligt. Du kan optimere den først eller generere som skrevet.",
+    "prompt_preflight_generate_original": "Generér original"
+  },
+  "pricing": {
+    "title": "Affinity Studio Priser & Kreditter",
+    "description": "Brug Pixel Lab lokalt uden omkostninger, eller tilføj cloud-AI-kreditter til prompt-retouchering, fritlægning i PNG og AI billedopskalering 4K.",
+    "marketing_banner": {
+      "title_line_1": "Spar 50 % på årlige Affinity Studio",
+      "title_line_2": "AI billedredigering-abonnementer",
+      "models": "Prompt-retouchering, Pixel Lab, fritlægning, objektfjerner & 4K billedopskalering",
+      "description": "samlet i én browserfane."
+    },
+    "value_banner": {
+      "title": "Årlige Affinity Studio-abonnementer starter fra {price}/måned",
+      "description": "Halvér prisen med årskreditter, der altid står klar til næste fotoopgave"
+    },
+    "models_included": {
+      "title": "Inkluderet i betalte Affinity Studio-konti",
+      "image_upscaler": "4K Superopløsningsmotor",
+      "watermark_remover": "Kontekstbevidst objektfjerner",
+      "background_remover": "Alfakanal-fritlægning (PNG)",
+      "studio_fast": "Hurtig prompt-retoucheringsmodel",
+      "studio_pro": "High-Fidelity studiemodel"
+    },
+    "countdown": {
+      "title": "Tidsbegrænset tilbud udløber om:",
+      "subtitle": "Gå ikke glip af vores største rabat!",
+      "hours": "timer",
+      "minutes": "min",
+      "seconds": "sek",
+      "limited_offer": "Begrænset tilbud",
+      "black_friday_special": "Kun {count} pladser tilbage",
+      "save_50_annual": "Spar 50 % på årsabonnementer"
+    },
+    "annual_badge": {
+      "title": "Spar 50 % med årlig betaling",
+      "save_tag": "Spar 50 %"
+    },
+    "yearly_credits": "{count} kreditter/år",
+    "credits": "kreditter",
+    "credits_included": "Kreditter inkluderet",
+    "monthly_suffix": "/md.",
+    "yearly_suffix": "/år",
+    "per_month": "/md.",
+    "save_percent": "Spar {percent} %",
+    "discount_label": "Betal {payPercent} % · Spar {savePercent} %",
+    "checkout_reassurance": "Krypteret betaling · Opsig når som helst · Gennemsigtigt kreditregnskab pr. redigering",
+    "output_estimate": {
+      "label": "Anslået studievolumen",
+      "images": "Ca. {count} cloud-AI-redigeringer",
+      "image_note": "Standard retouchering bruger 10 kreditter pr. kørsel"
+    },
+    "comparison": {
+      "credits_month": "{count} månedlige kreditter",
+      "credits_year": "{count} årlige kreditter",
+      "credits_once": "{count} kreditter uden udløb",
+      "image_generations": "Ca. {count} studieredigeringer",
+      "save_vs_monthly": "Spar {amount} ved årlig betaling",
+      "no_recurring": "Engangskøb · ingen fornyelse",
+      "core_features": "Studiefunktioner",
+      "image_models": "Inkluderede mørkekammermotorer",
+      "full_access": "Inkluderet",
+      "most_popular": "Anbefalet studieniveau"
+    },
+    "enterprise_unlimited": {
+      "top_badge": "Studio Pro Suite",
+      "eyebrow": "Mørkekammer til højt volumen",
+      "title": "Affinity Studio Produktionssuite",
+      "enterprise_only": "Kun Enterprise",
+      "subtitle": "Kør hyppig fritlægning, 4K-billedopskalering og prompt-retouchering uden flaskehalse.",
+      "unlimited": "Ubegrænset",
+      "background_remover": "Alfakanal-fritlægning",
+      "image_upscaler": "AI billedopskalering 4K",
+      "one_image": "1 billede pr. generering",
+      "fair_use": "Fair-use-politik gælder",
+      "studio_fast": "Prompt-retoucheringsmotor",
+      "studio_pro": "Redaktionel studiemodel"
+    },
+    "billing": {
+      "monthly": "Månedsabonnement · stop fornyelse når du vil.",
+      "yearly": "{amount} betales én gang årligt · kreditter kan bruges over hele 12 måneder.",
+      "one_time": "Engangsbetaling · din kreditsaldo forbliver på kontoen uden udløb."
+    },
+    "cost_per_100_credits_label": "Pr. 100 kreditter",
+    "credit_pack": {
+      "credits": "{count} kreditter",
+      "never_expires": "Udløber aldrig"
+    },
+    "cancel_anytime": "Opsig når som helst",
+    "one_time_description": "Tank kun kreditter op, når kundeopgaverne topper — saldoen forbliver aktiv uden tidsbegrænsning.",
+    "manage_subscription_prefix": "Skift plan eller stop automatisk fornyelse når som helst under",
+    "manage_subscription_link": "Mit abonnement",
+    "header": {
+      "benefits": {
+        "start_free": "Startkreditter inkluderet",
+        "cancel_anytime": "Automatisk kreditretur ved fejl",
+        "secure_payment": "Krypteret kortbetaling"
+      }
+    },
+    "plan_countdown": {
+      "label": "Tidsbegrænset tilbud"
+    },
+    "countdown_bar": {
+      "limited_offer": "Begrænset tilbud",
+      "spots_left": "Kun {count} pladser tilbage",
+      "annual_off": "Spar 50 % på årsplan"
+    },
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Årligt",
+        "description": "Betal 50 %",
+        "label": "Spar 50 %"
+      },
+      {
+        "name": "monthly",
+        "title": "Månedligt",
+        "description": "Betal løbende"
+      },
+      {
+        "name": "one-time",
+        "title": "Engangskøb",
+        "description": "Engangspakke"
+      }
+    ],
+    "paywall_notice": "Tilføj AffinityStudio-kreditter for at fortsætte med cloud-retouchering og 4K-eksport.",
+    "save_50": "Spar 50 %",
+    "plans": [
+      {
+        "title": "Basic",
+        "description": "Skabt til selvstændige skabere med ugentlig billedredigering",
+        "price": "$14.90",
+        "original_price": "",
+        "unit": "/md.",
+        "group": "monthly",
+        "features_title": "Inkluderet i Basic Månedligt",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Standard cloud-GPU-behandlingskø",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Vælg Basic",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Skræddersyet til aktive fotografer og webshopejere",
+        "price": "$39.90",
+        "original_price": "",
+        "unit": "/md.",
+        "group": "monthly",
+        "label": "Mest populær",
+        "features_title": "Inkluderet i Pro Månedligt",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Prioriteret cloud-GPU-kø til hurtigere retouchering",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Vælg Pro",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Bygget til store produktkataloger og kreative bureauer",
+        "price": "$79.90",
+        "original_price": "",
+        "unit": "/md.",
+        "group": "monthly",
+        "features_title": "Inkluderet i Enterprise Månedligt",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Hurtigste top-prioriterede studie-GPU-bane",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Vælg Enterprise",
+        "tip": ""
+      },
+      {
+        "title": "Basic",
+        "description": "Årsadgang til halv pris til daglig billedredigering",
+        "price": "$7.45",
+        "original_price": "$14.90",
+        "unit": "/md.",
+        "group": "yearly",
+        "features_title": "Inkluderet i Basic Årligt",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Standard cloud-GPU-behandlingskø",
+          "Fuld 12-måneders kreditbank klar med det samme",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Start Basic Årligt",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Bedste pris pr. redigering for fotografer og designere",
+        "price": "$19.95",
+        "original_price": "$39.90",
+        "unit": "/md.",
+        "group": "yearly",
+        "label": "Bedste værdi",
+        "features_title": "Inkluderet i Pro Årligt",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Prioriteret cloud-GPU-kø til hurtigere retouchering",
+          "Fuld 12-måneders kreditbank klar med det samme",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Start Pro Årligt",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Maksimal årlig kapacitet til fotostudier og designteams",
+        "price": "$39.95",
+        "original_price": "$79.90",
+        "unit": "/md.",
+        "group": "yearly",
+        "features_title": "Inkluderet i Enterprise Årligt",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Hurtigste top-prioriterede studie-GPU-bane",
+          "Fuld 12-måneders kreditbank klar med det samme",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Start Enterprise Årligt",
+        "tip": ""
+      },
+      {
+        "title": "Startpakke",
+        "description": "Fleksibel engangsoptankning til lejlighedsvise shoots",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Inkluderet i Startpakke",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Standard cloud-GPU-behandlingskø",
+          "Saldo uden udløbsdato og nul løbende fornyelse",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Vælg Startpakke",
+        "tip": ""
+      },
+      {
+        "title": "Vækstpakke",
+        "description": "Populær kreditreserve til tilbagevendende produktlanceringer",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Bedste værdi",
+        "features_title": "Inkluderet i Vækstpakke",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Prioriteret cloud-GPU-kø til hurtigere retouchering",
+          "Saldo uden udløbsdato og nul løbende fornyelse",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Vælg Vækstpakke",
+        "tip": ""
+      },
+      {
+        "title": "Professional-pakke",
+        "description": "Stor kreditreserve bygget til omfattende retoucheringsserier",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Inkluderet i Professional-pakke",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Prioriteret cloud-GPU-kø til hurtigere retouchering",
+          "Saldo uden udløbsdato og nul løbende fornyelse",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Vælg Pro-pakke",
+        "tip": ""
+      },
+      {
+        "title": "Business-pakke",
+        "description": "Stor bureau-kreditpulje helt uden månedligt abonnement",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Inkluderet i Business-pakke",
+        "features": [
+          "Rene PNG-, JPG- & WebP-eksporter uden vandmærke",
+          "Roligt mørkekammer i browseren uden installation",
+          "Fulde kommercielle udgivelsesrettigheder på eksporter",
+          "Ægte 4K-downloads uden tabsgivende komprimering",
+          "Hurtigste top-prioriterede studie-GPU-bane",
+          "Saldo uden udløbsdato og nul løbende fornyelse",
+          "Automatisk kreditretur hvis en kørsel fejler"
+        ],
+        "button_title": "Vælg Business-pakke",
+        "tip": ""
+      }
+    ],
+    "paywall_title": "Ikke flere cloud-kreditter — vælg en årsplan og spar 50 %.",
+    "payment": {},
+    "plans_badge": "Affinity Studio Planer",
+    "opening_checkout": "Åbner betaling…",
+    "continue_to_checkout": "Fortsæt til betaling",
+    "checkout_activating": "Kortbetaling er ved at blive aktiveret for AffinityStudio. Dine gratis startkreditter er allerede klar til brug nu."
+  },
+  "faq": {
+    "title": "Ofte stillede spørgsmål — Affinity Studio AI Billedredigering Online",
+    "subtitle": "Klare svar om uafhængighed, filprivatliv, opløsningsgrænser og kontokreditter.",
+    "items": [
+      {
+        "question": "Er Affinity Studio tilknyttet Serif eller Canvas desktop-program Affinity?",
+        "answer": "Nej. Affinity Studio (affinitystudio.org) er en uafhængig AI billedredigering online i browseren, som drives adskilt fra Serif (Europe) Ltd. og Canva Pty Ltd. Vi hverken hoster eller distribuerer desktop-installationsfiler til Affinity."
+      },
+      {
+        "question": "Kan jeg bruge Affinity Studio online uden at downloade software?",
+        "answer": "Ja. Hvert værktøj — promptstyret AI billedredigering, lokal Pixel Lab-farvegradering, fjern baggrund fra billede AI, fjern objekter fra billede AI og AI billedopskalering 4K — kører direkte i moderne desktop- og mobilbrowsere."
+      },
+      {
+        "question": "Hvilke dele af AI-billedredigeringen kan jeg prøve gratis?",
+        "answer": "Browserens Pixel Lab (eksponering, kontrast, varme, farvemætning, beskæring og PNG-eksport) kører lokalt uden at bruge kreditter, og nye indloggede konti får startkreditter til at afprøve cloud-AI-retouchering og 4K-opskalering."
+      },
+      {
+        "question": "Hvilke filformater og filstørrelser understøttes?",
+        "answer": "Affinity Studio understøtter almindelige RGB-fotos i JPG, PNG og WebP op til 10 MB pr. upload. Resultater eksporteres rent i høj opløsning som PNG eller WebP uden påtvungne vandmærker ved betalte eller lokale eksporter."
+      },
+      {
+        "question": "Beholder jeg rettighederne til billeder redigeret i Affinity Studio?",
+        "answer": "Ja. Du beholder alle rettigheder til originalfotos, du uploader til Affinity Studio, samt de redigerede resultater, du eksporterer, i overensstemmelse med gældende lov og vores Servicevilkår."
+      },
+      {
+        "question": "Hvad er de ærlige begrænsninger ved browserbaseret AI-billedredigering?",
+        "answer": "Affinity Studio er bygget til RGB-fotografi, webshopbilleder, portrætter og hurtige kreative iterationer. Tjenesten understøtter ikke CMYK-trykseparationer, flersidede boglayout eller native flerlags .af-/.psd-filer."
+      },
+      {
+        "question": "Hvordan fungerer abonnementer, kreditpakker og opsigelse?",
+        "answer": "Du kan vælge mellem løbende måneds-/årsabonnementer eller engangspakker med kreditter uden automatisk fornyelse. Abonnementer kan opsiges når som helst i kontopanelet, og berettigede refusioner behandles efter vores offentliggjorte Refusionspolitik."
+      },
+      {
+        "question": "Hvordan kontakter jeg support, hvis en generering fejler eller mine kreditter ser forkerte ud?",
+        "answer": "Skriv til support@affinitystudio.org med din Affinity Studio konto-e-mail og det omtrentlige tidspunkt. Fejlede serveropgaver trækker ikke kreditter, og vores team svarer inden for én hverdag."
+      }
+    ]
+  },
+  "home_pricing_preview": {
+    "label": "Priser",
+    "title": "Enkle, gennemsigtige priser",
+    "description": "Start med gratis kreditter, og vælg derefter en plan der passer til din AI-billedredigering.",
+    "view_pricing": "Se priser"
+  },
+  "footer": {
+    "features": "Funktioner",
+    "pricing": "Priser",
+    "faq": "FAQ",
+    "about": "Om os",
+    "refund_policy": "Refusionspolitik",
+    "brand_description": "AffinityStudio er uafhængig AI billedredigering online i browseren til prompt-retouchering, skarp fritlægning, objektfjernelse og AI billedopskalering 4K.",
+    "copyright": "© 2026 AffinityStudio (affinitystudio.org). Alle rettigheder forbeholdes.",
+    "product": "Værktøjer",
+    "background_remover": "Fjern Baggrund AI",
+    "object_remover": "Fjern Objekter AI",
+    "photo_upscaler": "AI Billedopskalering 4K",
+    "photo_enhancer": "AI Fotoforbedring",
+    "legal": "Juridisk",
+    "privacy_policy": "Privatlivspolitik",
+    "terms_of_service": "Servicevilkår",
+    "cookie_policy": "Cookiepolitik"
+  },
+  "my_credits": {
+    "title": "Mine kreditter",
+    "left_tip": "Resterende kreditter: {left_credits}",
+    "no_credits": "Ingen kreditregistreringer fundet",
+    "recharge": "Tank op",
+    "table": {
+      "trans_no": "Transaktionsnr.",
+      "trans_type": "Type",
+      "credits": "Kreditter",
+      "updated_at": "Opdateret"
+    }
+  },
+  "my_orders": {
+    "title": "Mine ordrer",
+    "description": "Se din ordrehistorik",
+    "no_orders": "Ingen ordrer fundet",
+    "table": {
+      "order_no": "Ordrenr.",
+      "email": "E-mail",
+      "product_name": "Produkt",
+      "amount": "Beløb",
+      "paid_at": "Betalt"
+    }
+  },
+  "my_images": {
+    "title": "Mine genererede billeder & videoer",
+    "no_images": "Ingen billeder genereret endnu",
+    "download": "Download",
+    "downloading": "Downloader...",
+    "copy": "Kopiér",
+    "generation_date": "Genereret",
+    "theme": "Stil",
+    "elements": "Genereringsdetaljer",
+    "credits_used": "Brugte kreditter",
+    "status": "Status"
+  },
+  "common": {
+    "loading": "Indlæser...",
+    "error": "Noget gik galt",
+    "try_again": "Prøv igen",
+    "success": "Gennemført!",
+    "cancel": "Annuller",
+    "confirm": "Bekræft",
+    "save": "Gem",
+    "delete": "Slet",
+    "edit": "Rediger",
+    "view": "Vis",
+    "download": "Download",
+    "upload": "Upload",
+    "search": "Søg",
+    "filter": "Filtrer",
+    "sort": "Sortér",
+    "next": "Næste",
+    "previous": "Forrige",
+    "close": "Luk"
+  },
+  "cookie": {
+    "common": {
+      "cancel": "Annuller"
+    },
+    "banner": {
+      "title": "🍪 Cookiemeddelelse",
+      "description": "Vi bruger cookies for at forbedre din oplevelse og analysere trafikken på siden. Du kan til enhver tid ændre dine indstillinger.",
+      "privacy_link": "Privatlivspolitik",
+      "accept_all": "Acceptér alle",
+      "reject_all": "Afvis valgfrie",
+      "settings": "Administrér cookies",
+      "saved": "✓ Indstillinger gemt"
+    },
+    "settings": {
+      "title": "Cookieindstillinger",
+      "description": "Administrér dine cookiepræferencer. Du kan justere disse når som helst.",
+      "necessary": {
+        "title": "Nødvendige cookies",
+        "description": "Disse cookies er nødvendige for, at hjemmesiden fungerer, og kan ikke slås fra.",
+        "always_enabled": "Altid aktiv",
+        "purposes": [
+          "Brugergodkendelse og sessionsstyring",
+          "Sikkerhed og beskyttelse af hjemmesiden",
+          "Grundlæggende funktionalitet og navigation",
+          "Huskning af dine præferencer"
+        ]
+      },
+      "analytics": {
+        "title": "Analysecookies",
+        "description": "Hjælper os med at forstå, hvordan siden bruges, så vi kan forbedre brugeroplevelsen.",
+        "services": [
+          "Google Analytics 4: Anonymiseret trafik- og ydelsesmåling"
+        ],
+        "data_collected": "Indsamlede data: Sidevisninger, sessionsvarighed, klikmønstre, enhedsinfo (anonymiseret)"
+      },
+      "marketing": {
+        "title": "Markedsføringscookies",
+        "description": "Bruges til at vise relevante annoncer og markedsføringsindhold.",
+        "purposes": [
+          "Google Ads og annoncering på sociale medier",
+          "Retargeting og personlige anbefalinger",
+          "Måling af annonceeffekt",
+          "Integration med sociale medier"
+        ],
+        "retention": "Opbevaringstid: Op til 365 dage. Du kan trække dit samtykke tilbage når som helst."
+      },
+      "save_settings": "Gem indstillinger",
+      "reset_all": "Nulstil alle cookies",
+      "info": {
+        "title": "Læs mere",
+        "points": [
+          "Dine cookiepræferencer gemmes i 365 dage",
+          "Du kan når som helst ændre indstillingerne eller rydde cookies i din browser",
+          "Deaktivering af visse cookies kan påvirke funktionaliteten på siden",
+          "Ved spørgsmål, læs vores {privacyLink} eller kontakt support"
+        ]
+      }
+    }
+  },
+  "pricing_faq": {
+    "title": "Spørgsmål om fakturering & kreditter",
+    "subtitle": "Tydelige svar om AffinityStudio-planer, kreditforbrug og opsigelse.",
+    "questions": [
+      {
+        "question": "Hvordan beregnes AffinityStudios cloud-kreditter?",
+        "answer": "Lokale justeringer i Pixel Lab kører direkte i din browser til 0 kreditter. Cloud-AI prompt-retouchering og 4K superopløsning bruger et fast antal kreditter, der vises tydeligt ved siden af Kør-knappen, før du starter."
+      },
+      {
+        "question": "Hvad sker der, hvis en AI-billedredigering rammer en behandlingsfejl?",
+        "answer": "Hvis vores cloud-pipeline ikke kan levere et færdigt billede, returneres de reserverede kreditter automatisk til din AffinityStudio-saldo."
+      },
+      {
+        "question": "Kan jeg skifte eller opsige mit abonnement senere?",
+        "answer": "Ja. Åbn Mit abonnement i dit kontopanel for at stoppe automatisk fornyelse når som helst. Resterende kreditter kan stadig bruges i resten af den betalte periode."
+      },
+      {
+        "question": "Hvilke betalingsmetoder understøttes ved betaling?",
+        "answer": "Vi accepterer gængse debet- og kreditkort via krypteret HTTPS-betaling. Rå kortnumre håndteres udelukkende af vores betalingsudbyder og gemmes aldrig på AffinityStudios servere."
+      },
+      {
+        "question": "Udløber engangspakker med kreditter?",
+        "answer": "Nej. Kreditter købt via Start-, Vækst-, Professional- eller Business-pakker bliver på din konto uden udløbsdato og uden løbende gebyrer."
+      }
+    ]
+  },
+  "seo_breadcrumbs": {
+    "aria_label": "Brødkrummesti",
+    "home": "Forside",
+    "category": "AI-værktøjer"
+  },
+  "checkout_exit_offer": {
+    "close": "Luk",
+    "title": "Du har sparet {amount} på denne ordre",
+    "expires": "til dit tilbud udløber",
+    "discount": "Din besparelse",
+    "limited_offer": "Tidsbegrænset tilbud",
+    "leaving_expires": "Udløber når du forlader siden",
+    "continue_checkout": "Fortsæt til betaling",
+    "decline": "Nej tak, jeg afstår fra rabatten",
+    "expired": "Tilbuddet er udløbet",
+    "checkout_failed": "Vi kunne ikke genåbne betalingssiden. Prøv igen."
+  },
+  "browser_tools": {
+    "upscale_tab": "Billedopskalering",
+    "background_tab": "Fjern baggrund",
+    "watermark_tab": "Fjern objekt",
+    "upscale_title": "Billedopskalering",
+    "background_title": "Fjern baggrund",
+    "watermark_title": "Fjern objekt & vandmærke",
+    "upscale_description": "Opskaler billeder 2× eller 4× direkte i browseren med batch-behandling.",
+    "background_description": "Fritlæg motivet til gennemsigtig PNG med en AI-model, der kører lokalt i browseren.",
+    "watermark_description": "Mal over et uønsket element eller vandmærke, så reparerer AI-modellen området i browseren.",
+    "free_badge": "Gratis browserværktøj",
+    "privacy_note": "Dit billede bliver på din enhed. Intet login eller kreditter krævet.",
+    "upload_label": "Klik eller slip et billede her",
+    "upload_hint": "PNG, JPG eller WebP · op til 12 MB",
+    "file_type_error": "Vælg venligst et PNG-, JPG- eller WebP-billede.",
+    "file_size_error": "Billedet må højst være {size} MB.",
+    "image_too_large": "Billedets dimensioner er for store til dette browserværktøj.",
+    "upscale_hint": "2× AI-forstørrelse. Billeder op til 4 megapixel understøttes.",
+    "brush_hint": "Mal kun over vandmærket eller det uønskede element i originalbilledet.",
+    "brush_size": "Penselstørrelse",
+    "clear_selection": "Ryd markering",
+    "select_watermark": "Markér først det område, der skal fjernes.",
+    "process_button": "Behandl billede",
+    "loading_model": "Indlæser lokal model…",
+    "processing": "Behandler på din enhed…",
+    "zero_credits": "0 kreditter · ingen konto krævet",
+    "original": "Original",
+    "result": "Resultat",
+    "preview_empty": "Upload et billede for at forhåndsvise det",
+    "result_empty": "Tilføj billeder for at se dine resultater her.",
+    "download": "Download PNG",
+    "complete": "Billedet er klar til download",
+    "processing_failed": "Kunne ikke behandle billedet. Prøv et mindre billede eller en anden browser.",
+    "image_open_failed": "Vi kunne ikke åbne dette billede. Vælg det igen, eller gem det som JPG eller PNG og upload på ny.",
+    "memory_failed": "Billedet kræver mere hukommelse. Prøv 2× forstørrelse eller luk andre faner og prøv igen.",
+    "batch_limit": "Du kan tilføje op til {max} billeder ad gangen.",
+    "batch_file": "Fil",
+    "batch_status": "Status",
+    "batch_action": "Handlinger",
+    "batch_partial": "{completed} af {total} billeder færdige. Prøv de fejlede billeder igen.",
+    "retry_failed": "Prøv fejlede igen",
+    "clear_all": "Ryd alle",
+    "drop_title": "Træk billeder hertil eller vælg filer",
+    "drop_hint": "PNG, JPG eller WebP · op til {size} MB pr. fil · {max} billeder pr. batch",
+    "add_images": "Tilføj billeder",
+    "selected_count": "{count, plural, one {1 billede valgt} other {# billeder valgt}}",
+    "max_batch": "Maks. {max}",
+    "edit_mask": "Rediger markering",
+    "mark_watermark": "Markér område",
+    "remove_image": "Fjern billede",
+    "status_ready": "Klar",
+    "status_queued": "I kø",
+    "status_processing": "Behandler",
+    "status_completed": "Færdig",
+    "status_failed": "Fejlede",
+    "resolution": "Opløsning",
+    "processing_mode": "Behandlingstilstand",
+    "local_zero": "Lokal · 0 kreditter",
+    "output_format": "Outputformat",
+    "upscale_private": "{scale}× browseropskalering · maks. {megapixels} MP input på denne enhed.",
+    "background_fill": "Download-baggrund",
+    "transparent": "Gennemsigtig",
+    "white": "Hvid",
+    "black": "Sort",
+    "background_model_hint": "Modellen kører i din browser. Enheder med begrænset hukommelse bruger en lettere model.",
+    "process_batch": "Behandl billeder",
+    "results_title": "Resultater",
+    "results_description": "Behandlede billeder vises her. Download dem enkeltvis eller samlet.",
+    "download_all": "Download alle",
+    "completed_summary": "{completed} af {total} færdige",
+    "refine_cutout": "Finpuds kanter",
+    "retry": "Prøv igen",
+    "close": "Luk",
+    "undo_mask": "Fortryd",
+    "clear_mask": "Ryd",
+    "save_mask": "Gem markering",
+    "refine_description": "Pensl uønskede rester væk eller gendan manglende dele.",
+    "erase": "Visk ud",
+    "restore": "Gendan",
+    "apply": "Anvend ændringer",
+    "upscale_auto_fit": "Store billeder tilpasses automatisk til enhedens hukommelse. Din originalfil ændres ikke.",
+    "upscale_fit_notice": "Output justeret til {width} × {height} (ca. {scale}× originalen).",
+    "upscale_reduced_notice": "Dette output er mindre end originalen. Brug en computer for større opløsning."
+  },
+  "mediaRecovery": {
+    "failed": "Billedet er midlertidigt utilgængeligt.",
+    "reload": "Genindlæs billede",
+    "videoFailed": "Videoen er midlertidigt utilgængelig.",
+    "reloadVideo": "Genindlæs video"
+  },
+  "submissionRecovery": {
+    "pending": "Din forrige forespørgsel er endnu ikke bekræftet. Tjek status, før du genererer igen.",
+    "check": "Tjek forrige forespørgsel",
+    "checking": "Tjekker…",
+    "stop": "Stop tjek",
+    "stopWarning": "Den oprindelige opgave kan stadig blive færdig og bruge kreditter. Vil du stoppe tjekket? En ny generering kan trække kreditter igen.",
+    "rejected": "Den oprindelige forespørgsel blev afvist. Du kan prøve igen."
+  },
+  "affinityHome": {
+    "modesSection": {
+      "eyebrow": "Samlet mørkekammer i browseren",
+      "title": "Fire Affinity Studio-redigeringstilstande uden at skifte program",
+      "subtitle": "Hold dit originalfoto i én browsersession, mens du bevæger dig fra promptstyret AI fotoforbedring til pixel-farvegradering, skarp fritlægning og AI billedopskalering 4K.",
+      "modes": [
+        {
+          "id": "prompt",
+          "label": "AI Prompt Studio",
+          "accent": "lime",
+          "headline": "Promptstyret AI billedredigering til lys, baggrund og stiljusteringer",
+          "description": "Upload ethvert JPG-, PNG- eller WebP-foto, og beskriv præcis de ændringer du ønsker i almindeligt sprog. Bevar ansigtstræk, hudstruktur og naturlige skygger, mens hårdt lys eller rodede omgivelser rettes rent op.",
+          "bullets": [
+            "Lokal og global fotoretouchering i almindeligt sprog",
+            "Reference-tro portrætlyssætning og rene studiebaggrunde",
+            "Hurtig side-om-side sammenligning før download"
+          ],
+          "image": "/images/affinity-studio/studio-portrait.webp",
+          "imageAlt": "Studieportræt retoucheret med Affinity Studio AI billedredigering online",
+          "ctaLabel": "Åbn AI Fotoforbedring",
+          "ctaHref": "/ai-photo-enhancer/"
+        },
+        {
+          "id": "pixel",
+          "label": "Pixel Lab",
+          "accent": "cyan",
+          "headline": "Lokal pixelgradering med eksponering, kontrast og beskæring i realtid",
+          "description": "Finjustér lysstyrke, kontrast, farvemætning, farvetemperatur, vignet, skarphed og billedformat direkte på HTML5-canvas i browseren. Ingen ventetid på upload og øjeblikkelig PNG-eksport.",
+          "bullets": [
+            "Øjeblikkelige skyderkontroller til eksponering, hvidbalance og mikrokontrast",
+            "Ikke-destruktiv nulstilling og delt før/efter-visning",
+            "Ét-klik-overførsel direkte videre til AI billedredigering"
+          ],
+          "image": "/images/affinity-studio/studio-editorial-workspace.webp",
+          "imageAlt": "Farvegraderingsskærm i Affinity Studio Pixel Lab i browseren",
+          "ctaLabel": "Åbn Pixel Lab ovenfor",
+          "ctaHref": "/#studio"
+        },
+        {
+          "id": "cutout",
+          "label": "Fritlæg & Visk ud",
+          "accent": "violet",
+          "headline": "Fjern baggrund fra billede AI og slet forstyrrende objekter rent",
+          "description": "Fritlæg produktbilleder, portrætter og studiegrafik på gennemsigtige PNG-lag, eller mal over elledninger, skilte og rod i baggrunden uden at miste billedets naturlige struktur.",
+          "bullets": [
+            "Præcis fritlægning af krøllet hår og skarpe produktkanter",
+            "Penselstyret fjernelse af objekter, kabler og pletter",
+            "Gennemsigtig PNG klar til webshop og præsentationer"
+          ],
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Børstet espressokværn i aluminium og keramikkop fritlagt på travertinsten",
+          "ctaLabel": "Prøv Fjern Baggrund AI",
+          "ctaHref": "/ai-background-remover/"
+        },
+        {
+          "id": "upscale",
+          "label": "4K Opskalering",
+          "accent": "amber",
+          "headline": "AI billedopskalering 4K der bevarer skarpe kanter uden plastiklook",
+          "description": "Opskaler komprimerede web-thumbnails, stramme portrætudsnit og produktfotos 2× eller 4×, mens realistisk mikrostruktur genskabes i tekstiler, metal, glas og typografi.",
+          "bullets": [
+            "2× og 4× billedopskalering til webbannere og tryksager",
+            "Fjerner JPEG-komprimeringsstøj med kontrolleret kantskarphed",
+            "Bevarer autentisk fotografisk filmkorn"
+          ],
+          "image": "/images/affinity-studio/studio-macro.webp",
+          "imageAlt": "Makrodetalje af kameralinse i optisk glas skærpet med Affinity Studio 4K billedopskalering",
+          "ctaLabel": "Prøv AI Billedopskalering 4K",
+          "ctaHref": "/ai-photo-upscaler/"
+        }
+      ]
+    },
+    "bentoSection": {
+      "eyebrow": "Derfor vælger brugere Affinity Studio",
+      "title": "Derfor vælger skabere Affinity Studio til AI billedredigering online",
+      "subtitle": "Bygget til virkelige flaskehalse i fotoproduktion frem for kunstige filtre: ægte gennemsigtige alfakanaler, troværdig lyssætning og forudsigelige kreditpriser.",
+      "cards": [
+        {
+          "tone": "dark",
+          "tag": "01 · AI Retouchering",
+          "title": "Kontrolleret AI billedredigering med respekt for ægte tekstur",
+          "body": "Beskriv målrettede justeringer i Affinity Studio — blød hårde vinduesskygger op, korrigér gult indendørslys eller glat krøller i bagtæppet — uden at forvandle ægte portrætter til kunstige plastikillustrationer.",
+          "image": "/images/affinity-studio/studio-fashion-retouch.webp",
+          "imageAlt": "Redaktionelt modeportræt med bevaret hudstruktur og skarpt kantlys",
+          "href": "/ai-photo-enhancer/",
+          "linkLabel": "Udforsk AI Fotoforbedring"
+        },
+        {
+          "tone": "cream",
+          "tag": "02 · Produktfritlægning",
+          "title": "Skarp produktfritlægning klar til webshops og præsentationer",
+          "body": "Brug Affinity Studio til at fritlægge mat metal, keramikkanter og glas fra rodede lokaler i ét klik. Hent en ren gennemsigtig PNG, eller placer produktet direkte på en ny studiepodie.",
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Kommercielt produktfoto på travertinoverflade efter ren fritlægning",
+          "href": "/ai-background-remover/",
+          "linkLabel": "Åbn Fjern Baggrund AI"
+        },
+        {
+          "tone": "cream",
+          "tag": "03 · Fjern forstyrrelser",
+          "title": "Ryd op i arkitektur- og rejsefotos med ægte perspektiv",
+          "body": "Mal elledninger, nødudgangsskilte, turister eller sensorstøv væk i Affinity Studio. Kontekstbevidst AI genskaber betongeometri, solbelyste mure og bløde skygger helt naturligt.",
+          "image": "/images/affinity-studio/studio-architecture.webp",
+          "imageAlt": "Minimalistisk betonarkitektur renset for forstyrrende elementer i baggrunden",
+          "href": "/ai-object-remover/",
+          "linkLabel": "Åbn Fjern Objekter AI"
+        },
+        {
+          "tone": "dark",
+          "tag": "04 · 4K Detaljegendannelse",
+          "title": "Skarp 4K-gendannelse til mørke billeder og stramme udsnit",
+          "body": "Løft tætte redaktionelle beskæringer og støjfyldte skumringsfotos op til trykklar skarphed. Affinity Studio balancerer klarhed og skyggedybde uden hvide rande om kontraster.",
+          "image": "/images/affinity-studio/studio-street-grade.webp",
+          "imageAlt": "Skumringsportræt farvegraderet og støjreduceret i Affinity Studio",
+          "href": "/ai-photo-upscaler/",
+          "linkLabel": "Åbn AI Billedopskalering 4K"
+        }
+      ]
+    },
+    "whoUsesSection": {
+      "eyebrow": "Hvem bruger Affinity Studio",
+      "title": "Hvem bruger Affinity Studio til AI billedredigering online",
+      "subtitle": "Skabt til teams og selvstændige skabere, der leverer kommercielt billedmateriale hver dag uden tunge desktop-programmer.",
+      "personas": [
+        {
+          "badge": "E-handel",
+          "title": "Webshopejere & katalogteams",
+          "description": "Shopify-, Amazon- og Etsy-forhandlere der fritlægger nye varer fra arbejdsborde, fjerner rod og opskalerer leverandørbilleder til zoom-klar 4K.",
+          "outcome": "Gør skarpe produktgallerier klar på få minutter",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Åbn Fjern Baggrund AI"
+        },
+        {
+          "badge": "Fotografi",
+          "title": "Portræt- & erhvervsfotografer",
+          "description": "Selvstændige fotografer der redder modlysbilleder, fjerner elledninger fra gadefotos og justerer farver i Pixel Lab direkte på enhver bærbar.",
+          "outcome": "Redder vanskeligt lys uden tunge desktop-suiter",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Åbn AI Fotoforbedring"
+        },
+        {
+          "badge": "Design & SoMe",
+          "title": "Branddesignere & indholdsskabere",
+          "description": "Visuelle designere der bygger annoncer, thumbnails og lookbooks og har brug for AI billedredigering online til gennemsigtige PNG'er og rene kampagnefotos.",
+          "outcome": "PNG'er uden vandmærke klar til Figma og præsentationer",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Åbn 4K Billedopskalering"
+        },
+        {
+          "badge": "Bolig & startups",
+          "title": "Ejendomsmæglere & iværksættere",
+          "description": "Boligfotografer, hoteller og startup-teams der fjerner kabler, trafikkegler og gråvejrsdis for at forvandle hverdagsfotos til lanceringsklare billeder.",
+          "outcome": "Udgiv skarpe bolig- og kampagnebilleder hurtigere",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Åbn Fjern Objekter AI"
+        }
+      ]
+    },
+    "manifestoSection": {
+      "quote": "Software skal træde til side for selve billedet. Vi bygger direkte, browserbaserede mørkekammerværktøjer, der respekterer detaljer, filmkorn og fotografens blik.",
+      "attribution": "Affinity Studio Udviklingsprincip",
+      "role": "Uafhængig AI Billedredigering Online · affinitystudio.org",
+      "specs": [
+        {
+          "label": "Understøttede formater",
+          "value": "JPG · PNG · WebP",
+          "detail": "Direkte træk-og-slip upload op til 10 MB pr. originalbillede"
+        },
+        {
+          "label": "Køremiljø",
+          "value": "100 % Browser",
+          "detail": "Kører i Chrome, Safari, Firefox og Edge på macOS, Windows og Chromebook"
+        },
+        {
+          "label": "Prisgennemsigtighed",
+          "value": "Gratis start + Kreditter",
+          "detail": "Gratis pixelværktøjer i browseren plus klare kreditpriser og planer uden binding"
+        }
+      ]
+    },
+    "beforeAfterSection": {
+      "eyebrow": "Før & Efter",
+      "title": "Se ægte resultater fra Affinity Studio AI Billedredigering Online",
+      "subtitle": "Træk skyderen på hvert eksempel for at se skarp fritlægning med alfakanal, fjernelse af elledninger, AI billedopskalering 4K og studie-lyssætning af portrætter.",
+      "items": [
+        {
+          "id": "bg-sneaker",
+          "title": "Fra værkstedsbænk til gennemsigtig produktfritlægning",
+          "toolTag": "Fjern Baggrund AI",
+          "beforeLabel": "Original scene",
+          "afterLabel": "Gennemsigtig PNG",
+          "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+          "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+          "caption": "Affinity Studio fritlægger fodtøj skarpt fra rodede arbejdsborde til gennemsigtige PNG-filer klar til enhver webshop.",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Prøv Fjern Baggrund AI"
+        },
+        {
+          "id": "obj-wires",
+          "title": "Fjern elledninger og lysmaster fra kystgade",
+          "toolTag": "Fjern Objekter AI",
+          "beforeLabel": "Med kabler",
+          "afterLabel": "Rent fjernet",
+          "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+          "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+          "caption": "Kontekstbevidst inpainting fjerner sammenfiltrede elledninger og master, mens solnedgangshimlen og tegltagene forbliver helt uberørte.",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Prøv Fjern Objekter AI"
+        },
+        {
+          "id": "up-watch",
+          "title": "4× billedopskalering af kronografskive og stål",
+          "toolTag": "AI Billedopskalering 4K",
+          "beforeLabel": "Lav opløsning",
+          "afterLabel": "Opskaleret til 4K",
+          "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+          "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+          "caption": "Affinity Studio genskaber knivskarpe indgraverede tal, børstet metalstruktur og lædersyninger ud fra komprimerede billeder.",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Prøv 4K Billedopskalering"
+        },
+        {
+          "id": "enh-portrait",
+          "title": "Fra undereksponeret loftportræt til varmt hovedlys",
+          "toolTag": "AI Fotoforbedring",
+          "beforeLabel": "Mørkt råfoto",
+          "afterLabel": "Studieforbedret",
+          "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+          "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+          "caption": "Affinity Studio løfter flade skygger fra gråvejr til varmt retningsbestemt studielys og bevarer ægte ansigtstræk samt kashmirstruktur.",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Prøv AI Fotoforbedring"
+        }
+      ]
+    },
+    "reviewsSection": {
+      "eyebrow": "Brugeranmeldelser",
+      "title": "Hvad skabere siger om Affinity Studio",
+      "subtitle": "Direkte feedback fra webshopejere, fotografer og designere, der bruger vores mørkekammer i browseren i den daglige produktion.",
+      "items": [
+        {
+          "quote": "At have fritlægning, fjernelse af kabler, 4K billedopskalering og Pixel Lab i én browserfane erstattede tre separate abonnementer for vores lille webshopteam.",
+          "author": "Elena Vance",
+          "role": "Medstifter, Atelier Vance Goods",
+          "workflow": "Komplet katalogarbejdsgang"
+        },
+        {
+          "quote": "Jeg testede AI billedredigeringen på mørke kundeportrætter skudt en regnvejrsdag. Den løftede vindueslyset naturligt uden at gøre huden glat som plastik.",
+          "author": "Marcus Reid",
+          "role": "Erhvervs- & portrætfotograf",
+          "workflow": "Portrætlyssætning & retouchering"
+        },
+        {
+          "quote": "At slippe for desktop-installation gør en kæmpe forskel på en rejsebærbar. Jeg fjernede kabler i baggrunden, opskalerede et udsnit og eksporterede skarpe PNG'er på fem minutter.",
+          "author": "Kenji Watanabe",
+          "role": "Produkt- og marketingdesigner",
+          "workflow": "Topbannere til lancering"
+        }
+      ]
+    },
+    "workflowSection": {
+      "eyebrow": "Sådan fungerer det",
+      "title": "Tre direkte trin fra råfoto til færdig eksport",
+      "subtitle": "Ingen tunge gigabyte-downloads, GPU-drivertjek eller uoverskuelige lagmenuer for at levere skarpe fotos.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Slip et foto eller vælg en studietilstand",
+          "description": "Åbn Affinity Studio-arbejdsfeltet ovenfor, og upload en JPG-, PNG- eller WebP-fil — eller start fra en prompt for at skabe et nyt studiekoncept."
+        },
+        {
+          "number": "02",
+          "title": "Styr AI-retouchering eller mal direkte",
+          "description": "Skriv klare redigeringsønsker i Affinity Studio AI billedredigering, justér eksponering og beskæring i Pixel Lab, eller fritlæg baggrunde og fjern uønskede objekter."
+        },
+        {
+          "number": "03",
+          "title": "Sammenlign og eksporter i høj opløsning",
+          "description": "Tjek fine kanter i fuld skala i Affinity Studio, skift model ved behov, og download rene PNG- eller WebP-billeder uden vandmærke klar til udgivelse."
+        }
+      ],
+      "comparisonTitle": "Ærlig sammenligning: Affinity Studio online vs. desktop-suiter",
+      "comparisonSubtitle": "Vælg det rette værktøj til opgaven. Her sparer vores AI billedredigering online dig tid — og her giver desktop-programmer stadig god mening.",
+      "comparisonColumns": [
+        "Arbejdsbehov",
+        "Affinity Studio (Web)",
+        "Desktop-suiter",
+        "Simple mobilfiltre"
+      ],
+      "comparisonRows": [
+        [
+          "Opsætning & enheder",
+          "Øjeblikkelig browserfane på macOS, Windows, Linux & Chromebook",
+          "Flere GB installation + dedikeret lokal GPU anbefales",
+          "Mobilapp fra appbutik med lille skærmflade"
+        ],
+        [
+          "Prompt AI-retouchering & oprydning",
+          "Indbygget multi-model promptredigering, fritlægning & 4K opskalering",
+          "Kræver ofte betalte plugins eller ekstra cloud-abonnement",
+          "Kun faste filtre; begrænset strukturel billedredigering"
+        ],
+        [
+          "Kompleks CMYK-tryk / flersidet DTP",
+          "Bedst til RGB-web, e-handel & digitale fotoaktiver",
+          "Specialbygget til CMYK-trykforberedelse & 200-siders bøger",
+          "Ikke understøttet"
+        ],
+        [
+          "Prismodel",
+          "Gratis pixelværktøjer i browseren + gennemsigtige kreditplaner",
+          "Løbende fuld suite-licens eller fast brugerabonnement",
+          "Reklametunge gratisversioner med tydelige vandmærker"
+        ]
+      ]
+    },
+    "faqSection": {
+      "eyebrow": "Spørgsmål & ærlige rammer",
+      "title": "Affinity Studio AI Billedredigering Online — FAQ",
+      "subtitle": "Klare svar om uafhængighed, filprivatliv, opløsningsgrænser og kontokreditter.",
+      "items": [
+        {
+          "question": "Er Affinity Studio tilknyttet Serif eller Canvas desktop-program Affinity?",
+          "answer": "Nej. Affinity Studio (affinitystudio.org) er en uafhængig AI billedredigering online i browseren, som drives adskilt fra Serif (Europe) Ltd. og Canva Pty Ltd. Vi hverken hoster eller distribuerer desktop-installationsfiler til Affinity."
+        },
+        {
+          "question": "Kan jeg bruge Affinity Studio online uden at downloade software?",
+          "answer": "Ja. Hvert værktøj — promptstyret AI billedredigering, lokal Pixel Lab-farvegradering, fjern baggrund fra billede AI, fjern objekter fra billede AI og AI billedopskalering 4K — kører direkte i moderne desktop- og mobilbrowsere."
+        },
+        {
+          "question": "Hvilke dele af AI-billedredigeringen kan jeg prøve gratis?",
+          "answer": "Browserens Pixel Lab (eksponering, kontrast, varme, farvemætning, beskæring og PNG-eksport) kører lokalt uden at bruge kreditter, og nye indloggede konti får startkreditter til at afprøve cloud-AI-retouchering og 4K-opskalering."
+        },
+        {
+          "question": "Hvilke filformater og filstørrelser understøttes?",
+          "answer": "Affinity Studio understøtter almindelige RGB-fotos i JPG, PNG og WebP op til 10 MB pr. upload. Resultater eksporteres rent i høj opløsning som PNG eller WebP uden påtvungne vandmærker ved betalte eller lokale eksporter."
+        },
+        {
+          "question": "Beholder jeg rettighederne til billeder redigeret i Affinity Studio?",
+          "answer": "Ja. Du beholder alle rettigheder til originalfotos, du uploader til Affinity Studio, samt de redigerede resultater, du eksporterer, i overensstemmelse med gældende lov og vores Servicevilkår."
+        },
+        {
+          "question": "Hvad er de ærlige begrænsninger ved browserbaseret AI-billedredigering?",
+          "answer": "Affinity Studio er bygget til RGB-fotografi, webshopbilleder, portrætter og hurtige kreative iterationer. Tjenesten understøtter ikke CMYK-trykseparationer, flersidede boglayout eller native flerlags .af-/.psd-filer."
+        },
+        {
+          "question": "Hvordan fungerer abonnementer, kreditpakker og opsigelse?",
+          "answer": "Du kan vælge mellem løbende måneds-/årsabonnementer eller engangspakker med kreditter uden automatisk fornyelse. Abonnementer kan opsiges når som helst i kontopanelet, og berettigede refusioner behandles efter vores offentliggjorte Refusionspolitik."
+        },
+        {
+          "question": "Hvordan kontakter jeg support, hvis en generering fejler eller mine kreditter ser forkerte ud?",
+          "answer": "Skriv til support@affinitystudio.org med din Affinity Studio konto-e-mail og det omtrentlige tidspunkt. Fejlede serveropgaver trækker ikke kreditter, og vores team svarer inden for én hverdag."
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "Uafhængig AI billedredigering online i browseren til prompt-retouchering, pixelgradering, ren fritlægning, objektfjernelse og AI billedopskalering 4K.",
+      "disclaimer": "Uafhængigt webstudie: AffinityStudio (affinitystudio.org) er ikke tilknyttet, godkendt af eller sponsoreret af Serif (Europe) Ltd. eller Canva Pty Ltd.",
+      "email": "support@affinitystudio.org",
+      "copyright": "© 2026 AffinityStudio (affinitystudio.org). Alle rettigheder forbeholdes."
+    },
+    "h1Accent": "AI Billedredigering",
+    "studioTabs": {
+      "image": "AI Billedredigering",
+      "canvas": "Pixel Lab",
+      "background": "Fjern baggrund",
+      "watermark": "Fjern objekt",
+      "upscale": "4K Opskalering",
+      "freeImage": "Gratis AI Studie"
+    },
+    "quickPromptsLabel": "Studieforvalg:",
+    "quickPrompts": [
+      {
+        "label": "Studie-kantlys",
+        "prompt": "Afbalancér skygger med skarpt retningsbestemt studie-kantlys, mens naturlig hudstruktur, tøjdetaljer og autentisk kamerakorn bevares"
+      },
+      {
+        "label": "Produkt på travertinsten",
+        "prompt": "Placer produktet på en ren varm travertinsten mod en rolig neutral studievæg med realistiske bløde kontaktskygger"
+      },
+      {
+        "label": "Fjern kabler & rod",
+        "prompt": "Fjern løse kabler, skilte og baggrundsrod helt rent, mens arkitektonisk perspektiv og dagslysskygger bevares"
+      },
+      {
+        "label": "Neutral hvidbalance",
+        "prompt": "Fjern kraftigt gult farvestik fra indendørslamper, gendan skarpe skyggedetaljer og finpuds mikrokontrast rent uden kunstige HDR-rande"
+      }
+    ],
+    "beforeLabel": "Før",
+    "afterLabel": "Efter",
+    "openTool": "Åbn værktøj",
+    "starsAria": "5 ud af 5 stjerner",
+    "pricingPreview": {
+      "eyebrow": "Gennemsigtige studieplaner",
+      "title": "Start gratis i Affinity Studio, og skaler kreditter efter behov",
+      "subtitle": "Brug Pixel Lab lokalt i browseren helt uden kreditforbrug, eller vælg et abonnement eller en engangspakke med kreditter til cloud-AI-retouchering og 4K-opskalering.",
+      "starter": {
+        "badge": "Gratis browser-mørkekammer",
+        "title": "Gratis adgang",
+        "price": "$0",
+        "unit": "/ lokale værktøjer",
+        "features": [
+          "Ubegrænset lokal Pixel Lab-gradering & PNG-eksport",
+          "Startkreditter ved login med Google",
+          "Ingen desktop-installation påkrævet"
+        ],
+        "cta": "Åbn gratis Pixel Lab"
+      },
+      "pro": {
+        "badge": "Mest populær · Spar 50 % årligt",
+        "title": "Pro Mørkekammer",
+        "price": "$9.95",
+        "unit": "/ md. faktureret årligt",
+        "features": [
+          "12.000 årlige kreditter til AI billedredigering & retouchering",
+          "Prioriteret fritlægning, objektfjernelse & 4K opskalering",
+          "Kommerciel eksport uden vandmærke · opsig når som helst"
+        ],
+        "cta": "Sammenlign alle planer"
+      },
+      "packs": {
+        "badge": "Fleksible engangspakker",
+        "title": "Engangspakker med kreditter",
+        "price": "$4.99",
+        "unit": "startpakke · ingen fornyelse",
+        "features": [
+          "Kreditter uden udløb fra 150 til 5.000 pr. pakke",
+          "Virker på tværs af alle Affinity Studio AI-værktøjer",
+          "Én sikker betaling uden løbende abonnement"
+        ],
+        "cta": "Se kreditpakker"
+      }
+    }
+  },
+  "mobile_starter_pricing_modal": {
+    "choose_title": "Fortsæt redigeringen",
+    "choose_description": "Vælg hvordan du vil betale",
+    "plan_selector_label": "Betalingsplan",
+    "monthly_option": "Månedligt",
+    "one_time_option": "Engangskøb",
+    "monthly_plan_name": "Månedligt",
+    "monthly_usage": "{credits} kreditter",
+    "one_time_plan_name": "Engangskøb",
+    "one_time_usage": "{credits} kreditter",
+    "best_value": "Bedste værdi",
+    "per_month": "/ måned",
+    "once": "én gang",
+    "credits": "{credits} kreditter",
+    "cancel_anytime": "Opsig når som helst",
+    "never_expires": "Udløber aldrig",
+    "continue_monthly": "Fortsæt med månedligt",
+    "continue_one_time": "Fortsæt med engangskøb",
+    "view_more_plans": "Se alle planer",
+    "back": "Tilbage",
+    "payment_title": "Gennemfør betaling",
+    "payment_description": "Vælg en sikker betalingsmetode",
+    "selected_plan": "Valgt plan",
+    "processing": "Behandler…",
+    "pay_by_card": "Betal med kort",
+    "checkout_failed": "Betalingen kunne ikke startes. Prøv igen.",
+    "secure_subscription": "Sikker betaling · Opsig når som helst",
+    "secure_one_time": "Sikker engangsbetaling",
+    "purchase_type": "Købstype",
+    "subscription_option": "Abonnement",
+    "billing_period": "Betalingsperiode",
+    "billing_monthly": "Månedligt",
+    "billing_yearly": "Årligt",
+    "per_year": "/ år",
+    "charged_monthly": "{amount} opkræves månedligt",
+    "charged_yearly": "{amount} opkræves årligt",
+    "charged_once": "{amount} opkræves én gang",
+    "credits_label": "Tilgængelige kreditter",
+    "other_payment_methods": "Andre betalingsmetoder",
+    "included_title": "Dette er inkluderet"
+  },
+  "affinityNav": {
+    "primaryNavLabel": "Hovednavigation",
+    "studioTools": "Studieværktøjer",
+    "pricing": "Priser",
+    "about": "Om os",
+    "contact": "Kontakt",
+    "openStudio": "Åbn Studio",
+    "openStudioWorkbench": "Åbn studie-arbejdsfelt",
+    "openMenu": "Åbn menu",
+    "closeMenu": "Luk menu",
+    "tools": {
+      "bgLabel": "Fjern Baggrund AI",
+      "bgDesc": "Fritlæg portrætter & produktbilleder til gennemsigtig PNG",
+      "objLabel": "Fjern Objekter AI",
+      "objDesc": "Fjern elledninger, kabler, turister & forstyrrelser rent",
+      "upLabel": "AI Billedopskalering 4K",
+      "upDesc": "Opskaler billeder 2×–4× med skarp opløsning til web & tryk",
+      "enhLabel": "AI Fotoforbedring",
+      "enhDesc": "Promptstyret lys-, farve- og hvidbalanceforbedring"
+    }
+  },
+  "affinityFooter": {
+    "tagline": "Uafhængig AI billedredigering online i browseren til prompt-retouchering, pixel-farvegradering, skarp fritlægning, objektfjernelse og 4K superopløsning.",
+    "independence": "Uafhængig webtjeneste: AffinityStudio (affinitystudio.org) er ikke tilknyttet, godkendt af eller sponsoreret af Serif (Europe) Ltd. eller Canva Pty Ltd.",
+    "colTools": "Studieværktøjer",
+    "colPlatform": "Platform",
+    "colLegal": "Juridisk & Tillid",
+    "aiPhotoEditor": "AI Billedredigering",
+    "pricingCreditPacks": "Priser & Kreditpakker",
+    "aboutAffinityStudio": "Om AffinityStudio",
+    "contactSupport": "Kontakt support",
+    "cookieSettings": "Cookieindstillinger",
+    "copyright": "© 2026 AffinityStudio (www.affinitystudio.org). Alle rettigheder forbeholdes.",
+    "supportLine": "AI Billedredigering Online · Support: support@affinitystudio.org"
+  },
+  "toolShell": {
+    "home": "Forside",
+    "brand": "Affinity Studio",
+    "stepWorkflow": "Trin-for-trin guide",
+    "studioCraftNote": "Tip fra studiet",
+    "honestScope": "Ærlige rammer & grænser",
+    "faqTitle": "Ofte stillede spørgsmål",
+    "continueTitle": "Fortsæt i Affinity Studio",
+    "continueSubtitle": "Skift frit mellem vores browserbaserede AI-billedværktøjer uden at forlade din session.",
+    "openFullWorkbench": "Åbn fuldt arbejdsfelt",
+    "starsAria": "5 ud af 5 stjerner",
+    "toolNames": {
+      "ai-background-remover": "Fjern Baggrund AI",
+      "ai-object-remover": "Fjern Objekter AI",
+      "ai-photo-upscaler": "AI Billedopskalering 4K",
+      "ai-photo-enhancer": "AI Fotoforbedring"
+    }
+  },
+  "pixelLab": {
+    "badge": "Pixel-mørkekammer · 0 kreditter",
+    "reset": "Nulstil",
+    "histogram": "Live RGB-histogram",
+    "presets": {
+      "neutralRaw": "Neutral rå",
+      "obsidianEditorial": "Obsidian Redaktionel",
+      "warmDaylight": "Varmt dagslys",
+      "monochromeFilm": "Sort-hvid film",
+      "coolArchitectural": "Kølig arkitektur",
+      "softPortrait": "Blødt portræt"
+    },
+    "sliders": {
+      "exposure": "Eksponering",
+      "contrast": "Kontrast",
+      "highlights": "Højlys",
+      "shadows": "Skygger",
+      "clarity": "Klarhed",
+      "saturation": "Farvemætning",
+      "warmth": "Farvetemperatur",
+      "tint": "Farvetone",
+      "vignette": "Vignet",
+      "grain": "Filmkorn"
+    },
+    "transformCrop": "Transformér & beskær",
+    "originalRatio": "Original",
+    "quality": "Kvalitet",
+    "uploadPhoto": "Upload foto",
+    "exportLabel": "Eksporter {format}",
+    "sendToAi": "Fortsæt med AI-promptretouchering",
+    "sampleFrames": "Eksempelbilleder:",
+    "samples": {
+      "portrait": "Studieportræt",
+      "product": "Espressoprodukt",
+      "architecture": "Betonbue"
+    },
+    "splitCurtain": "Delt før/efter",
+    "viewingOriginal": "Viser original",
+    "holdOriginal": "Hold for original",
+    "originalBadge": "Original",
+    "gradedBadge": "Graderet",
+    "footerNote": "Ikke-destruktivt mørkekammer i browseren med live histogram, før/efter-skyder, beskæring & eksport i flere formater — helt uden upload til skyen."
+  }
+}

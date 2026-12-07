@@ -1,5 +1,6 @@
 export const runtime = "nodejs";
 
+import { isSupportedLocale, normalizeLocale } from "@/i18n/locale";
 import { resolveOrderUtmAttribution } from "@/lib/first-touch-attribution";
 import { getSnowId } from "@/lib/hash";
 import {
@@ -41,6 +42,18 @@ function resolveReturnBaseUrl(req: Request): string {
   if (configured.startsWith("https://")) return configured;
   const origin = new URL(req.url).origin.replace(/\/$/, "");
   return origin;
+}
+
+function resolveRequestLocale(req: Request, bodyLocale: unknown): string {
+  if (typeof bodyLocale === "string" && isSupportedLocale(bodyLocale)) {
+    return normalizeLocale(bodyLocale);
+  }
+  const cookieHeader = req.headers.get("cookie") || "";
+  const cookieMatch = cookieHeader.match(/(?:^|;\s*)NEXT_LOCALE=([^;]+)/);
+  if (cookieMatch?.[1] && isSupportedLocale(cookieMatch[1])) {
+    return normalizeLocale(cookieMatch[1]);
+  }
+  return "en";
 }
 
 export async function POST(req: Request) {
@@ -117,8 +130,10 @@ export async function POST(req: Request) {
     await insertOrder(order);
 
     const baseUrl = resolveReturnBaseUrl(req);
-    const successUrl = `${baseUrl}/pay-success/${encodeURIComponent(orderNo)}`;
-    const cancelUrl = `${baseUrl}/pricing/`;
+    const requestLocale = resolveRequestLocale(req, body.locale);
+    const localePrefix = requestLocale === "en" ? "" : `/${requestLocale}`;
+    const successUrl = `${baseUrl}${localePrefix}/pay-success/${encodeURIComponent(orderNo)}`;
+    const cancelUrl = `${baseUrl}${localePrefix}/pricing/`;
 
     const {
       product: anywayProduct,

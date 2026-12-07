@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import PricingI18n from "@/components/blocks/pricing-i18n";
-import copy from "@/i18n/messages/pricing/en.json";
-import { BASE_URL, buildPageMetadata } from "@/lib/seo";
+import { buildCanonical, buildPageMetadata } from "@/lib/seo";
+import { loadPricingCopy } from "@/lib/i18n-loaders";
+import { localizePath, normalizeLocale } from "@/i18n/locale";
 
 export async function generateMetadata({
   params,
@@ -10,8 +11,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadPricingCopy(safeLocale);
   return buildPageMetadata({
-    locale,
+    locale: safeLocale,
     pathname: "/pricing",
     title: copy.meta.title,
     description: copy.meta.description,
@@ -20,18 +23,33 @@ export async function generateMetadata({
   });
 }
 
-export default function PricingPage() {
-  const baseUrl = BASE_URL.replace(/\/+$/, "");
+export default async function PricingPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadPricingCopy(safeLocale);
+  const homeUrl = buildCanonical(safeLocale, "");
+  const pageUrl = buildCanonical(safeLocale, "/pricing");
+  const ui = copy.ui || {};
+
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: `${baseUrl}/` },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: ui.breadcrumbHome || "Home",
+        item: homeUrl,
+      },
       {
         "@type": "ListItem",
         position: 2,
-        name: "Pricing",
-        item: `${baseUrl}/pricing/`,
+        name: ui.breadcrumbCurrent || "Pricing",
+        item: pageUrl,
       },
     ],
   };
@@ -48,11 +66,19 @@ export default function PricingPage() {
           aria-label="Breadcrumb"
           className="mb-6 flex items-center gap-1.5 text-xs text-[#9e9990]"
         >
-          <Link href="/" className="hover:text-white transition">
+          <Link
+            href={localizePath(safeLocale, "/")}
+            className="transition hover:text-white"
+          >
             <span>Affinity Studio</span>
           </Link>
-          <ChevronRight className="size-3.5" aria-hidden="true" />
-          <span className="text-[#a7f175] font-medium">Pricing</span>
+          <ChevronRight
+            className="size-3.5 rtl:rotate-180"
+            aria-hidden="true"
+          />
+          <span className="font-medium text-[#a7f175]">
+            {ui.breadcrumbCurrent || "Pricing"}
+          </span>
         </nav>
 
         <div className="mx-auto max-w-3xl text-center">
@@ -72,12 +98,15 @@ export default function PricingPage() {
         </div>
 
         <section
-          aria-label="Studio credit ledger overview"
+          aria-label={ui.ledgerAriaLabel || "Studio credit ledger overview"}
           className="mt-14 overflow-hidden rounded-3xl border border-white/10 bg-[#121110]"
         >
           <img
             src="/images/affinity-studio/og/pricing-plans.jpg"
-            alt="Affinity Studio transparent credit ledger and annual pricing overview"
+            alt={
+              ui.ledgerImageAlt ||
+              "Affinity Studio transparent credit ledger and annual pricing overview"
+            }
             width={1200}
             height={630}
             loading="lazy"
@@ -86,7 +115,7 @@ export default function PricingPage() {
         </section>
 
         <section
-          aria-label="Billing guarantees"
+          aria-label={ui.guaranteesAriaLabel || "Billing guarantees"}
           className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3"
         >
           {copy.guarantees.map((g) => (

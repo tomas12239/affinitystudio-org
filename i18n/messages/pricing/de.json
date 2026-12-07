@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Affinity Studio Preise — Kostenloser Start & Pro-Tarife",
+    "description": "Vergleichen Sie die kostenlosen Browser-Tools von Affinity Studio, Monats- oder Jahres-Pro-Abos sowie einmalige Credit-Pakete. Transparente Preise ohne Vertragsbindung."
+  },
+  "hero": {
+    "badge": "Transparente Studio-Abrechnung",
+    "h1": "Klare Preise für KI-Bildbearbeitung mit Affinity Studio",
+    "subtitle": "Starten Sie mit kostenlosen Browser-Pixel-Tools und Start-Credits – und wechseln Sie erst bei höherem Bedarf zu einem Creator-Abo oder einmaligen Credit-Paket."
+  },
+  "guarantees": [
+    {
+      "title": "Klare Credit-Transparenz",
+      "description": "Jede Cloud-KI-Bearbeitung zeigt vor dem Start exakt ihre Credit-Kosten an – ohne versteckte Zusatzgebühren."
+    },
+    {
+      "title": "Jederzeit kündbar",
+      "description": "Verwalten oder kündigen Sie laufende Abonnements mit einem Klick direkt in Ihrem Bereich „Mein Abonnement“."
+    },
+    {
+      "title": "Kommerzielle Nutzungsrechte",
+      "description": "Bezahlte Exporte sind sauber und wasserzeichenfrei für Onlineshops, Kundenkampagnen und veröffentlichte Webprojekte."
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Startseite",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Preise",
+    "ledgerAriaLabel": "Übersicht über Studio-Credits und Tarife",
+    "ledgerImageAlt": "Affinity Studio transparente Credit-Übersicht und Jahrestarife",
+    "guaranteesAriaLabel": "Abrechnungsgarantien"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Politique de confidentialité — AffinityStudio Éditeur Photo IA",
+    "description": "Découvrez comment AffinityStudio collecte, traite, protège et supprime les données de compte, photos importées et informations de facturation conformément au RGPD et au CCPA."
+  },
+  "h1": "Politique de confidentialité",
+  "intro": "La présente Politique de confidentialité explique comment AffinityStudio (https://www.affinitystudio.org) traite vos informations de compte, photographies importées, métadonnées de paiement et préférences de navigation lorsque vous utilisez notre éditeur photo IA en ligne indépendant.",
+  "glance": [
+    {
+      "label": "Aucun mot de passe stocké",
+      "value": "La connexion passe par Google OAuth ; AffinityStudio ne voit ni ne stocke jamais votre mot de passe Google."
+    },
+    {
+      "label": "Droits sur vos images",
+      "value": "Les photos importées sont traitées uniquement pour exécuter les retouches que vous demandez."
+    },
+    {
+      "label": "Sécurité des paiements",
+      "value": "Les données bancaires sont traitées par notre prestataire de paiement ; aucun numéro de carte n'est conservé chez nous."
+    },
+    {
+      "label": "Droit à l'effacement",
+      "value": "Demandez la suppression complète de votre compte et de votre historique à tout moment via support@affinitystudio.org."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Données que nous collectons",
+      "paragraphs": [
+        "Données de compte : lorsque vous vous connectez via Google OAuth, nous recevons votre adresse e-mail, votre nom affiché, l'URL de votre photo de profil et un identifiant unique de fournisseur afin de créer votre compte, gérer vos crédits et restaurer votre historique de retouches.",
+        "Médias importés et prompts : lorsque vous utilisez nos outils cloud de retouche, d'agrandissement 4K ou d'amélioration photo IA, nous transmettons votre photographie et votre prompt via HTTPS afin de générer le rendu demandé. Les réglages locaux Pixel Lab s'exécutent directement dans votre navigateur sans envoi vers des fournisseurs IA cloud, sauf si vous transférez volontairement l'image vers un outil IA.",
+        "Facturation et commandes : lors de l'achat d'un abonnement ou d'un pack de crédits, notre prestataire de paiement gère l'intégralité des coordonnées de carte ou portefeuille. AffinityStudio ne conserve que les références de transaction, l'identifiant du forfait, le statut du règlement et le journal des crédits.",
+        "Diagnostics techniques : des journaux serveur standards (adresse IP, code pays, agent utilisateur du navigateur, horodatages de requête et diagnostics d'erreur) permettent de prévenir les abus, d'appliquer les limites de débit et de résoudre les échecs de génération."
+      ]
+    },
+    {
+      "heading": "2. Finalités du traitement",
+      "paragraphs": [
+        "Nous utilisons les données collectées exclusivement pour authentifier votre session, exécuter les retouches photo IA demandées, afficher votre bibliothèque Mes images, créditer et vérifier vos achats, prévenir les abus automatisés ou contenus interdits et répondre aux demandes adressées à support@affinitystudio.org.",
+        "Nous ne vendons jamais vos données personnelles ni vos photographies importées à des courtiers en données ou à des réseaux publicitaires tiers."
+      ]
+    },
+    {
+      "heading": "3. Infrastructure tierce et sous-traitants",
+      "paragraphs": [
+        "AffinityStudio s'appuie sur des infrastructures cloud éprouvées pour assurer la fiabilité du service : Cloudflare Workers et stockage objet pour la diffusion en périphérie et l'hébergement des images générées, Supabase PostgreSQL pour la gestion des comptes et du solde de crédits, Google Identity Services pour l'authentification OAuth, Anyway pour le traitement des paiements et des API d'inférence IA dédiées exclusivement au rendu de vos demandes.",
+        "Chaque sous-traitant ne traite que le strict minimum de données nécessaires à sa mission sous transport chiffré."
+      ]
+    },
+    {
+      "heading": "4. Conservation et suppression des données",
+      "paragraphs": [
+        "Les données de compte et reçus de commande sont conservés tant que votre compte reste actif ou pendant la durée imposée par les obligations comptables et de lutte contre la fraude. Vous pouvez supprimer vos visuels générés ou demander la suppression définitive de votre compte à tout moment en écrivant à support@affinitystudio.org depuis votre adresse enregistrée ; toute demande vérifiée est traitée sous 30 jours."
+      ]
+    },
+    {
+      "heading": "5. Droits RGPD, CCPA et confidentialité internationale",
+      "paragraphs": [
+        "Selon votre juridiction (y compris l'EEE, le Royaume-Uni et la Californie), vous disposez du droit d'accéder aux données personnelles que nous détenons, de rectifier des informations inexactes, d'en demander l'effacement, de limiter les cookies d'analyse non essentiels via notre page Paramètres des cookies et d'introduire une réclamation auprès d'une autorité de contrôle.",
+        "Pour les visiteurs situés dans l'Espace économique européen, les scripts analytiques non essentiels restent désactivés tant que vous n'avez pas exprimé votre consentement explicite via le bandeau cookies ou la page /cookie-settings/."
+      ]
+    },
+    {
+      "heading": "6. Contact et mises à jour",
+      "paragraphs": [
+        "Nous pouvons actualiser la présente Politique de confidentialité au fil des évolutions de la plateforme ; la date d'effet figure en haut de cette page. Pour toute question relative à la protection des données, écrivez à support@affinitystudio.org."
+      ]
+    }
+  ]
+}

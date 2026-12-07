@@ -1,4 +1,4 @@
-import { locales } from "@/i18n/locale";
+import { isSupportedLocale, locales, type AppLocale } from "@/i18n/locale";
 
 export const PHASE_ONE_PUBLIC_PATHS = [
   "/",
@@ -32,34 +32,30 @@ const PHASE_ONE_INFRASTRUCTURE_PREFIXES = [
 
 export const GONE_LEGACY_PREFIXES = [] as const;
 
-const NON_PUBLIC_LOCALE_PREFIXES = new Set([
-  "ar",
-  "de",
-  "es",
-  "fr",
-  "it",
-  "ja",
-  "ko",
-  "nl",
-  "pt",
-  "ru",
-  "tr",
-  "zh",
-  "zh-hant",
-]);
+// Only unpublished locales remain 410 Gone; the 14 newly published locales are now active.
+const NON_PUBLIC_LOCALE_PREFIXES = new Set(["zh", "zh-hant"]);
 
 const publicPaths = new Set<string>(PHASE_ONE_PUBLIC_PATHS);
 
+export function extractSupportedLocale(pathname: string): AppLocale | null {
+  const firstSegment = pathname.split("/").filter(Boolean)[0]?.toLowerCase();
+  if (firstSegment && isSupportedLocale(firstSegment)) {
+    return firstSegment;
+  }
+  return null;
+}
+
 export function stripSupportedLocale(pathname: string) {
   const segments = pathname.split("/").filter(Boolean);
-  if (segments[0] && locales.includes(segments[0] as (typeof locales)[number])) {
+  if (segments[0] && (locales as readonly string[]).includes(segments[0].toLowerCase())) {
     segments.shift();
   }
   return `/${segments.join("/")}`.replace(/\/$/, "") || "/";
 }
 
 export function isPhaseOnePublicPath(pathname: string) {
-  const normalizedPath = pathname.replace(/\/+$/, "") || "/";
+  const stripped = stripSupportedLocale(pathname);
+  const normalizedPath = stripped.replace(/\/+$/, "") || "/";
   return publicPaths.has(normalizedPath);
 }
 

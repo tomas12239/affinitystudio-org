@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Fotoğraftan Nesne ve Filigran Silme Yapay Zeka Online — AffinityStudio",
+    "description": "Fotoğraftan nesne silme yapay zeka aracıyla elektrik telleri, turistler, kablolar ve emlak fotoğrafı dağınıklıklarını doğal doku ve gölgeyi koruyarak online silin."
+  },
+  "hero": {
+    "badge": "Bağlam Duyarlı Nesne Silme",
+    "h1": "Affinity Studio — Fotoğraftan Nesne Silme Yapay Zeka",
+    "subtitle": "Fotoğraftan elektrik teli, arka plandaki turistler, trafik dubaları, şarj kabloları veya stüdyo dağınıklığını fırçayla boyayın; gökyüzü, taş, ahşap dokusu ve gölgeler tertemiz yeniden örülsün."
+  },
+  "beforeAfter": {
+    "eyebrow": "Gerçek Silme Sonuçları",
+    "title": "Affinity Studio Nesne Silme Öncesi ve Sonrası Sonuçlarını Görün",
+    "subtitle": "Bağlam duyarlı yapay zeka dolgusunun mimariyi, gölgeleri ve ahşap dokusunu bozmadan istenmeyen nesneleri nasıl sildiğini görmek için sürgüyü kaydırın.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Elektrik Teli ve Direk",
+        "beforeLabel": "Kablolu Hal",
+        "afterLabel": "Temizce Silindi",
+        "title": "Fotoğraftan Elektrik Teli ve Direk Silme",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Kiremit çatılara ve pencerelere tek piksel zarar vermeden gün batımı sahil gökyüzündeki karmaşık siyah elektrik tellerini ve direkleri temizler."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Turist ve Dubalar",
+        "beforeLabel": "Dikkat Dağıtanlar",
+        "afterLabel": "Temizce Silindi",
+        "title": "Avludaki Turistleri ve Trafik Dubalarını Temizleme",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Güneşli kireçtaşı avludan gelip geçenleri ve parlak turuncu dubaları silerken mimari ışık kemerlerini kesintisiz biçimde korur."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "İç Mekan ve Masa",
+        "beforeLabel": "Dağınık Masa",
+        "afterLabel": "Temizce Silindi",
+        "title": "USB Kabloları, Şarj Adaptörü ve Bardak Silme",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "İskandinav meşe masadaki dolaşmış siyah kabloları, adaptörleri ve karton bardakları silerek kesintisiz ahşap damar dokusunu yeniden oluşturur."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Bu Aracı Kimler Kullanıyor",
+    "title": "Affinity Studio Fotoğraftan Nesne Silme Aracını Kimler Kullanıyor",
+    "subtitle": "Klon damgası izleri bırakmadan dikkat dağıtan unsurları hızla kaldırmak isteyen fotoğrafçılar, emlak ekipleri ve içerik üreticileri için geliştirildi.",
+    "personas": [
+      {
+        "badge": "Emlak",
+        "title": "Emlak Fotoğrafçıları ve Gayrimenkul Danışmanları",
+        "description": "Konut ve otel ilanlarını yayınlamadan önce yerdeki kabloları, çöp kutularını, alarm panellerini ve geçici tabelaları kaldıran emlak ve iç mekan fotoğraf temizleme ekipleri.",
+        "outcome": "Yeniden çekime gitmeden tertemiz oda içi görseller teslim eder"
+      },
+      {
+        "badge": "Seyahat ve Mimari",
+        "title": "Seyahat ve Mimari Fotoğrafçıları",
+        "description": "Ünlü sokak ve tarihi avlu karelerinden baş üstü elektrik tellerini, güvenlik dubalarını ve kadraja giren turistleri temizleyen saha fotoğrafçıları.",
+        "outcome": "Temiz mimari çizgileri ve ferah ufuk hatlarını geri kazandırır"
+      },
+      {
+        "badge": "Ticari Çekim",
+        "title": "Ürün ve İç Mekan Stilistleri",
+        "description": "Tamamlanmış lookbook karelerinden tripod ayaklarını, bant izlerini, kahve lekelerini ve ambalaj dağınıklığını silen prodüksiyon ekipleri.",
+        "outcome": "Ahşap, mermer ve keten yüzey dokusunu kesintisiz yeniden örer"
+      },
+      {
+        "badge": "İçerik Üreticileri",
+        "title": "Sosyal Medya ve Günlük Fotoğrafçılar",
+        "description": "Kendi fotoğraf arşivlerinden toz zerreciklerini, tarih damgalarını veya kadraja kazara giren kişileri temizleyen fotoğrafçılar ve hikaye anlatıcıları.",
+        "outcome": "Neredeyse kusursuz anlık kareleri temiz kapak fotoğraflarına çevirir"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Üç adımda fotoğraftan istenmeyen nesneler nasıl silinir",
+    "items": [
+      {
+        "number": "01",
+        "title": "Fotoğrafınızı temizleme tuvaline yükleyin",
+        "description": "Herhangi bir JPG, PNG veya WebP görseli yukarıdaki etkileşimli araca bırakın. Fırça çapını kaldırmak istediğiniz nesnenin boyutuna göre ayarlayın."
+      },
+      {
+        "number": "02",
+        "title": "Nesne sınırının biraz dışına taşarak boyayın",
+        "description": "Yapay zeka dolgu motorunun komşu yüzeyleri izsiz birleştirmesi için nesnenin yere düşen gölgesini ve çevresindeki ince kenar boşluğunu da seçime dahil edin."
+      },
+      {
+        "number": "03",
+        "title": "Bağlam duyarlı dolguyu çalıştırıp indirin",
+        "description": "Onarılan bölgeyi tam yakınlaştırmada inceleyin, kesişen kenarlar için gerekirse hızlı bir ikinci geçiş yapın ve temiz PNG dosyanızı indirin."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Neden Affinity Studio",
+    "title": "Fotoğraftan Nesne Silme İçin Neden Affinity Studio",
+    "intro": "Eski klon damgası araçları gökyüzünde, taş zeminde ve ahşap masalarda kendini belli eden tekrarlı lekeler bırakır. Affinity Studio, tarayıcınızda perspektife uyumlu yeni arka plan pikselleri sentezler.",
+    "items": [
+      {
+        "title": "Tekrar eden klon damgası izleri yok",
+        "description": "Kopyala-yapıştır yamaları oluşturmadan organik gökyüzü geçişlerini, kireçtaşı karolarını ve ahşap masa damarlarını sıfırdan örer."
+      },
+      {
+        "title": "Gölge yönüne ve geometriye sadık kalır",
+        "description": "Ortam ışığının açısını analiz eder; böylece mimari kemerler, pencere gölgeleri ve masa kenarları yapısal olarak doğru kalır."
+      },
+      {
+        "title": "Dokunulmayan pikselleri %100 netlikte korur",
+        "description": "Yalnızca boyadığınız maskeli alan yeniden oluşturulur; fırça dışındaki ana özne, yüzler ve ince dokular tamamen orijinal netliğinde kalır."
+      },
+      {
+        "title": "Her tarayıcıda hızlı çok geçişli temizlik",
+        "description": "Ağır masaüstü rötuş programları açmadan hem ince çapraz elektrik tellerini hem de geniş ön plan dubalarını saniyeler içinde kaldırın."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Yapay zeka bağlam duyarlı nesne silme ve manuel klon damgası",
+    "leftTitle": "AffinityStudio Nesne Silme AI",
+    "leftPoints": [
+      "Dokulu duvarlarda, yeşillikte ve gökyüzünde tekrarsız doğal doku üretir",
+      "Yerel parlaklık geçişlerini otomatik olarak eşleştirir",
+      "Elektrik telleri, tabelalar ve arka plan dağınıklığı için tek fırça geçişi",
+      "Kurulum olmadan doğrudan tarayıcınızda çalışır"
+    ],
+    "rightTitle": "Manuel Klon Damgası Aracı",
+    "rightPoints": [
+      "Gökyüzü veya beton yüzeylerde sıkça fark edilen tekrarlı damga izleri bırakır",
+      "Sürekli yeni kaynak noktası seçmeyi ve fırça sertliği ayarlamayı gerektirir",
+      "Üst üste binen gölgeler ve çapraz teller için çok daha yavaştır",
+      "Genellikle düzenli geometrik desen çoğaltma işlerinde işe yarar"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Kullanıcı Yorumları",
+    "title": "Üreticiler Nesne Silme Aracımız Hakkında Ne Diyor",
+    "subtitle": "Emlak fotoğrafçıları, seyahat çekim ekipleri ve stilistlerin klon damgası izi olmadan karelerini nasıl temizlediği.",
+    "items": [
+      {
+        "quote": "Güney Avrupa'daki her tarihi sokakta gün batımını bozan elektrik telleri vardır. Tek fırça geçişi çatıları hiç bulanıklaştırmadan hem direği hem kabloları sildi.",
+        "author": "Marco Bellini",
+        "role": "Mimari ve Seyahat Fotoğrafçısı",
+        "workflow": "Sokak Elektrik Teli Temizliği"
+      },
+      {
+        "quote": "Ayda otuz eşyalı daire çekiyoruz. TV kablolarını, adaptörleri ve çekim etiketlerini doğrudan tarayıcıda temizlemek post-prodüksiyon sıramızı yarıya indirdi.",
+        "author": "Rachel Kim",
+        "role": "Baş Editör, Brightspace Listings",
+        "workflow": "Emlak ve İç Mekan Fotoğraf Temizleme"
+      },
+      {
+        "quote": "Gölge tam hizalanmışken bir turist güneşli avlu kemerinin ortasına yürüdü. Affinity Studio hem kişiyi hem de turuncu dubaları iz bırakmadan sildi.",
+        "author": "Tomasz Nowak",
+        "role": "Editoryal Mekan Sorumlusu",
+        "workflow": "Avlu Kalabalık Temizliği"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Telif hakkı ve lisans haklarına saygı gösterin",
+    "body": "Yalnızca size ait olan veya düzenleme izniniz bulunan fotoğraflardaki tarih damgalarını, katmanları ya da işaretleri kaldırın. AffinityStudio, lisanssız stok görsellerdeki üçüncü taraf telif filigranlarının silinmesini kesinlikle yasaklar."
+  },
+  "limits": {
+    "title": "Akılda tutulması gereken dürüst sınırlar",
+    "points": [
+      "Karmaşık bir yüzün veya ince yazıların %40'ından fazlasını kaplayan devasa bir nesneyi kaldırmak, ana Yapay Zeka Foto Düzenleyicide komut destekli düzenleme gerektirebilir.",
+      "Geride sahipsiz bir gölge kalmaması için nesneyle birlikte yere veya duvara düşen gölgesini de mutlaka fırçayla boyayın."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Silmek istediğim nesnenin kenarından neden biraz dışarı taşarak boyamalıyım?",
+      "answer": "Nesne çevresinde ince bir pay bırakmak kenardaki renk yansımasını ve düşen gölgeleri de kapsar; böylece yapay zeka dolgu modeli temiz komşu piksellerden örnek alabilir."
+    },
+    {
+      "question": "Aynı fotoğrafta birden fazla istenmeyen nesneyi silebilir miyim?",
+      "answer": "Evet. Birkaç küçük öğeyi tek seferde boyayabilir veya çatı üzerinden geçen elektrik telleri gibi kesişen öğeler için art arda geçişler yapabilirsiniz."
+    },
+    {
+      "question": "Fotoğraftan nesne silmek görselin kalanındaki netliği düşürür mü?",
+      "answer": "Hayır. Boyadığınız maske dışındaki piksellere hiç dokunulmaz; fotoğrafınızın geri kalanı orijinal keskinliğini aynen korur."
+    },
+    {
+      "question": "Bir nesneyi silmek yerine başka bir nesneyle değiştirmek istersem ne yapmalıyım?",
+      "answer": "Ana sayfadaki Affinity Studio Yapay Zeka Foto Düzenleyiciyi kullanın ve yerine gelmesini istediğiniz nesneyi doğal dille komut kutusuna yazın."
+    }
+  ]
+}

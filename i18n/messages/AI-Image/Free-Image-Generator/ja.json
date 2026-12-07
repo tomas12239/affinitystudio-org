@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "無料AI画像生成＆画像編集 — 登録不要・ログインなしで即作成",
+    "description": "登録不要・ログイン不要・無料で使えるオンラインAI画像生成＆AI画像編集ブラウザツール。プロンプト入力や写真加工、比率変更からダウンロードまで今すぐ試せます。",
+    "keywords": "無料 AI画像生成, AI画像編集 ブラウザ 無料, ログイン不要 AI画像生成, テキストから画像生成 無料, オンライン AI画像加工"
+  },
+  "nav": {
+    "title": "無料AI画像生成",
+    "short_title": "無料AI画像",
+    "standard_title": "AI画像"
+  },
+  "generator": {
+    "badge": "無料AI画像",
+    "hero_title": "登録不要・無料で使えるAI画像生成＆画像編集",
+    "description": "会員登録も支払いも不要。ブラウザ上でAI画像を今すぐ無料作成できます。",
+    "panel_title": "テキストから画像生成",
+    "panel_description": "バックアップモデル対応のプロンプト画像生成。",
+    "model_label": "モデル",
+    "model_placeholder": "モデルを選択",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "プロンプト",
+    "prompt_placeholder": "生成したい画像のイメージを入力してください...",
+    "aspect_ratio_label": "アスペクト比",
+    "aspect_ratios": {
+      "1_1": "正方形 (1:1)",
+      "9_16": "縦長 (9:16)",
+      "16_9": "横長 (16:9)"
+    },
+    "fixed_ratio_note": "このモデルは固定の出力サイズを使用します。",
+    "generate_button": "画像を生成",
+    "generating_button": "生成中...",
+    "success": "画像の生成が完了しました！",
+    "result_title": "生成された画像",
+    "model_used": "{model} で生成",
+    "result_loading_title": "画像を生成しています...",
+    "result_loading": "無料モデルは混雑時や起動直後に数十秒ほどお待ちいただく場合があります。",
+    "hf": {
+      "guest_status": "ゲストGPU · 1日2分まで",
+      "guest_summary": "Hugging Faceを連携すると、1日のGPU利用枠と優先処理が増えます。",
+      "failure_connect_prompt": "ご自身のGPU枠で生成を続けるには、Hugging Faceを連携してください。",
+      "connected_as": "HF連携済み · @{username}",
+      "connected_summary": "ご自身のHugging Face GPU枠と優先キューが有効になっています。",
+      "connect_button": "HFを連携",
+      "connected_button": "HF連携済み",
+      "connecting": "接続中...",
+      "disconnect": "連携解除",
+      "loading_connected": "お客様のHugging Face GPU枠で処理中",
+      "loading_guest": "ゲスト用Hugging Face GPUで処理中",
+      "connected_success": "Hugging Faceとの連携が完了しました。",
+      "disconnected_success": "Hugging Faceの連携を解除しました。",
+      "connection_failed": "Hugging Faceに接続できませんでした。もう一度お試しください。",
+      "popup_blocked": "Hugging Faceアカウントを連携するにはポップアップを許可してください。",
+      "not_configured": "Hugging Face連携はまだ設定されていません。"
+    },
+    "download": "ダウンロード",
+    "new_image": "新しい画像を作成",
+    "errors": {
+      "prompt_required": "プロンプトを入力してください。",
+      "prompt_too_long": "プロンプトを短くしてください。",
+      "generation_failed": "生成に失敗しました。別のモデルに切り替えてお試しください。",
+      "quota": "無料枠の上限に達しました。しばらくしてから再度お試しください。",
+      "busy": "現在モデルが混雑しています。別のモデルに切り替えるか時間をおいてお試しください。",
+      "nsfw": "プロンプトの内容を見直して再度お試しください。",
+      "timeout": "モデルを起動中です。少し待ってから再試行するかモデルを切り替えてください。",
+      "network": "通信が切断されました。ネットワーク接続を確認して再試行してください。",
+      "model_unavailable": "このモデルは変更されました。別のモデルを選択してください。",
+      "image_parse": "画像を読み込めませんでした。再アップロードするかモデルを切り替えてください。",
+      "download_failed": "ダウンロードに失敗しました。もう一度お試しください。",
+      "image_required": "編集する画像をアップロードしてください。",
+      "image_type": "PNG、JPG、またはWebP形式の画像を選択してください。",
+      "image_too_large": "画像サイズは8MB以下にしてください。",
+      "hf_connection_expired": "Hugging Faceの接続期限が切れました。再連携してお試しください。",
+      "hf_quota_exhausted": "Hugging FaceのGPU枠を使い切りました。リセットを待つかゲスト利用でお試しください。",
+      "daily_limit_exceeded": "本日の無料生成10回を使い切りました。続けるにはプランをアップグレードしてください。"
+    },
+    "tabs": {
+      "text_to_image": "テキストから画像生成",
+      "ai_image_editor": "AI画像編集"
+    },
+    "editor_panel_description": "画像をアップロードして、AIに編集内容を指示します。",
+    "editor_image_label": "参照画像",
+    "editor_image_upload_text": "クリックして編集したい画像をアップロード",
+    "editor_prompt_placeholder": "変更したい内容、スタイル、仕上がりを入力してください...",
+    "editor_hint": "ログイン不要で、ちょっとしたプロンプト編集やスタイル確認をすぐ試せます。",
+    "editor_button": "画像を生成",
+    "image_formats": "PNG、JPG、WEBP対応（最大8MB）"
+  },
+  "how_it_works": {
+    "title": "無料AI画像生成の使い方",
+    "description": "プロンプトを書いて比率を選ぶだけ。数秒でAI画像を作成できます。",
+    "steps": {
+      "prompt": {
+        "title": "プロンプトを入力",
+        "description": "作りたい被写体、画風、雰囲気、光の質感など、イメージを具体的に言葉にします。"
+      },
+      "generate": {
+        "title": "サイズを選んで生成",
+        "description": "正方形・縦長・横長から用途に合う比率を選び、生成ボタンを押すだけで無料モデルが描画します。"
+      },
+      "download": {
+        "title": "仕上がりを確認して保存",
+        "description": "生成結果をプレビューしてそのままダウンロードするか、プロンプトを調整して別バリエーションを作成できます。"
+      }
+    }
+  },
+  "features": {
+    "title": "この無料AI画像生成ツールが選ばれる理由",
+    "description": "ログイン不要・課金不要で、思いついた瞬間にテキストからAI画像を生成できます。",
+    "features": {
+      "no_account": {
+        "title": "アカウント登録・ログイン不要",
+        "description": "メールアドレスもパスワードも支払い情報も不要。ページを開いてすぐ生成を始められます。"
+      },
+      "multi_model": {
+        "title": "複数ルートで途切れず生成",
+        "description": "1つの無料ルートが混雑しているときは自動で別モデルへ切り替えられるため、試行錯誤を止めずに続けられます。"
+      },
+      "fast_previews": {
+        "title": "アイデア出し・ラフ検証に最適",
+        "description": "構図、テイスト、配色のバリエーションを素早く試し、思い描いたビジュアルに近づけられます。"
+      },
+      "aspect_ratios": {
+        "title": "用途に合わせやすい比率設定",
+        "description": "SNSアイコン用の正方形、スマホ縦長、Webバナー向け横長など目的に合わせた比率で出力できます。"
+      }
+    }
+  },
+  "cta": {
+    "title": "履歴保存や4K高画質編集もまとめて使いたい方へ",
+    "description": "生成履歴の管理、高精度モデル、背景透過や写真補正まで一貫したワークフローならAffinityStudioをお試しください。",
+    "button": "AffinityStudio を開く"
+  },
+  "faq": {
+    "title": "無料AI画像生成 よくある質問",
+    "description": "ログイン不要で使える無料AI画像生成・編集に関する疑問にお答えします。",
+    "cta_title": "さっそく画像を生成してみませんか？",
+    "cta_description": "プロンプトを入力してサイズを選ぶだけで、無料でAI画像を作成できます。",
+    "cta_button": "画像を生成",
+    "questions": [
+      {
+        "question": "このAI画像生成ツールは本当に無料ですか？",
+        "answer": "はい、完全無料でお試しいただけます。ページを開いてプロンプトを入力するだけで、ログインなしですぐに画像を生成できます。"
+      },
+      {
+        "question": "アカウント登録は必要ですか？",
+        "answer": "不要です。メールアドレスやパスワードの登録なしで、そのままプロンプト入力から画像生成まで利用できます。"
+      },
+      {
+        "question": "手元の写真をAIで編集することもできますか？",
+        "answer": "はい。「AI画像編集」タブに切り替え、PNG・JPG・WEBP画像をアップロードして変更したい内容を指示するだけで編集できます。"
+      },
+      {
+        "question": "画像の生成に失敗するのはなぜですか？",
+        "answer": "混雑時間帯は無料モデルの待ち時間が発生することがあります。また、安全フィルターに抵触した可能性もあるため、表現を少し変えるかモデルを切り替えて再試行してください。"
+      },
+      {
+        "question": "どのようなプロンプトを書くと綺麗に仕上がりますか？",
+        "answer": "主役となる被写体に加え、画風（写真風・イラストなど）、光の当たり方、背景、色合いまで具体的に書くと狙い通りの仕上がりになりやすくなります。"
+      }
+    ]
+  }
+}

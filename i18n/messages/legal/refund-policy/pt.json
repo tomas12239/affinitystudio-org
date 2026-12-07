@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Política de Reembolso — Créditos e Planos AffinityStudio",
+    "description": "Prazo claro de reembolso de 7 dias, política para pacotes de créditos não usados, regras de cancelamento de assinatura e nosso processo em 4 etapas no AffinityStudio."
+  },
+  "h1": "Política de Reembolso",
+  "intro": "Queremos que a cobrança no AffinityStudio (https://www.affinitystudio.org) seja justa e previsível. Esta Política de Reembolso explica quando assinaturas e pacotes avulsos de créditos têm direito a estorno e como enviar uma solicitação.",
+  "glance": [
+    {
+      "label": "Prazo de elegibilidade",
+      "value": "7 dias após a compra para assinaturas ou pacotes de créditos sem uso."
+    },
+    {
+      "label": "Cobrança duplicada / erro",
+      "value": "Reembolso de 100% rapidamente após verificação, independente do uso."
+    },
+    {
+      "label": "Cancelar assinatura",
+      "value": "Cancele a qualquer hora em Minha assinatura para encerrar futuras renovações."
+    },
+    {
+      "label": "Prazo do estorno",
+      "value": "Reembolsos aprovados retornam ao meio de pagamento original em 5–10 dias úteis."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Elegibilidade padrão de reembolso em 7 dias",
+      "paragraphs": [
+        "Assinaturas contratadas pela primeira vez e pacotes de créditos avulsos têm direito a reembolso integral em até 7 dias corridos após a compra, desde que menos de 10% dos créditos concedidos tenham sido consumidos.",
+        "Como o processamento em GPU na nuvem gera custos imediatos de computação assim que os créditos são usados, planos muito utilizados ou pacotes totalmente consumidos em geral não são reembolsáveis, exceto em caso de indisponibilidade comprovada da plataforma ou falha de cobrança."
+      ]
+    },
+    {
+      "heading": "2. Cobertura automática para falhas técnicas ou de cobrança",
+      "paragraphs": [
+        "Você sempre terá direito a correção ou reembolso integral caso tenha sofrido cobrança em duplicidade, cobrança após cancelamento confirmado ou pagamento por créditos que não foram entregues devido a erro de webhook ou do sistema."
+      ]
+    },
+    {
+      "heading": "3. Cancelamento de assinaturas",
+      "paragraphs": [
+        "Cancelar uma assinatura mensal ou anual interrompe imediatamente todas as cobranças recorrentes futuras, permitindo que você continue utilizando seus créditos pagos restantes até o encerramento do ciclo atual. O cancelamento por si só não estorna retroativamente períodos já concluídos."
+      ]
+    },
+    {
+      "heading": "4. Processo de pedido de reembolso em quatro etapas",
+      "paragraphs": [
+        "Etapa 1: Envie um e-mail para support@affinitystudio.org a partir do endereço vinculado à sua compra com o assunto 'Pedido de reembolso'.",
+        "Etapa 2: Informe o número do pedido (disponível em Meus pedidos), a data da compra e uma breve explicação do motivo.",
+        "Etapa 3: Nossa equipe financeira analisa seu extrato de créditos e comprovante em 1–2 dias úteis e confirma a aprovação por e-mail.",
+        "Etapa 4: Após aprovação, emitimos o estorno pelo processador de pagamento para o mesmo método original, que normalmente aparece na fatura em 5–10 dias úteis conforme seu banco ou emissor do cartão."
+      ]
+    }
+  ]
+}

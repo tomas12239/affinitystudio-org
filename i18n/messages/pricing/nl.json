@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Affinity Studio Prijzen — Gratis Start & Pro Pakketten",
+    "description": "Vergelijk de gratis browsertools van Affinity Studio, maand- of jaarabonnementen en eenmalige creditpakketten. Transparante prijzen zonder verplichtingen."
+  },
+  "hero": {
+    "badge": "Transparante Facturatie",
+    "h1": "Heldere prijzen voor Affinity Studio AI-fotobewerking",
+    "subtitle": "Start gratis met lokale browser-pixeltools en startcredits, en kies pas een abonnement of eenmalig creditpakket wanneer je meer volume nodig hebt."
+  },
+  "guarantees": [
+    {
+      "title": "Duidelijk creditoverzicht",
+      "description": "Elke cloud-AI-bewerking toont vooraf exact het aantal credits voordat je klikt — geen onverwachte kosten."
+    },
+    {
+      "title": "Altijd opzegbaar",
+      "description": "Beheer of stop je doorlopende abonnement met één klik rechtstreeks vanuit Mijn abonnement."
+    },
+    {
+      "title": "Commerciële gebruiksrechten",
+      "description": "Betaalde exports zijn strak en watermerkvrij voor webshops, klantcampagnes en online publicaties."
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Home",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Prijzen",
+    "ledgerAriaLabel": "Overzicht van het studio-creditregister",
+    "ledgerImageAlt": "Overzichtelijk creditregister en jaarprijzen van Affinity Studio",
+    "guaranteesAriaLabel": "Facturatiegaranties"
+  }
+}

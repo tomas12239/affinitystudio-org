@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Affinity Studio Hakkında — Bağımsız Online Yapay Zeka Foto Düzenleyici",
+    "description": "AffinityStudio'nun hızlı ve bağımsız tarayıcı tabanlı yapay zeka fotoğraf düzenleme araçlarını nasıl geliştirdiğini, mimarimizi, gizlilik ilkelerimizi ve bağımsızlık bildirimimizi inceleyin."
+  },
+  "hero": {
+    "badge": "AffinityStudio Hakkında",
+    "h1": "Gerçek fotoğraf üretimi için geliştirilmiş bağımsız tarayıcı karanlık odası",
+    "subtitle": "AffinityStudio (affinitystudio.org); komutla yapay zeka rötuşunu, yerel Pixel Lab renk ayarını, şeffaf PNG arka plan kaldırmayı ve 4K fotoğraf netleştirmeyi tek hızlı tarayıcı sekmesinde birleştirir."
+  },
+  "glance": [
+    {
+      "label": "Platform",
+      "value": "%100 Tarayıcı Web Uygulaması (Masaüstü Kurulumu Yok)"
+    },
+    {
+      "label": "Temel Altyapı",
+      "value": "Yerel HTML5 Tuval + Çok Modelli Bulut Yapay Zeka"
+    },
+    {
+      "label": "Bağımsızlık",
+      "value": "Serif (Europe) Ltd. veya Canva Pty Ltd. ile bağlantısız"
+    },
+    {
+      "label": "Destek Masası",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "AffinityStudio'yu neden geliştirdik",
+      "paragraphs": [
+        "Günlük fotoğraf işlerinin çoğu — bir ürün çekiminden arka plan dağınıklığını silmek, karanlık kalmış bir portreyi aydınlatmak, dar bir kırpmayı banner için 4K'ya büyütmek veya yayın öncesi kontrastı dengelemek — gigabaytlarca masaüstü yazılımı açmayı gerektirmez.",
+        "AffinityStudio, doğrudan ve özenli web iş akışlarına odaklanır. Her ekran, renklerin ve tonların göze doğru görünmesi ve tüm araçların tek tık uzağınızda kalması için sakin bir obsidyen karanlık oda yüzeyiyle tasarlanmıştır."
+      ]
+    },
+    {
+      "heading": "Neler cihazınızda, neler bulutta çalışır",
+      "paragraphs": [
+        "Pixel Lab ayarları (pozlama, kontrast, doygunluk, sıcaklık, vinyet, keskinleştirme ve kırpma) hesap kredisi harcamadan anında geri bildirim sunmak için doğrudan tarayıcınızdaki tuval üzerinde çalışır.",
+        "Yüksek işlem gücü isteyen üretken rötuş, komutla sahne aydınlatma ve 4K süper çözünürlük işlemleri ise şifreli HTTPS üzerinden, sıkı kullanıcı yalıtımı ve şeffaf kredi takibiyle bulut görüntü modellerinde yürütülür."
+      ]
+    },
+    {
+      "heading": "Bağımsız hizmet ve ticari marka bildirimi",
+      "paragraphs": [
+        "AffinityStudio (https://www.affinitystudio.org), bağımsız olarak işletilen web tabanlı bir yapay zeka foto düzenleyicidir. Serif (Europe) Ltd. veya Canva Pty Ltd. ile bağlantılı, onlar tarafından onaylı, yetkilendirilmiş veya desteklenmiş değiliz; masaüstü Affinity yazılım paketlerini barındırmıyor, dağıtmıyor veya değiştirmiyoruz.",
+        "Karşılaştırma tablolarındaki masaüstü tasarım paketlerine yapılan tüm atıflar, içerik üreticilerinin RGB web düzenleme ile masaüstü CMYK baskı iş akışları arasında doğru aracı seçebilmesi için yalnızca bilgilendirme amaçlıdır."
+      ]
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Hakkımızda",
+    "heroImageAlt": "Affinity Studio bağımsız tarayıcı karanlık odası mimarisi",
+    "atAGlance": "Bir Bakışta",
+    "ctaTitle": "Tarayıcı çalışma alanını denemeye hazır mısınız?",
+    "ctaSubtitle": "Masaüstü kurulumu olmadan Pixel Lab'i açın veya komutla bir rötuş başlatın.",
+    "ctaButton": "Affinity Studio'yu Aç"
+  }
+}

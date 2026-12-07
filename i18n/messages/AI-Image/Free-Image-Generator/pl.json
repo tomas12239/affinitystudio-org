@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "Darmowy Generator i Edytor Obrazów AI — Bez Rejestracji i Limitów",
+    "description": "Generuj i edytuj obrazy AI online całkowicie za darmo. Bez rejestracji, bez logowania, bez opłat. Testuj prompty, zmieniaj proporcje i pobieraj gotowe obrazy.",
+    "keywords": "darmowy generator obrazów AI, generator zdjęć AI bez rejestracji, tekst na obraz AI za darmo, darmowy edytor zdjęć AI online"
+  },
+  "nav": {
+    "title": "Darmowy Generator Obrazów AI",
+    "short_title": "Darmowe AI",
+    "standard_title": "Obrazy AI"
+  },
+  "generator": {
+    "badge": "Darmowe Obrazy AI",
+    "hero_title": "Darmowy Generator i Edytor Obrazów AI — Bez Logowania",
+    "description": "Twórz darmowe obrazy AI w kilka sekund, bez zakładania konta i bez opłat.",
+    "panel_title": "Tekst na obraz",
+    "panel_description": "Zamiana tekstu na obraz z zapasowymi modelami AI.",
+    "model_label": "Model",
+    "model_placeholder": "Wybierz model",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Opisz obraz, który chcesz wygenerować...",
+    "aspect_ratio_label": "Proporcje obrazu",
+    "aspect_ratios": {
+      "1_1": "Kwadrat (1:1)",
+      "9_16": "Pionowy (9:16)",
+      "16_9": "Poziomy (16:9)"
+    },
+    "fixed_ratio_note": "Ten model korzysta z własnego stałego rozmiaru wyjściowego.",
+    "generate_button": "Generuj obraz",
+    "generating_button": "Generowanie...",
+    "success": "Obraz został wygenerowany!",
+    "result_title": "Twój wygenerowany obraz",
+    "model_used": "Wygenerowano modelem {model}",
+    "result_loading_title": "Generowanie obrazu...",
+    "result_loading": "Darmowy model może potrzebować chwili na uruchomienie lub krótkiego oczekiwania w kolejce w godzinach szczytu.",
+    "hf": {
+      "guest_status": "GPU dla gości · 2 min/dzień",
+      "guest_summary": "Połącz konto Hugging Face, aby zyskać dłuższy dzienny czas GPU i wyższy priorytet w kolejce.",
+      "failure_connect_prompt": "Połącz Hugging Face, aby kontynuować generowanie z własnego limitu GPU.",
+      "connected_as": "Połączono z HF · @{username}",
+      "connected_summary": "Twój limit GPU Hugging Face i wyższy priorytet kolejki są aktywne.",
+      "connect_button": "Połącz HF",
+      "connected_button": "HF połączone",
+      "connecting": "Łączenie...",
+      "disconnect": "Rozłącz",
+      "loading_connected": "Korzystasz z własnego limitu GPU Hugging Face",
+      "loading_guest": "Korzystasz z gościnnego dostępu GPU Hugging Face",
+      "connected_success": "Pomyślnie połączono z Hugging Face.",
+      "disconnected_success": "Rozłączono konto Hugging Face.",
+      "connection_failed": "Nie udało się połączyć z Hugging Face. Spróbuj ponownie.",
+      "popup_blocked": "Zezwól na wyskakujące okna, aby połączyć konto Hugging Face.",
+      "not_configured": "Integracja z Hugging Face nie jest jeszcze skonfigurowana."
+    },
+    "download": "Pobierz",
+    "new_image": "Nowy obraz",
+    "errors": {
+      "prompt_required": "Wpisz treść promptu.",
+      "prompt_too_long": "Skróć opis promptu.",
+      "generation_failed": "Nie udało się wygenerować. Zmień model i spróbuj ponownie.",
+      "quota": "Darmowa pula zasobów została wyczerpana. Spróbuj później.",
+      "busy": "Modele są chwilowo przeciążone. Zmień model lub spróbuj później.",
+      "nsfw": "Zmień treść promptu i spróbuj ponownie.",
+      "timeout": "Model się uruchamia. Spróbuj za chwilę lub wybierz inny model.",
+      "network": "Utracono połączenie. Sprawdź sieć i spróbuj ponownie.",
+      "model_unavailable": "Ten model jest obecnie niedostępny. Wybierz inny.",
+      "image_parse": "Nie udało się odczytać obrazu. Prześlij go ponownie lub zmień model.",
+      "download_failed": "Pobieranie nie powiodło się. Spróbuj ponownie.",
+      "image_required": "Prześlij obraz do edycji.",
+      "image_type": "Użyj formatu PNG, JPG lub WebP.",
+      "image_too_large": "Rozmiar obrazu nie może przekraczać 8 MB.",
+      "hf_connection_expired": "Połączenie z Hugging Face wygasło. Połącz HF ponownie i spróbuj jeszcze raz.",
+      "hf_quota_exhausted": "Twój limit GPU na Hugging Face został chwilowo wykorzystany. Poczekaj na odnowienie lub przełącz się na tryb gościa.",
+      "daily_limit_exceeded": "Wykorzystano dzisiejsze 10 darmowych generowań. Wybierz plan, aby kontynuować."
+    },
+    "tabs": {
+      "text_to_image": "Tekst na obraz",
+      "ai_image_editor": "Edytor zdjęć AI"
+    },
+    "editor_panel_description": "Prześlij zdjęcie i napisz, co AI ma zmienić.",
+    "editor_image_label": "Zdjęcie referencyjne",
+    "editor_image_upload_text": "Kliknij, aby wgrać zdjęcie do edycji",
+    "editor_prompt_placeholder": "Opisz retusz, styl lub zmianę, którą chcesz wprowadzić...",
+    "editor_hint": "Korzystaj z zakładki edytora do szybkich poprawek promptem, testów stylu i drobnych zmian bez logowania.",
+    "editor_button": "Generuj obraz",
+    "image_formats": "PNG, JPG lub WEBP, maks. 8 MB"
+  },
+  "how_it_works": {
+    "title": "Jak korzystać z darmowego generatora obrazów AI",
+    "description": "Wpisz prompt, wybierz proporcje i wygeneruj obraz AI w kilka sekund.",
+    "steps": {
+      "prompt": {
+        "title": "Napisz swój prompt",
+        "description": "Opisz, co ma znaleźć się na obrazie. Podaj motyw, styl, klimat oraz ważne szczegóły."
+      },
+      "generate": {
+        "title": "Wybierz proporcje i generuj",
+        "description": "Zdecyduj, czy potrzebujesz kwadratu, pionu czy poziomu. Kliknij Generuj, a darmowy model stworzy grafikę."
+      },
+      "download": {
+        "title": "Pobierz gotowy wynik",
+        "description": "Sprawdź rezultat, zapisz obraz na dysku lub doprecyzuj prompt, aby wypróbować kolejną wersję."
+      }
+    }
+  },
+  "features": {
+    "title": "Dlaczego warto wypróbować ten darmowy generator obrazów AI",
+    "description": "Twórz obrazy AI z tekstu w kilka sekund — bez logowania, bez opłat i bez barier.",
+    "features": {
+      "no_account": {
+        "title": "Bez zakładania konta",
+        "description": "Zacznij generować od razu. Nie wymagamy adresu e-mail, hasła ani karty płatniczej."
+      },
+      "multi_model": {
+        "title": "Zapasowe modele zawsze pod ręką",
+        "description": "Gdy jedna darmowa ścieżka jest zajęta, generator automatycznie przełącza się na kolejną, abyś mógł tworzyć dalej."
+      },
+      "fast_previews": {
+        "title": "Szybkie testowanie pomysłów",
+        "description": "Sprawdzaj różne motywy, style i palety barw w kilka chwil, aż trafisz w idealny efekt."
+      },
+      "aspect_ratios": {
+        "title": "Praktyczne proporcje kadru",
+        "description": "Generuj formaty kwadratowe, pionowe lub poziome dopasowane dokładnie do miejsca publikacji."
+      }
+    }
+  },
+  "cta": {
+    "title": "Potrzebujesz stabilniejszej pracowni kreatywnej?",
+    "description": "Zapisaną historię projektów, modele premium i powtarzalny warsztat retuszu znajdziesz w pełnym AffinityStudio.",
+    "button": "Otwórz AffinityStudio"
+  },
+  "faq": {
+    "title": "FAQ — Darmowy Generator Obrazów AI",
+    "description": "Szybkie odpowiedzi na temat darmowego generowania i edycji obrazów AI bez logowania.",
+    "cta_title": "Gotowy na pierwszy obraz?",
+    "cta_description": "Wpisz opis, wybierz proporcje i wygeneruj obraz AI całkowicie za darmo.",
+    "cta_button": "Generuj obraz",
+    "questions": [
+      {
+        "question": "Czy ten generator obrazów AI jest naprawdę darmowy?",
+        "answer": "Tak — w 100% darmowy. Wystarczy otworzyć stronę, wpisać prompt i kliknąć Generuj. Bez logowania i bez płatnych blokad."
+      },
+      {
+        "question": "Czy muszę zakładać konto?",
+        "answer": "Nie ma takiej potrzeby. Wpisz opis i zacznij tworzyć od razu — bez podawania e-maila, hasła i bez rejestracji."
+      },
+      {
+        "question": "Czy mogę edytować własne zdjęcie?",
+        "answer": "Oczywiście. Przełącz się na zakładkę Edytor zdjęć AI, wgraj plik PNG, JPG lub WEBP i napisz, co ma się zmienić."
+      },
+      {
+        "question": "Dlaczego nie udało się wygenerować obrazu?",
+        "answer": "W godzinach szczytu darmowe modele mogą być chwilowo obciążone. Prompt mógł też uruchomić filtr bezpieczeństwa — przeredaguj go i spróbuj ponownie."
+      },
+      {
+        "question": "Co najlepiej wpisać w prompcie?",
+        "answer": "Opisz scenę konkretnie: główny temat, styl fotografii lub ilustracji, rodzaj oświetlenia, kolorystykę oraz istotne detale."
+      }
+    ]
+  }
+}

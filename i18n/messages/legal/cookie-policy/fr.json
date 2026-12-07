@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Politique de cookies — Contrôles de confidentialité AffinityStudio",
+    "description": "Comprenez les cookies essentiels d'authentification, les préférences d'atelier et les cookies analytiques optionnels utilisés par AffinityStudio, ainsi que la gestion de votre consentement."
+  },
+  "h1": "Politique de cookies",
+  "intro": "Cette Politique de cookies explique comment AffinityStudio (https://www.affinitystudio.org) utilise les cookies et le stockage local du navigateur pour sécuriser vos sessions, mémoriser vos préférences d'atelier et respecter vos choix de consentement régionaux.",
+  "glance": [
+    {
+      "label": "Cookies essentiels",
+      "value": "Indispensables pour la connexion Google OAuth, la protection CSRF et le paiement sécurisé."
+    },
+    {
+      "label": "Stockage des préférences",
+      "value": "Mémorise votre mode studio, votre choix de consentement et vos brouillons en cours."
+    },
+    {
+      "label": "Analytique optionnelle",
+      "value": "Désactivée par défaut pour les visiteurs de l'EEE et du Royaume-Uni sans consentement explicite."
+    },
+    {
+      "label": "Votre contrôle",
+      "value": "Modifiez vos choix à tout moment sur /cookie-settings/ ou dans les réglages de votre navigateur."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Cookies strictement nécessaires",
+      "paragraphs": [
+        "Les cookies essentiels assurent la sécurité et les fonctions vitales du compte : jetons de session chiffrés NextAuth, vérification anti-CSRF, continuité du tunnel de paiement et prévention des abus d'essai. L'éditeur ne pouvant ni authentifier une session ni prévenir les requêtes malveillantes sans eux, ces cookies restent actifs lors de votre connexion ou de l'utilisation des fonctionnalités payantes."
+      ]
+    },
+    {
+      "heading": "2. Stockage des préférences d'atelier",
+      "paragraphs": [
+        "Nous utilisons des cookies légers et des entrées localStorage pour conserver votre choix de consentement cookies, préserver vos prompts en cours lors d'une redirection de connexion et maintenir vos réglages d'interface d'un chargement de page à l'autre."
+      ]
+    },
+    {
+      "heading": "3. Cookies analytiques optionnels",
+      "paragraphs": [
+        "Lorsqu'ils sont activés avec votre accord, des indicateurs agrégés nous aident à repérer les outils qui chargent lentement ou rencontrent des erreurs. Les visiteurs de l'Espace économique européen et du Royaume-Uni ne chargent jamais de script analytique optionnel sans accord explicite."
+      ]
+    },
+    {
+      "heading": "4. Gérer vos préférences de cookies",
+      "paragraphs": [
+        "Vous pouvez ajuster ou retirer votre consentement aux cookies optionnels à tout moment depuis notre page Paramètres des cookies (/cookie-settings/), ou effacer les cookies directement depuis les options de confidentialité de votre navigateur. Pour toute question, écrivez à support@affinitystudio.org."
+      ]
+    }
+  ]
+}

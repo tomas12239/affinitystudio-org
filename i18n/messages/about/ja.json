@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Affinity Studio について — ブラウザ完結のオンラインAI写真編集",
+    "description": "独立系AI画像編集ブラウザスタジオAffinityStudioの設計思想、ローカル処理とクラウド処理の仕組み、プライバシー方針、および非提携に関する重要なお知らせ。"
+  },
+  "hero": {
+    "badge": "AffinityStudio について",
+    "h1": "現場の写真編集のために設計された、独立系ブラウザ暗室スタジオ",
+    "subtitle": "AffinityStudio（affinitystudio.org）は、プロンプトによるAI写真補正、ローカル動作のPixel Lab色調補正、高精度な背景透過、4K画像高画質化を1つのブラウザタブに集約したオンラインAI写真編集環境です。"
+  },
+  "glance": [
+    {
+      "label": "動作環境",
+      "value": "100% ブラウザ完結のWebアプリ（デスクトップインストール不要）"
+    },
+    {
+      "label": "技術構成",
+      "value": "ローカルHTML5キャンバス ＋ マルチモデル・クラウドAI"
+    },
+    {
+      "label": "独立運営",
+      "value": "Serif (Europe) Ltd. および Canva Pty Ltd. とは一切無関係"
+    },
+    {
+      "label": "サポート窓口",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "AffinityStudio を開発した理由",
+      "paragraphs": [
+        "商品写真の背景切り抜き、暗く写ったポートレートの明るさ補正、バナー用にトリミングした画像の4K高画質化、公開直前のコントラスト微調整――日々の写真編集の多くは、数GBもの大型デスクトップソフトを立ち上げるほど大げさな作業ではありません。",
+        "AffinityStudioは、軽快さと仕上がりの質を両立するWebワークフローを追求しています。色判断の邪魔をしない落ち着いたダークルームUIを採用し、必要な編集ツールへワンクリックでアクセスできる環境を目指しました。"
+      ]
+    },
+    {
+      "heading": "ブラウザ内ローカル処理とクラウドAI処理の違い",
+      "paragraphs": [
+        "Pixel Labの基本調整（露出、コントラスト、彩度、色温度、ビネット、シャープネス、トリミング）はお使いのブラウザ上のキャンバスで即座に処理されるため、待ち時間がなくクレジットも消費しません。",
+        "一方、プロンプトによる高度なAIリタッチ、ライティング再構成、4K超解像アップスケールなどの高負荷処理は暗号化されたHTTPS通信経由でクラウドAIモデルが実行し、ユーザーごとのアカウント分離と明確なクレジット管理のもとで安全に処理されます。"
+      ]
+    },
+    {
+      "heading": "独立サービスおよび商標に関するお知らせ",
+      "paragraphs": [
+        "AffinityStudio（https://www.affinitystudio.org）は独立して運営されるWebベースのオンラインAI写真編集サービスです。Serif (Europe) Ltd. または Canva Pty Ltd. との提携、推奨、認可、スポンサー関係は一切なく、デスクトップ版Affinityソフトウェアの配布・ホスティング・改変は行っておりません。",
+        "比較表に記載しているデスクトップ制作スイートへの言及は、Web・EC向けのRGB写真編集と印刷向けCMYKデスクトップ作業を適切に使い分けていただくための説明を目的としたものです。"
+      ]
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "ホーム",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "運営情報",
+    "heroImageAlt": "Affinity Studioの独立系ブラウザ暗室スタジオ構成イメージ",
+    "atAGlance": "サービス概要",
+    "ctaTitle": "ブラウザ上のワークベンチを試してみませんか？",
+    "ctaSubtitle": "ソフトのインストールは不要。Pixel LabやAIプロンプト編集を今すぐ始められます。",
+    "ctaButton": "Affinity Studio を開く"
+  }
+}

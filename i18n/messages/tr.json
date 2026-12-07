@@ -1,0 +1,1607 @@
+{
+  "checkoutReturn": {
+    "eyebrow": "SİZE ÖZEL KÜÇÜK BİR HEDİYE",
+    "title": "Sadece Size Özel İndirim Fırsatı!",
+    "description": "Aşağıdaki kupon kodunu kopyalayıp ödeme ekranında girerek indiriminizi hemen uygulayın. Aylık, yıllık ve tek seferlik kredi paketlerinin tamamında geçerlidir.",
+    "badge": "%10 İNDİRİM",
+    "couponLabel": "KUPON KODUNUZ",
+    "copyButton": "Kupon Kodunu Kopyala",
+    "copied": "Kupon kodu kopyalandı",
+    "copyFailed": "Kopyalama başarısız oldu. Yukarıdaki kodu seçip manuel olarak kopyalayın.",
+    "continue": "İndirimi Kullan ve Şimdi Öde",
+    "checkoutHint": "İlk ödemenizde %10 indirim. Kodu ödeme adımında girin.",
+    "dismiss": "Belki daha sonra",
+    "error": "Ödeme ekranı yeniden açılamadı. Lütfen tekrar deneyin."
+  },
+  "my_invites": {
+    "invite_code": "Davet kodunuz",
+    "copy_invite_link": "Davet bağlantısını kopyala",
+    "invite_tip": "Davet bağlantınızı arkadaşlarınızla paylaşın.",
+    "invite_balance": "Ödül bakiyesi",
+    "total_invite_count": "Toplam davet",
+    "total_paid_count": "Ücretli yönlendirmeler",
+    "total_award_amount": "Toplam ödül",
+    "update_invite_code": "Davet kodunu güncelle",
+    "update_invite_code_tip": "Davet bağlantınızda kullanmak istediğiniz özel kodu belirleyin.",
+    "update_invite_button": "Davet kodunu kaydet"
+  },
+  "feedback": {
+    "title": "Geri bildirim gönder",
+    "description": "AffinityStudio deneyiminizi bizimle paylaşın.",
+    "placeholder": "Görüşlerinizi yazın veya yaşadığınız bir sorunu anlatın...",
+    "rating_tip": "Deneyiminiz nasıldı?",
+    "contact_tip": "Bize ulaşın",
+    "loading": "Gönderiliyor...",
+    "submit": "Geri bildirimi gönder"
+  },
+  "share_creation": {
+    "button_label": "Paylaş",
+    "default_message": "Bunu yapay zeka ile düzenledim — sizce nasıl olmuş? ✨",
+    "dialog_title": "Çalışmanızı paylaşın",
+    "dialog_description": "Sonucunuzu bir arkadaşınıza gönderin veya onu da kendi görselini oluşturmaya davet edin.",
+    "close": "Kapat",
+    "reward_eyebrow": "Tek seferlik ödül",
+    "reward_title": "1 ücretsiz görsel kazanın",
+    "reward_description": "Kilidini açmak için çalışmanızı paylaşın",
+    "reward_after_sharing": "Paylaştıktan sonra",
+    "reward_badge": "1 ücretsiz görsel",
+    "preparing_link": "Bağlantı hazırlanıyor",
+    "ready_to_share": "Paylaşmaya hazır",
+    "creation_preview": "Çalışma önizlemesi",
+    "media_image": "Görsel",
+    "media_video": "Video",
+    "message_label": "Mesaj",
+    "message_aria": "Paylaşım mesajı",
+    "share_via": "Şununla paylaş",
+    "share_on_x": "X üzerinde paylaş",
+    "share_on_facebook": "Facebook'ta paylaş",
+    "share_on_whatsapp": "WhatsApp'ta paylaş",
+    "share_on_telegram": "Telegram'da paylaş",
+    "copy_share_link": "Paylaşım bağlantısını kopyala",
+    "copy_link": "Bağlantıyı kopyala",
+    "copied": "Kopyalandı",
+    "share_link_copied": "Paylaşım bağlantısı kopyalandı.",
+    "more_sharing_options": "Diğer paylaşım seçenekleri",
+    "prompt_hidden": "Komut gizlendi",
+    "download_complete": "İndirme tamamlandı",
+    "nudge_title": "Bir kez paylaşın, 1 ücretsiz görsel kazanın.",
+    "nudge_description": "Ücretsiz görsel hakkınızı açmak için bu çalışmayı paylaşın.",
+    "nudge_mobile_title": "1 Ücretsiz Görsel Kazanın",
+    "nudge_mobile_description": "Bu çalışmayı paylaşın, bir görsel daha ücretsiz oluşturun.",
+    "nudge_primary": "Paylaş ve Ücretsiz Görsel Al",
+    "nudge_mobile_primary": "Paylaş ve Kazan",
+    "not_now": "Şimdi değil",
+    "close_share_suggestion": "Paylaşım önerisini kapat",
+    "prepare_failed": "Paylaşım bağlantısı hazırlanamadı. Lütfen tekrar deneyin.",
+    "sharing_unavailable": "Paylaşım şu an geçici olarak kullanılamıyor. Lütfen tekrar deneyin."
+  },
+  "metadata": {
+    "title": "Affinity Studio — Yapay Zeka Fotoğraf Düzenleme Online",
+    "description": "Affinity Studio; komutla rötuş, Pixel Lab renk düzenleme, fotoğraf arka plan kaldırma, nesne silme ve 4K fotoğraf kalitesi arttırma sunan bağımsız yapay zeka foto düzenleyicidir.",
+    "keywords": "Affinity Studio, yapay zeka fotoğraf düzenleme online, yapay zeka foto düzenleyici, fotoğraf arka plan kaldırma, arka plan silme yapay zeka, fotoğraftan nesne silme yapay zeka, 4K fotoğraf kalitesi arttırma, bulanık fotoğraf netleştirme"
+  },
+  "auth_error": {
+    "title": "Oturum açma tamamlanamadı",
+    "description": "Google bu oturum açma işlemini tamamlayamadı. Lütfen tekrar deneyin; hesabınız ve kredileriniz güvende.",
+    "retry_google": "Google ile tekrar dene",
+    "retrying": "Google açılıyor...",
+    "back_home": "Ana sayfaya dön",
+    "error_code": "Hata kodu: {code}",
+    "hint": "Sorun devam ederse açık kalan diğer Google giriş sekmelerini kapatıp bu sayfadan yeniden deneyin."
+  },
+  "user": {
+    "sign_in": "Giriş Yap",
+    "sign_out": "Çıkış Yap",
+    "credits": "Krediler",
+    "api_keys": "API Anahtarları",
+    "my_orders": "Siparişlerim",
+    "user_center": "Hesap Merkezi",
+    "admin_system": "Yönetim Paneli"
+  },
+  "header": {
+    "brand": "AffinityStudio",
+    "tools": "Stüdyo Araçları",
+    "studio": "Çalışma Alanı",
+    "pricing": "Fiyatlandırma",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "startCta": "Düzenlemeye Başla",
+    "signIn": "Giriş Yap",
+    "credits_remaining": "{count} kredi",
+    "credits": "Krediler",
+    "get_more_credits_title": "30 Ücretsiz Yapay Zeka Kredisi Al",
+    "get_more_credits_desc": "Komutla fotoğraf rötuşu ve 4K dışa aktarım için başlangıç kredilerinizi hemen açın."
+  },
+  "sign_modal": {
+    "sign_in_title": "Giriş Yap",
+    "sign_in_description": "Hesabınıza giriş yapın",
+    "bonus_banner": "Şimdi giriş yapın ve ücretsiz kredi kazanın!",
+    "sign_up_title": "Kayıt Ol",
+    "sign_up_description": "Yeni bir hesap oluşturun",
+    "email_title": "E-posta",
+    "email_placeholder": "E-posta adresinizi girin",
+    "password_title": "Şifre",
+    "password_placeholder": "Şifrenizi girin",
+    "forgot_password": "Şifrenizi mi unuttunuz?",
+    "or": "Veya",
+    "continue": "Devam Et",
+    "no_account": "Henüz hesabınız yok mu?",
+    "email_sign_in": "E-posta ile Giriş Yap",
+    "google_sign_in": "Google ile Giriş Yap",
+    "github_sign_in": "GitHub ile Giriş Yap",
+    "signing_in": "Giriş yapılıyor...",
+    "eyebrow": "Sınır olmadan üretin",
+    "welcome_title": "AffinityStudio'ya Hoş Geldiniz",
+    "countdown_prefix": "Şu süre içinde giriş yaparak",
+    "countdown_suffix": "bunları açın:",
+    "benefit_free_credits": "Giriş yaptığınızda anında 150 ücretsiz kredi",
+    "benefit_video_models": "Yapay zeka foto düzenleyici ile portre ve ürün rötuşu",
+    "benefit_image_models": "Filigransız ve tam çözünürlüklü görsel indirme",
+    "benefit_library": "Tüm çalışmalarınızı kütüphanenizde kaydedip yönetme",
+    "one_account": "Tek hesap. Tüm yaratıcı yapay zeka modelleri.",
+    "showcase_region_label": "Öne çıkan yapay zeka model örnekleri",
+    "showcase_select_model": "{model} örneğini göster",
+    "showcase_badge": "Yapay Zeka Foto Laboratuvarı",
+    "showcase_title": "Sınır olmadan üretin",
+    "showcase_description": "Tek çalışma alanında düzenleyin, 4K netleştirin ve filigransız keskin fotoğraflar indirin.",
+    "close_title": "Kapat",
+    "cancel_title": "İptal",
+    "features_title": "Neden katılmalısınız?",
+    "feature_ai_tools": "Yapay zeka fotoğraf düzenleme ve görsel üretimi",
+    "feature_quality": "4K'ya kadar yüksek çözünürlüklü çıktı",
+    "feature_speed": "Desteklenen tüm modellerde hızlı işleme",
+    "feature_secure": "Güvenli giriş, kredi kartı gerekmez",
+    "feature_download": "Anında yüksek kaliteli indirme",
+    "feature_updates": "Düzenli eklenen yeni yapay zeka modelleri",
+    "disclaimer": "Devam ederek şunları kabul etmiş olursunuz:",
+    "terms": "Kullanım Koşulları",
+    "and": "ve",
+    "privacy": "Gizlilik Politikası",
+    "showcase_studio_badge": "AffinityStudio Online",
+    "showcase_studio_title": "Her ayrıntıya yön verin",
+    "showcase_studio_description": "Ham fotoğrafları ve yazılı komutları saniyeler içinde stüdyo kalitesinde görsellere dönüştürün.",
+    "showcase_color_badge": "Pixel Lab Karanlık Oda",
+    "showcase_color_title": "Her kareyi öne çıkarın",
+    "showcase_color_description": "Dengeli ton eğrileri, gölge kurtarma ve tek tıkla renk rötuşunu doğrudan tarayıcınızda uygulayın."
+  },
+  "hero": {
+    "kicker": "Bağımsız Tarayıcı Karanlık Odası · Masaüstü Kurulumu Yok",
+    "title": "Affinity Studio — Yapay Zeka Fotoğraf Düzenleme Online",
+    "titleLead": "Affinity Studio",
+    "titleAccent": "yapay zeka fotoğraf düzenleme",
+    "subtitle": "Komutlarla ışık ve renk rötuşu yapın, canlı Pixel Lab tuvalinde tonları ayarlayın, fotoğraf arka plan kaldırma veya nesne silme işlemlerini tamamlayıp tarayıcınızdan keskin 4K görseller dışa aktarın.",
+    "primaryCta": "Stüdyo Çalışma Alanını Aç",
+    "secondaryCta": "Fiyatları İncele",
+    "badges": [
+      "Program Kurulumu Yok",
+      "Komutla Rötuş ve Pixel Lab",
+      "Anında Dekupe ve Nesne Silme",
+      "Kayıpsız 4K Dışa Aktarım"
+    ]
+  },
+  "upload": {
+    "reference_limit": "En fazla {count} görsel yükleyebilirsiniz",
+    "model_qwen_image": "Qwen Image",
+    "model_seedream_5_flash": "Seedream 5.0 Flash",
+    "model_qwen_image_desc": "Görsel üretimi ve tekli fotoğraf düzenleme için temel model",
+    "model_seedream_5_flash_desc": "Ekonomik görsel üretimi ve referans görselli düzenleme",
+    "qwen_single_reference": "Qwen Image tek bir referans görseli destekler. Bu modeli seçmeden önce fazladan görselleri kaldırın.",
+    "file_read_error": "Görsel okunamadı. Lütfen tekrar yüklemeyi deneyin.",
+    "title": "AffinityStudio ile Fotoğraf Düzenleyin ve Üretin",
+    "description": "Bir rötuş komutu yazın veya fotoğraf yükleyin, stüdyo modelini ve stili seçin, tam çözünürlüklü görselleri doğrudan tarayıcınızdan indirin.",
+    "change": "Komutu değiştirmek için tıklayın",
+    "prompt": "Yapmak istediğiniz fotoğraf düzenlemesini veya oluşturmak istediğiniz sahneyi anlatın",
+    "formats": "Dışa aktarım: 4K çözünürlüğe kadar JPG, PNG, WEBP",
+    "style_label": "Stil",
+    "style_placeholder": "Bir stil seçin...",
+    "elements_label": "Ek Talimatlar (İsteğe Bağlı)",
+    "elements_placeholder": "örn. sinematik ışık, temiz ürün arka planı, doğal gün ışığı, özel renk paleti...",
+    "generating": "AffinityStudio görselinizi hazırlıyor...",
+    "generate_button": "Görsel Oluştur",
+    "result_title": "Oluşturulan Görseliniz",
+    "ai_complete": "AffinityStudio İşlemi Tamamlandı",
+    "download": "Görseli İndir",
+    "placeholder_title": "AffinityStudio Önizleme",
+    "placeholder_text": "Başlamak için bir komut yazın veya fotoğraf yükleyin",
+    "sample_title": "Örnek Çıktı",
+    "sample_desc": "Oluşturduğunuz görsel burada görünecek",
+    "sample_tip": "Tam boyut görmek için görsele tıklayın • Daha fazlası için kaydırın veya okları kullanın",
+    "error_selection": "Lütfen önce bir komut yazın ve stil seçin",
+    "prompt_label": "Komut (Prompt)",
+    "prompt_placeholder": "Nasıl bir sonuç istediğinizi yazın... örn. 'Gün batımında sakin bir dağ manzarası, sinematik ışık, 4K'",
+    "smart_expansion": "Akıllı Genişletme",
+    "number_of_images_label": "Görsel Sayısı",
+    "seed_label": "Tohum (Seed)",
+    "seed_placeholder": "-1",
+    "image_style_label": "Görsel Stili",
+    "image_style_placeholder": "Bir stil seçin...",
+    "additional_details_label": "Ek Ayrıntılar (İsteğe Bağlı)",
+    "additional_details_placeholder": "örn. ışık yönü, atmosfer, kadraj veya renk dengesi...",
+    "generate_with_studio": "Görsel Oluştur",
+    "generate_with_ai_editor": "Görsel Oluştur",
+    "generating_text": "Oluşturuluyor...",
+    "credits_per_gen": "{count} Kredi",
+    "tab_edit": "Yapay Zeka Foto Düzenleyici",
+    "tab_t2i": "Metinden Görsele",
+    "t2i_coming": "Metinden Görsele modu hazır. Herhangi bir sahneyi tarif edin, AffinityStudio gerçeğe dönüştürsün.",
+    "generated_image_title": "Oluşturulan Görsel",
+    "enter_prompt_error": "Lütfen bir komut girin",
+    "upload_image_required": "Lütfen düzenlemek için bir fotoğraf yükleyin",
+    "login_required": "Üretime başlamak için lütfen giriş yapın",
+    "progress_start": "Yapay zeka isteğinizi analiz ediyor...",
+    "progress_15s": "Yaklaşık 15 saniye kaldı...",
+    "progress_40s": "Yaklaşık 40 saniye kaldı...",
+    "progress_creating": "Yapay zeka görselinizi oluşturuyor...",
+    "progress_almost": "Neredeyse bitti, lütfen bekleyin...",
+    "preview_processing_title": "Yapay zeka görselinizi işliyor...",
+    "preview_processing_desc": "İşlem devam ederken lütfen bekleyin...",
+    "preview_processing_tip": "Hızlı işleme sürüyor",
+    "single_image_duration_fixed": "Tek görselli Studio Fast videoları 8 saniye olarak sabittir.",
+    "single_image_fast_only": "Tek görselden videoya dönüştürme yalnızca Studio Fast modunu destekler. Fast seçin veya bitiş karesi ekleyin.",
+    "upload_image_label": "Fotoğraf Yükle",
+    "upload_image_click_text": "Yüklemek için tıklayın veya fotoğrafı buraya sürükleyin",
+    "upload_image_formats": "JPG, PNG, WEBP formatları desteklenir, maks. 10 MB",
+    "upload_image_alt": "Yüklenen Fotoğraf Önizlemesi",
+    "remove_image": "Fotoğrafı Kaldır",
+    "image_uploaded": "Yüklendi: {filename}",
+    "aspect_ratio_label": "En Boy Oranı",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "3_2": "3:2",
+      "2_3": "2:3",
+      "5_4": "5:4",
+      "4_5": "4:5",
+      "21_9": "21:9",
+      "auto": "Otomatik"
+    },
+    "download_success": "Başarıyla indirildi!",
+    "download_failed": "İndirme başarısız oldu",
+    "stock_image_match_success": "Eşleşen lisanslı fotoğraf hazır.",
+    "reference_images": "Referans görseller",
+    "max_images": "En fazla 10 görsel yükleyebilirsiniz",
+    "add_image_progress": "Görsel Ekle {count}/{max}",
+    "generation_success": "Başarıyla oluşturuldu!",
+    "generation_failed": "Oluşturma başarısız oldu",
+    "generation_failed_retry": "Oluşturma başarısız oldu, lütfen tekrar deneyin",
+    "file_type_error": "Lütfen geçerli bir görsel dosyası seçin",
+    "file_size_error": "Görsel boyutu 10 MB sınırını aşamaz",
+    "upload_success": "Başarıyla yüklendi!",
+    "unknown_filename": "Bilinmeyen dosya",
+    "api_errors": {
+      "missing_prompt": "Lütfen bir komut girin.",
+      "prompt_required": "Görsel üretimi için komut gereklidir",
+      "image_required": "Bu mod için fotoğraf yüklenmesi gerekir",
+      "invalid_data_url": "Geçersiz görsel veri formatı",
+      "fetch_image_failed": "Görsel alınamadı",
+      "no_image_generated": "Hiçbir görsel oluşturulamadı",
+      "invalid_response": "Geçersiz sunucu yanıtı",
+      "no_image_found": "Yanıtta görsel bulunamadı",
+      "no_image_data": "Yanıtta görsel verisi yok",
+      "upload_failed": "Görsel yükleme başarısız oldu",
+      "authentication_required": "Video oluşturmak için lütfen giriş yapın.",
+      "insufficient_credits": "Yetersiz kredi",
+      "daily_limit_exceeded": "Günlük kullanım sınırı aşıldı",
+      "generation_failed": "Görsel oluşturulamadı",
+      "api_key_missing": "API anahtarı yapılandırılmamış",
+      "unexpected_output_format": "Yapay zeka modelinden beklenmeyen çıktı formatı döndü",
+      "replicate_api_error": "Replicate API hatası",
+      "prompt_too_long_for_image_model": "Bu komut çok uzun. Lütfen kısaltıp tekrar deneyin.",
+      "prompt_too_long_for_video_model": "Bu komut seçili video modeli için çok uzun. Kısaltıp tek bir net sahneye odaklanın.",
+      "prompt_too_complex_for_video_model": "Bu komut seçili video modeli için çok karmaşık. Tek bir net sahne tarif edin.",
+      "prompt_public_figure_not_supported": "Bu video modeli kamuya mal olmuş kişilere dair komutları desteklemez.",
+      "prompt_copyrighted_brand_not_supported": "Bu video modeli telifli karakter veya markaları desteklemez.",
+      "prompt_adult_content_not_supported": "Yetişkinlere yönelik veya müstehcen içerikler desteklenmez.",
+      "prompt_sexualized_minor_not_supported": "Reşit olmayanları veya yaşı belirsiz gençleri içeren cinsel içerikler kesinlikle desteklenmez.",
+      "prompt_hateful_content_not_supported": "Nefret söylemi veya aşağılayıcı içerikler desteklenmez.",
+      "prompt_sensitive_document_not_supported": "Kimlik, pasaport, ehliyet veya diğer resmi belgeleri değiştirme istekleri desteklenmez.",
+      "first_last_frames_require_two_images": "Başlangıç/bitiş karesi modu için 2 geçerli görsel gerekir. İkisini de yükleyip tekrar deneyin.",
+      "generation_provider_temporarily_failed_refunded": "Video hizmeti geçici olarak kullanılamıyor. Kredileriniz iade edildi.",
+      "generation_provider_failed_refunded": "Video oluşturma başarısız oldu. Kredileriniz iade edildi.",
+      "generation_provider_invalid_response_refunded": "Video hizmeti geçersiz bir sonuç döndürdü. Kredileriniz iade edildi.",
+      "generation_processing_failed_refunded": "Video işleme başarısız oldu. Kredileriniz iade edildi.",
+      "generation_failed_refunded": "Video oluşturma başarısız oldu. Kredileriniz iade edildi.",
+      "credit_rules_query_failed": "Video maliyeti hesaplanamadı. Lütfen tekrar deneyin.",
+      "video_concurrency_limit": "Son 15 dakika içinde işlenen 8 videonuz bulunuyor. Birinin bitmesini bekleyin veya kısa süre sonra tekrar deneyin.",
+      "video_concurrency_limit_action": "Videolarımı görüntüle",
+      "unsupported_audio_format": "Bu ses formatı seçili Studio AI modeli tarafından desteklenmiyor. Desteklenen bir dosya yükleyip tekrar deneyin.",
+      "trial_video_in_progress": "Ücretsiz videonuz hala oluşturuluyor. Yenisini başlatmadan önce bitmesini bekleyin.",
+      "trial_video_limit_reached": "Ücretsiz video denemeniz tamamlandı. Kalan kredilerinizle görsel oluşturmaya devam edebilirsiniz.",
+      "prompt_nsfw_not_supported": "Bu istek çıplaklık veya açık cinsel içerik barındırıyor olabilir. Lütfen güvenli bir sahne olarak yeniden yazın.",
+      "edit_image_required": "Düzenleme modunu kullanmak için en az bir fotoğraf yükleyin.",
+      "too_many_images": "Çok fazla görsel yüklediniz. Birkaçını kaldırıp tekrar deneyin."
+    },
+    "paywall_title": "Yetersiz kredi. Üretime devam etmek için planınızı yükseltin — yıllık planlarda %50 tasarruf edin.",
+    "paywall_redirecting": "Fiyatlandırma sayfasına yönlendiriliyor...",
+    "model_version_label": "Model Sürümü",
+    "model_nano_banana_2": "Nano Banana 2",
+    "model_nano_banana_2_desc": "Daha keskin ayrıntılar ve esnek görsel üretimi",
+    "model_nano_banana_pro": "Nano Banana Pro",
+    "model_nano_banana_pro_desc": "Yayına hazır profesyonel projeler için üst düzey kalite",
+    "model_nano_banana": "Nano Banana",
+    "model_nano_banana_desc": "Hızlı ve kararlı görsel üretimi ile fotoğraf düzenleme",
+    "model_gpt_image_2": "GPT Image 2",
+    "model_gpt_image_2_desc": "Okunaklı metin işleme ve isabetli görsel üretimi",
+    "model_credits": "{count} kredi",
+    "model_estimated_time": "≈ {count} sn",
+    "model_tag_new": "Yeni",
+    "model_tag_pro": "Pro",
+    "model_tag_fast": "Hızlı",
+    "model_tag_hot": "POPÜLER",
+    "output_count_label": "Çıktı Sayısı",
+    "output_count_option": "{count} görsel",
+    "output_count_cost": "Kredi maliyeti: {credits} kredi",
+    "batch_results": "Toplu Sonuçlar",
+    "batch_progress": "{total} işlemden {completed} tanesi tamamlandı",
+    "batch_download": "Tümünü indir",
+    "batch_download_item": "Görseli İndir",
+    "batch_download_complete": "{count} görsel indirildi.",
+    "batch_download_failed": "Bazı görseller indirilemedi. Lütfen tekrar deneyin.",
+    "batch_regenerate": "Yeniden oluştur",
+    "batch_retry_failed": "Başarısızları yeniden dene",
+    "batch_finished": "Toplu işleme tamamlandı.",
+    "batch_item_generating": "Oluşturuluyor…",
+    "batch_item_failed": "Oluşturma başarısız",
+    "batch_status_unavailable": "Bağlantı kesildi. Sonucu tekrar kontrol edin.",
+    "batch_fast_mode": "Hızlı mod",
+    "batch_view_image": "Tam boyutta gör",
+    "batch_image_actions_hint": "Bu görseli indirin veya yeniden oluşturun. Yakında daha fazla işlem eklenecek.",
+    "batch_more_actions_soon": "Yakında daha fazla görsel aracı",
+    "progress_analyzing": "Yapay zeka isteğinizi inceliyor...",
+    "generating_magic": "Görseliniz hazırlanıyor...",
+    "progress_complete": "Oluşturma tamamlandı!",
+    "generation_timeout": "İşlem zaman aşımına uğradı, lütfen tekrar deneyin",
+    "skip_queue_hint": "Sırayı atlamak ve daha hızlı sonuç almak için planınızı yükseltin",
+    "skip_queue_cta": "Şimdi Yükselt",
+    "failure_preview": {
+      "title": "Oluşturma başarısız oldu",
+      "refund_note": "Bu deneme için ayrılan krediler hesabınıza otomatik olarak iade edildi.",
+      "retry_button": "Yeniden oluşturmayı dene",
+      "messages": {
+        "generation_timeout_refunded": "Otomatik denemelerden sonra işlem zaman aşımına uğradı. Lütfen tekrar deneyin.",
+        "generation_policy_refunded": "Komut veya görsel içerik kurallarına uymuyor olabilir. Düzenleyip tekrar deneyin.",
+        "generation_image_format_refunded": "Görsel işlenemedi. Lütfen tekrar deneyin.",
+        "generation_failed_refunded": "Oluşturma sırasında bir sorun oluştu. Lütfen tekrar deneyin."
+      }
+    },
+    "prompt_optimizer_button": "Yapay Zeka İyileştir",
+    "prompt_optimizer_title": "İyileştirilen komutu inceleyin",
+    "prompt_optimizer_expand": "Seçili video ayarları için genişletildi",
+    "prompt_optimizer_condense": "Seçili süreye uyacak şekilde kısaltıldı",
+    "prompt_optimizer_polish": "Seçili video ayarları için netleştirildi",
+    "prompt_optimizer_original": "Orijinal",
+    "prompt_optimizer_recommended": "Önerilen",
+    "prompt_optimizer_characters": "karakter",
+    "prompt_optimizer_changes": "Neler değişti",
+    "prompt_optimizer_warnings": "Dikkat edilmesi gerekenler",
+    "prompt_optimizer_keep_original": "Orijinali koru",
+    "prompt_optimizer_use": "İyileştirilen komutu kullan",
+    "prompt_optimizer_applied": "İyileştirilen komut uygulandı",
+    "prompt_optimizer_failed": "Bu komut iyileştirilemedi. Lütfen tekrar deneyin.",
+    "prompt_optimizer_timeout": "Komut iyileştirme zaman aşımına uğradı. Lütfen tekrar deneyin.",
+    "prompt_optimizer_hint_expand": "Daha tutarlı sonuçlar için hareket ve kamera ayrıntısı ekleyin.",
+    "prompt_optimizer_hint_multiscene": "Birden fazla sahne algılandı. Yapay Zeka İyileştir bunları seçili süreye sığdırabilir.",
+    "prompt_optimizer_hint_condense": "Bu komut seçili süre için fazla karmaşık olabilir. Yapay Zeka İyileştir ile kısaltabilirsiniz.",
+    "prompt_preflight_title": "Bu komut iyileştirilsin mi?",
+    "prompt_preflight_description": "Bu komut, seçilen video süresinin net biçimde gösterebileceğinden daha fazla ayrıntı içeriyor olabilir. Önce iyileştirebilir veya olduğu gibi üretebilirsiniz.",
+    "prompt_preflight_generate_original": "Orijinali oluştur"
+  },
+  "pricing": {
+    "title": "Affinity Studio Planları ve Krediler",
+    "description": "Pixel Lab aracını yerel olarak ücretsiz kullanın; komutla rötuş, şeffaf PNG dekupe ve 4K fotoğraf kalitesi arttırma için bulut yapay zeka kredisi ekleyin.",
+    "marketing_banner": {
+      "title_line_1": "Yıllık Affinity Studio planlarında %50 tasarruf edin",
+      "title_line_2": "Online yapay zeka fotoğraf düzenleme",
+      "models": "Komutla rötuş, Pixel Lab, arka plan silme, nesne silme ve 4K netleştirme",
+      "description": "hepsi tek bir tarayıcı sekmesinde."
+    },
+    "value_banner": {
+      "title": "Yıllık Affinity Studio planları aylık {price} fiyatından başlıyor",
+      "description": "Yıllık faturalandırmayla maliyeti yarıya indirin, kredileriniz her çekimde hazır olsun"
+    },
+    "models_included": {
+      "title": "Ücretli Affinity Studio hesaplarına dahil",
+      "image_upscaler": "4K Süper Çözünürlük ve Netleştirme Motoru",
+      "watermark_remover": "Bağlam Duyarlı Nesne Silme Aracı",
+      "background_remover": "Şeffaf PNG Arka Plan Kaldırma & Dekupe",
+      "studio_fast": "Hızlı Komutla Rötuş Modeli",
+      "studio_pro": "Yüksek Sadakatli Stüdyo Modeli"
+    },
+    "countdown": {
+      "title": "Sınırlı Süreli Fırsatın Bitmesine:",
+      "subtitle": "En büyük indirimimizi kaçırmayın!",
+      "hours": "sa.",
+      "minutes": "dk.",
+      "seconds": "sn.",
+      "limited_offer": "Sınırlı Fırsat",
+      "black_friday_special": "Sadece {count} kontenjan kaldı",
+      "save_50_annual": "Yıllık Planlarda %50 İndirim"
+    },
+    "annual_badge": {
+      "title": "Yıllık Faturalandırmada %50 Tasarruf Edin",
+      "save_tag": "%50 İndirim"
+    },
+    "yearly_credits": "Yıllık {count} kredi",
+    "credits": "kredi",
+    "credits_included": "Dahil edilen krediler",
+    "monthly_suffix": "/ay",
+    "yearly_suffix": "/yıl",
+    "per_month": "/ay",
+    "save_percent": "%{percent} Tasarruf",
+    "discount_label": "%{payPercent} Öde · %{savePercent} Tasarruf Et",
+    "checkout_reassurance": "Şifreli ödeme · İstediğiniz zaman iptal · Net işlem başı kredi takibi",
+    "output_estimate": {
+      "label": "Tahmini stüdyo hacmi",
+      "images": "Yaklaşık {count} bulut yapay zeka düzenlemesi",
+      "image_note": "Standart rötuş işlem başına 10 kredi kullanır"
+    },
+    "comparison": {
+      "credits_month": "Aylık {count} kredi",
+      "credits_year": "Yıllık {count} kredi",
+      "credits_once": "Süresiz {count} kredi",
+      "image_generations": "Yaklaşık {count} stüdyo düzenlemesi",
+      "save_vs_monthly": "Yıllık planda {amount} tasarruf",
+      "no_recurring": "Tek seferlik yükleme · yenileme yok",
+      "core_features": "Stüdyo özellikleri",
+      "image_models": "Dahil karanlık oda motorları",
+      "full_access": "Dahil",
+      "most_popular": "Önerilen stüdyo paketi"
+    },
+    "enterprise_unlimited": {
+      "top_badge": "Studio Pro Paketi",
+      "eyebrow": "Yüksek hacimli karanlık oda",
+      "title": "Affinity Studio Prodüksiyon Paketi",
+      "enterprise_only": "Yalnızca Kurumsal",
+      "subtitle": "Yoğun dekupe, 4K fotoğraf kalitesi arttırma ve komutla rötuş akışlarını kesintisiz yürütün.",
+      "unlimited": "Sınırsız",
+      "background_remover": "Şeffaf Arka Plan Dekupe",
+      "image_upscaler": "4K Fotoğraf Netleştirici",
+      "one_image": "İşlem başına 1 görsel",
+      "fair_use": "Adil kullanım politikası geçerlidir",
+      "studio_fast": "Hızlı Rötuş Motoru",
+      "studio_pro": "Editoryal Stüdyo Modeli"
+    },
+    "billing": {
+      "monthly": "Aylık abonelik · istediğiniz an yenilemeyi durdurun.",
+      "yearly": "Yılda bir kez peşin {amount} · kredileriniz 12 ay boyunca kullanıma hazırdır.",
+      "one_time": "Tek seferlik ödeme · kredi bakiyeniz hesabınızda süresiz kalır."
+    },
+    "cost_per_100_credits_label": "100 kredi başına",
+    "credit_pack": {
+      "credits": "{count} kredi",
+      "never_expires": "Süresi dolmaz"
+    },
+    "cancel_anytime": "İstediğiniz zaman iptal",
+    "one_time_description": "Sadece iş yoğunluğu arttığında kredi yükleyin — bakiyeniz hiçbir zaman silinmez.",
+    "manage_subscription_prefix": "Planınızı değiştirmek veya otomatik yenilemeyi kapatmak için her zaman şuraya gidin:",
+    "manage_subscription_link": "Aboneliğim",
+    "header": {
+      "benefits": {
+        "start_free": "Başlangıç kredileri dahil",
+        "cancel_anytime": "Hata durumunda otomatik kredi iadesi",
+        "secure_payment": "Şifreli kartla ödeme"
+      }
+    },
+    "plan_countdown": {
+      "label": "Sınırlı Süreli Fırsat"
+    },
+    "countdown_bar": {
+      "limited_offer": "Sınırlı Fırsat",
+      "spots_left": "Sadece {count} kontenjan kaldı",
+      "annual_off": "Yıllıkta %50 İndirim"
+    },
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Yıllık",
+        "description": "%50 ödeyin",
+        "label": "%50 İndirim"
+      },
+      {
+        "name": "monthly",
+        "title": "Aylık",
+        "description": "Kullandıkça öde"
+      },
+      {
+        "name": "one-time",
+        "title": "Tek Seferlik",
+        "description": "Aboneliksiz paket"
+      }
+    ],
+    "paywall_notice": "Bulut rötuş ve 4K dışa aktarımına devam etmek için AffinityStudio kredisi ekleyin.",
+    "save_50": "%50 İndirim",
+    "plans": [
+      {
+        "title": "Basic",
+        "description": "Haftalık fotoğraf düzenleyen bireysel içerik üreticileri için",
+        "price": "$14.90",
+        "original_price": "",
+        "unit": "/ay",
+        "group": "monthly",
+        "features_title": "Basic Aylık paketinde neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "Standart bulut GPU işleme sırası",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Basic Seç",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Aktif fotoğrafçılar ve e-ticaret mağazaları için özel",
+        "price": "$39.90",
+        "original_price": "",
+        "unit": "/ay",
+        "group": "monthly",
+        "label": "En Popüler",
+        "features_title": "Pro Aylık paketinde neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "Daha hızlı rötuş için öncelikli bulut GPU hattı",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Pro Seç",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Yüksek hacimli katalog ekipleri ve ajanslar için tasarlandı",
+        "price": "$79.90",
+        "original_price": "",
+        "unit": "/ay",
+        "group": "monthly",
+        "features_title": "Enterprise Aylık paketinde neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "En hızlı üst düzey stüdyo GPU hattı",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Enterprise Seç",
+        "tip": ""
+      },
+      {
+        "title": "Basic",
+        "description": "Günlük fotoğraf temizleme için yarı fiyatına yıllık plan",
+        "price": "$7.45",
+        "original_price": "$14.90",
+        "unit": "/ay",
+        "group": "yearly",
+        "features_title": "Basic Yıllık paketinde neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "Standart bulut GPU işleme sırası",
+          "12 aylık kredi havuzu ilk günden hesabınızda hazır",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Basic Yıllık Başlat",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Fotoğrafçılar ve tasarımcılar için işlem başına en iyi maliyet",
+        "price": "$19.95",
+        "original_price": "$39.90",
+        "unit": "/ay",
+        "group": "yearly",
+        "label": "En İyi Değer",
+        "features_title": "Pro Yıllık paketinde neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "Daha hızlı rötuş için öncelikli bulut GPU hattı",
+          "12 aylık kredi havuzu ilk günden hesabınızda hazır",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Pro Yıllık Başlat",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Stüdyolar ve yaratıcı ekipler için en yüksek yıllık kapasite",
+        "price": "$39.95",
+        "original_price": "$79.90",
+        "unit": "/ay",
+        "group": "yearly",
+        "features_title": "Enterprise Yıllık paketinde neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "En hızlı üst düzey stüdyo GPU hattı",
+          "12 aylık kredi havuzu ilk günden hesabınızda hazır",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Enterprise Yıllık Başlat",
+        "tip": ""
+      },
+      {
+        "title": "Başlangıç Paketi",
+        "description": "Ara sıra yapılan çekimler için esnek tek seferlik yükleme",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Başlangıç Paketinde neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "Standart bulut GPU işleme sırası",
+          "Yenileme ücreti olmayan, süresi dolmayan bakiye",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Başlangıç Paketi Al",
+        "tip": ""
+      },
+      {
+        "title": "Büyüme Paketi",
+        "description": "Düzenli ürün lansmanları için en çok tercih edilen kredi rezervi",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "En İyi Değer",
+        "features_title": "Büyüme Paketinde neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "Daha hızlı rötuş için öncelikli bulut GPU hattı",
+          "Yenileme ücreti olmayan, süresi dolmayan bakiye",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Büyüme Paketi Al",
+        "tip": ""
+      },
+      {
+        "title": "Profesyonel Paket",
+        "description": "Yoğun toplu rötuş ve dekupe işleri için güçlü kredi deposu",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Profesyonel Pakette neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "Daha hızlı rötuş için öncelikli bulut GPU hattı",
+          "Yenileme ücreti olmayan, süresi dolmayan bakiye",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Pro Paket Al",
+        "tip": ""
+      },
+      {
+        "title": "Kurumsal Paket",
+        "description": "Aylık abonelik olmadan geniş ajans kredi havuzu",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Kurumsal Pakette neler var",
+        "features": [
+          "Filigransız, temiz PNG, JPG ve WebP dışa aktarımı",
+          "Reklamsız ve sade tarayıcı karanlık odası",
+          "Dışa aktarılan görsellerde tam ticari kullanım hakkı",
+          "Sıkıştırmasız yerel 4K çözünürlükte indirme",
+          "En hızlı üst düzey stüdyo GPU hattı",
+          "Yenileme ücreti olmayan, süresi dolmayan bakiye",
+          "Hata veren her işlemde otomatik kredi iadesi"
+        ],
+        "button_title": "Kurumsal Paket Al",
+        "tip": ""
+      }
+    ],
+    "paywall_title": "Bulut krediniz tükendi — %50 tasarrufla yıllık stüdyo planına geçin.",
+    "payment": {},
+    "plans_badge": "Affinity Studio Planları",
+    "opening_checkout": "Ödeme ekranı açılıyor…",
+    "continue_to_checkout": "Ödemeye Devam Et",
+    "checkout_activating": "AffinityStudio için kartlı ödeme etkinleştiriliyor. Ücretsiz başlangıç yapay zeka kredilerinizi şu an kullanabilirsiniz."
+  },
+  "faq": {
+    "title": "Affinity Studio Yapay Zeka Fotoğraf Düzenleme — SSS",
+    "subtitle": "Bağımsız hizmet yapısı, dosya gizliliği, çözünürlük sınırları ve kredi kullanımı hakkında net yanıtlar.",
+    "items": [
+      {
+        "question": "Affinity Studio, Serif veya Canva'nın masaüstü Affinity uygulamasıyla bağlantılı mı?",
+        "answer": "Hayır. Affinity Studio (affinitystudio.org), Serif (Europe) Ltd. ve Canva Pty Ltd. şirketlerinden tamamen bağımsız olarak işletilen online yapay zeka fotoğraf düzenleme aracıdır. Masaüstü Affinity kurulum dosyalarını barındırmıyor veya dağıtmıyoruz."
+      },
+      {
+        "question": "Affinity Studio'yu program indirmeden online kullanabilir miyim?",
+        "answer": "Evet. Komutla yapay zeka fotoğraf düzenleme, tarayıcı içi Pixel Lab renk ayarı, fotoğraf arka plan kaldırma, nesne silme ve 4K fotoğraf kalitesi arttırma araçlarının tamamı masaüstü ve mobil tarayıcılarda çalışır."
+      },
+      {
+        "question": "Yapay zeka foto düzenleyicinin hangi bölümleri ücretsiz denenebilir?",
+        "answer": "Tarayıcıdaki Pixel Lab (pozlama, kontrast, sıcaklık, doygunluk, kırpma ve PNG dışa aktarımı) kredi harcamadan cihazınızda çalışır. Ayrıca giriş yapan yeni hesaplara bulut yapay zeka rötuşu ve 4K netleştirme için başlangıç kredileri tanımlanır."
+      },
+      {
+        "question": "Hangi dosya formatları ve boyutları destekleniyor?",
+        "answer": "Affinity Studio yükleme başına 10 MB'a kadar standart RGB JPG, PNG ve WebP fotoğrafları kabul eder. Çıktılar ücretli planlarda ve yerel araçlarda zorunlu filigran olmadan yüksek çözünürlüklü PNG veya WebP olarak indirilir."
+      },
+      {
+        "question": "Affinity Studio'da düzenlediğim fotoğrafların mülkiyeti bende mi kalır?",
+        "answer": "Evet. Geçerli yasalara ve Kullanım Koşullarımıza tabi olmak kaydıyla yüklediğiniz orijinal fotoğrafların ve dışa aktardığınız düzenlenmiş çıktıların tüm hakları sizde kalır."
+      },
+      {
+        "question": "Tarayıcı tabanlı yapay zeka fotoğraf düzenlemenin dürüst sınırları nelerdir?",
+        "answer": "Affinity Studio; RGB fotoğrafçılık, e-ticaret ürün görselleri, portreler ve hızlı yaratıcı düzenlemeler için tasarlanmıştır. CMYK matbaa renk ayrımı profillerini, çok sayfalı kitap dizgisini veya yerel .af/.psd çok katmanlı dosya düzenlemeyi desteklemez."
+      },
+      {
+        "question": "Abonelikler, kredi paketleri ve iptal süreci nasıl işler?",
+        "answer": "Aylık/yıllık abonelikler ya da otomatik yenilemesi olmayan tek seferlik kredi paketleri arasında seçim yapabilirsiniz. Aboneliklerinizi hesap panelinizden istediğiniz an iptal edebilir, koşulları sağlayan iade taleplerini İade Politikamız kapsamında iletebilirsiniz."
+      },
+      {
+        "question": "Bir işlem hata verirse veya kredi bakiyem yanlış görünürse desteğe nasıl ulaşırım?",
+        "answer": "Affinity Studio hesap e-postanız ve işlemin yaklaşık saatiyle birlikte support@affinitystudio.org adresine yazın. Başarısız sunucu işlemleri kredi düşmez ve ekibimiz bir iş günü içinde yanıt verir."
+      }
+    ]
+  },
+  "home_pricing_preview": {
+    "label": "Fiyatlandırma",
+    "title": "Sade ve Şeffaf Fiyatlandırma",
+    "description": "Ücretsiz kredilerle başlayın, ardından yapay zeka görsel ve fotoğraf düzenleme hacminize göre plan seçin.",
+    "view_pricing": "Fiyatları Gör"
+  },
+  "footer": {
+    "features": "Özellikler",
+    "pricing": "Fiyatlandırma",
+    "faq": "SSS",
+    "about": "Hakkımızda",
+    "refund_policy": "İade Politikası",
+    "brand_description": "AffinityStudio; komutla rötuş, şeffaf arka plan kaldırma, fotoğraftan nesne silme ve 4K fotoğraf kalitesi arttırma sunan bağımsız tarayıcı tabanlı yapay zeka foto düzenleyicidir.",
+    "copyright": "© 2026 AffinityStudio (affinitystudio.org). Tüm hakları saklıdır.",
+    "product": "Araçlar",
+    "background_remover": "Arka Plan Silme AI",
+    "object_remover": "Nesne Silme AI",
+    "photo_upscaler": "4K Kalite Arttırma AI",
+    "photo_enhancer": "Fotoğraf İyileştirme AI",
+    "legal": "Yasal",
+    "privacy_policy": "Gizlilik Politikası",
+    "terms_of_service": "Kullanım Koşulları",
+    "cookie_policy": "Çerez Politikası"
+  },
+  "my_credits": {
+    "title": "Kredilerim",
+    "left_tip": "Kalan Kredi: {left_credits}",
+    "no_credits": "Henüz kredi hareketi bulunamadı",
+    "recharge": "Kredi Yükle",
+    "table": {
+      "trans_no": "İşlem No",
+      "trans_type": "Tür",
+      "credits": "Kredi",
+      "updated_at": "Güncelleme Tarihi"
+    }
+  },
+  "my_orders": {
+    "title": "Siparişlerim",
+    "description": "Ödeme ve sipariş geçmişinizi görüntüleyin",
+    "no_orders": "Henüz sipariş bulunamadı",
+    "table": {
+      "order_no": "Sipariş No",
+      "email": "E-posta",
+      "product_name": "Ürün",
+      "amount": "Tutar",
+      "paid_at": "Ödeme Tarihi"
+    }
+  },
+  "my_images": {
+    "title": "Oluşturduğum Görseller ve Videolar",
+    "no_images": "Henüz oluşturulmuş görsel yok",
+    "download": "İndir",
+    "downloading": "İndiriliyor...",
+    "copy": "Kopyala",
+    "generation_date": "Oluşturulma",
+    "theme": "Stil",
+    "elements": "İşlem Ayrıntıları",
+    "credits_used": "Harcanan Kredi",
+    "status": "Durum"
+  },
+  "common": {
+    "loading": "Yükleniyor...",
+    "error": "Bir sorun oluştu",
+    "try_again": "Tekrar Dene",
+    "success": "Başarılı!",
+    "cancel": "İptal",
+    "confirm": "Onayla",
+    "save": "Kaydet",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "view": "Görüntüle",
+    "download": "İndir",
+    "upload": "Yükle",
+    "search": "Ara",
+    "filter": "Filtrele",
+    "sort": "Sırala",
+    "next": "İleri",
+    "previous": "Geri",
+    "close": "Kapat"
+  },
+  "cookie": {
+    "common": {
+      "cancel": "İptal"
+    },
+    "banner": {
+      "title": "🍪 Çerez Bildirimi",
+      "description": "Deneyiminizi geliştirmek ve site trafiğini analiz etmek için çerezler kullanıyoruz. Tercihlerinizi dilediğiniz zaman güncelleyebilirsiniz.",
+      "privacy_link": "Gizlilik Politikası",
+      "accept_all": "Tümünü Kabul Et",
+      "reject_all": "İsteğe Bağlıları Reddet",
+      "settings": "Çerezleri Yönet",
+      "saved": "✓ Ayarlar Kaydedildi"
+    },
+    "settings": {
+      "title": "Çerez Ayarları",
+      "description": "Çerez tercihlerinizi yönetin. Bu ayarları istediğiniz zaman değiştirebilirsiniz.",
+      "necessary": {
+        "title": "Zorunlu Çerezler",
+        "description": "Bu çerezler web sitesinin düzgün çalışması için gereklidir ve devre dışı bırakılamaz.",
+        "always_enabled": "Her Zaman Etkin",
+        "purposes": [
+          "Kullanıcı kimlik doğrulaması ve oturum yönetimi",
+          "Web sitesi güvenliği ve kötüye kullanım koruması",
+          "Temel işlevsellik ve sayfa gezintisi",
+          "Tercihlerinizin hatırlanması"
+        ]
+      },
+      "analytics": {
+        "title": "Analitik Çerezler",
+        "description": "Sitenin nasıl kullanıldığını anlamamıza yardımcı olarak deneyiminizi geliştirmemizi sağlar.",
+        "services": [
+          "Google Analytics 4: Anonimleştirilmiş site trafiği ve performans ölçümü"
+        ],
+        "data_collected": "Toplanan veriler: Sayfa görüntülemeleri, oturum süresi, tıklama haritaları, cihaz bilgisi (anonimleştirilmiş)"
+      },
+      "marketing": {
+        "title": "Pazarlama Çerezleri",
+        "description": "İlgi alanınıza uygun reklamlar ve pazarlama içerikleri göstermek için kullanılır.",
+        "purposes": [
+          "Google Ads ve sosyal medya reklamları",
+          "Yeniden hedefleme ve kişiselleştirilmiş öneriler",
+          "Reklam performansı ölçümü",
+          "Sosyal medya entegrasyonu"
+        ],
+        "retention": "Saklama süresi: En fazla 365 gün. Onayınızı dilediğiniz zaman geri çekebilirsiniz."
+      },
+      "save_settings": "Ayarları Kaydet",
+      "reset_all": "Tüm Çerezleri Sıfırla",
+      "info": {
+        "title": "Daha Fazla Bilgi",
+        "points": [
+          "Çerez tercihleriniz 365 gün boyunca saklanır",
+          "Bu ayarları istediğiniz zaman değiştirebilir veya tarayıcınızdan çerezleri temizleyebilirsiniz",
+          "Bazı çerezleri kapatmak sitenin belirli özelliklerini etkileyebilir",
+          "Sorularınız için {privacyLink} sayfamızı inceleyin veya destekle iletişime geçin"
+        ]
+      }
+    }
+  },
+  "pricing_faq": {
+    "title": "Faturalandırma ve Kredi Soruları",
+    "subtitle": "AffinityStudio planları, kredi hesaplama ve abonelik iptali hakkında net cevaplar.",
+    "questions": [
+      {
+        "question": "AffinityStudio bulut kredileri nasıl hesaplanır?",
+        "answer": "Pixel Lab içindeki yerel düzenlemeler sıfır krediyle tarayıcınızda çalışır. Bulut yapay zeka komutla rötuş ve 4K netleştirme işlemleri, başlatmadan hemen önce Çalıştır düğmesinin yanında gösterilen sabit kredi tutarını düşer."
+      },
+      {
+        "question": "Bir yapay zeka fotoğraf düzenleme işlemi hata verirse ne olur?",
+        "answer": "Bulut işleme hattımız tamamlanmış bir görsel teslim edemezse ayrılan krediler AffinityStudio hesabınıza otomatik olarak geri yüklenir."
+      },
+      {
+        "question": "Aboneliğimi daha sonra değiştirebilir veya iptal edebilir miyim?",
+        "answer": "Evet. Otomatik yenilemeyi dilediğiniz zaman durdurmak için hesap panelinizdeki Aboneliğim bölümünü açabilirsiniz. Kalan kredileriniz aktif fatura dönemi sonuna kadar geçerli kalır."
+      },
+      {
+        "question": "Ödeme ekranında hangi ödeme yöntemleri kabul ediliyor?",
+        "answer": "Şifreli HTTPS ödeme ekranımız üzerinden yaygın banka ve kredi kartlarını kabul ediyoruz. Ham kart numaraları yalnızca ödeme sağlayıcımız tarafından işlenir ve AffinityStudio sunucularında asla saklanmaz."
+      },
+      {
+        "question": "Tek seferlik kredi paketlerinin son kullanma tarihi var mı?",
+        "answer": "Hayır. Başlangıç, Büyüme, Profesyonel veya Kurumsal Paketlerle alınan krediler hiçbir yenileme ücreti olmadan hesabınızda süresiz kalır."
+      }
+    ]
+  },
+  "seo_breadcrumbs": {
+    "aria_label": "İçerik haritası",
+    "home": "Ana Sayfa",
+    "category": "Yapay Zeka Araçları"
+  },
+  "checkout_exit_offer": {
+    "close": "Kapat",
+    "title": "Bu siparişte {amount} tasarruf ettiniz",
+    "expires": "teklifin bitmesine kalan süre",
+    "discount": "Kazancınız",
+    "limited_offer": "Sınırlı süreli teklif",
+    "leaving_expires": "Sayfadan ayrıldığınızda sona erer",
+    "continue_checkout": "Ödemeye devam et",
+    "decline": "Hayır teşekkürler, indirimden vazgeçiyorum",
+    "expired": "Teklifin süresi doldu",
+    "checkout_failed": "Ödeme ekranı yeniden açılamadı. Lütfen tekrar deneyin."
+  },
+  "browser_tools": {
+    "upscale_tab": "4K Netleştirme",
+    "background_tab": "Arka Plan Sil",
+    "watermark_tab": "Nesne ve Filigran Sil",
+    "upscale_title": "Fotoğraf Kalitesi Arttırma",
+    "background_title": "Arka Plan Kaldırma & Dekupe",
+    "watermark_title": "Nesne ve Filigran Silme",
+    "upscale_description": "Toplu işleme desteğiyle görselleri doğrudan tarayıcınızda 2× veya 4× büyütüp netleştirin.",
+    "background_description": "Tarayıcınızda çalışan yapay zeka modeliyle saniyeler içinde şeffaf PNG dekupe oluşturun.",
+    "watermark_description": "İstenmeyen nesne veya filigranı fırçayla boyayın, tarayıcı içi yapay zeka arka planı doğal biçimde onarsın.",
+    "free_badge": "Ücretsiz tarayıcı aracı",
+    "privacy_note": "Görseliniz cihazınızda kalır. Giriş veya kredi gerekmez.",
+    "upload_label": "Tıklayın veya bir görsel sürükleyin",
+    "upload_hint": "PNG, JPG veya WebP · en fazla 12 MB",
+    "file_type_error": "Lütfen PNG, JPG veya WebP formatında bir görsel seçin.",
+    "file_size_error": "Görsel boyutu {size} MB veya daha küçük olmalıdır.",
+    "image_too_large": "Görsel boyutları bu tarayıcı aracı için fazla büyük.",
+    "upscale_hint": "2× yapay zeka büyütme. 4 megapiksele kadar olan görseller desteklenir.",
+    "brush_hint": "Orijinal fotoğrafta yalnızca silmek istediğiniz alanı fırçayla boyayın.",
+    "brush_size": "Fırça boyutu",
+    "clear_selection": "Seçimi temizle",
+    "select_watermark": "Önce silinecek alanı seçin.",
+    "process_button": "Görseli işle",
+    "loading_model": "Yerel model yükleniyor…",
+    "processing": "Cihazınızda işleniyor…",
+    "zero_credits": "0 kredi · hesap gerekmez",
+    "original": "Orijinal",
+    "result": "Sonuç",
+    "preview_empty": "Önizlemek için bir görsel yükleyin",
+    "result_empty": "Sonuçlarınızı burada görmek için görsel ekleyin.",
+    "download": "PNG İndir",
+    "complete": "Görsel indirmeye hazır",
+    "processing_failed": "Bu görsel işlenemedi. Daha küçük bir dosya veya farklı bir tarayıcı deneyin.",
+    "image_open_failed": "Bu görsel açılamadı. Tekrar seçmeyi deneyin ya da JPG/PNG olarak kaydedip yükleyin.",
+    "memory_failed": "Bu görsel daha fazla bellek gerektiriyor. 2× büyütmeyi deneyin veya diğer uygulamaları kapatıp tekrar deneyin.",
+    "batch_limit": "Tek seferde en fazla {max} görsel ekleyebilirsiniz.",
+    "batch_file": "Dosya",
+    "batch_status": "Durum",
+    "batch_action": "İşlemler",
+    "batch_partial": "{total} görselden {completed} tanesi tamamlandı. Başarısız görselleri yeniden deneyin.",
+    "retry_failed": "Başarısızları tekrarla",
+    "clear_all": "Tümünü temizle",
+    "drop_title": "Görselleri buraya sürükleyin veya dosya seçin",
+    "drop_hint": "PNG, JPG veya WebP · her biri maks. {size} MB · grup başına {max} görsel",
+    "add_images": "Görsel ekle",
+    "selected_count": "{count, plural, one {1 görsel seçildi} other {# görsel seçildi}}",
+    "max_batch": "Maks. {max}",
+    "edit_mask": "Seçimi düzenle",
+    "mark_watermark": "Alanı işaretle",
+    "remove_image": "Görseli kaldır",
+    "status_ready": "Hazır",
+    "status_queued": "Sırada",
+    "status_processing": "İşleniyor",
+    "status_completed": "Tamamlandı",
+    "status_failed": "Başarısız",
+    "resolution": "Çözünürlük",
+    "processing_mode": "İşleme modu",
+    "local_zero": "Yerel · 0 kredi",
+    "output_format": "Çıktı formatı",
+    "upscale_private": "Tarayıcıda {scale}× büyütme · bu cihazda en fazla {megapixels} MP giriş.",
+    "background_fill": "İndirme arka planı",
+    "transparent": "Şeffaf",
+    "white": "Beyaz",
+    "black": "Siyah",
+    "background_model_hint": "Model doğrudan tarayıcınızda çalışır. Düşük bellekli cihazlarda daha hafif bir model kullanılır.",
+    "process_batch": "Görselleri işle",
+    "results_title": "Sonuçlar",
+    "results_description": "İşlenen görseller burada listelenir. Tek tek veya toplu olarak indirebilirsiniz.",
+    "download_all": "Tümünü indir",
+    "completed_summary": "{total} işlemden {completed} tamamlandı",
+    "refine_cutout": "Kenarları incelt",
+    "retry": "Tekrar dene",
+    "close": "Kapat",
+    "undo_mask": "Geri al",
+    "clear_mask": "Temizle",
+    "save_mask": "Seçimi kaydet",
+    "refine_description": "İstenmeyen bölgeleri fırçayla silin veya eksik kalan kısımları geri getirin.",
+    "erase": "Sil",
+    "restore": "Geri getir",
+    "apply": "Değişiklikleri uygula",
+    "upscale_auto_fit": "Büyük görseller cihazınıza uyum sağlamak için otomatik olarak güvenli bir çıktı boyutuna ayarlanır. Orijinal dosyanız değişmez.",
+    "upscale_fit_notice": "Çıktı {width} × {height} olarak ayarlandı (orijinalin yaklaşık {scale}× katı).",
+    "upscale_reduced_notice": "Bu çıktı orijinalden daha küçüktür. Daha büyük boyut için bilgisayar kullanın."
+  },
+  "mediaRecovery": {
+    "failed": "Görsel geçici olarak yüklenemiyor.",
+    "reload": "Görseli yenile",
+    "videoFailed": "Video geçici olarak yüklenemiyor.",
+    "reloadVideo": "Videoyu yenile"
+  },
+  "submissionRecovery": {
+    "pending": "Önceki isteğiniz henüz onaylanmadı. Yeniden oluşturmadan önce durumunu kontrol edin.",
+    "check": "Önceki isteği kontrol et",
+    "checking": "Kontrol ediliyor…",
+    "stop": "Kontrolü durdur",
+    "stopWarning": "İlk işlem arka planda tamamlanıp kredi harcayabilir. Kontrol durdurulsun mu? Yeni bir üretim tekrar ücretlendirilebilir.",
+    "rejected": "Önceki istek reddedildi. Tekrar deneyebilirsiniz."
+  },
+  "affinityHome": {
+    "modesSection": {
+      "eyebrow": "Bütünleşik Tarayıcı Karanlık Odası",
+      "title": "Uygulama değiştirmeden dört Affinity Studio düzenleme modu",
+      "subtitle": "Komutla yapay zeka fotoğraf düzenlemeden Pixel Lab renk ayarına, arka plan silme dekupe işlemine ve 4K fotoğraf kalitesi arttırmaya kadar tüm süreci tek sekmede tamamlayın.",
+      "modes": [
+        {
+          "id": "prompt",
+          "label": "Komut Stüdyosu AI",
+          "accent": "lime",
+          "headline": "Işık, arka plan ve detay düzenlemeleri için yapay zeka foto düzenleyici",
+          "description": "JPG, PNG veya WebP fotoğrafınızı yükleyin ve istediğiniz değişikliği sade bir dille yazın. Sert ışığı veya dağınık odaları baştan kurgularken yüz hatlarını, cilt dokusunu ve doğal temas gölgelerini koruyun.",
+          "bullets": [
+            "Doğal dille bölgesel ve genel yapay zeka fotoğraf rötuşu",
+            "Referansla tutarlı portre aydınlatması ve stüdyo arka planları",
+            "İndirmeden önce hızlı yan yana öncesi/sonrası karşılaştırma"
+          ],
+          "image": "/images/affinity-studio/studio-portrait.webp",
+          "imageAlt": "Affinity Studio yapay zeka fotoğraf düzenleme aracıyla rötuşlanmış stüdyo portresi",
+          "ctaLabel": "Fotoğraf İyileştirmeyi Aç",
+          "ctaHref": "/ai-photo-enhancer/"
+        },
+        {
+          "id": "pixel",
+          "label": "Pixel Lab",
+          "accent": "cyan",
+          "headline": "Canlı pozlama, kontrast ve kırpma kontrollü yerel piksel renk ayarı",
+          "description": "Parlaklık, kontrast, doygunluk, renk sıcaklığı, vinyet, keskinlik ve en-boy oranını tarayıcınızdaki HTML5 tuvalinde anında ayarlayın. Yükleme beklemeden hızlı tonlama ve keskin PNG dışa aktarımı alın.",
+          "bullets": [
+            "Anında tepki veren pozlama, beyaz dengesi ve mikro kontrast sürgüleri",
+            "Kayıpsız sıfırlama ve bölünmüş perde önizlemesi",
+            "Tek tıkla yapay zeka foto düzenleyici komut kuyruğuna aktarım"
+          ],
+          "image": "/images/affinity-studio/studio-editorial-workspace.webp",
+          "imageAlt": "Affinity Studio tarayıcı Pixel Lab renk düzenleme çalışma ekranı",
+          "ctaLabel": "Yukarıda Pixel Lab'i Aç",
+          "ctaHref": "/#studio"
+        },
+        {
+          "id": "cutout",
+          "label": "Dekupe ve Nesne Silme",
+          "accent": "violet",
+          "headline": "Temiz fotoğraf arka plan kaldırma ve bağlam duyarlı nesne silme",
+          "description": "E-ticaret ürün fotoğraflarını, saç telli portreleri ve stüdyo grafiklerini şeffaf PNG katmanına ayırın veya elektrik telleri, tabelalar ve kalabalığı doğal dokuyu bozmadan silin.",
+          "bullets": [
+            "İnce saç teli ve keskin ürün kenarları için hassas şeffaf PNG dekupe",
+            "Fırçayla yönlendirilen nesne, kablo ve leke temizleme",
+            "Mağaza listeleri ve sunumlar için hazır şeffaf PNG çıktısı"
+          ],
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Traverten taş üzerinde dekupe edilmiş fırçalanmış alüminyum kahve değirmeni ve fincan",
+          "ctaLabel": "Arka Plan Kaldırmayı Dene",
+          "ctaHref": "/ai-background-remover/"
+        },
+        {
+          "id": "upscale",
+          "label": "4K Netleştirme",
+          "accent": "amber",
+          "headline": "Yapay plastik hissi vermeden 4K fotoğraf kalitesi arttırma ve netleştirme",
+          "description": "Sıkıştırılmış küçük görselleri, bulanık portre kırpmalarını ve ürün detay çekimlerini 2× veya 4× büyütürken kumaş, metal, cam ve yazıların gerçek mikro dokusunu geri kazanın.",
+          "bullets": [
+            "Web banner'ları, e-ticaret zoom ve baskı için 2× ile 4× netleştirme",
+            "Abartılı kenar haleleri olmadan JPEG sıkıştırma gürültüsü temizleme",
+            "Doğal fotografik film grenini koruyan dengeli keskinlik"
+          ],
+          "image": "/images/affinity-studio/studio-macro.webp",
+          "imageAlt": "Affinity Studio 4K netleştirici ile ayrıntıları ortaya çıkarılan makro kamera lensi",
+          "ctaLabel": "4K Kalite Arttırmayı Dene",
+          "ctaHref": "/ai-photo-upscaler/"
+        }
+      ]
+    },
+    "bentoSection": {
+      "eyebrow": "Neden Affinity Studio",
+      "title": "Online Yapay Zeka Fotoğraf Düzenleme İçin Neden Affinity Studio",
+      "subtitle": "Abartılı hazır filtreler yerine gerçek fotoğraf üretim darboğazlarına göre tasarlandı: temiz alfa şeffaflık, tutarlı ışık fiziği ve öngörülebilir kredi maliyeti.",
+      "cards": [
+        {
+          "tone": "dark",
+          "tag": "01 · Yapay Zeka Rötuş",
+          "title": "Orijinal dokuyu koruyan kontrollü yapay zeka fotoğraf iyileştirme",
+          "body": "Affinity Studio'da tam olarak ne istediğinizi yazın — sert pencere gölgelerini dengeleyin, sarı iç mekan ışık tonunu temizleyin veya arka plan kırışıklıklarını giderin — gerçek portreleri plastik çizimlere dönüştürmeden.",
+          "image": "/images/affinity-studio/studio-fashion-retouch.webp",
+          "imageAlt": "Cilt dokusu ve keskin kontur ışığı korunarak düzenlenmiş editoryal moda portresi",
+          "href": "/ai-photo-enhancer/",
+          "linkLabel": "Fotoğraf İyileştirmeyi İncele"
+        },
+        {
+          "tone": "cream",
+          "tag": "02 · E-Ticaret Dekupe",
+          "title": "Mağazalar ve sunumlar için hazır ürün fotoğrafı arka plan kaldırma",
+          "body": "Mat metal, seramik kenarlar ve cam şişeleri dağınık masalardan tek tıkla ayırın. Temiz şeffaf PNG dosyası indirin veya dekupe ürünü doğrudan yeni bir stüdyo zeminine yerleştirin.",
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Temiz dekupe sonrası traverten zeminde sergilenen ticari ürün fotoğrafı",
+          "href": "/ai-background-remover/",
+          "linkLabel": "Arka Plan Kaldırmayı Aç"
+        },
+        {
+          "tone": "cream",
+          "tag": "03 · Nesne Temizleme",
+          "title": "Perspektifi koruyan mimari ve seyahat fotoğrafı temizleme",
+          "body": "Affinity Studio içinde elektrik tellerini, çıkış tabelalarını, turistleri veya sensör tozlarını fırçayla silin. Bağlam duyarlı dolgu beton çizgilerini, güneşli duvarları ve yumuşak gölgeleri kusursuzca örer.",
+          "image": "/images/affinity-studio/studio-architecture.webp",
+          "imageAlt": "Arka plandaki dikkat dağıtıcı nesnelerden arındırılmış minimalist beton mimari",
+          "href": "/ai-object-remover/",
+          "linkLabel": "Nesne Silmeyi Aç"
+        },
+        {
+          "tone": "dark",
+          "tag": "04 · 4K Detay Kurtarma",
+          "title": "Karanlık ve yakın kırpılmış kareler için keskin 4K netleştirme",
+          "body": "Sıkı editoryal kırpmaları ve grenli akşam çekimlerini baskıya hazır netliğe taşıyın. Affinity Studio yüksek kontrastlı kenarlarda beyaz hale bırakmadan netlik ve gölge dengesini korur.",
+          "image": "/images/affinity-studio/studio-street-grade.webp",
+          "imageAlt": "Affinity Studio'da gürültüsü giderilmiş ve renkleri dengelenmiş alacakaranlık portresi",
+          "href": "/ai-photo-upscaler/",
+          "linkLabel": "4K Netleştiriciyi Aç"
+        }
+      ]
+    },
+    "whoUsesSection": {
+      "eyebrow": "Affinity Studio'yu Kimler Kullanıyor",
+      "title": "Online Yapay Zeka Foto Düzenleyici Olarak Affinity Studio'yu Kimler Seçiyor",
+      "subtitle": "Ağır masaüstü yazılımları kurmadan her gün ticari görsel üreten ekipler ve bağımsız içerik üreticileri için geliştirildi.",
+      "personas": [
+        {
+          "badge": "E-Ticaret",
+          "title": "Online Mağaza Sahipleri ve Katalog Ekipleri",
+          "description": "Trendyol, Hepsiburada, Shopify, Amazon ve Etsy satıcıları yeni ürünlerini masadan dekupe ediyor, kablo dağınıklığını siliyor ve tedarikçi görsellerini 4K'ya netleştiriyor.",
+          "outcome": "Dakikalar içinde temiz ürün listeleri yayınlayın",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Arka Plan Kaldırmayı Aç"
+        },
+        {
+          "badge": "Fotoğrafçılık",
+          "title": "Portre ve Ticari Fotoğrafçılar",
+          "description": "Bağımsız fotoğrafçılar karanlık portreleri aydınlatıyor, sokak kablolarını temizliyor ve her dizüstü bilgisayarda hızlı Pixel Lab renk düzenlemesi yapıyor.",
+          "outcome": "Ağır programlar olmadan zorlu ışığı kurtarın",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Fotoğraf İyileştirmeyi Aç"
+        },
+        {
+          "badge": "Tasarım ve Sosyal",
+          "title": "Marka Tasarımcıları ve İçerik Üreticileri",
+          "description": "Reklam kreatifleri, kapak görselleri ve lookbook hazırlayan görsel tasarımcılar şeffaf PNG ve keskin editoryal materyaller için yapay zeka foto düzenleyiciye güveniyor.",
+          "outcome": "Figma ve sunumlar için filigransız PNG'ler",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "4K Netleştiriciyi Aç"
+        },
+        {
+          "badge": "Emlak ve Markalar",
+          "title": "Emlak Ekipleri ve Bağımsız Girişimciler",
+          "description": "Otel, gayrimenkul ve girişim ekipleri yerdeki kabloları, trafik dubalarını ve kapalı hava pusunu temizleyip mekan çekimlerini yayına hazır hale getiriyor.",
+          "outcome": "Temiz ilan ve kapak görsellerini hızla yayınlayın",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Nesne Silmeyi Aç"
+        }
+      ]
+    },
+    "manifestoSection": {
+      "quote": "Yazılım, fotoğrafın önüne geçmemelidir. Ayrıntıya, doğal grene ve fotoğrafçının niyetine saygı duyan doğrudan tarayıcı içi karanlık oda araçları geliştiriyoruz.",
+      "attribution": "Affinity Studio Mühendislik İlkesi",
+      "role": "Bağımsız Tarayıcı Yapay Zeka Foto Düzenleyici · affinitystudio.org",
+      "specs": [
+        {
+          "label": "Desteklenen Formatlar",
+          "value": "JPG · PNG · WebP",
+          "detail": "Kaynak kare başına 10 MB'a kadar doğrudan sürükle-bırak yükleme"
+        },
+        {
+          "label": "Çalışma Ortamı",
+          "value": "%100 Tarayıcı",
+          "detail": "macOS, Windows ve Chromebook'ta Chrome, Safari, Firefox ve Edge ile çalışır"
+        },
+        {
+          "label": "Şeffaf Ücretlendirme",
+          "value": "Ücretsiz Başlangıç + Kredi",
+          "detail": "Ücretsiz tarayıcı piksel araçları, net işlem kredileri ve dilediğiniz an iptal"
+        }
+      ]
+    },
+    "beforeAfterSection": {
+      "eyebrow": "Öncesi ve Sonrası",
+      "title": "Affinity Studio Yapay Zeka Fotoğraf Düzenleme Gerçek Öncesi & Sonrası Sonuçları",
+      "subtitle": "Gerçek şeffaf PNG arka plan kaldırma, elektrik teli silme, 4K makro netleştirme ve portre ışık düzenleme sonuçlarını görmek için ayırıcıyı kaydırın.",
+      "items": [
+        {
+          "id": "bg-sneaker",
+          "title": "Atölye Tezgahından Temiz Şeffaf Ürün Dekupesine",
+          "toolTag": "Arka Plan Silme AI",
+          "beforeLabel": "Orijinal Sahne",
+          "afterLabel": "Şeffaf PNG",
+          "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+          "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+          "caption": "Affinity Studio, dağınık atölye tezgahındaki spor ayakkabıyı tertemiz ayırarak her e-ticaret vitrinine hazır şeffaf PNG dekupe üretir.",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Arka Plan Silmeyi Dene"
+        },
+        {
+          "id": "obj-wires",
+          "title": "Sahil Sokağındaki Elektrik Telleri ve Direk Silme",
+          "toolTag": "Nesne Silme AI",
+          "beforeLabel": "Tellerle",
+          "afterLabel": "Temizce Silindi",
+          "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+          "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+          "caption": "Bağlam duyarlı dolgu, gün batımı gökyüzünü ve kiremit çatıları koruyarak karmaşık elektrik kablolarını ve direği zahmetsizce siler.",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Nesne Silmeyi Dene"
+        },
+        {
+          "id": "up-watch",
+          "title": "4× Kronograf Kadran ve Fırçalanmış Çelik Netleştirme",
+          "toolTag": "4K Kalite Arttırma AI",
+          "beforeLabel": "Düşük Çözünürlük",
+          "afterLabel": "4K Netleştirildi",
+          "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+          "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+          "caption": "Affinity Studio, sıkıştırılmış görselden jilet gibi keskin saat rakamlarını, metal tırtıkları ve deri dikişlerini yeniden ortaya çıkarır.",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "4K Netleştiriciyi Dene"
+        },
+        {
+          "id": "enh-portrait",
+          "title": "Karanlık Loft Portresinden Sıcak Stüdyo Işığına",
+          "toolTag": "Fotoğraf İyileştirme AI",
+          "beforeLabel": "Karanlık Ham Kare",
+          "afterLabel": "Stüdyo İyileştirmeli",
+          "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+          "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+          "caption": "Affinity Studio, yüz hatlarını ve kaşmir dokusunu bozmadan kapalı havanın düz gölgelerini sıcak yönlü stüdyo ışığına dönüştürür.",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Fotoğraf İyileştirmeyi Dene"
+        }
+      ]
+    },
+    "reviewsSection": {
+      "eyebrow": "Kullanıcı Yorumları",
+      "title": "Üreticiler Affinity Studio Hakkında Ne Diyor",
+      "subtitle": "Günlük prodüksiyonda tarayıcı karanlık odamızı kullanan mağaza sahipleri, fotoğrafçılar ve tasarımcılardan doğrudan geri bildirimler.",
+      "items": [
+        {
+          "quote": "Arka plan dekupe, elektrik teli silme, 4K fotoğraf netleştirme ve Pixel Lab araçlarının tek sekmede toplanması küçük e-ticaret ekibimizin üç ayrı aboneliğini bitirdi.",
+          "author": "Elena Vance",
+          "role": "Kurucu Ortak, Atelier Vance Goods",
+          "workflow": "Uçtan Uca Katalog Akışı"
+        },
+        {
+          "quote": "Yağmurlu bir günde çekilen karanlık müşteri portrelerinde denedim. Cildi yapay plastiğe çevirmeden pencere ışığını tertemiz yükseltti.",
+          "author": "Marcus Reid",
+          "role": "Ticari Portre Fotoğrafçısı",
+          "workflow": "Portre Aydınlatma ve Rötuş"
+        },
+        {
+          "quote": "Seyahatte hafif dizüstü bilgisayarla çalışırken kurulum olmaması büyük fark yaratıyor. Beş dakikada arka plan kablolarını sildim, görseli 4K'ya büyütüp temiz PNG aldım.",
+          "author": "Kenji Watanabe",
+          "role": "Ürün Pazarlama Tasarımcısı",
+          "workflow": "Lansman Kapak Görselleri"
+        }
+      ]
+    },
+    "workflowSection": {
+      "eyebrow": "Nasıl Çalışır",
+      "title": "Ham yüklemeden yayına hazır görsele üç doğrudan adım",
+      "subtitle": "Temiz fotoğraf teslim etmek için gigabaytlarca program indirmeye, ekran kartı sürücüsü kontrolüne veya karmaşık katman menülerine gerek yok.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Bir fotoğraf bırakın veya stüdyo modunu seçin",
+          "description": "Yukarıdaki Affinity Studio çalışma alanını açıp JPG, PNG veya WebP yükleyin — ya da sıfırdan bir stüdyo konsepti için doğrudan komut yazın."
+        },
+        {
+          "number": "02",
+          "title": "Yapay zekayı komutla yönlendirin veya fırçayla işaretleyin",
+          "description": "Affinity Studio yapay zeka foto düzenleyicide isteğinizi sade dille yazın, Pixel Lab'de pozlama ve kırpma yapın ya da arka plan ve nesneleri temizce ayırın."
+        },
+        {
+          "number": "03",
+          "title": "Karşılaştırın ve yüksek çözünürlüklü indirin",
+          "description": "İnce kenarları Affinity Studio içinde birebir boyutta inceleyin, gerekirse model değiştirin ve yayına hazır filigransız PNG ya da WebP görsellerinizi indirin."
+        }
+      ],
+      "comparisonTitle": "Dürüst karşılaştırma: Affinity Studio online ve masaüstü paketleri",
+      "comparisonSubtitle": "İşiniz için doğru aracı seçin. Online yapay zeka fotoğraf düzenleyicimizin nerede zaman kazandırdığını ve masaüstü uygulamalarının nerede hala mantıklı olduğunu görün.",
+      "comparisonColumns": [
+        "İş Akışı İhtiyacı",
+        "Affinity Studio (Online)",
+        "Masaüstü Tasarım Paketleri",
+        "Basit Mobil Filtreler"
+      ],
+      "comparisonRows": [
+        [
+          "Kurulum ve Cihaz Desteği",
+          "macOS, Windows, Linux ve Chromebook'ta anında tarayıcı sekmesinde",
+          "Çoklu GB kurulum + güçlü yerel ekran kartı önerilir",
+          "Küçük ekranla sınırlı telefon uygulaması kurulumu"
+        ],
+        [
+          "Yapay Zeka Rötuş ve Temizleme",
+          "Dahili çok modelli komutla düzenleme, dekupe ve 4K netleştirme",
+          "Çoğunlukla ücretli eklenti veya ayrı bulut aboneliği gerekir",
+          "Yalnızca hazır filtreler; yapısal düzenleme sınırlı"
+        ],
+        [
+          "Karmaşık CMYK Matbaa / Çok Sayfalı Dizgi",
+          "RGB web, e-ticaret ve dijital fotoğraf üretimi için ideal",
+          "CMYK baskı öncesi ve 200 sayfalık kitap dizgisi için özel",
+          "Desteklenmez"
+        ],
+        [
+          "Fiyatlandırma Yapısı",
+          "Ücretsiz tarayıcı piksel araçları + şeffaf kredi planları",
+          "Sürekli tam paket kullanıcı lisansı veya abonelik",
+          "Yoğun reklamlı ve agresif filigranlı ücretsiz sürümler"
+        ]
+      ]
+    },
+    "faqSection": {
+      "eyebrow": "Sorular ve Dürüst Sınırlar",
+      "title": "Affinity Studio Yapay Zeka Fotoğraf Düzenleme — SSS",
+      "subtitle": "Bağımsız hizmet yapısı, dosya gizliliği, çözünürlük sınırları ve kredi kullanımı hakkında net yanıtlar.",
+      "items": [
+        {
+          "question": "Affinity Studio, Serif veya Canva'nın masaüstü Affinity uygulamasıyla bağlantılı mı?",
+          "answer": "Hayır. Affinity Studio (affinitystudio.org), Serif (Europe) Ltd. ve Canva Pty Ltd. şirketlerinden tamamen bağımsız olarak işletilen online yapay zeka fotoğraf düzenleme aracıdır. Masaüstü Affinity kurulum dosyalarını barındırmıyor veya dağıtmıyoruz."
+        },
+        {
+          "question": "Affinity Studio'yu program indirmeden online kullanabilir miyim?",
+          "answer": "Evet. Komutla yapay zeka fotoğraf düzenleme, tarayıcı içi Pixel Lab renk ayarı, fotoğraf arka plan kaldırma, nesne silme ve 4K fotoğraf kalitesi arttırma araçlarının tamamı masaüstü ve mobil tarayıcılarda çalışır."
+        },
+        {
+          "question": "Yapay zeka foto düzenleyicinin hangi bölümleri ücretsiz denenebilir?",
+          "answer": "Tarayıcıdaki Pixel Lab (pozlama, kontrast, sıcaklık, doygunluk, kırpma ve PNG dışa aktarımı) kredi harcamadan cihazınızda çalışır. Ayrıca giriş yapan yeni hesaplara bulut yapay zeka rötuşu ve 4K netleştirme için başlangıç kredileri tanımlanır."
+        },
+        {
+          "question": "Hangi dosya formatları ve boyutları destekleniyor?",
+          "answer": "Affinity Studio yükleme başına 10 MB'a kadar standart RGB JPG, PNG ve WebP fotoğrafları kabul eder. Çıktılar ücretli planlarda ve yerel araçlarda zorunlu filigran olmadan yüksek çözünürlüklü PNG veya WebP olarak indirilir."
+        },
+        {
+          "question": "Affinity Studio'da düzenlediğim fotoğrafların mülkiyeti bende mi kalır?",
+          "answer": "Evet. Geçerli yasalara ve Kullanım Koşullarımıza tabi olmak kaydıyla yüklediğiniz orijinal fotoğrafların ve dışa aktardığınız düzenlenmiş çıktıların tüm hakları sizde kalır."
+        },
+        {
+          "question": "Tarayıcı tabanlı yapay zeka fotoğraf düzenlemenin dürüst sınırları nelerdir?",
+          "answer": "Affinity Studio; RGB fotoğrafçılık, e-ticaret ürün görselleri, portreler ve hızlı yaratıcı düzenlemeler için tasarlanmıştır. CMYK matbaa renk ayrımı profillerini, çok sayfalı kitap dizgisini veya yerel .af/.psd çok katmanlı dosya düzenlemeyi desteklemez."
+        },
+        {
+          "question": "Abonelikler, kredi paketleri ve iptal süreci nasıl işler?",
+          "answer": "Aylık/yıllık abonelikler ya da otomatik yenilemesi olmayan tek seferlik kredi paketleri arasında seçim yapabilirsiniz. Aboneliklerinizi hesap panelinizden istediğiniz an iptal edebilir, koşulları sağlayan iade taleplerini İade Politikamız kapsamında iletebilirsiniz."
+        },
+        {
+          "question": "Bir işlem hata verirse veya kredi bakiyem yanlış görünürse desteğe nasıl ulaşırım?",
+          "answer": "Affinity Studio hesap e-postanız ve işlemin yaklaşık saatiyle birlikte support@affinitystudio.org adresine yazın. Başarısız sunucu işlemleri kredi düşmez ve ekibimiz bir iş günü içinde yanıt verir."
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "Komutla rötuş, Pixel Lab renk düzenleme, şeffaf PNG arka plan kaldırma, nesne silme ve 4K netleştirme için bağımsız tarayıcı tabanlı yapay zeka foto düzenleyici.",
+      "disclaimer": "Bağımsız web stüdyosu: AffinityStudio (affinitystudio.org), Serif (Europe) Ltd. veya Canva Pty Ltd. ile bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemektedir.",
+      "email": "support@affinitystudio.org",
+      "copyright": "© 2026 AffinityStudio (affinitystudio.org). Tüm hakları saklıdır."
+    },
+    "h1Accent": "Yapay Zeka Fotoğraf Düzenleme",
+    "studioTabs": {
+      "image": "Foto Düzenleyici AI",
+      "canvas": "Pixel Lab",
+      "background": "Arka Plan Sil",
+      "watermark": "Nesne Sil",
+      "upscale": "4K Netleştir",
+      "freeImage": "Ücretsiz AI Stüdyo"
+    },
+    "quickPromptsLabel": "Hazır stüdyo komutları:",
+    "quickPrompts": [
+      {
+        "label": "Stüdyo kontur ışığı",
+        "prompt": "Doğal cilt dokusunu, kıyafet ayrıntılarını ve gerçek kamera grenini koruyarak gölgeleri keskin yönlü stüdyo kontur ışığıyla dengele"
+      },
+      {
+        "label": "Traverten ürün kaidesi",
+        "prompt": "Ürünü sakin nötr bir stüdyo duvarı önünde gerçekçi yumuşak temas gölgeleriyle temiz ve sıcak traverten taş yüzeye yerleştir"
+      },
+      {
+        "label": "Kablo ve dağınıklığı sil",
+        "prompt": "Mimari perspektifi ve gün ışığı gölgelerini koruyarak ortadaki kabloları, tabelaları ve arka plan dağınıklığını iz bırakmadan sil"
+      },
+      {
+        "label": "Doğal beyaz dengesi",
+        "prompt": "Sert sarı iç mekan ışık tonunu nötrleştir, temiz gölge ayrıntılarını geri getir ve yapay HDR haleleri olmadan mikro kontrastı netleştir"
+      }
+    ],
+    "beforeLabel": "Öncesi",
+    "afterLabel": "Sonrası",
+    "openTool": "Aracı aç",
+    "starsAria": "5 üzerinden 5 yıldız",
+    "pricingPreview": {
+      "eyebrow": "Şeffaf Stüdyo Planları",
+      "title": "Affinity Studio'da ücretsiz başlayın, ihtiyacınız oldukça kredi ekleyin",
+      "subtitle": "Tarayıcıdaki Pixel Lab'i sıfır krediyle cihazınızda çalıştırın ya da bulut yapay zeka rötuş ve 4K fotoğraf netleştirme için abonelik veya süresiz kredi paketi seçin.",
+      "starter": {
+        "badge": "Ücretsiz Tarayıcı Karanlık Odası",
+        "title": "Başlangıç Erişimi",
+        "price": "$0",
+        "unit": "/ yerel araçlar",
+        "features": [
+          "Sınırsız yerel Pixel Lab renk ayarı ve PNG dışa aktarımı",
+          "Google ile girişte başlangıç yapay zeka kredileri",
+          "Masaüstü kurulumu gerekmez"
+        ],
+        "cta": "Ücretsiz Pixel Lab'i Aç"
+      },
+      "pro": {
+        "badge": "En Popüler · Yıllık %50 İndirim",
+        "title": "Pro Karanlık Oda",
+        "price": "$9.95",
+        "unit": "/ ay yıllık faturalandırma",
+        "features": [
+          "Yıllık 12.000 yapay zeka fotoğraf düzenleme ve rötuş kredisi",
+          "Öncelikli şeffaf dekupe, nesne silme ve 4K netleştirme",
+          "Filigransız ticari çıktı · istediğiniz zaman iptal"
+        ],
+        "cta": "Tüm Stüdyo Planlarını Karşılaştır"
+      },
+      "packs": {
+        "badge": "İhtiyaç Oldukça Yükle",
+        "title": "Tek Seferlik Kredi Paketleri",
+        "price": "$4.99",
+        "unit": "başlangıç paketi · yenileme yok",
+        "features": [
+          "Paket başına 150 ile 5.000 arası süresiz kredi",
+          "Tüm Affinity Studio yapay zeka araçlarında geçerli",
+          "Otomatik yenileme olmadan tek güvenli ödeme"
+        ],
+        "cta": "Kredi Paketlerini Gör"
+      }
+    }
+  },
+  "mobile_starter_pricing_modal": {
+    "choose_title": "Üretmeye devam edin",
+    "choose_description": "Ödeme şeklinizi seçin",
+    "plan_selector_label": "Ödeme planı",
+    "monthly_option": "Aylık",
+    "one_time_option": "Tek seferlik",
+    "monthly_plan_name": "Aylık",
+    "monthly_usage": "{credits} kredi",
+    "one_time_plan_name": "Tek seferlik",
+    "one_time_usage": "{credits} kredi",
+    "best_value": "En iyi değer",
+    "per_month": "/ ay",
+    "once": "tek sefer",
+    "credits": "{credits} kredi",
+    "cancel_anytime": "İstediğiniz zaman iptal",
+    "never_expires": "Süresi dolmaz",
+    "continue_monthly": "Aylık ile devam et",
+    "continue_one_time": "Tek seferlik ile devam et",
+    "view_more_plans": "Tüm planları gör",
+    "back": "Geri",
+    "payment_title": "Ödemenizi tamamlayın",
+    "payment_description": "Güvenli bir ödeme yöntemi seçin",
+    "selected_plan": "Seçili plan",
+    "processing": "İşleniyor…",
+    "pay_by_card": "Kart ile Öde",
+    "checkout_failed": "Ödeme başlatılamadı. Lütfen tekrar deneyin.",
+    "secure_subscription": "Güvenli ödeme · İstediğiniz zaman iptal",
+    "secure_one_time": "Güvenli tek seferlik ödeme",
+    "purchase_type": "Satın alma türü",
+    "subscription_option": "Abonelik",
+    "billing_period": "Fatura dönemi",
+    "billing_monthly": "Aylık",
+    "billing_yearly": "Yıllık",
+    "per_year": "/ yıl",
+    "charged_monthly": "Aylık {amount} tahsil edilir",
+    "charged_yearly": "Yıllık {amount} tahsil edilir",
+    "charged_once": "Tek seferde {amount} tahsil edilir",
+    "credits_label": "Kullanılabilir krediler",
+    "other_payment_methods": "Diğer ödeme yöntemleri",
+    "included_title": "Neler dahil"
+  },
+  "affinityNav": {
+    "primaryNavLabel": "Ana gezinme",
+    "studioTools": "Stüdyo Araçları",
+    "pricing": "Fiyatlandırma",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "openStudio": "Stüdyoyu Aç",
+    "openStudioWorkbench": "Stüdyo Çalışma Alanını Aç",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "tools": {
+      "bgLabel": "Arka Plan Silme AI",
+      "bgDesc": "Portre ve ürünler için temiz şeffaf PNG dekupe",
+      "objLabel": "Nesne Silme AI",
+      "objDesc": "Elektrik teli, kalabalık, kablo ve leke temizleme",
+      "upLabel": "4K Kalite Arttırma AI",
+      "upDesc": "Web ve baskı için 2×–4× bulanık fotoğraf netleştirme",
+      "enhLabel": "Fotoğraf İyileştirme AI",
+      "enhDesc": "Komutla ışık, beyaz dengesi ve renk düzenleme"
+    }
+  },
+  "affinityFooter": {
+    "tagline": "Komutla rötuş, Pixel Lab renk düzenleme, şeffaf PNG dekupe, fotoğraftan nesne silme ve 4K süper çözünürlük için bağımsız tarayıcı tabanlı yapay zeka foto düzenleyici.",
+    "independence": "Bağımsız web hizmeti: AffinityStudio (affinitystudio.org), Serif (Europe) Ltd. veya Canva Pty Ltd. ile bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemektedir.",
+    "colTools": "Stüdyo Araçları",
+    "colPlatform": "Platform",
+    "colLegal": "Yasal ve Güven",
+    "aiPhotoEditor": "Yapay Zeka Foto Düzenleyici",
+    "pricingCreditPacks": "Fiyatlandırma ve Kredi Paketleri",
+    "aboutAffinityStudio": "AffinityStudio Hakkında",
+    "contactSupport": "Destek İletişim",
+    "cookieSettings": "Çerez Ayarları",
+    "copyright": "© 2026 AffinityStudio (www.affinitystudio.org). Tüm hakları saklıdır.",
+    "supportLine": "Online Yapay Zeka Fotoğraf Düzenleme · Destek: support@affinitystudio.org"
+  },
+  "toolShell": {
+    "home": "Ana Sayfa",
+    "brand": "Affinity Studio",
+    "stepWorkflow": "Adım Adım Kullanım",
+    "studioCraftNote": "Stüdyo Uzman İpucu",
+    "honestScope": "Dürüst Kapsam ve Sınırlar",
+    "faqTitle": "Sıkça Sorulan Sorular",
+    "continueTitle": "Affinity Studio içinde devam edin",
+    "continueSubtitle": "Oturumunuzdan çıkmadan tarayıcı içi yapay zeka fotoğraf araçlarımız arasında akıcı biçimde geçiş yapın.",
+    "openFullWorkbench": "Tam Çalışma Alanını Aç",
+    "starsAria": "5 üzerinden 5 yıldız",
+    "toolNames": {
+      "ai-background-remover": "Arka Plan Kaldırma & Dekupe AI",
+      "ai-object-remover": "Fotoğraftan Nesne Silme AI",
+      "ai-photo-upscaler": "4K Fotoğraf Kalitesi Arttırma AI",
+      "ai-photo-enhancer": "Yapay Zeka Fotoğraf İyileştirme"
+    }
+  },
+  "pixelLab": {
+    "badge": "Pixel Lab Karanlık Oda · 0 Kredi",
+    "reset": "Sıfırla",
+    "histogram": "Canlı RGB Histogram",
+    "presets": {
+      "neutralRaw": "Nötr RAW",
+      "obsidianEditorial": "Obsidyen Editoryal",
+      "warmDaylight": "Sıcak Gün Işığı",
+      "monochromeFilm": "Siyah Beyaz Film",
+      "coolArchitectural": "Soğuk Mimari",
+      "softPortrait": "Yumuşak Portre"
+    },
+    "sliders": {
+      "exposure": "Pozlama",
+      "contrast": "Kontrast",
+      "highlights": "Parlak Alanlar",
+      "shadows": "Gölgeler",
+      "clarity": "Netlik",
+      "saturation": "Doygunluk",
+      "warmth": "Renk Sıcaklığı",
+      "tint": "Ton",
+      "vignette": "Vinyet",
+      "grain": "Film Greni"
+    },
+    "transformCrop": "Döndür ve Kırp",
+    "originalRatio": "Orijinal",
+    "quality": "Kalite",
+    "uploadPhoto": "Fotoğraf Yükle",
+    "exportLabel": "{format} Olarak Dışa Aktar",
+    "sendToAi": "Yapay Zeka Komutla Rötuşa Devam Et",
+    "sampleFrames": "Örnek kareler:",
+    "samples": {
+      "portrait": "Stüdyo Portre",
+      "product": "Espresso Ürün",
+      "architecture": "Beton Kemer"
+    },
+    "splitCurtain": "Bölünmüş Perde",
+    "viewingOriginal": "Orijinal Görünüm",
+    "holdOriginal": "Orijinal İçin Basılı Tut",
+    "originalBadge": "Orijinal",
+    "gradedBadge": "Düzenlenmiş",
+    "footerNote": "Canlı histogram, bölünmüş perde, kırpma ve çoklu format dışa aktarımla kayıpsız tarayıcı karanlık odası — buluta yükleme yok."
+  }
+}

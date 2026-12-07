@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Servicevilkår — AffinityStudio AI Billedredigering",
+    "description": "Læs AffinityStudios servicevilkår om uafhængig drift, rettigheder til uploadede billeder, acceptabel brug, kreditter og ansvarsbegrænsning."
+  },
+  "h1": "Servicevilkår",
+  "intro": "Ved at besøge eller bruge AffinityStudio (https://www.affinitystudio.org) accepterer du disse servicevilkår. Læs venligst vores meddelelse om uafhængig tjeneste, indholdsregler og betalingsvilkår nøje.",
+  "glance": [
+    {
+      "label": "Uafhængigt studie",
+      "value": "AffinityStudio er uafhængigt og ikke tilknyttet Serif (Europe) Ltd. eller Canva Pty Ltd."
+    },
+    {
+      "label": "Ejerskab over indhold",
+      "value": "Du beholder ejerskabet over dine originale uploads og redigerede billeder."
+    },
+    {
+      "label": "Acceptabel brug",
+      "value": "Intet ulovligt indhold, misbrug af billeder uden samtykke eller fjernelse af tredjeparts vandmærker."
+    },
+    {
+      "label": "Betalingssupport",
+      "value": "Abonnementer kan opsiges når som helst; skriv til support@affinitystudio.org for hjælp."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Meddelelse om uafhængig tjeneste",
+      "paragraphs": [
+        "AffinityStudio (affinitystudio.org) er en uafhængig webbaseret platform til AI-billedredigering. AffinityStudio er ikke tilknyttet, godkendt af, sponsoreret af eller officielt forbundet med Serif (Europe) Ltd. eller Canva Pty Ltd., og tilbyder eller distribuerer ikke desktop-programmerne Affinity."
+      ]
+    },
+    {
+      "heading": "2. Alderskrav og kontoansvar",
+      "paragraphs": [
+        "Du skal være mindst 13 år (eller opfylde den gældende digitale lavalder for samtykke i dit land) for at bruge AffinityStudio. Du er ansvarlig for at sikre adgangen til den Google-konto, der er knyttet til din session, samt for alle redigeringsjob og alt kreditforbrug foretaget under din konto."
+      ]
+    },
+    {
+      "heading": "3. Ejerskab af uploads og eksporter",
+      "paragraphs": [
+        "Du bevarer alle immaterielle rettigheder, du allerede har til de fotografier, du uploader. Under forudsætning af at du overholder disse vilkår og gældende lovgivning, overdrager AffinityStudio eventuelle rettigheder, vi måtte have til de redigerede resultater genereret ud fra dine prompter og uploads, herunder til kommerciel brug på betalte planer og lokale eksporter.",
+        "Du giver AffinityStudio en begrænset, midlertidig teknisk licens udelukkende til at lagre, behandle og overføre dine uploadede billeder og prompter for at udføre dine redigeringsopgaver og opretholde kontosikkerhed."
+      ]
+    },
+    {
+      "heading": "4. Forbudt adfærd og sikkerhedsregler",
+      "paragraphs": [
+        "Du accepterer ikke at uploade eller generere ulovligt indhold, intime billeder uden samtykke, materiale der udnytter mindreårige, vildledende identitetsmisbrug med henblik på svindel, malware eller billeder, der krænker tredjeparts ophavsret eller varemærker.",
+        "Du accepterer ligeledes ikke at fjerne ophavsretslige vandmærker fra ulicenserede stockbilleder, scrape eller omgå API-grænser eller automatisere masseoprettelse af konti for at misbruge startkreditter."
+      ]
+    },
+    {
+      "heading": "5. Kreditter, abonnementer og tilgængelighed",
+      "paragraphs": [
+        "Cloud-baserede AI-værktøjer forbruger kreditter i overensstemmelse med den sats, der vises i grænsefladen. Fejlede serverkørsler trækker ikke kreditter eller refunderes ved gennemgang. Selvom vi stræber efter høj oppetid, kan AI-modeller og ekstern infrastruktur opleve lejlighedsvis nedetid eller forsinkelse, og tjenesten leveres som den er og forefindes."
+      ]
+    },
+    {
+      "heading": "6. Ansvarsbegrænsning og kontakt",
+      "paragraphs": [
+        "I det videst mulige omfang tilladt ved lov overstiger AffinityStudios samlede erstatningsansvar i forbindelse med tjenesten aldrig de samlede gebyrer, du har betalt til AffinityStudio i de tolv (12) måneder forud for kravet. Spørgsmål om disse vilkår kan sendes til support@affinitystudio.org."
+      ]
+    }
+  ]
+}

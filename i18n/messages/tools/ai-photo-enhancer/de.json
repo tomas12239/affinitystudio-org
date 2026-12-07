@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "KI Foto verbessern online — Licht & Farben optimieren | AffinityStudio",
+    "description": "Licht ausgleichen, dunkle Schatten aufhellen und Farbstiche per KI korrigieren. Prompt-gestützte Foto-Optimierung direkt im Browser mit AffinityStudio."
+  },
+  "hero": {
+    "badge": "Prompt- & Tonwert-Dunkelkammer",
+    "h1": "Affinity Studio — KI Foto verbessern online",
+    "subtitle": "Hellen Sie unterbelichtete Schatten natürlich auf, neutralisieren Sie gelbe Innenraum-Farbstiche und verwandeln Sie trübe Wolkenbilder direkt im Browser in klares Editorial-Licht."
+  },
+  "beforeAfter": {
+    "eyebrow": "Echte Licht- & Farbkorrekturen",
+    "title": "Vorher & Nachher: Fotos per KI mit Affinity Studio verbessern",
+    "subtitle": "Ziehen Sie über jedes Bildpaar, um natürliches Porträt-Führungslicht, sauberen Tageslicht-Weißabgleich und stimmungsvolles Architektur-Dämmerlicht zu vergleichen.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Porträt-Ausleuchtung",
+        "beforeLabel": "Dunkles Rohfoto",
+        "afterLabel": "Studio-optimiert",
+        "title": "Unterbelichtetes Loft-Porträt zu warmem Fensterlicht",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Hellt flaue Schatten bei bewölktem Licht mit warmem gerichtetem Fensterlicht auf und bewahrt Gesichtszüge, Augen und Kaschmir-Struktur authentisch."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "Weißabgleich-Korrektur",
+        "beforeLabel": "Kunstlicht-Farbstich",
+        "afterLabel": "Tageslicht-Look",
+        "title": "Gelber Café-Farbstich zu klarem Editorial-Tageslicht",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Beseitigt schwere gelb-braune Innenraum-Farbstiche, damit weiße Keramik rein wirkt und goldbraunes Gebäck mit natürlicher Tiefe leuchtet."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Atmosphäre & Kontrast",
+        "beforeLabel": "Flauer Dunst",
+        "afterLabel": "Dämmerlicht-Look",
+        "title": "Trübe Küstenvilla zu klarer goldener Dämmerung",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Befreit verwaschenen grauen Küstendunst und schafft tiefe Kontraste, warm strahlende Innenräume und scharfe Sichtbeton-Linien."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Für wen dieses Tool gedacht ist",
+    "title": "Wer Fotos online per KI mit Affinity Studio verbessert",
+    "subtitle": "Entwickelt für Fotografen und Marken, die realistische Lichtkorrektur und saubere Farbabstimmung statt greller Auto-HDR-Filter erwarten.",
+    "personas": [
+      {
+        "badge": "Porträts",
+        "title": "Event- & Editorial-Porträtfotografen",
+        "description": "Fotografen, die dunkle Veranstaltungsräume, trübe Fensterporträts und Mischlicht-Aufnahmen retten – bei vollständig authentischen Hauttönen.",
+        "outcome": "Balanciert gerichtetes Führungslicht ohne Verlust der Gesichtstreue"
+      },
+      {
+        "badge": "Gastronomie & Food",
+        "title": "Restaurants, Cafés & Food-Marken",
+        "description": "Food-Stylisten und Gastro-Teams, die gelbes Glühlampen- oder grünstichiges Neonlicht auf Speisekarten- und Social-Media-Fotos neutralisieren.",
+        "outcome": "Stellt appetitlichen Tageslicht-Weißabgleich in einem Prompt her"
+      },
+      {
+        "badge": "Architektur",
+        "title": "Immobilien- & Architekturbüros",
+        "description": "Vermarkter, die graue Schlechtwetter-Außenaufnahmen in stimmungsvolle Dämmerungs-Hero-Bilder mit warm leuchtenden Fenstern verwandeln.",
+        "outcome": "Verwandelt trübe Tage in magazinreife Dämmerungs-Exposés"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Gründer & kleine Content-Teams",
+        "description": "Marken, die Behind-the-Scenes-Porträts und Tischfotos mit dem Smartphone aufnehmen und schnell auf einen einheitlichen Editorial-Standard bringen.",
+        "outcome": "Gleicht Rohaufnahmen rasch an professionelle Markenfarben an"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Licht und Farben in drei Schritten per KI optimieren",
+    "items": [
+      {
+        "number": "01",
+        "title": "Referenzfoto hochladen",
+        "description": "Legen Sie ein unterbelichtetes Porträt, ein dunkles Innenraum-Produktfoto oder eine dunstige Außenaufnahme in den Affinity Studio Prompt-Editor oben."
+      },
+      {
+        "number": "02",
+        "title": "Preset wählen oder präzise Anweisung geben",
+        "description": "Beschreiben Sie gewünschtes Licht, Weißabgleich, Tiefenschärfe oder Oberfläche – je präziser der Prompt, desto treuer bleibt das Originalmotiv."
+      },
+      {
+        "number": "03",
+        "title": "Generieren, vergleichen und sauber exportieren",
+        "description": "Prüfen Sie das optimierte Foto direkt neben Ihrem Ausgangsbild und laden Sie das fertige hochauflösende Ergebnis herunter."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Warum Affinity Studio wählen",
+    "title": "Warum Affinity Studio bei der KI-Fotooptimierung überzeugt",
+    "intro": "Einfache Auto-Verbesserer drehen Sättigung und Kontrast blind hoch, brennen Himmel aus und färben Haut orange. Affinity Studio versteht die Lichtführung der Szene semantisch.",
+    "items": [
+      {
+        "title": "Gezielte Neuausleuchtung statt künstlichem HDR",
+        "description": "Hellt Motive im Schatten auf und entfernt Dunst getrennt, ohne tiefe Schwärzen abzusaufen oder Fenster ausfressen zu lassen."
+      },
+      {
+        "title": "Echter neutraler Weißabgleich",
+        "description": "Entfernt gelbe Kunstlicht- oder grüne Neonstiche und bewahrt natürliche warme Töne bei Speisen, Holz und Haut."
+      },
+      {
+        "title": "Kreative Regie in normaler Sprache",
+        "description": "Wünschen Sie sich weiches Fenster-Streiflicht, klares Dämmerungsglühen oder feinen Studiokontrast – statt zwanzig Gradationskurven zu bändigen."
+      },
+      {
+        "title": "Flexibler Multi-Modell-Arbeitsplatz",
+        "description": "Wechseln Sie zwischen mehreren KI-Bildmodellen oder springen Sie für manuelle Belichtungs- und Zuschnitt-Regler direkt ins kostenlose Pixel Lab."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Prompt-gestützte KI-Optimierung vs. Ein-Klick-Filter",
+    "leftTitle": "AffinityStudio KI Foto-Verbesserer",
+    "leftPoints": [
+      "Optimiert Vordergrundmotiv und Hintergrund unabhängig voneinander",
+      "Versteht konkrete Vorgaben wie „Fensterblendung mildern“ oder „Gelbstich neutralisieren“",
+      "Erhält natürliche Schatten und echte Objektivtiefe",
+      "Unterstützt mehrere KI-Bildmodelle in einer Oberfläche"
+    ],
+    "rightTitle": "Einfache Ein-Klick-Automatikfilter",
+    "rightPoints": [
+      "Wenden pauschale Kurven an, die Himmel ausbrennen oder Haut übersättigen",
+      "Können gerichtete Blendungen, Mischlicht oder ungleiche Schatten nicht gezielt korrigieren",
+      "Lassen oft jedes Foto künstlich gleich und überschärft wirken",
+      "Keine semantische Steuerung von Lichtrichtung oder Stimmung"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Nutzerstimmen",
+    "title": "Das sagen Kreative zum KI Foto-Verbesserer",
+    "subtitle": "Echtes Feedback von Porträtfotografen, Gastronomie-Teams und Architekturstudios.",
+    "items": [
+      {
+        "quote": "Unser Dreh an einer Küstenvilla bei grauem Himmel wirkte völlig flach. Ein Dämmerungs-Durchgang brachte warmes Innenlicht in die Fenster und sparte einen zweiten Flug.",
+        "author": "Claire Henderson",
+        "role": "Architectural Marketing Director",
+        "workflow": "Wolkenhimmel-zu-Dämmerung-Grading"
+      },
+      {
+        "quote": "Glühlampen im Café ließen unsere Keramik immer schmutzig gelb wirken. Den Farbstich zu neutralisieren und das Croissant golden zu halten dauerte unter einer Minute.",
+        "author": "Mateo Alvarez",
+        "role": "Creative Lead, Roast & Crumb",
+        "workflow": "Gastronomie-Weißabgleich"
+      },
+      {
+        "quote": "Wenn man im Prompt klar angibt, das Gesicht unverändert zu lassen und nur weiches Fensterlicht anzuheben, wirkt das Porträt wie aus einem echten Fotostudio.",
+        "author": "Priya Nair",
+        "role": "Business- & Gründerfotografin",
+        "workflow": "Natürliche Porträt-Ausleuchtung"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Prompt-Tipp für realistische Fotoretusche",
+    "body": "Verankern Sie im Prompt immer, was unverändert bleiben soll – zum Beispiel: „Gesicht, Haltung und Pullover der Person exakt beibehalten; dunkle Schatten mit warmem gerichtetem Fensterlicht anheben und neutralen Weißabgleich herstellen.“"
+  },
+  "limits": {
+    "title": "Ehrliche Grenzen im Überblick",
+    "points": [
+      "Die Cloud-KI-Optimierung nutzt Konto-Credits pro Generierung; für reine manuelle Helligkeits-, Kontrast- oder Zuschnitt-Regler steht das kostenlose Pixel Lab auf der Startseite bereit.",
+      "Bei dokumentarischen oder journalistischen Fotos mit strenger Unveränderlichkeits-Pflicht empfiehlt sich ausschließlich eine klassische manuelle Belichtungskorrektur."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Worin unterscheidet sich der KI Foto-Verbesserer vom Pixel Lab?",
+      "answer": "Das Pixel Lab läuft lokal auf Ihrem Gerät für sofortige manuelle Regler (Belichtung, Kontrast, Farbtemperatur, Sättigung, Zuschnitt). Der KI Foto-Verbesserer nutzt generative Bildmodelle, um Licht neu zu setzen, Farbstiche zu beheben und Details per Prompt wiederherzustellen."
+    },
+    {
+      "question": "Kann ich auswählen, welches KI-Modell mein Foto bearbeitet?",
+      "answer": "Ja. Über die Modellauswahl direkt in der Werkzeugleiste wählen Sie frei zwischen den unterstützten KI-Bildmodellen."
+    },
+    {
+      "question": "Funktioniert die Optimierung sowohl für Porträts als auch für Produktfotos?",
+      "answer": "Ja. Sie können Studioporträts, Produktaufnahmen, Architektur-Innenräume oder Reisefotos im JPG-, PNG- oder WebP-Format hochladen."
+    },
+    {
+      "question": "Wie vermeide ich, dass Gesichtszüge bei der Optimierung verändert werden?",
+      "answer": "Schreiben Sie klar in den Prompt, dass Gesichtsstruktur, Ausdruck und Kleidung unverändert bleiben sollen und ausschließlich Licht, Belichtung, Farbbalance oder Hintergrund angepasst werden."
+    }
+  ]
+}

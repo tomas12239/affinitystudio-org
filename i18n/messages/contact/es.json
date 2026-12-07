@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Contacto y Soporte de Affinity Studio — Ayuda y Facturación",
+    "description": "Contacta con soporte de AffinityStudio en support@affinitystudio.org para acceso a cuentas, facturación o reembolsos, incidencias técnicas y consultas de privacidad."
+  },
+  "hero": {
+    "badge": "Soporte humano directo",
+    "h1": "Contacta con el soporte de Affinity Studio",
+    "subtitle": "¿Tienes dudas sobre tu cuenta, créditos, recibos de compra o una edición fotográfica concreta? Escribe directamente a nuestro equipo y responderemos en un día laborable."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "Lunes a viernes, de 09:00 a 18:00 UTC (respuesta habitual en menos de 24 horas en días laborables).",
+  "channels": [
+    {
+      "title": "Facturación, créditos y reembolsos",
+      "tag": "Facturación prioritaria",
+      "description": "¿Necesitas una factura, ayuda con una renovación o revisar un reembolso elegible? Incluye el correo con el que iniciaste sesión, el número de pedido y la fecha de compra para comprobar tu historial al instante.",
+      "actionHint": "Sugerencia de asunto: Facturación / Pedido #<número>"
+    },
+    {
+      "title": "Incidencias técnicas y generaciones fallidas",
+      "tag": "Equipo técnico",
+      "description": "Si una carga se quedó bloqueada, un recorte de fondo falló en los bordes o tu navegador mostró un error, indícanos tu navegador (Chrome, Safari, Firefox o Edge), la hora aproximada UTC y la URL de la herramienta.",
+      "actionHint": "Sugerencia de asunto: Incidencia técnica — <nombre de la herramienta>"
+    },
+    {
+      "title": "Privacidad, borrado de datos y derechos de autor",
+      "tag": "Confianza y cumplimiento",
+      "description": "Para solicitar la eliminación de tu cuenta, exportar datos personales bajo GDPR o CCPA o enviar un aviso DMCA / derechos de autor sobre contenido alojado, escribe a support@affinitystudio.org identificando claramente la cuenta o el archivo afectado.",
+      "actionHint": "Sugerencia de asunto: Solicitud de privacidad o Aviso legal"
+    }
+  ],
+  "checklistTitle": "Qué incluir para resolver tu consulta en una sola respuesta",
+  "checklistItems": [
+    "La dirección exacta de la cuenta de Google con la que inicias sesión en AffinityStudio.",
+    "La página o herramienta que estabas utilizando (Editor de fotos IA, Quitar fondo, Eliminar objetos, Mejorar 4K o Precios).",
+    "Para consultas de facturación: fecha del pago, nombre del plan o pack de créditos y número de pedido en Mis pedidos.",
+    "Para errores visuales o de carga: formato del archivo (JPG/PNG/WebP), tamaño aproximado y si usas ordenador o móvil."
+  ],
+  "ui": {
+    "breadcrumbHome": "Inicio",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Contacto",
+    "heroImageAlt": "Canales directos de soporte y tiempos de respuesta de Affinity Studio",
+    "channelsTitle": "Cómo canalizamos las solicitudes de soporte",
+    "quickLinksTitle": "Accesos rápidos a políticas y facturación",
+    "quickLinksBody": "¿Buscas el plazo de reembolso de 7 días, las condiciones de borrado de datos o las tarifas de suscripción? Consulta la política correspondiente antes de escribirnos.",
+    "pricingLink": "Precios y créditos",
+    "refundLink": "Política de reembolso",
+    "privacyLink": "Política de privacidad",
+    "termsLink": "Términos de servicio"
+  }
+}

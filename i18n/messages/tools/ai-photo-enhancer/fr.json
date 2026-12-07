@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "Améliorer une photo en ligne par IA — Lumière & Couleurs | AffinityStudio",
+    "description": "Améliorez une photo en ligne par IA avec AffinityStudio : rattrapez les portraits sous-exposés, corrigez la balance des blancs et sublimez lumière et couleurs dans votre navigateur."
+  },
+  "hero": {
+    "badge": "Chambre noire Lumière & Prompt",
+    "h1": "Affinity Studio — Améliorer une photo en ligne par IA",
+    "subtitle": "Débouchez les ombres sous-exposées, neutralisez les dominantes de couleur intérieures et transformez un ciel terne en lumière éditoriale nette directement dans votre navigateur."
+  },
+  "beforeAfter": {
+    "eyebrow": "Résultats réels lumière & couleurs",
+    "title": "Voir de vrais résultats Avant / Après pour améliorer une photo par IA",
+    "subtitle": "Glissez sur chaque comparatif pour observer le rééclairage portrait naturel, la correction lumière et balance des blancs jour, ainsi que l'étalonnage crépusculaire architectural.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Rééclairage Portrait",
+        "beforeLabel": "Cliché brut sombre",
+        "afterLabel": "Sublimé Studio",
+        "title": "Rattraper un portrait sous-exposé avec une lumière clé chaleureuse",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Relève les ombres ternes d'un jour couvert grâce à une lumière fenêtre directionnelle chaleureuse tout en préservant l'identité, le regard et la maille cachemire."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "Balance des blancs",
+        "beforeLabel": "Dominante tungstène",
+        "afterLabel": "Lumière du jour",
+        "title": "Dominante jaune de café corrigée en lumière éditoriale",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Supprime la lourde dominante jaune-ambre des lampes intérieures pour retrouver une céramique blanche pure et des viennoiseries dorées appétissantes."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Atmosphère & Contraste",
+        "beforeLabel": "Brume grise plate",
+        "afterLabel": "Crépuscule net",
+        "title": "Villa côtière voilée transformée en heure bleue dorée",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Dissipe le voile gris côtier pour révéler des ombres profondes, une lueur intérieure ambrée chaleureuse et des arêtes de béton tranchées."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Pour qui est cet outil",
+    "title": "Qui utilise Affinity Studio pour améliorer une photo en ligne par IA",
+    "subtitle": "Conçu pour les créateurs et équipes exigeant une vraie récupération lumineuse et une correction couleur fidèle — jamais de filtres HDR criards.",
+    "personas": [
+      {
+        "badge": "Portraits",
+        "title": "Photographes événementiels et portraitistes",
+        "description": "Photographes qui rattrapent un portrait sous-exposé et la balance des blancs en salle sombre ou par temps couvert tout en respectant les carnations naturelles.",
+        "outcome": "Rééquilibre la lumière principale sans altérer les traits du visage"
+      },
+      {
+        "badge": "Restauration & Food",
+        "title": "Restaurants, cafés & marques culinaires",
+        "description": "Stylistes culinaires et équipes hôtellerie corrigeant les éclairages tungstène jaunes ou néons verdâtres pour leurs cartes et réseaux sociaux.",
+        "outcome": "Restitue une lumière du jour naturelle et appétissante en un prompt"
+      },
+      {
+        "badge": "Architecture",
+        "title": "Agences immobilières & studios d'architecture",
+        "description": "Équipes immobilières transformant des façades prises sous ciel gris en clichés crépusculaires lumineux avec intérieurs chaleureux.",
+        "outcome": "Transforme un jour couvert en visuel immobilier digne d'un magazine"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Fondateurs de marques & équipes contenu",
+        "description": "Entrepreneurs photographiant coulisses, portraits d'équipe et produits au smartphone qui souhaitent une colorimétrie cohérente et rapide.",
+        "outcome": "Aligne vos photos spontanées sur une direction artistique soignée"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Comment corriger la lumière et les couleurs d'une photo en trois étapes",
+    "items": [
+      {
+        "number": "01",
+        "title": "Importez votre photo de référence",
+        "description": "Déposez un portrait sous-exposé, un cliché produit intérieur terne ou un extérieur voilé dans l'éditeur par prompt Affinity Studio ci-dessus."
+      },
+      {
+        "number": "02",
+        "title": "Choisissez un préréglage ou rédigez une consigne précise",
+        "description": "Indiquez la lumière, la balance des blancs, la profondeur ou le rendu matière souhaité — plus votre prompt est précis, plus le sujet reste fidèle."
+      },
+      {
+        "number": "03",
+        "title": "Générez, comparez et exportez en haute qualité",
+        "description": "Comparez côte à côte la photo améliorée avec votre cliché source puis téléchargez le rendu final en haute définition."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Pourquoi choisir Affinity Studio",
+    "title": "Pourquoi choisir Affinity Studio pour la correction lumière et couleurs IA",
+    "intro": "Les boutons « amélioration auto » poussent saturation et contraste à l'aveugle, brûlant les ciels et rougissant les visages. Affinity Studio comprend la lumière de la scène de façon sémantique.",
+    "items": [
+      {
+        "title": "Rééclairage ciblé, zéro faux HDR",
+        "description": "Éclaircit les sujets dans l'ombre et dissipe le voile atmosphérique sans écraser les noirs profonds ni brûler les fenêtres."
+      },
+      {
+        "title": "Vraie récupération de balance des blancs neutre",
+        "description": "Élimine les dominantes jaunes ou fluorescentes tout en préservant les reflets chauds naturels des plats, du bois et de la peau."
+      },
+      {
+        "title": "Direction artistique en langage naturel",
+        "description": "Demandez une lumière fenêtre douce, une ambiance crépusculaire chaleureuse ou un contraste studio net plutôt que d'empiler vingt courbes."
+      },
+      {
+        "title": "Barre d'outils multi-modèles + Pixel Lab local",
+        "description": "Changez de modèle IA ou basculez vers les curseurs locaux de Pixel Lab dès que vous voulez un réglage manuel d'exposition et recadrage."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Amélioration IA guidée par prompt vs filtres automatiques en un clic",
+    "leftTitle": "Améliorer une photo IA AffinityStudio",
+    "leftPoints": [
+      "Ajuste séparément le sujet au premier plan et l'arrière-plan",
+      "Comprend des consignes précises comme « adoucir le reflet vitre » ou « neutraliser la dominante jaune »",
+      "Préserve les ombres naturelles et la profondeur optique",
+      "Réunit plusieurs modèles photo IA dans un seul atelier"
+    ],
+    "rightTitle": "Filtres automatiques génériques",
+    "rightPoints": [
+      "Appliquent une courbe uniforme qui brûle le ciel ou sature trop les peaux",
+      "Incapables de corriger un reflet directionnel ou des ombres inégales",
+      "Donnent souvent le même rendu sur-accentué à toutes les photos",
+      "Aucun contrôle sémantique sur l'orientation de la lumière"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Avis utilisateurs",
+    "title": "Ce que les créateurs pensent de notre outil d'amélioration photo IA",
+    "subtitle": "Retours concrets de photographes portraitistes, équipes hôtellerie et studios d'architecture.",
+    "items": [
+      {
+        "quote": "Notre reportage sur une villa côtière par temps gris manquait totalement de relief. Une seule passe crépusculaire a illuminé les baies vitrées et évité un nouveau déplacement.",
+        "author": "Claire Henderson",
+        "role": "Directrice marketing architecture",
+        "workflow": "Étalonnage temps gris vers crépuscule"
+      },
+      {
+        "quote": "Les lampes tungstène de notre café rendaient nos céramiques ternes et jaunâtres. Retrouver des blancs propres tout en gardant le croissant bien doré a pris moins d'une minute.",
+        "author": "Mateo Alvarez",
+        "role": "Responsable créatif, Roast & Crumb",
+        "workflow": "Balance des blancs hôtellerie"
+      },
+      {
+        "quote": "En précisant de garder les traits intacts et d'ouvrir uniquement la lumière fenêtre directionnelle, le portrait ressort avec le rendu d'un véritable flash de studio.",
+        "author": "Priya Nair",
+        "role": "Photographe corporate et fondateurs",
+        "workflow": "Rééclairage portrait naturel"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Astuce de prompt pour une retouche photo réaliste",
+    "body": "Ancrez toujours votre prompt sur ce qui ne doit pas bouger — par exemple : « Conserver à l'identique le visage, la posture et le pull du sujet ; relever les ombres sombres avec une lumière fenêtre directionnelle douce et une balance des blancs neutre. »"
+  },
+  "limits": {
+    "title": "Limites concrètes à garder en tête",
+    "points": [
+      "L'amélioration IA cloud consomme des crédits par génération ; privilégiez le module gratuit Pixel Lab en page d'accueil si vous avez uniquement besoin de réglages manuels de luminosité, contraste ou recadrage.",
+      "Pour des photos documentaires ou journalistiques exigeant une intégrité stricte sans synthèse, limitez-vous aux réglages manuels d'exposition."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Quelle est la différence entre Améliorer une photo IA et Pixel Lab ?",
+      "answer": "Pixel Lab s'exécute localement sur votre appareil pour des curseurs manuels instantanés (exposition, contraste, température, saturation, recadrage). Améliorer une photo IA fait appel à des modèles génératifs pour rééclairer une scène, corriger une dominante couleur et restaurer les détails à partir d'un prompt."
+    },
+    {
+      "question": "Puis-je choisir le modèle IA qui traite ma photo ?",
+      "answer": "Oui. Le sélecteur de modèle intégré dans la barre d'outils de l'atelier vous permet de basculer entre nos modèles de retouche pris en charge."
+    },
+    {
+      "question": "L'amélioration fonctionne-t-elle aussi bien sur les portraits que sur les photos produits ?",
+      "answer": "Oui. Vous pouvez importer des portraits studio, des packshots produits, des intérieurs architecturaux ou des clichés de voyage aux formats JPG, PNG ou WebP."
+    },
+    {
+      "question": "Comment éviter d'altérer les traits d'un visage lors de la retouche ?",
+      "answer": "Indiquez clairement dans votre prompt de préserver la structure du visage, l'expression et les vêtements en ajustant uniquement l'éclairage, l'exposition, la balance des blancs ou la propreté de l'arrière-plan."
+    }
+  ]
+}

@@ -1,7 +1,9 @@
 import { getTranslations } from "next-intl/server";
 import HomepageGeneratorTabs from "@/components/blocks/homepage-generator-tabs";
 import AffinityHomeSections from "@/components/sites/affinity-studio/home-sections";
-import { BASE_URL, SITE_NAME, buildPageMetadata } from "@/lib/seo";
+import { BASE_URL, SITE_NAME, buildCanonical, buildPageMetadata } from "@/lib/seo";
+import { loadFreeImageMessages } from "@/lib/i18n-loaders";
+import { normalizeLocale } from "@/i18n/locale";
 
 export async function generateMetadata({
   params,
@@ -9,10 +11,11 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const metaT = await getTranslations("metadata");
+  const safeLocale = normalizeLocale(locale);
+  const metaT = await getTranslations({ locale: safeLocale, namespace: "metadata" });
 
   return buildPageMetadata({
-    locale,
+    locale: safeLocale,
     pathname: "",
     title: metaT("title"),
     description: metaT("description"),
@@ -27,9 +30,20 @@ export default async function LandingPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const metaT = await getTranslations("metadata");
-  const workflowT = await getTranslations("affinityHome.workflowSection");
-  const faqT = await getTranslations("affinityHome.faqSection");
+  const safeLocale = normalizeLocale(locale);
+  const metaT = await getTranslations({ locale: safeLocale, namespace: "metadata" });
+  const workflowT = await getTranslations({
+    locale: safeLocale,
+    namespace: "affinityHome.workflowSection",
+  });
+  const faqT = await getTranslations({
+    locale: safeLocale,
+    namespace: "affinityHome.faqSection",
+  });
+  const tabsT = await getTranslations({
+    locale: safeLocale,
+    namespace: "affinityHome.studioTabs",
+  });
 
   const steps = workflowT.raw("steps") as {
     number: string;
@@ -41,20 +55,19 @@ export default async function LandingPage({
     answer: string;
   }[];
 
-  const freeImageMessages = await import(
-    "@/i18n/messages/AI-Image/Free-Image-Generator/en.json"
-  ).then((m) => m.default);
+  const freeImageMessages = await loadFreeImageMessages(safeLocale);
 
   const resolvedBaseUrl = (
     process.env.NEXT_PUBLIC_BASE_URL || BASE_URL
   ).replace(/\/+$/, "");
+  const pageUrl = buildCanonical(safeLocale, "");
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: "Affinity Studio AI Photo Editor",
     alternateName: SITE_NAME,
-    url: `${resolvedBaseUrl}/`,
+    url: pageUrl,
     applicationCategory: "DesignApplication",
     operatingSystem: "Web Browser (Chrome, Safari, Firefox, Edge, Chromebook)",
     description: metaT("description"),
@@ -108,18 +121,18 @@ export default async function LandingPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <HomepageGeneratorTabs
-        locale={locale}
+        locale={safeLocale}
         sectionId="studio"
         initialMode="image"
         imageOnly
         freeImageMessages={{ generator: freeImageMessages.generator }}
         labels={{
-          image: "AI Photo Editor",
-          canvas: "Pixel Lab",
-          background: "Remove BG",
-          watermark: "Erase Object",
-          upscale: "4K Upscale",
-          freeImage: "Free AI Studio",
+          image: tabsT("image"),
+          canvas: tabsT("canvas"),
+          background: tabsT("background"),
+          watermark: tabsT("watermark"),
+          upscale: tabsT("upscale"),
+          freeImage: tabsT("freeImage"),
         }}
       />
       <AffinityHomeSections />

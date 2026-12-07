@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getTranslations } from "next-intl/server";
 import {
   ArrowRight,
   Check,
@@ -8,7 +9,8 @@ import {
   Star,
   Users,
 } from "lucide-react";
-import { BASE_URL, SITE_NAME } from "@/lib/seo";
+import { BASE_URL, SITE_NAME, buildCanonical } from "@/lib/seo";
+import { localizePath, normalizeLocale } from "@/i18n/locale";
 import SplitCompareCard, {
   type BeforeAfterItem,
 } from "@/components/sites/affinity-studio/split-compare-card";
@@ -71,28 +73,33 @@ export type ToolPageCopy = {
   faq: { question: string; answer: string }[];
 };
 
-const ALL_TOOLS = [
-  { href: "/ai-background-remover/", label: "AI Background Remover" },
-  { href: "/ai-object-remover/", label: "AI Object Remover" },
-  { href: "/ai-photo-upscaler/", label: "AI Photo Upscaler" },
-  { href: "/ai-photo-enhancer/", label: "AI Photo Enhancer" },
-];
+const ALL_TOOL_SLUGS = [
+  { slug: "ai-background-remover", href: "/ai-background-remover/" },
+  { slug: "ai-object-remover", href: "/ai-object-remover/" },
+  { slug: "ai-photo-upscaler", href: "/ai-photo-upscaler/" },
+  { slug: "ai-photo-enhancer", href: "/ai-photo-enhancer/" },
+] as const;
 
-export default function ToolPageShell({
+export default async function ToolPageShell({
+  locale = "en",
   copy,
   workbench,
 }: {
+  locale?: string;
   copy: ToolPageCopy;
   workbench: React.ReactNode;
 }) {
+  const safeLocale = normalizeLocale(locale);
+  const t = await getTranslations({ locale: safeLocale, namespace: "toolShell" });
   const baseUrl = BASE_URL.replace(/\/+$/, "");
-  const pageUrl = `${baseUrl}/${copy.slug}/`;
+  const homeUrl = buildCanonical(safeLocale, "");
+  const pageUrl = buildCanonical(safeLocale, `/${copy.slug}`);
 
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: `${baseUrl}/` },
+      { "@type": "ListItem", position: 1, name: t("home"), item: homeUrl },
       { "@type": "ListItem", position: 2, name: copy.hero.h1, item: pageUrl },
     ],
   };
@@ -118,7 +125,12 @@ export default function ToolPageShell({
     provider: { "@type": "Organization", name: SITE_NAME, url: `${baseUrl}/` },
   };
 
-  const related = ALL_TOOLS.filter((t) => !t.href.includes(copy.slug));
+  const related = ALL_TOOL_SLUGS.filter((item) => item.slug !== copy.slug).map(
+    (item) => ({
+      href: localizePath(safeLocale, item.href),
+      label: t(`toolNames.${item.slug}`),
+    }),
+  );
 
   return (
     <div className="bg-[#050505] text-[#f5f2eb]">
@@ -142,11 +154,17 @@ export default function ToolPageShell({
             aria-label="Breadcrumb"
             className="mb-5 flex items-center gap-1.5 text-xs text-[#9e9990]"
           >
-            <Link href="/" className="hover:text-white transition">
-              <span>Affinity Studio</span>
+            <Link
+              href={localizePath(safeLocale, "/")}
+              className="transition hover:text-white"
+            >
+              <span>{t("brand")}</span>
             </Link>
-            <ChevronRight className="size-3.5" aria-hidden="true" />
-            <span className="text-[#a7f175] font-medium">{copy.hero.h1}</span>
+            <ChevronRight
+              className="size-3.5 rtl:rotate-180"
+              aria-hidden="true"
+            />
+            <span className="font-medium text-[#a7f175]">{copy.hero.h1}</span>
           </nav>
 
           <div className="mx-auto max-w-4xl text-center">
@@ -236,7 +254,7 @@ export default function ToolPageShell({
       <section className="border-b border-white/[0.08] bg-[#141312] py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
-            <span>Step-by-Step Workflow</span>
+            <span>{t("stepWorkflow")}</span>
           </p>
           <h2 className="mt-2 font-serif text-3xl font-bold text-white sm:text-4xl">
             <span>{copy.steps.title}</span>
@@ -281,7 +299,7 @@ export default function ToolPageShell({
               {copy.whySection.items.map((item) => (
                 <div
                   key={item.title}
-                  className="border-l-2 border-[#a7f175]/55 pl-5"
+                  className="border-s-2 border-[#a7f175]/55 ps-5"
                 >
                   <h3 className="font-serif text-lg font-bold text-white">
                     <span>{item.title}</span>
@@ -338,7 +356,7 @@ export default function ToolPageShell({
             <aside className="rounded-2xl border border-[#a7f175]/30 bg-[#191f14] p-6">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#a7f175]">
                 <Info className="size-4" aria-hidden="true" />
-                <span>Studio Craft Note</span>
+                <span>{t("studioCraftNote")}</span>
               </div>
               <h3 className="mt-2.5 font-serif text-xl font-bold text-white">
                 <span>{copy.callout.title}</span>
@@ -351,7 +369,7 @@ export default function ToolPageShell({
             <aside className="rounded-2xl border border-dashed border-white/25 bg-[#0b0a09] p-6">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#fbbf24]">
                 <ShieldAlert className="size-4" aria-hidden="true" />
-                <span>Honest Scope & Limits</span>
+                <span>{t("honestScope")}</span>
               </div>
               <h3 className="mt-2.5 font-serif text-xl font-bold text-white">
                 <span>{copy.limits.title}</span>
@@ -390,7 +408,7 @@ export default function ToolPageShell({
                 <div>
                   <div
                     className="flex items-center gap-1 text-[#a7f175]"
-                    aria-label="5 out of 5 stars"
+                    aria-label={t("starsAria")}
                   >
                     {[0, 1, 2, 3, 4].map((starIdx) => (
                       <Star
@@ -425,7 +443,7 @@ export default function ToolPageShell({
       <section className="bg-[#050505] py-16">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-serif text-3xl font-bold text-white">
-            <span>Frequently Asked Questions</span>
+            <span>{t("faqTitle")}</span>
           </h2>
           <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
             {copy.faq.map((f) => (
@@ -447,21 +465,21 @@ export default function ToolPageShell({
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
               <div>
                 <h2 className="font-serif text-2xl font-bold text-white">
-                  <span>Continue inside Affinity Studio</span>
+                  <span>{t("continueTitle")}</span>
                 </h2>
                 <p className="mt-1 text-sm text-[#aba69d]">
-                  <span>
-                    Switch smoothly between our browser AI photo tools without
-                    leaving your session.
-                  </span>
+                  <span>{t("continueSubtitle")}</span>
                 </p>
               </div>
               <Link
-                href="/#studio"
+                href={localizePath(safeLocale, "/#studio")}
                 className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-[#a7f175] px-4 py-2.5 text-sm font-bold text-[#0b0e09] hover:bg-[#baf690]"
               >
-                <span>Open Full Workbench</span>
-                <ArrowRight className="size-4" aria-hidden="true" />
+                <span>{t("openFullWorkbench")}</span>
+                <ArrowRight
+                  className="size-4 rtl:rotate-180"
+                  aria-hidden="true"
+                />
               </Link>
             </div>
             <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
@@ -472,7 +490,10 @@ export default function ToolPageShell({
                   className="flex items-center justify-between rounded-xl border border-white/10 bg-[#0b0a09] px-4 py-3 text-sm font-semibold text-[#e5e0d8] transition hover:border-[#a7f175]/50 hover:text-[#a7f175]"
                 >
                   <span>{tool.label}</span>
-                  <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
+                  <ArrowRight
+                    className="size-4 shrink-0 rtl:rotate-180"
+                    aria-hidden="true"
+                  />
                 </Link>
               ))}
             </div>

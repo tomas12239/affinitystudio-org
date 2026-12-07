@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Informativa sui cookie — Controlli Privacy AffinityStudio",
+    "description": "Scopri i cookie essenziali di autenticazione, le preferenze salvate e i cookie analitici facoltativi utilizzati da AffinityStudio e come gestire il consenso."
+  },
+  "h1": "Informativa sui cookie",
+  "intro": "Questa Informativa sui cookie spiega come AffinityStudio (https://www.affinitystudio.org) utilizza cookie e archiviazione locale del browser per mantenere sicure le sessioni di accesso, ricordare le preferenze dello studio e rispettare le scelte regionali di consenso.",
+  "glance": [
+    {
+      "label": "Cookie essenziali",
+      "value": "Necessari per accesso Google OAuth, protezione CSRF e checkout sicuro."
+    },
+    {
+      "label": "Archiviazione preferenze",
+      "value": "Ricorda la modalità studio, il consenso espresso e il recupero delle bozze."
+    },
+    {
+      "label": "Analitica facoltativa",
+      "value": "Disattivata per i visitatori SEE/Regno Unito fino al consenso esplicito."
+    },
+    {
+      "label": "Il tuo controllo",
+      "value": "Aggiorna le scelte in ogni momento su /cookie-settings/ o nel browser."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Cookie strettamente necessari",
+      "paragraphs": [
+        "I cookie essenziali supportano le funzioni fondamentali di sicurezza e account — inclusi token di sessione NextAuth crittografati, verifica CSRF, continuità del checkout e prevenzione degli abusi sui crediti prova. Poiché senza di essi l'editor non può autenticare le sessioni né prevenire richieste contraffatte, questi cookie restano sempre attivi quando accedi o utilizzi le funzioni a pagamento."
+      ]
+    },
+    {
+      "heading": "2. Archiviazione delle preferenze dello studio",
+      "paragraphs": [
+        "Utilizziamo cookie leggeri e chiavi localStorage per memorizzare la tua scelta sul consenso cookie, conservare eventuali bozze di prompt durante il reindirizzamento di accesso e mantenere coerenti le preferenze dell'interfaccia tra i ricaricamenti di pagina."
+      ]
+    },
+    {
+      "heading": "3. Cookie analitici facoltativi",
+      "paragraphs": [
+        "Quando configurati e autorizzati, i dati analitici aggregati ci aiutano a individuare gli strumenti che caricano lentamente o presentano errori. Per i visitatori dello Spazio Economico Europeo e del Regno Unito gli script analitici facoltativi non vengono mai caricati senza un consenso esplicito."
+      ]
+    },
+    {
+      "heading": "4. Come gestire le preferenze sui cookie",
+      "paragraphs": [
+        "Puoi modificare o revocare il consenso ai cookie facoltativi in qualsiasi momento dalla pagina Impostazioni cookie (/cookie-settings/), oppure cancellare i cookie direttamente dalle impostazioni sulla privacy del tuo browser. Per domande sulla privacy scrivi a support@affinitystudio.org."
+      ]
+    }
+  ]
+}

@@ -708,7 +708,11 @@
       }
     ],
     "paywall_title": "Out of cloud credits — pick an annual studio tier for 50% savings.",
-    "payment": {}
+    "payment": {},
+    "plans_badge": "Affinity Studio Plans",
+    "opening_checkout": "Opening checkout…",
+    "continue_to_checkout": "Continue to Checkout",
+    "checkout_activating": "Card checkout is being activated for AffinityStudio. Your free starter AI credits are ready to use right now."
   },
   "faq": {
     "title": "Affinity Studio AI Photo Editor FAQ",
@@ -1388,6 +1392,79 @@
       "disclaimer": "Independent web studio: AffinityStudio (affinitystudio.org) is not affiliated with, endorsed by, or sponsored by Serif (Europe) Ltd. or Canva Pty Ltd.",
       "email": "support@affinitystudio.org",
       "copyright": "© 2026 AffinityStudio (affinitystudio.org). All rights reserved."
+    },
+    "h1Accent": "AI Photo Editor",
+    "studioTabs": {
+      "image": "AI Photo Editor",
+      "canvas": "Pixel Lab",
+      "background": "Remove BG",
+      "watermark": "Erase Object",
+      "upscale": "4K Upscale",
+      "freeImage": "Free AI Studio"
+    },
+    "quickPromptsLabel": "Studio presets:",
+    "quickPrompts": [
+      {
+        "label": "Studio rim light",
+        "prompt": "Balance shadows with crisp directional studio rim lighting while preserving natural skin texture, clothing details, and authentic camera grain"
+      },
+      {
+        "label": "Travertine product plinth",
+        "prompt": "Place the product on a clean warm travertine stone surface against a calm neutral studio wall with realistic soft contact shadows"
+      },
+      {
+        "label": "Erase cables & clutter",
+        "prompt": "Remove stray cables, signs, and background clutter seamlessly while preserving architectural perspective and daylight shadows"
+      },
+      {
+        "label": "Neutral white balance",
+        "prompt": "Neutralize harsh yellow indoor cast, recover crisp shadow detail, and refine micro-contrast cleanly without artificial HDR halos"
+      }
+    ],
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "openTool": "Open tool",
+    "starsAria": "5 out of 5 stars",
+    "pricingPreview": {
+      "eyebrow": "Transparent Studio Plans",
+      "title": "Start free in Affinity Studio, scale credits when needed",
+      "subtitle": "Run browser Pixel Lab locally with zero credit spend, or pick a monthly subscription or non-expiring credit pack for cloud AI retouching and 4K upscaling.",
+      "starter": {
+        "badge": "Free Browser Darkroom",
+        "title": "Starter Access",
+        "price": "$0",
+        "unit": "/ local tools",
+        "features": [
+          "Unlimited client-side Pixel Lab grading & PNG exports",
+          "Starter account credits on Google sign-in",
+          "Zero desktop installation required"
+        ],
+        "cta": "Open Free Pixel Lab"
+      },
+      "pro": {
+        "badge": "Most Popular · Save 50% Yearly",
+        "title": "Pro Darkroom",
+        "price": "$9.95",
+        "unit": "/ mo billed annually",
+        "features": [
+          "12,000 annual AI photo editor & retouch credits",
+          "Priority alpha cutouts, object erasure & 4K upscale",
+          "Watermark-free commercial exports · cancel anytime"
+        ],
+        "cta": "Compare All Studio Plans"
+      },
+      "packs": {
+        "badge": "Pay-As-You-Go Top-Ups",
+        "title": "One-Time Credit Packs",
+        "price": "$4.99",
+        "unit": "starter pack · no renewal",
+        "features": [
+          "Non-expiring credits from 150 to 5,000 per pack",
+          "Works across every Affinity Studio AI tool",
+          "Single secure checkout with zero recurring billing"
+        ],
+        "cta": "View Credit Packs"
+      }
     }
   },
   "mobile_starter_pricing_modal": {
@@ -1430,5 +1507,101 @@
     "credits_label": "Available credits",
     "other_payment_methods": "Other payment methods",
     "included_title": "What's included"
+  },
+  "affinityNav": {
+    "primaryNavLabel": "Primary navigation",
+    "studioTools": "Studio Tools",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact",
+    "openStudio": "Open Studio",
+    "openStudioWorkbench": "Open Studio Workbench",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "tools": {
+      "bgLabel": "AI Background Remover",
+      "bgDesc": "Clean alpha PNG cutouts for portraits & products",
+      "objLabel": "AI Object Remover",
+      "objDesc": "Erase wires, clutter, blemishes & draft marks",
+      "upLabel": "AI Photo Upscaler",
+      "upDesc": "2x–4x super-resolution clarity for web & print",
+      "enhLabel": "AI Photo Enhancer",
+      "enhDesc": "Prompt-guided lighting, color & tone recovery"
+    }
+  },
+  "affinityFooter": {
+    "tagline": "Independent browser-based AI photo editor for prompt retouching, pixel color grading, alpha cutouts, object erasure, and 4K super-resolution exports.",
+    "independence": "Independent web service: AffinityStudio (affinitystudio.org) is not affiliated with, endorsed by, or sponsored by Serif (Europe) Ltd. or Canva Pty Ltd.",
+    "colTools": "Studio Tools",
+    "colPlatform": "Platform",
+    "colLegal": "Legal & Trust",
+    "aiPhotoEditor": "AI Photo Editor",
+    "pricingCreditPacks": "Pricing & Credit Packs",
+    "aboutAffinityStudio": "About AffinityStudio",
+    "contactSupport": "Contact Support",
+    "cookieSettings": "Cookie Settings",
+    "copyright": "© 2026 AffinityStudio (www.affinitystudio.org). All rights reserved.",
+    "supportLine": "Browser AI Photo Editor · Support: support@affinitystudio.org"
+  },
+  "toolShell": {
+    "home": "Home",
+    "brand": "Affinity Studio",
+    "stepWorkflow": "Step-by-Step Workflow",
+    "studioCraftNote": "Studio Craft Note",
+    "honestScope": "Honest Scope & Limits",
+    "faqTitle": "Frequently Asked Questions",
+    "continueTitle": "Continue inside Affinity Studio",
+    "continueSubtitle": "Switch smoothly between our browser AI photo tools without leaving your session.",
+    "openFullWorkbench": "Open Full Workbench",
+    "starsAria": "5 out of 5 stars",
+    "toolNames": {
+      "ai-background-remover": "AI Background Remover",
+      "ai-object-remover": "AI Object Remover",
+      "ai-photo-upscaler": "AI Photo Upscaler",
+      "ai-photo-enhancer": "AI Photo Enhancer"
+    }
+  },
+  "pixelLab": {
+    "badge": "Pixel Darkroom · 0-Credit",
+    "reset": "Reset",
+    "histogram": "Live RGB Histogram",
+    "presets": {
+      "neutralRaw": "Neutral Raw",
+      "obsidianEditorial": "Obsidian Editorial",
+      "warmDaylight": "Warm Daylight",
+      "monochromeFilm": "Monochrome Film",
+      "coolArchitectural": "Cool Architectural",
+      "softPortrait": "Soft Portrait"
+    },
+    "sliders": {
+      "exposure": "Exposure",
+      "contrast": "Contrast",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "clarity": "Clarity",
+      "saturation": "Saturation",
+      "warmth": "Color Temp",
+      "tint": "Tint",
+      "vignette": "Vignette",
+      "grain": "Film Grain"
+    },
+    "transformCrop": "Transform & Crop",
+    "originalRatio": "Original",
+    "quality": "Quality",
+    "uploadPhoto": "Upload Photo",
+    "exportLabel": "Export {format}",
+    "sendToAi": "Continue with AI Prompt Retouch",
+    "sampleFrames": "Sample frames:",
+    "samples": {
+      "portrait": "Studio Portrait",
+      "product": "Espresso Product",
+      "architecture": "Concrete Arch"
+    },
+    "splitCurtain": "Split Curtain",
+    "viewingOriginal": "Viewing Original",
+    "holdOriginal": "Hold Original",
+    "originalBadge": "Original",
+    "gradedBadge": "Graded",
+    "footerNote": "Non-destructive browser darkroom with live histogram, split curtain, crop & multi-format export — zero cloud upload."
   }
 }

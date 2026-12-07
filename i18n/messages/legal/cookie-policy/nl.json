@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Cookiebeleid — AffinityStudio Privacy-instellingen",
+    "description": "Lees welke noodzakelijke authenticatie-, voorkeurs- en optionele analytische cookies AffinityStudio gebruikt en hoe je jouw toestemming beheert."
+  },
+  "h1": "Cookiebeleid",
+  "intro": "Dit Cookiebeleid legt uit hoe AffinityStudio (https://www.affinitystudio.org) cookies en lokale browseropslag gebruikt om inlogsessies veilig te houden, werkruimtevoorkeuren te onthouden en regionale toestemmingskeuzes te respecteren.",
+  "glance": [
+    {
+      "label": "Noodzakelijke cookies",
+      "value": "Vereist voor Google OAuth-inloggen, CSRF-beveiliging en veilig afrekenen."
+    },
+    {
+      "label": "Voorkeursopslag",
+      "value": "Onthoudt je studiomodus, cookietoestemming en conceptteksten."
+    },
+    {
+      "label": "Optionele statistieken",
+      "value": "Standaard uit voor bezoekers uit de EER/VK totdat je actief toestemming geeft."
+    },
+    {
+      "label": "Jouw regie",
+      "value": "Pas voorkeuren altijd aan op /cookie-settings/ of in je browserinstellingen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Strikt noodzakelijke cookies",
+      "paragraphs": [
+        "Noodzakelijke cookies ondersteunen essentiële beveiligings- en accountfuncties, waaronder versleutelde NextAuth-sessietokens, CSRF-verificatiecookies, continuïteit tijdens het afrekenen en preventie van proefmisbruik. Omdat de editor zonder deze cookies geen sessies kan authenticeren of vervalste verzoeken kan tegenhouden, blijven ze actief wanneer je inlogt of betaalde functies gebruikt."
+      ]
+    },
+    {
+      "heading": "2. Opslag van werkruimtevoorkeuren",
+      "paragraphs": [
+        "Wij gebruiken lichte browsercookies en localStorage om je cookietoestemming te onthouden, onvoltooide promptconcepten te bewaren tijdens inlog-redirects en interfacevoorkeuren gelijk te houden bij het herladen van pagina's."
+      ]
+    },
+    {
+      "heading": "3. Optionele analytische cookies",
+      "paragraphs": [
+        "Wanneer deze zijn ingesteld en je toestemming hebt gegeven, helpen geaggregeerde statistieken ons te zien welke fototools traag laden of fouten geven. Bij bezoekers uit de Europese Economische Ruimte en het Verenigd Koninkrijk worden optionele analysescripts nooit geladen zonder expliciete toestemming."
+      ]
+    },
+    {
+      "heading": "4. Je cookievoorkeuren beheren",
+      "paragraphs": [
+        "Je kunt je toestemming voor optionele cookies op elk moment wijzigen of intrekken op onze pagina Cookie-instellingen (/cookie-settings/), of cookies rechtstreeks wissen via de privacy-instellingen van je browser. Voor privacyvragen kun je mailen naar support@affinitystudio.org."
+      ]
+    }
+  ]
+}

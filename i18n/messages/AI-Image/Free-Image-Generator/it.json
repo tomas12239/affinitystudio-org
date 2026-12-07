@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "Generatore ed Editor Immagini IA Gratis Senza Registrazione",
+    "description": "Genera e modifica immagini con l'IA online gratis. Nessuna registrazione, nessun login e nessun pagamento. Prova prompt, ritocca foto, scegli formato e scarica subito.",
+    "keywords": "generatore immagini IA gratis, editor foto IA online gratis, generatore immagini IA senza login, testo in immagine gratis, creare immagini IA online"
+  },
+  "nav": {
+    "title": "Generatore Immagini IA Gratis",
+    "short_title": "Immagini IA Gratis",
+    "standard_title": "Immagini IA"
+  },
+  "generator": {
+    "badge": "Immagini IA Gratis",
+    "hero_title": "Generatore ed Editor Immagini IA Gratis Senza Registrazione",
+    "description": "Crea immagini IA gratuite all'istante, senza iscrizione né pagamenti.",
+    "panel_title": "Testo in Immagine",
+    "panel_description": "Da prompt a immagine con modelli di riserva.",
+    "model_label": "Modello",
+    "model_placeholder": "Seleziona un modello",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Descrivi l'immagine che vuoi generare...",
+    "aspect_ratio_label": "Proporzioni",
+    "aspect_ratios": {
+      "1_1": "Quadrato (1:1)",
+      "9_16": "Verticale (9:16)",
+      "16_9": "Orizzontale (16:9)"
+    },
+    "fixed_ratio_note": "Questo modello utilizza una dimensione di output fissa.",
+    "generate_button": "Genera immagine",
+    "generating_button": "Generazione...",
+    "success": "Immagine generata con successo!",
+    "result_title": "La tua immagine generata",
+    "model_used": "Generata con {model}",
+    "result_loading_title": "Generazione immagine in corso...",
+    "result_loading": "Il modello gratuito può richiedere un breve avvio o una breve attesa in coda nelle ore di punta.",
+    "hf": {
+      "guest_status": "GPU Ospite · 2 min/giorno",
+      "guest_summary": "Collega Hugging Face per avere più tempo GPU giornaliero e maggiore priorità in coda.",
+      "failure_connect_prompt": "Collega Hugging Face per continuare a generare usando la tua quota GPU.",
+      "connected_as": "HF connesso · @{username}",
+      "connected_summary": "La tua quota GPU Hugging Face e la priorità in coda sono attive.",
+      "connect_button": "Collega HF",
+      "connected_button": "HF Connesso",
+      "connecting": "Connessione...",
+      "disconnect": "Disconnetti",
+      "loading_connected": "Utilizzo della tua quota GPU Hugging Face",
+      "loading_guest": "Utilizzo accesso GPU ospite Hugging Face",
+      "connected_success": "Hugging Face collegato correttamente.",
+      "disconnected_success": "Hugging Face disconnesso.",
+      "connection_failed": "Impossibile collegare Hugging Face. Riprova.",
+      "popup_blocked": "Consenti i pop-up per collegare il tuo account Hugging Face.",
+      "not_configured": "Il collegamento a Hugging Face non è ancora configurato."
+    },
+    "download": "Scarica",
+    "new_image": "Nuova immagine",
+    "errors": {
+      "prompt_required": "Inserisci un prompt.",
+      "prompt_too_long": "Accorcia il tuo prompt.",
+      "generation_failed": "Generazione non riuscita. Cambia modello e riprova.",
+      "quota": "Capacità gratuita esaurita al momento. Riprova più tardi.",
+      "busy": "I modelli sono occupati. Cambia modello o riprova tra poco.",
+      "nsfw": "Modifica il prompt e riprova.",
+      "timeout": "Il modello si sta avviando. Riprova tra poco o cambia modello.",
+      "network": "Connessione interrotta. Controlla la rete e riprova.",
+      "model_unavailable": "Questo modello è cambiato. Selezionane un altro.",
+      "image_parse": "Impossibile leggere l'immagine. Ricaricala o cambia modello.",
+      "download_failed": "Download non riuscito. Riprova.",
+      "image_required": "Carica un'immagine da modificare.",
+      "image_type": "Usa file PNG, JPG o WebP.",
+      "image_too_large": "L'immagine deve essere inferiore a 8 MB.",
+      "hf_connection_expired": "La connessione a Hugging Face è scaduta. Ricollega HF e riprova.",
+      "hf_quota_exhausted": "La tua quota GPU Hugging Face è esaurita per ora. Attendi il ripristino o continua come ospite.",
+      "daily_limit_exceeded": "Le 10 generazioni gratuite di oggi sono terminate. Passa a un piano per continuare."
+    },
+    "tabs": {
+      "text_to_image": "Testo in Immagine",
+      "ai_image_editor": "Editor Immagini IA"
+    },
+    "editor_panel_description": "Carica una foto e indica all'IA quali modifiche applicare.",
+    "editor_image_label": "Immagine di riferimento",
+    "editor_image_upload_text": "Clicca per caricare un'immagine da modificare",
+    "editor_prompt_placeholder": "Descrivi la modifica, lo stile o il ritocco desiderato...",
+    "editor_hint": "Usa la scheda editor per ritocchi rapidi da prompt, prove di stile e piccole correzioni senza login.",
+    "editor_button": "Genera immagine",
+    "image_formats": "PNG, JPG o WEBP, fino a 8 MB"
+  },
+  "how_it_works": {
+    "title": "Come usare il Generatore di Immagini IA Gratis",
+    "description": "Scrivi un prompt, scegli le proporzioni e crea un'immagine IA in pochi secondi.",
+    "steps": {
+      "prompt": {
+        "title": "Scrivi il tuo prompt",
+        "description": "Descrivi all'IA cosa vuoi ottenere, indicando soggetto, stile, atmosfera e dettagli principali."
+      },
+      "generate": {
+        "title": "Scegli il formato e genera",
+        "description": "Seleziona quadrato, verticale o orizzontale. Premi Genera e il modello gratuito crea la tua immagine."
+      },
+      "download": {
+        "title": "Scarica il risultato",
+        "description": "Valuta il risultato, scarica l'immagine oppure varia il prompt per provare una nuova versione."
+      }
+    }
+  },
+  "features": {
+    "title": "Perché usare questo Generatore Immagini IA Gratis",
+    "description": "Crea immagini IA da testo in pochi secondi — senza login, senza pagamenti e senza barriere.",
+    "features": {
+      "no_account": {
+        "title": "Nessun login richiesto",
+        "description": "Inizia subito a creare. Nessuna email, nessuna password e nessuna carta richiesta."
+      },
+      "multi_model": {
+        "title": "Più modelli sempre pronti",
+        "description": "Se un percorso gratuito è saturo, il generatore passa automaticamente a un altro per non farti fermare."
+      },
+      "fast_previews": {
+        "title": "Prove visive immediate",
+        "description": "Sperimenta rapidamente soggetti, stili e palette di colore fino a trovare l'immagine che avevi in mente."
+      },
+      "aspect_ratios": {
+        "title": "Proporzioni pronte all'uso",
+        "description": "Genera immagini quadrate, verticali o orizzontali in base al canale su cui devi pubblicarle."
+      }
+    }
+  },
+  "cta": {
+    "title": "Cerchi uno spazio creativo ancora più stabile?",
+    "description": "Per cronologia salvata, modelli avanzati e un flusso di fotoritocco completo, prova AffinityStudio.",
+    "button": "Apri AffinityStudio"
+  },
+  "faq": {
+    "title": "Domande frequenti sul Generatore Immagini IA Gratis",
+    "description": "Risposte rapide su come usare il generatore immagini IA gratuito senza accedere.",
+    "cta_title": "Pronto a generare un'immagine?",
+    "cta_description": "Inserisci un prompt, scegli il formato e crea subito un'immagine gratis.",
+    "cta_button": "Genera immagine",
+    "questions": [
+      {
+        "question": "Questo generatore di immagini IA è davvero gratuito?",
+        "answer": "Sì, completamente gratuito. Apri la pagina, scrivi un prompt e avvia subito la creazione senza login né pagamenti obbligatori."
+      },
+      {
+        "question": "Devo creare un account?",
+        "answer": "Assolutamente no. Basta scrivere un prompt e avviare la generazione — niente email, niente password e nessun account."
+      },
+      {
+        "question": "Posso modificare una fotografia già esistente?",
+        "answer": "Certamente. Passa alla scheda Editor Immagini IA, carica una foto PNG, JPG o WEBP e descrivi cosa desideri cambiare."
+      },
+      {
+        "question": "Perché la generazione della mia immagine non è riuscita?",
+        "answer": "I modelli gratuiti possono essere molto richiesti nelle ore di punta, oppure il prompt può aver attivato i filtri di sicurezza: prova a riformularlo o cambiare modello."
+      },
+      {
+        "question": "Cosa conviene scrivere nel prompt?",
+        "answer": "Descrivi con precisione l'immagine che desideri: soggetto, stile fotografico o illustrativo, illuminazione, colori e dettagli chiave per ottenere il risultato migliore."
+      }
+    ]
+  }
+}

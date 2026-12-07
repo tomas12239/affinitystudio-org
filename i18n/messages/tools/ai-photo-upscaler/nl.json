@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "AI Foto Upscaler 4K — Foto Vergroten Zonder Kwaliteitsverlies | AffinityStudio",
+    "description": "Foto vergroten 4K AI (2× tot 4×) zonder onscherpe randen met AffinityStudio online. Verscherp lage resolutie foto's voor webshops, banners en drukwerk."
+  },
+  "hero": {
+    "badge": "Super-Resolution 4K Engine",
+    "h1": "Affinity Studio — AI Foto Upscaler 4K Online",
+    "subtitle": "Vergroot gecomprimeerde webminiaturen, krappe portretuitsneden en productmacro's naar 4K-scherpte met behoud van strakke randen, leesbare tekst en echte fototextuur."
+  },
+  "beforeAfter": {
+    "eyebrow": "Echte 4K-upscalingresultaten",
+    "title": "Bekijk echte Voor & Na-resultaten van Affinity Studio 4K Foto Upscaler",
+    "subtitle": "Sleep de schuif om sterk gecomprimeerde beelden met lage resolutie te vergelijken met 4K-detailherstel bij horlogestaal, portretten en keramiek.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "4× Commerciële Macro",
+        "beforeLabel": "Lage resolutie",
+        "afterLabel": "4K vergroot",
+        "title": "Herstel van chronograafwijzerplaat & geborsteld staal",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Reconstrueert vlijmscherpe gegraveerde cijfers, geborsteld titanium en lederstiksels uit een blokkerige uitsnede van 200 px."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Portretscherpte",
+        "beforeLabel": "Zachte uitsnede",
+        "afterLabel": "4K vergroot",
+        "title": "Lichtpuntjes in de ogen, wimpers & visgraatwol",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Verscherpt oogdetail, losse wimpers en geweven wol zonder de huid glad te strijken tot een kunstmatig wasachtig oppervlak."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Textuur & Drukwerk",
+        "beforeLabel": "Gecomprimeerde JPEG",
+        "afterLabel": "4K vergroot",
+        "title": "Gespikkeld aardewerkglazuur & ruwe linnenweving",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "Verwijdert JPEG-compressieruis en herstelt fijne spikkels in keramiek en geweven linnendraad voor haarscherpe webshopzoom."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Wie deze tool gebruikt",
+    "title": "Wie gebruikt Affinity Studio voor foto vergroten 4K AI",
+    "subtitle": "Gemaakt voor teams die kleine, gecomprimeerde of krap uitgesneden foto's aangeleverd krijgen en onder tijdsdruk haarscherpe high-DPI-beelden moeten publiceren.",
+    "personas": [
+      {
+        "badge": "Merchandising",
+        "title": "E-commerce- & marktplaatsmanagers",
+        "description": "Catalogusteams die kleine leveranciersminiaturen opschalen naar zoomklare productfoto's boven 2000 px voor Amazon, bol.com en Shopify.",
+        "outcome": "Voorkomt afkeuring door wazige zoomfoto's in bestaande catalogi"
+      },
+      {
+        "badge": "Drukwerk & Redactie",
+        "title": "Grafisch ontwerpers & drukwerkstudio's",
+        "description": "Vormgevers die tijdschriftspreads, posters en verpakkingsmockups voorbereiden uit krappe uitsneden of 1K-conceptbeelden.",
+        "outcome": "Levert drukklare microtextuur zonder witte verscherpingsranden"
+      },
+      {
+        "badge": "AI-workflows",
+        "title": "AI Art Directors & conceptmakers",
+        "description": "Ontwerpers die 1K AI-productscènes en hero-beelden vergroten naar 4K-webbanners met behoud van tekstscherpte en korrel.",
+        "outcome": "Zet snelle 1K-schetsen om in scherpe retina-webbanners"
+      },
+      {
+        "badge": "Archief",
+        "title": "Fotografen & familiearchieven",
+        "description": "Fotografen die verre telelens-uitsneden redden en families die kleine ingescande of via chat verstuurde foto's verscherpen vóór het inlijsten.",
+        "outcome": "Herstelt leesbare randen met behoud van natuurlijke korrel"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Foto vergroten zonder kwaliteitsverlies in drie stappen",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload een kleine, uitgesneden of gecomprimeerde foto",
+        "description": "Sleep je JPG-, PNG- of WebP-bestand in de upscaler hierboven. Werkt bijzonder sterk op beelden van 400 px tot 1200 px voor retinaschermen."
+      },
+      {
+        "number": "02",
+        "title": "Start Super-Resolution detailherstel",
+        "description": "De AI-upscaler verwijdert eerst JPEG-blokjes en bouwt daarna scherp microcontrast terug in textiel, lenzen, metaal en gezichtsdetails."
+      },
+      {
+        "number": "03",
+        "title": "Controleer op 100% en download in 4K",
+        "description": "Beoordeel de randen op fijne details en download een schoon hoge-resolutiebestand voor webshops, banners of drukwerk."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Waarom Affinity Studio",
+    "title": "Waarom kiezen voor Affinity Studio om foto's te vergroten naar 4K",
+    "intro": "Standaard bicubisch schalen rekt wazige pixels alleen maar uit, terwijl agressieve verscherpingsapps plastic huid en harde randen veroorzaken. Affinity Studio herstelt geloofwaardige fototextuur.",
+    "items": [
+      {
+        "title": "Verwijdert JPEG-compressie vóór het vergroten",
+        "description": "Wist eerst blokkerige chat-artefacten zodat compressieruis nooit wordt uitvergroot in je uiteindelijke 4K-export."
+      },
+      {
+        "title": "Natuurlijke huid- en textielweergave",
+        "description": "Behoudt echte huidporiën, geweven visgraatwol en keramiekspikkels zonder alles glad te strijken."
+      },
+      {
+        "title": "2× tot 4× vergroten in elke browser",
+        "description": "Draai cloud-GPU super-resolution direct vanaf je laptop of tablet zonder eigen VRAM of desktopinstallatie."
+      },
+      {
+        "title": "Sluit naadloos aan op vrijstaand maken en retouche",
+        "description": "Vergroot kleine productfoto's eerst naar 4K en schakel in dezelfde studio direct door naar Achtergrond Verwijderen of Foto Verbeteren."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "AI Super-Resolution vs. standaard bicubisch vergroten",
+    "leftTitle": "AffinityStudio AI Upscaler",
+    "leftPoints": [
+      "Verwijdert JPEG-compressieblokken vóór het heropbouwen van scherpe randen",
+      "Behoudt stofstructuur, haarlokken en metaalglans natuurlijk",
+      "Draait direct in de browser met onmiddellijke vergelijking",
+      "Ideaal voor 2×–4× opschaling van foto's en 3D-renders"
+    ],
+    "rightTitle": "Standaard bicubisch schalen",
+    "rightPoints": [
+      "Rekt bestaande onscherpte uit en vergroot compressieartefacten mee",
+      "Geeft gekartelde diagonalen en wazige tekstcontouren",
+      "Vereist handmatig onscherp maskeren dat witte halo's toevoegt",
+      "Alleen bruikbaar bij kleine aanpassingen onder 15%"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Gebruikersreviews",
+    "title": "Wat makers zeggen over onze 4K AI Foto Upscaler",
+    "subtitle": "Ervaringen van catalogusmanagers, horlogewinkels en art directors met echte productiebeelden.",
+    "items": [
+      {
+        "quote": "Onze horlogeleverancier leverde alleen 600px-miniaturen aan. Affinity Studio bracht de cijfers en het geborstelde metaal scherp genoeg terug voor onze desktop-zoomfunctie.",
+        "author": "Oliver Grant",
+        "role": "Digital Merchandising Lead",
+        "workflow": "4K-catalogus voor luxe horloges"
+      },
+      {
+        "quote": "De meeste AI-upscalers veranderen breiwerk en huid in glimmende CGI. Hier bleven de visgraatwollen jas en lichtpuntjes in de ogen echt fotografisch.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Redactioneel retoucheur",
+        "workflow": "Krappe portretuitsneden herstellen"
+      },
+      {
+        "quote": "Ik gebruik dit elke week om 1K-studioconcepten op te schalen naar strakke 4K-landingsbanners. Geen loeiende laptopventilator en telkens een schone PNG.",
+        "author": "Kenji Takahashi",
+        "role": "Zelfstandig Product Designer",
+        "workflow": "Retina webbanners"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Let op bij zware bewegingsonscherpte",
+    "body": "AI-upscaling werkt op zijn best bij scherpe maar kleine foto's en JPEG-gecomprimeerde beelden. Bij zware camerabeweging of volledig onscherpe gezichten combineer je de upscaler het best met een rustige herstelprompt in AI Foto Verbeteren."
+  },
+  "limits": {
+    "title": "Eerlijke grenzen om rekening mee te houden",
+    "points": [
+      "Super-resolution kan onleesbare microscopische tekst (zoals verre kentekens of bordjes van 4 px) niet betrouwbaar reconstrueren.",
+      "Uitvoerbestanden worden geleverd in standaard sRGB PNG/WebP voor digitale en RGB-drukwerkworkflows."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Hoeveel groter kan Affinity Studio mijn foto maken?",
+      "answer": "Afhankelijk van de startresolutie vergroot je foto's strak met 2× of 4× tot haarscherpe 4K-weergaveformaten."
+    },
+    {
+      "question": "Maakt AI-upscaling huid te glad of onnatuurlijk?",
+      "answer": "Onze verwerking richt zich op het weghalen van compressieruis en scherpere randen in plaats van overmatige gladmaking, zodat natuurlijke korrel en huidstructuur intact blijven."
+    },
+    {
+      "question": "Moet ik de achtergrond vóór of na het vergroten verwijderen?",
+      "answer": "Bij zeer kleine afbeeldingen (< 600 px) kun je beter eerst vergroten, zodat de achtergrondverwijderaar scherpere randen kan volgen."
+    },
+    {
+      "question": "Kan ik oude ingescande familiefoto's vergroten naar 4K?",
+      "answer": "Ja. Scan de foto op de hoogste optische DPI in en gebruik daarna de upscaler of AI Foto Verbeteren om zachte waas en compressieruis op te klaren."
+    }
+  ]
+}

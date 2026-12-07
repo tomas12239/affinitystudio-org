@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Cookie-Richtlinie — AffinityStudio Datenschutzkontrolle",
+    "description": "Erfahren Sie, welche notwendigen Authentifizierungs-, Präferenz- und optionalen Analyse-Cookies AffinityStudio einsetzt und wie Sie Ihre Einwilligung verwalten."
+  },
+  "h1": "Cookie-Richtlinie",
+  "intro": "Diese Cookie-Richtlinie erläutert, wie AffinityStudio (https://www.affinitystudio.org) Cookies und lokalen Browser-Speicher nutzt, um Anmeldesitzungen abzusichern, Arbeitsbereich-Einstellungen zu merken und regionale Einwilligungen zu respektieren.",
+  "glance": [
+    {
+      "label": "Notwendige Cookies",
+      "value": "Erforderlich für Google-OAuth-Anmeldung, CSRF-Schutz und sicheren Checkout."
+    },
+    {
+      "label": "Präferenzspeicher",
+      "value": "Merkt sich Ihren Studio-Modus, Ihre Cookie-Auswahl und Entwürfe."
+    },
+    {
+      "label": "Optionale Analyse",
+      "value": "Für Besucher aus EWR/UK standardmäßig deaktiviert bis zur aktiven Einwilligung."
+    },
+    {
+      "label": "Ihre Kontrolle",
+      "value": "Einstellungen jederzeit unter /cookie-settings/ oder im Browser anpassbar."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Unbedingt erforderliche Cookies",
+      "paragraphs": [
+        "Notwendige Cookies sichern zentrale Sicherheits- und Kontofunktionen – darunter verschlüsselte NextAuth-Sitzungstokens, CSRF-Schutz-Cookies, Checkout-Sitzungen und Schutz vor Test-Credit-Missbrauch. Da der Editor ohne diese Cookies keine Sitzungen authentifizieren kann, bleiben sie bei Anmeldung oder kostenpflichtiger Nutzung aktiv."
+      ]
+    },
+    {
+      "heading": "2. Speicherung von Arbeitsbereich-Präferenzen",
+      "paragraphs": [
+        "Wir nutzen schlanke Browser-Cookies und localStorage-Einträge, um Ihre Cookie-Auswahl zu sichern, unfertige Prompt-Entwürfe über Anmelde-Weiterleitungen hinweg zu erhalten und UI-Einstellungen zwischen Seitenaufrufen konsistent zu halten."
+      ]
+    },
+    {
+      "heading": "3. Optionale Analyse-Cookies",
+      "paragraphs": [
+        "Sofern konfiguriert und von Ihnen erlaubt, helfen aggregierte Nutzungsdaten zu erkennen, welche Werkzeuge langsam laden oder Fehler verursachen. Bei Besuchern aus dem Europäischen Wirtschaftsraum und dem Vereinigten Königreich werden optionale Analyse-Skripte niemals ohne ausdrückliche Zustimmung geladen."
+      ]
+    },
+    {
+      "heading": "4. Verwaltung Ihrer Cookie-Einstellungen",
+      "paragraphs": [
+        "Sie können Ihre optionale Cookie-Einwilligung jederzeit auf unserer Seite „Cookie-Einstellungen“ (/cookie-settings/) anpassen oder widerrufen sowie Cookies direkt im Browser löschen. Datenschutzfragen richten Sie bitte an support@affinitystudio.org."
+      ]
+    }
+  ]
+}

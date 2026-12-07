@@ -1,0 +1,194 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "Supprimer l'arrière-plan IA en ligne — Détourage PNG Transparent | AffinityStudio",
+    "description": "Enlevez le fond d'une image en un clic avec AffinityStudio : détourage photo PNG transparent haute précision pour portraits, cheveux bouclés et produits e-commerce, sans téléchargement."
+  },
+  "hero": {
+    "badge": "Studio de détourage alpha",
+    "h1": "Affinity Studio — Supprimer l'arrière-plan IA en ligne",
+    "subtitle": "Isolez portraits, cheveux bouclés, flacons en verre et produits e-commerce d'un fond chargé en un seul passage, puis exportez un détourage photo PNG transparent directement depuis votre navigateur."
+  },
+  "beforeAfter": {
+    "eyebrow": "Résultats de détourage réels",
+    "title": "Voir de vrais résultats Avant / Après pour supprimer l'arrière-plan IA",
+    "subtitle": "Faites glisser le curseur sur chaque exemple pour vérifier la précision de la transparence alpha sur des baskets, un détourage cheveux bouclés et un flacon en verre ambré.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "Chaussures E-commerce",
+        "beforeLabel": "Établi d'atelier",
+        "afterLabel": "PNG transparent",
+        "title": "Établi encombré vers détourage produit net",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Supprime proprement outils, étagères et mur de briques autour de la maille et de la semelle pour intégrer la basket sur n'importe quelle bannière e-commerce."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Cheveux & Portraits",
+        "beforeLabel": "Rue animée",
+        "afterLabel": "PNG transparent",
+        "title": "Détourage cheveux bouclés sur bokeh chargé",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Préserve les boucles fines en contre-jour et les revers de manteau en laine tout en effaçant proprement l'arrière-plan d'une rue européenne animée."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Verre & Cosmétiques",
+        "beforeLabel": "Comptoir de salle de bain",
+        "afterLabel": "PNG transparent",
+        "title": "Détourage alpha d'un flacon de parfum facetté",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "Sépare en quelques secondes les arêtes nettes du verre et le capot en laiton brossé des miroirs, serviettes et flacons alentour."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Pour qui est cet outil",
+    "title": "Qui utilise Affinity Studio pour supprimer l'arrière-plan IA",
+    "subtitle": "Pensé pour celles et ceux qui produisent des visuels détourés chaque jour sans pouvoir consacrer 15 minutes de tracé plume manuel par photo.",
+    "personas": [
+      {
+        "badge": "E-commerce",
+        "title": "Vendeurs Shopify, Amazon & Etsy",
+        "description": "Commerçants et assistants catalogue qui photographient leurs nouveautés sur une table ou un établi et ont besoin d'un détourage photo produit e-commerce Shopify conforme aux marketplaces.",
+        "outcome": "Des galeries produits uniformes sur fond blanc ou coloré en quelques minutes"
+      },
+      {
+        "badge": "Photographie",
+        "title": "Photographes portraitistes et corporate",
+        "description": "Photographes studio et terrain qui harmonisent des portraits d'équipe pris dans différents bureaux sur un fond unique et cohérent.",
+        "outcome": "Préserve les mèches fines sans halo blanc ni bord crénelé"
+      },
+      {
+        "badge": "Design",
+        "title": "Designers de marque & social media",
+        "description": "Créatifs assemblant miniatures YouTube, carrousels publicitaires, lookbooks et présentations clients qui ont besoin de sujets en PNG transparent immédiatement.",
+        "outcome": "Glissez vos visuels détourés directement dans Figma ou Canva"
+      },
+      {
+        "badge": "Seconde main & Retail",
+        "title": "Revendeurs sneakers, mode & vintage",
+        "description": "Vendeurs indépendants qui photographient chaussures, maroquinerie et pièces de collection chez eux sans louer un cyclorama photo permanent.",
+        "outcome": "Transforme une photo prise à domicile en visuel catalogue soigné"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Comment enlever le fond d'une image en trois étapes",
+    "items": [
+      {
+        "number": "01",
+        "title": "Importez votre photo JPG, PNG ou WebP",
+        "description": "Glissez un visuel produit, un portrait ou un graphisme dans l'outil ci-dessus. Un bon contraste lumineux sur les bords assure un masque alpha encore plus net."
+      },
+      {
+        "number": "02",
+        "title": "Vérifiez les contours cheveux, verre et produits",
+        "description": "Notre moteur de détourage navigateur isole le sujet principal des intérieurs ou décors complexes tout en gardant un adoucissement naturel sur les bords."
+      },
+      {
+        "number": "03",
+        "title": "Téléchargez en PNG transparent ou changez de décor",
+        "description": "Enregistrez un véritable PNG à canal alpha pour vos fiches produits et présentations, ou transférez votre sujet dans Affinity Studio pour composer un nouveau décor studio."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Pourquoi choisir Affinity Studio",
+    "title": "Pourquoi choisir Affinity Studio pour enlever le fond d'une image",
+    "intro": "Les outils de détourage basiques coupent les mèches fines ou laissent une frange blanche autour des vêtements sombres. Affinity Studio associe un détourage alpha de précision à un studio navigateur immédiat.",
+    "items": [
+      {
+        "title": "Véritable fondu alpha sur cheveux et textiles",
+        "description": "Les transitions douces préservent boucles, cols en fourrure et tissus tissés plutôt que de produire un masque binaire crénelé."
+      },
+      {
+        "title": "Zéro filigrane sur les exports transparents",
+        "description": "Téléchargez des fichiers PNG transparents propres, prêts pour vos boutiques en ligne, publicités payantes et dossiers clients."
+      },
+      {
+        "title": "Passage direct à la mise en scène IA",
+        "description": "Poursuivez dans le même onglet si vous souhaitez replacer votre basket ou flacon détouré sur de la pierre, du lin ou un éclairage studio."
+      },
+      {
+        "title": "Sans téléchargement ni plugin lourd",
+        "description": "Fonctionne avec fluidité dans Chrome, Safari, Firefox et Edge sur n'importe quel portable, sans installer une suite lourde de plusieurs gigaoctets."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Détourage IA dans le navigateur vs détourage manuel à la plume",
+    "leftTitle": "Détourage navigateur AffinityStudio",
+    "leftPoints": [
+      "Génère un PNG à canal alpha transparent en quelques secondes",
+      "Traite proprement les cheveux fins et textures douces",
+      "Sans téléchargement de logiciel ni pilote GPU à installer",
+      "Enchaînement immédiat vers le remplacement d'arrière-plan IA"
+    ],
+    "rightTitle": "Tracé vectoriel manuel sur poste fixe",
+    "rightPoints": [
+      "Exige 5 à 20 minutes de tracé de courbes de Bézier par photo",
+      "Pertinent lorsque des tracés vectoriels au pixel près sont imposés en imprimerie",
+      "Requiert une licence de suite bureautique et un poste puissant",
+      "À réserver aux packagings imprimés sur mesure"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Avis utilisateurs",
+    "title": "Ce que les créateurs pensent de notre outil de détourage IA",
+    "subtitle": "Retours terrain de gestionnaires de catalogue, retoucheurs portrait et designers utilisant le détourage navigateur au quotidien.",
+    "items": [
+      {
+        "quote": "Nous avons importé quarante nouveaux coloris de baskets photographiés sur notre établi et obtenu tous nos PNG transparents pour Shopify avant midi. Les bords de semelles étaient rasoir.",
+        "author": "Hannah Lindqvist",
+        "role": "Fondatrice, Nordic Sole Studio",
+        "workflow": "Détourage chaussures e-commerce"
+      },
+      {
+        "quote": "Les cheveux bouclés mettent généralement les outils en ligne en échec. Affinity Studio a conservé les boucles en contre-jour pour placer toute notre équipe à distance sur un fond anthracite uniforme.",
+        "author": "Devon Brooks",
+        "role": "Photographe corporate & marque",
+        "workflow": "Harmonisation portraits d'équipe"
+      },
+      {
+        "quote": "Je monte mes présentations de campagne sur un Chromebook en déplacement. Pouvoir détourer des flacons de parfum en verre sans ouvrir de suite lourde m'a fait gagner deux heures.",
+        "author": "Camila Ortega",
+        "role": "Designer visuelle senior",
+        "workflow": "Présentations de lancement"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Astuce pour les verres et matières translucides",
+    "body": "Le verre transparent et la fumée laissent passer la teinte de l'arrière-plan à travers la matière. Pour un flacon très réfléchissant, photographiez-le d'abord devant un mur gris neutre, détourez la silhouette ici, puis affinez les reflets dans Améliorer une photo IA."
+  },
+  "limits": {
+    "title": "Limites concrètes à garder en tête",
+    "points": [
+      "Le format de sortie est un PNG transparent RVB ; les tracés vectoriels SVG et tracés de détourage TIFF CMJN ne sont pas exportés.",
+      "Les images très petites (< 300 px de large) avec fort flou de bougé peuvent garder des bords mous ; agrandissez-les d'abord en 4K pour un détourage plus net."
+    ]
+  },
+  "faq": [
+    {
+      "question": "L'outil Supprimer l'arrière-plan IA d'Affinity Studio conserve-t-il une vraie transparence ?",
+      "answer": "Oui. Les zones supprimées sont enregistrées avec un véritable canal alpha transparent au format PNG afin de poser votre sujet sur n'importe quelle couleur ou maquette."
+    },
+    {
+      "question": "Puis-je remplacer le fond supprimé par un décor studio personnalisé ?",
+      "answer": "Oui. Basculez sur l'atelier Éditeur Photo IA de la page d'accueil, importez votre sujet et décrivez précisément la surface et l'éclairage souhaités."
+    },
+    {
+      "question": "Un filigrane est-il ajouté sur les images détourées ?",
+      "answer": "Aucun filigrane de marque n'est apposé sur les exports standards de notre outil de suppression d'arrière-plan dans le navigateur."
+    },
+    {
+      "question": "Quelles dimensions d'image donnent le détourage le plus précis ?",
+      "answer": "Les photographies comprises entre 800 px et 4000 px sur le plus grand côté aux formats JPG, PNG ou WebP offrent les silhouettes cheveux et produits les plus nettes."
+    }
+  ]
+}

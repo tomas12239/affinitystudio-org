@@ -36,5 +36,18 @@
     "The page or tool you were using (AI Photo Editor, Background Remover, Object Remover, Upscaler, or Pricing).",
     "For billing questions: your checkout date, plan or credit pack name, and order ID from My Orders.",
     "For visual or upload bugs: file format (JPG/PNG/WebP), approximate file size, and whether you are on desktop or mobile."
-  ]
+  ],
+  "ui": {
+    "breadcrumbHome": "Home",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Contact",
+    "heroImageAlt": "Affinity Studio direct support channels and response SLA",
+    "channelsTitle": "How we route support requests",
+    "quickLinksTitle": "Quick policy & billing references",
+    "quickLinksBody": "Looking for our 7-day refund eligibility window, privacy deletion terms, or subscription pricing tiers? Review the relevant policy directly before writing.",
+    "pricingLink": "Pricing & Credits",
+    "refundLink": "Refund Policy",
+    "privacyLink": "Privacy Policy",
+    "termsLink": "Terms of Service"
+  }
 }

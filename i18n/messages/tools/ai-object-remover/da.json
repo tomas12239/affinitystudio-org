@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Fjern Objekter og Vandmærker fra Billede AI — AffinityStudio",
+    "description": "Fjern elledninger, turister, kabler og forstyrrende objekter fra billede med AI online i AffinityStudio. Kontekstbevidst retouchering i browseren med naturlig struktur."
+  },
+  "hero": {
+    "badge": "Kontekstbevidst AI-inpainting",
+    "h1": "Affinity Studio — Fjern Objekter fra Billede med AI",
+    "subtitle": "Mal over elledninger, forbipasserende turister, trafikkegler, opladerkabler eller rod, og genskab himmel, sten, træårer og naturlige skygger uden synlige spor."
+  },
+  "beforeAfter": {
+    "eyebrow": "Ægte sletteresultater",
+    "title": "Se ægte før- og efterresultater når du fjerner objekter med Affinity Studio",
+    "subtitle": "Træk skyderen hen over hvert billede for at se, hvordan kontekstbevidst AI fjerner forstyrrende elementer og bevarer arkitektur, skygger og trætekstur.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Elledninger & master",
+        "beforeLabel": "Med kabler",
+        "afterLabel": "Rent fjernet",
+        "title": "Fjern elledninger og lysmaster fra kystgader",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Fjerner sammenfiltrede sorte ledninger og master på tværs af en gylden aftenhimmel, mens hvert tegltag og vindue forbliver urørt."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Turister & kegler",
+        "beforeLabel": "Med forstyrrelser",
+        "afterLabel": "Rent fjernet",
+        "title": "Fjern turister og orange trafikkegler i gårdhave",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Fjerner forbipasserende og skarpe orange kegler fra en solbeskinnet kalkstensgård, mens arkitekturens naturlige lysbuer holdes intakte."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Interiør & bordplade",
+        "beforeLabel": "Rodet skrivebord",
+        "afterLabel": "Rent fjernet",
+        "title": "Fjern USB-kabler, opladere og engangskopper",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Rydder sorte kabler, strømforsyninger og kaffekopper væk fra et skandinavisk egetræsbord og genskaber en ubrudt træstruktur."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Hvem bruger dette værktøj",
+    "title": "Hvem bruger Affinity Studio til at fjerne objekter fra billede med AI",
+    "subtitle": "Skabt til fotografer, ejendomsmæglere og indholdsskabere, der vil fjerne forstyrrelser uden udtværede kloningsstempel-mærker.",
+    "personas": [
+      {
+        "badge": "Bolig & ejendom",
+        "title": "Boligfotografer og indretningskonsulenter",
+        "description": "Fotografer der klargør boligbilleder og interiør ved at fjerne gulvkabler, skraldespande, alarmpaneler og midlertidige skilte før udgivelse.",
+        "outcome": "Leverer pletfri interiørbilleder uden at skulle skyde om på stedet"
+      },
+      {
+        "badge": "Rejse & redaktionelt",
+        "title": "Rejse- og arkitekturfotografer",
+        "description": "Fotografer på location, der fjerner elledninger, trafikkegler og forbipasserende fra ikoniske gadebilleder og historiske pladser.",
+        "outcome": "Genskaber rene arkitektoniske linjer og rolige horisonter"
+      },
+      {
+        "badge": "Kommercielt",
+        "title": "Produkt- og interiørstylister",
+        "description": "Livsstils- og studieteams, der fjerner stativben, tapemærker, kafferinge og emballagerod fra færdige kampagnefotos.",
+        "outcome": "Genopbygger ubrudte overflader i træ, marmor og hør"
+      },
+      {
+        "badge": "Skabere",
+        "title": "Indholdsskabere og hverdagsfotografer",
+        "description": "Fotografer og brands, der fjerner støvpletter, datostempler eller uønskede personer i baggrunden fra egne billedarkiver.",
+        "outcome": "Gør næsten perfekte øjebliksbilleder til skarpe hovedbilleder"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Sådan fjerner du uønskede objekter rent i tre trin",
+    "items": [
+      {
+        "number": "01",
+        "title": "Indlæs dit foto i redigeringsfeltet",
+        "description": "Slip et JPG-, PNG- eller WebP-billede i værktøjet ovenfor. Tilpas penselstørrelsen, så den matcher det forstyrrende element."
+      },
+      {
+        "number": "02",
+        "title": "Mal en smule uden for objektets kant",
+        "description": "Dæk også slagskyggen og en smal kant omkring objektet, så AI-motoren kan flette de omkringliggende overflader naturligt sammen."
+      },
+      {
+        "number": "03",
+        "title": "Kør kontekstbevidst udfyldning og eksportér",
+        "description": "Inspicér det genskabte område i fuld zoom, lav eventuelt et hurtigt ekstra strøg på overlappende kanter, og download din rene PNG."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Derfor vælger brugere Affinity Studio",
+    "title": "Derfor skal du vælge Affinity Studio til at fjerne objekter fra billeder",
+    "intro": "Traditionelle kloningsstempler gentager tydelige mønstre på himmel, stengulve og træborde. Affinity Studio genererer nye, perspektivrigtige baggrundspixels direkte i browseren.",
+    "items": [
+      {
+        "title": "Ingen gentagne kloningsstempel-mønstre",
+        "description": "Genskaber naturlige himmelovergange, kalkstensfliser og træårer helt uden synlige kopierede pletter."
+      },
+      {
+        "title": "Respekterer lysretning og geometri",
+        "description": "Aflæser rummets og dagslysets retning, så buer, vinduesskygger og bordkanter forbliver strukturelt troværdige."
+      },
+      {
+        "title": "Bevarer urørte pixels i 100 % skarphed",
+        "description": "Kun det malede område genopbygges; dit hovedmotiv, ansigter og fine detaljer uden for penselstrøget forbliver knivskarpe."
+      },
+      {
+        "title": "Hurtig flertrinsrensning i enhver browser",
+        "description": "Fjern både tynde diagonale elledninger og store trafikkegler på få sekunder uden at åbne tunge retoucheringsprogrammer."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Kontekstbevidst AI-objektfjernelse vs. manuelt kloningsstempel",
+    "leftTitle": "AffinityStudio Objektfjerner",
+    "leftPoints": [
+      "Skaber unik, ikke-gentagende tekstur på vægge, løv og himmel",
+      "Tilpasser lokale lys- og farveovergange automatisk",
+      "Ét penselstrøg klarer kabler, skilte og baggrundsrod",
+      "Virker direkte i browseren helt uden opsætning"
+    ],
+    "rightTitle": "Manuelt kloningsstempel",
+    "rightPoints": [
+      "Efterlader ofte synligt gentagne stempler på himmel og beton",
+      "Kræver flere kildepunkter og løbende justering af penselhårdhed",
+      "Langsommere ved overlappende skygger og diagonale linjer",
+      "Primært nyttigt ved nøjagtig kopiering af geometriske mønstre"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Brugeranmeldelser",
+    "title": "Hvad skabere siger om vores AI-objektfjerner",
+    "subtitle": "Sådan renser boligfotografer, rejsefotografer og stylister deres billeder uden synlige kloningsspor.",
+    "items": [
+      {
+        "quote": "Hver eneste historiske gade i Sydeuropa har luftledninger tværs over aftenhimlen. Ét penselstrøg fjernede både mast og kabler uden at gøre hustagene slørede.",
+        "author": "Marco Bellini",
+        "role": "Arkitektur- og rejsefotograf",
+        "workflow": "Fjern elledninger fra gadefotos"
+      },
+      {
+        "quote": "Vi fotograferer tredive møblerede lejligheder om måneden. At kunne fjerne tv-kabler, opladere og prisskilte direkte i browseren halverede vores efterbehandling.",
+        "author": "Rachel Kim",
+        "role": "Chefredaktør for billeder, Brightspace Listings",
+        "workflow": "Klargør boligbilleder og interiør"
+      },
+      {
+        "quote": "En turist gik direkte ind i den solbeskinnede buegang, netop som skyggen stod perfekt. Affinity Studio fjernede både personen og de orange kegler helt sømløst.",
+        "author": "Tomasz Nowak",
+        "role": "Redaktionel locationscout",
+        "workflow": "Fjern turister i gårdhave"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Respektér ophavsret og billedlicenser",
+    "body": "Fjern kun overlejringer, datostempler eller mærker fra fotos, du selv ejer eller har udtrykkelig tilladelse til at redigere. AffinityStudio forbyder brug af værktøjet til at fjerne tredjeparts ophavsretsvandmærker fra ulicenserede stockbilleder."
+  },
+  "limits": {
+    "title": "Ærlige grænser at have in mente",
+    "points": [
+      "Fjernelse af et meget stort objekt, der dækker over 40 % af et detaljeret ansigt eller fin tekst, kan kræve promptstyret redigering i hovedværktøjet AI Billedredigering.",
+      "Mal altid over både selve objektet og dets slagskygge, så der ikke bliver en løs skygge tilbage."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Hvorfor skal jeg male en smule uden for det objekt, jeg vil fjerne?",
+      "answer": "En smal margen omkring det forstyrrende element fanger farveskær langs kanten og slagskygger, så AI-modellen får rene nabopixels at genskabe ud fra."
+    },
+    {
+      "question": "Kan jeg fjerne flere forstyrrende elementer i samme foto?",
+      "answer": "Ja. Du kan markere flere små genstande på én gang eller køre flere hurtige omgange ved overlappende elementer som elledninger foran tagrygge."
+    },
+    {
+      "question": "Gør objektfjernelse resten af billedet mindre skarpt?",
+      "answer": "Nej. Pixels uden for din malede markering forbliver helt urørte, så resten af billedet bevarer sin fulde oprindelige skarphed."
+    },
+    {
+      "question": "Hvad gør jeg, hvis jeg vil erstatte et objekt med noget nyt i stedet for at slette det?",
+      "answer": "Brug hovedværktøjet Affinity Studio AI billedredigering på forsiden, og beskriv det nye element i en almindelig tekstprompt."
+    }
+  ]
+}

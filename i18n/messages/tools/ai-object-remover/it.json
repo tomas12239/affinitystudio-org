@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Rimuovere Oggetti ed Elementi da Foto IA Online — AffinityStudio",
+    "description": "Cancella cavi elettrici, turisti, imperfezioni e disordine con AffinityStudio per rimuovere oggetti da foto IA online. Fotoritocco contestuale nel browser con grana naturale."
+  },
+  "hero": {
+    "badge": "Inpainting Contestuale IA",
+    "h1": "Affinity Studio — Rimuovere Oggetti da Foto IA Online",
+    "subtitle": "Passa il pennello su cavi elettrici, turisti sullo sfondo, coni stradali, caricabatterie o oggetti indesiderati e ricostruisci cielo, pietra, venature del legno e ombre in modo naturale."
+  },
+  "beforeAfter": {
+    "eyebrow": "Risultati reali di rimozione",
+    "title": "Guarda i risultati Prima e Dopo per cancellare elementi da foto con Affinity Studio",
+    "subtitle": "Trascina il cursore su ogni fotogramma per verificare come l'inpainting contestuale rimuove i disturbi mantenendo architettura, ombre e texture del legno impeccabili.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Cavi Elettrici e Pali",
+        "beforeLabel": "Con cavi",
+        "afterLabel": "Cancellato",
+        "title": "Cancellare cavi elettrici aerei e pali dal cielo",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Elimina grovigli di cavi neri e pali su un cielo costiero all'ora d'oro lasciando intatti i tetti in terracotta e ogni finestra."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Passanti e Coni",
+        "beforeLabel": "Con disturbi",
+        "afterLabel": "Cancellato",
+        "title": "Pulizia di turisti sullo sfondo e coni stradali",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Cancella passanti e coni arancioni da un cortile in pietra calcarea soleggiato preservando gli archi di luce architettonici senza stacchi."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Interni e Tavoli",
+        "beforeLabel": "Scrivania affollata",
+        "afterLabel": "Cancellato",
+        "title": "Rimozione cavi USB, alimentatori e bicchieri",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Ripulisce cavi intrecciati, alimentatori e tazze usa e getta da un tavolo in rovere nordico ricostruendo venature del legno continue."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Chi usa questo strumento",
+    "title": "Chi usa Affinity Studio per rimuovere oggetti dalle foto con l'IA",
+    "subtitle": "Pensato per fotografi, agenzie immobiliari e creator che vogliono cancellare elementi indesiderati senza lasciare sbavature da timbro clone.",
+    "personas": [
+      {
+        "badge": "Immobiliare",
+        "title": "Fotografi immobiliari e home stager",
+        "description": "Professionisti che ritoccano interni immobiliari eliminando cavi a terra, cestini, centraline d'allarme e cartelli provvisori prima di pubblicare gli annunci.",
+        "outcome": "Consegna interni impeccabili senza dover ripetere il servizio in loco"
+      },
+      {
+        "badge": "Viaggio ed Editoria",
+        "title": "Fotografi di viaggio e architettura",
+        "description": "Fotografi in esterno che cancellano cavi elettrici, coni di cantiere e passanti casuali da scorci storici e cortili monumentali.",
+        "outcome": "Restituisce linee architettoniche pulite e orizzonti liberi"
+      },
+      {
+        "badge": "Commerciale",
+        "title": "Stylist di prodotto e interni",
+        "description": "Team still-life e lifestyle che eliminano gambe di treppiedi, segni di nastro, aloni di caffè e imballaggi dai lookbook definitivi.",
+        "outcome": "Ricostruisce texture continue su legno, marmo e lino"
+      },
+      {
+        "badge": "Creator",
+        "title": "Content creator e fotografi indipendenti",
+        "description": "Creator che ripuliscono pelucchi, granelli di polvere, date impresse o presenze indesiderate dai propri archivi fotografici.",
+        "outcome": "Trasforma scatti spontanei quasi perfetti in immagini hero pulite"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Come cancellare elementi indesiderati da una foto in tre passaggi",
+    "items": [
+      {
+        "number": "01",
+        "title": "Carica la foto nel canvas di pulizia",
+        "description": "Trascina qualsiasi immagine JPG, PNG o WebP nello strumento qui sopra e regola il diametro del pennello in base alla dimensione dell'oggetto."
+      },
+      {
+        "number": "02",
+        "title": "Pennella leggermente oltre il bordo dell'oggetto",
+        "description": "Includi anche l'ombra proiettata e un sottile margine attorno all'elemento indesiderato, così il motore di inpainting fonde le superfici circostanti senza stacchi."
+      },
+      {
+        "number": "03",
+        "title": "Avvia il riempimento contestuale ed esporta",
+        "description": "Controlla la zona ricostruita al 100%, fai un secondo rapido passaggio sugli incroci complessi se serve e scarica il tuo PNG pulito."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Perché scegliere Affinity Studio",
+    "title": "Perché scegliere Affinity Studio per rimuovere oggetti dalle foto",
+    "intro": "Il vecchio timbro clone ripete trame identiche e riconoscibili su cieli, pavimenti in pietra e tavoli in legno. Affinity Studio sintetizza pixel nuovi coerenti con la prospettiva direttamente nel browser.",
+    "items": [
+      {
+        "title": "Zero ripetizioni tipiche del timbro clone",
+        "description": "Ricostruisce sfumature di cielo, lastre di pietra e venature del legno senza macchie copiate e ripetitive."
+      },
+      {
+        "title": "Rispetta direzione delle ombre e geometria",
+        "description": "Legge l'angolo della luce ambientale mantenendo coerenti archi, ombre delle finestre e spigoli dei tavoli."
+      },
+      {
+        "title": "Pixel non toccati nitidi al 100%",
+        "description": "Viene ricostruita solo la maschera selezionata: il soggetto principale, i volti e i dettagli fuori dal tratto del pennello restano intatti."
+      },
+      {
+        "title": "Pulizia rapida in più passaggi da qualsiasi browser",
+        "description": "Elimina cavi diagonali sottili o grandi ostacoli in primo piano in pochi secondi senza aprire software desktop pesanti."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Rimozione contestuale IA vs timbro clone manuale",
+    "leftTitle": "Rimuovi Oggetti AffinityStudio",
+    "leftPoints": [
+      "Genera texture non ripetitive su muri materici, fogliame e cielo",
+      "Adatta automaticamente i gradienti di luminosità locali",
+      "Un solo passaggio di pennello per cavi, cartelli e disordine sullo sfondo",
+      "Funziona direttamente nel browser senza installazioni"
+    ],
+    "rightTitle": "Timbro clone manuale",
+    "rightPoints": [
+      "Lascia spesso pattern ripetitivi ben visibili su cieli e cemento",
+      "Richiede di campionare molti punti sorgente e calibrare la durezza",
+      "Lento quando occorre togliere ombre sovrapposte o linee diagonali",
+      "Utile soprattutto per duplicare motivi geometrici identici"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Recensioni utenti",
+    "title": "Cosa dicono i creator del nostro strumento per rimuovere oggetti IA",
+    "subtitle": "Come fotografi immobiliari, reporter di viaggio e stylist puliscono le foto senza artefatti da timbro clone.",
+    "items": [
+      {
+        "quote": "Quasi ogni vicolo storico del Sud Europa ha cavi aerei che rovinano il tramonto. Un solo passaggio ha eliminato palo e fili senza sfocare i tetti.",
+        "author": "Marco Bellini",
+        "role": "Fotografo di architettura e viaggio",
+        "workflow": "Rimozione cavi in scorci urbani"
+      },
+      {
+        "quote": "Fotografiamo trenta appartamenti arredati al mese. Eliminare cavi TV, multiprese ed etichette direttamente dal browser ha dimezzato i tempi di post-produzione.",
+        "author": "Rachel Kim",
+        "role": "Lead Editor, Brightspace Listings",
+        "workflow": "Pulizia interni immobiliari"
+      },
+      {
+        "quote": "Un passante è entrato nell'arco del cortile proprio nel momento migliore di luce. Affinity Studio ha cancellato sia la persona sia i coni arancioni in modo impeccabile.",
+        "author": "Tomasz Nowak",
+        "role": "Location scout editoriale",
+        "workflow": "Pulizia passanti in cortili storici"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Rispetto del diritto d'autore e delle licenze",
+    "body": "Rimuovi scritte, date impresse o marchi solo da fotografie di tua proprietà o per cui disponi di autorizzazione esplicita. AffinityStudio vieta di usare gli strumenti di pulizia per rimuovere filigrane di copyright da immagini stock prive di licenza."
+  },
+  "limits": {
+    "title": "Limiti chiari da tenere presenti",
+    "points": [
+      "Rimuovere un oggetto enorme che copre oltre il 40% di un volto complesso o di una scritta dettagliata può richiedere un ritocco guidato da prompt nell'Editor Foto IA principale.",
+      "Ricorda di pennellare sempre anche l'ombra proiettata dall'oggetto oltre all'oggetto stesso, evitando ombre rimaste sospese."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Perché conviene pennellare leggermente fuori dal contorno dell'oggetto?",
+      "answer": "Includere un sottile margine attorno al disturbo elimina aloni cromatici e ombre di contatto, fornendo al modello di inpainting pixel circostanti puliti da cui campionare."
+    },
+    {
+      "question": "Posso cancellare più elementi indesiderati nella stessa fotografia?",
+      "answer": "Sì. Puoi selezionare più piccoli dettagli in un solo passaggio oppure eseguire passaggi consecutivi per elementi sovrapposti, come cavi che attraversano un tetto."
+    },
+    {
+      "question": "Rimuovere un oggetto riduce la nitidezza del resto dell'immagine?",
+      "answer": "No. I pixel esterni alla maschera disegnata restano completamente invariati, preservando la definizione originale della fotografia."
+    },
+    {
+      "question": "E se volessi sostituire un oggetto con qualcos'altro invece di cancellarlo?",
+      "answer": "Usa l'Editor Foto IA principale di Affinity Studio in homepage e descrivi l'elemento sostitutivo con un semplice prompt in linguaggio naturale."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Affinity Studio Priser — Gratis Start & Pro-abonnementer",
+    "description": "Sammenlign Affinity Studios gratis browserværktøjer, måneds- og årsabonnementer samt engangspakker med kreditter. Gennemsigtige priser uden binding."
+  },
+  "hero": {
+    "badge": "Gennemsigtig studiefakturering",
+    "h1": "Enkle priser på AI billedredigering i Affinity Studio",
+    "subtitle": "Start med gratis pixelværktøjer i browseren og startkreditter, og opgradér først til et abonnement eller en engangspakke med kreditter, når dit behov vokser."
+  },
+  "guarantees": [
+    {
+      "title": "Klart kreditregnskab",
+      "description": "Hver cloud-baseret AI-redigering viser sin præcise kreditpris, inden du klikker kør — ingen skjulte ekstraopkrævninger."
+    },
+    {
+      "title": "Opsig når som helst",
+      "description": "Administrér eller opsig løbende abonnementer direkte under Mit abonnement med ét enkelt klik."
+    },
+    {
+      "title": "Kommercielle brugsrettigheder",
+      "description": "Betalte eksporter er rene og uden vandmærker — klar til webshops, kundekampagner og udgivelse online."
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Forside",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Priser",
+    "ledgerAriaLabel": "Oversigt over studiekreditter",
+    "ledgerImageAlt": "Oversigt over gennemsigtigt kreditregnskab og årspriser i Affinity Studio",
+    "guaranteesAriaLabel": "Betalingsgarantier"
+  }
+}

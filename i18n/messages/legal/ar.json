@@ -1,0 +1,33 @@
+{
+  "lastUpdated": "3 ديسمبر 2026",
+  "atAGlanceLabel": "لمحة سريعة",
+  "relatedTitle": "سياسات الثقة والشؤون القانونية ذات الصلة",
+  "supportEmail": "support@affinitystudio.org",
+  "links": [
+    {
+      "href": "/privacy-policy/",
+      "label": "سياسة الخصوصية"
+    },
+    {
+      "href": "/terms-of-service/",
+      "label": "شروط الخدمة"
+    },
+    {
+      "href": "/refund-policy/",
+      "label": "سياسة الاسترداد"
+    },
+    {
+      "href": "/cookie-policy/",
+      "label": "سياسة ملفات الارتباط"
+    },
+    {
+      "href": "/contact/",
+      "label": "التواصل مع الدعم"
+    }
+  ],
+  "lastUpdatedLabel": "آخر تحديث:",
+  "needClarification": "هل تحتاج إلى توضيح إضافي؟ راسل فريق الدعم لدينا مباشرة.",
+  "breadcrumbHome": "الرئيسية",
+  "breadcrumbBrand": "Affinity Studio",
+  "visualSummarySuffix": "ملخص مرئي من AffinityStudio"
+}

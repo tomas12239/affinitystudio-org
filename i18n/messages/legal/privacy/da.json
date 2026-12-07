@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Privatlivspolitik — AffinityStudio AI Billedredigering",
+    "description": "Sådan indsamler, behandler, beskytter og sletter AffinityStudio kontooplysninger, uploadede fotos og betalingsdata efter GDPR og CCPA."
+  },
+  "h1": "Privatlivspolitik",
+  "intro": "Denne privatlivspolitik forklarer, hvordan AffinityStudio (https://www.affinitystudio.org) håndterer kontooplysninger, uploadede fotografier, betalingsmetadata og browserindstillinger, når du bruger vores uafhængige AI-billedredigerer.",
+  "glance": [
+    {
+      "label": "Ingen adgangskodelagring",
+      "value": "Login sker via Google OAuth; AffinityStudio ser eller gemmer aldrig din Google-adgangskode."
+    },
+    {
+      "label": "Dine billedrettigheder",
+      "value": "Uploadede fotos behandles udelukkende for at levere de redigeringer, du bestiller."
+    },
+    {
+      "label": "Betalingssikkerhed",
+      "value": "Kort- og faktureringsoplysninger håndteres af vores betalingspartner; vi gemmer aldrig rå kortnumre."
+    },
+    {
+      "label": "Ret til sletning",
+      "value": "Anmod om fuld sletning af konto og historik når som helst via support@affinitystudio.org."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Oplysninger vi indsamler",
+      "paragraphs": [
+        "Kontooplysninger: Når du logger ind med Google OAuth, modtager vi din e-mailadresse, dit visningsnavn, URL til profilbillede samt en unik udbyder-ID, så vi kan oprette din konto, holde styr på kreditter og genskabe din redigeringshistorik.",
+        "Uploadede medier og prompter: Når du bruger cloud-baseret AI-billedredigering, opskalering eller retouchering, sendes dit foto og din tekstprompt krypteret over HTTPS for at skabe det ønskede resultat. Lokale justeringer i Pixel Lab kører direkte i browseren uden upload til cloud-AI, medmindre du selv sender billedet videre til et AI-værktøj.",
+        "Fakturerings- og ordreposter: Når du køber et abonnement eller en kreditpakke, håndterer vores betalingsudbyder alle kort- eller wallet-oplysninger. AffinityStudio gemmer kun transaktionsreferencer, plan-ID, betalingsstatus og kreditposteringer.",
+        "Teknisk diagnostik: Standard serverlogs (IP-adresse, landekode, browserens brugeragent, tidsstempler og fejldiagnostik) hjælper med at forebygge misbrug, håndhæve hastighedsgrænser og fejlfinde afbrudte kørsler."
+      ]
+    },
+    {
+      "heading": "2. Hvordan vi bruger oplysningerne",
+      "paragraphs": [
+        "Vi bruger indsamlede data udelukkende til at godkende din session, udføre ønskede AI-billedredigeringer, vedligeholde dit bibliotek under Mine billeder, kreditere og afstemme køb, forebygge automatiseret misbrug eller forbudt indhold samt besvare supporthenvendelser til support@affinitystudio.org.",
+        "Vi sælger aldrig dine personoplysninger eller uploadede fotografier til datamæglere eller eksterne annoncenetværk."
+      ]
+    },
+    {
+      "heading": "3. Tredjepartsinfrastruktur og databehandlere",
+      "paragraphs": [
+        "AffinityStudio benytter gennemprøvet cloud-infrastruktur for stabil drift: Cloudflare Workers og objektlagring til hurtig levering og hosting af genererede billeder, Supabase PostgreSQL til konto- og kreditposter, Google Identity Services til OAuth-login, Anyway til betalingsbehandling samt AI-inferens-API'er udelukkende til at gengive bestilte redigeringer.",
+        "Hver leverandør behandler kun den minimale datamængde, der er nødvendig for sin specifikke opgave under krypteret overførsel."
+      ]
+    },
+    {
+      "heading": "4. Opbevaring og sletning af data",
+      "paragraphs": [
+        "Kontooplysninger og ordrekvitteringer opbevares, så længe din konto er aktiv, eller så længe det kræves af hensyn til bogføring og forebyggelse af svindel. Du kan til enhver tid slette genererede billeder eller anmode om permanent kontosletning ved at skrive til support@affinitystudio.org fra din registrerede e-mailadresse; bekræftede anmodninger gennemføres inden for 30 dage."
+      ]
+    },
+    {
+      "heading": "5. GDPR, CCPA og internationale privatlivsrettigheder",
+      "paragraphs": [
+        "Afhængigt af din bopæl (herunder EØS, Storbritannien og Californien) har du ret til indsigt i de persondata, vi har om dig, til at berigtige urigtige profiloplysninger, anmode om sletning, begrænse ikke-nødvendige analysecookies på vores side for cookieindstillinger og klage til en tilsynsmyndighed.",
+        "For besøgende i EØS forbliver ikke-nødvendige analysescripts slået fra, medmindre du giver udtrykkeligt samtykke via cookiebanneret eller /cookie-settings/."
+      ]
+    },
+    {
+      "heading": "6. Kontakt og opdateringer",
+      "paragraphs": [
+        "Vi kan opdatere denne privatlivspolitik i takt med at platformen udvikles; ikrafttrædelsesdatoen vises altid øverst på siden. Ret spørgsmål om privatliv eller databeskyttelse til support@affinitystudio.org."
+      ]
+    }
+  ]
+}

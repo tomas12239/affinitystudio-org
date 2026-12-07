@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Kontakt Affinity Studio — Support og faktureringshjælp",
+    "description": "Kontakt AffinityStudio support på support@affinitystudio.org for kontoadgang, fakturering, refusion, tekniske fejl og henvendelser om privatliv."
+  },
+  "hero": {
+    "badge": "Direkte menneskelig support",
+    "h1": "Kontakt Affinity Studio Support",
+    "subtitle": "Har du spørgsmål om din konto, kreditter, kvitteringer eller en konkret billedredigering? Skriv direkte til vores supportteam — vi svarer inden for én hverdag."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "Mandag–fredag, 09:00–18:00 UTC (typisk svar inden for 24 timer på hverdage).",
+  "channels": [
+    {
+      "title": "Fakturering, kreditter og refusion",
+      "tag": "Prioriteret fakturering",
+      "description": "Har du brug for en kvittering, hjælp til fornyelse af abonnement eller gennemgang af en berettiget refusion? Oplys din indloggede e-mailadresse, ordrenummer og købsdato, så gennemgår vi din konto med det samme.",
+      "actionHint": "Tip til emnelinje: Billing / Order #<nummer>"
+    },
+    {
+      "title": "Tekniske problemer og fejlede kørsler",
+      "tag": "Teknisk support",
+      "description": "Hvis et billed-upload gik i stå, en fritlægning ramte ved siden af eller browserfanen meldte fejl, bedes du oplyse browser (Chrome, Safari, Firefox, Edge), omtrentligt tidspunkt i UTC og linket til værktøjet.",
+      "actionHint": "Tip til emnelinje: Technical Issue — <værktøjsnavn>"
+    },
+    {
+      "title": "Privatliv, datasletning og ophavsret",
+      "tag": "Tillid & compliance",
+      "description": "For at anmode om sletning af konto, eksport af persondata efter GDPR eller CCPA eller indsende en ophavsrets-/DMCA-henvendelse, skriv til support@affinitystudio.org med klar angivelse af konto eller materiale.",
+      "actionHint": "Tip til emnelinje: Privacy Request eller Legal Notice"
+    }
+  ],
+  "checklistTitle": "Medtag dette, så vi kan løse din sag i ét svar",
+  "checklistItems": [
+    "Den præcise Google-e-mailadresse, du bruger til at logge ind i AffinityStudio.",
+    "Hvilken side eller hvilket værktøj du brugte (AI Billedredigering, Baggrundsfjerner, Objektfjerner, 4K-opskalering eller Priser).",
+    "Ved faktureringsspørgsmål: købsdato, navn på plan eller kreditpakke samt ordre-ID fra Mine ordrer.",
+    "Ved billed- eller uploadfejl: filformat (JPG/PNG/WebP), omtrentlig filstørrelse samt om du bruger computer eller mobil."
+  ],
+  "ui": {
+    "breadcrumbHome": "Forside",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Kontakt",
+    "heroImageAlt": "Affinity Studios direkte supportkanaler og svartid",
+    "channelsTitle": "Sådan fordeler vi supporthenvendelser",
+    "quickLinksTitle": "Hurtige links til politikker og priser",
+    "quickLinksBody": "Leder du efter vores 7-dages refusionsperiode, regler for sletning af persondata eller abonnementspriser? Gennemgå den relevante politik direkte, før du skriver.",
+    "pricingLink": "Priser & kreditter",
+    "refundLink": "Refusionspolitik",
+    "privacyLink": "Privatlivspolitik",
+    "termsLink": "Servicevilkår"
+  }
+}

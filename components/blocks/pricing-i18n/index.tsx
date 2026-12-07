@@ -34,6 +34,7 @@ import {
 import { recoverCheckoutAttempt } from "@/lib/payment/checkout-recovery-client";
 import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
+import { localizePath } from "@/i18n/locale";
 import { AnywayPricingCheckout } from "@/components/anyway/anyway-pricing-checkout";
 import {
   getPaymentProduct,
@@ -500,7 +501,7 @@ export default function PricingI18n({
         <div className="relative z-10 mx-auto mb-8 max-w-4xl text-center">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-4 py-1.5 text-xs font-bold text-[#a7f175] shadow-sm">
             <span className="h-1.5 w-1.5 rounded-full bg-[#a7f175]" />
-            <span>Affinity Studio Plans</span>
+            <span>{t("plans_badge", { defaultMessage: "Affinity Studio Plans" })}</span>
           </div>
           <Heading className="mb-4 text-balance font-serif text-4xl font-bold leading-[1.04] tracking-[-0.025em] text-white md:text-5xl">
             {t('title')}
@@ -922,7 +923,7 @@ export default function PricingI18n({
           <div className="relative z-10 mt-8 text-center text-sm text-slate-500">
             <span>{t("manage_subscription_prefix")}</span>{" "}
             <Link
-              href="/my-subscription"
+              href={localizePath(locale, "/my-subscription/")}
               className="font-semibold text-white underline decoration-emerald-400 underline-offset-4"
             >
               <span>{t("manage_subscription_link")}</span>

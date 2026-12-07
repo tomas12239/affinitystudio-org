@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Kontakt zu Affinity Studio Support & Abrechnungshilfe",
+    "description": "Erreichen Sie den AffinityStudio-Support unter support@affinitystudio.org bei Fragen zu Konto, Abrechnung, Erstattung, technischen Fehlern und Datenschutz."
+  },
+  "hero": {
+    "badge": "Direkter menschlicher Support",
+    "h1": "Kontakt zum Affinity Studio Support",
+    "subtitle": "Fragen zu Ihrem Konto, Credits, Rechnungsbelegen oder einer bestimmten Fotobearbeitung? Schreiben Sie direkt an unser Support-Team – wir melden uns innerhalb eines Werktags."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "Montag – Freitag, 09:00 – 18:00 UTC (Antwort an Werktagen in der Regel innerhalb von 24 Stunden).",
+  "channels": [
+    {
+      "title": "Abrechnung, Credits & Erstattungsanfragen",
+      "tag": "Priorität Abrechnung",
+      "description": "Benötigen Sie eine Rechnung, Hilfe bei einer Abo-Verlängerung oder die Prüfung einer Erstattung? Nennen Sie Ihre angemeldete Konto-E-Mail, Bestellnummer und das Kaufdatum, damit wir Ihr Credit-Konto sofort prüfen können.",
+      "actionHint": "Betreff-Tipp: Billing / Order #<Nummer>"
+    },
+    {
+      "title": "Technische Probleme & fehlgeschlagene Generierungen",
+      "tag": "Technik-Desk",
+      "description": "Falls ein Bildupload hängt, eine Freistellung Kanten verfehlt oder ein Browser-Tab einen Fehler meldet, nennen Sie bitte Ihre Browser-Version (Chrome, Safari, Firefox, Edge), den ungefähren UTC-Zeitpunkt und die verwendete Tool-URL.",
+      "actionHint": "Betreff-Tipp: Technisches Problem — <Tool-Name>"
+    },
+    {
+      "title": "Datenschutz, Kontolöschung & Urheberrecht",
+      "tag": "Trust & Compliance",
+      "description": "Für Anträge auf Kontolöschung, Datenauskunft nach DSGVO oder CCPA sowie Urheberrechts-/DMCA-Hinweise schreiben Sie an support@affinitystudio.org mit klarer Angabe des betroffenen Kontos oder Inhalts.",
+      "actionHint": "Betreff-Tipp: Datenschutzanfrage oder Rechtlicher Hinweis"
+    }
+  ],
+  "checklistTitle": "Was Ihre Nachricht enthalten sollte, damit wir sofort helfen können",
+  "checklistItems": [
+    "Die exakte Google-Konto-E-Mail-Adresse, mit der Sie bei AffinityStudio angemeldet sind.",
+    "Die Seite oder das Tool (KI-Fotoeditor, Hintergrund entfernen, Objekte entfernen, Upscaler oder Preise).",
+    "Bei Abrechnungsfragen: Kaufdatum, Name des Tarifs oder Credit-Pakets sowie die Bestell-ID aus „Meine Bestellungen“.",
+    "Bei Bild- oder Upload-Fehlern: Dateiformat (JPG/PNG/WebP), ungefähre Dateigröße sowie ob Sie am Desktop oder mobil arbeiten."
+  ],
+  "ui": {
+    "breadcrumbHome": "Startseite",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Kontakt",
+    "heroImageAlt": "Direkte Support-Kanäle und Antwortzeiten von Affinity Studio",
+    "channelsTitle": "So leiten wir Support-Anfragen gezielt weiter",
+    "quickLinksTitle": "Schnellzugriff auf Richtlinien & Abrechnung",
+    "quickLinksBody": "Suchen Sie unsere 7-Tage-Erstattungsregelung, Datenschutz-Löschfristen oder Abo-Tarife? Prüfen Sie die passende Richtlinie direkt vorab.",
+    "pricingLink": "Preise & Credits",
+    "refundLink": "Erstattungsrichtlinie",
+    "privacyLink": "Datenschutz",
+    "termsLink": "Nutzungsbedingungen"
+  }
+}

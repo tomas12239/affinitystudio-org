@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "Powiększanie i Poprawa Jakości Zdjęć 4K AI Online — AffinityStudio",
+    "description": "Powiększanie i poprawa jakości zdjęć 4K AI online 2× i 4× bez rozmycia. Powiększaj małe miniatury do 4K, usuwaj szum kompresji JPEG i odzyskuj ostre detale."
+  },
+  "hero": {
+    "badge": "Silnik Super-Resolution 4K",
+    "h1": "Affinity Studio — Powiększanie i Poprawa Jakości Zdjęć 4K AI",
+    "subtitle": "Powiększaj skompresowane miniatury z sieci, mocne kadrowania portretów i zdjęcia makro produktów aż do ostrości 4K, zachowując czyste krawędzie, litery i naturalną fakturę."
+  },
+  "beforeAfter": {
+    "eyebrow": "Realne efekty Super-Resolution",
+    "title": "Zobacz efekty powiększania i poprawy jakości zdjęć 4K AI przed i po",
+    "subtitle": "Przesuń suwak, aby porównać mocno skompresowane małe pliki wejściowe z ostrym odzyskiwaniem detali 4K na zegarkach, portretach i ceramice.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "Makro komercyjne 4×",
+        "beforeLabel": "Niska rozdzielczość",
+        "afterLabel": "Powiększenie 4K",
+        "title": "Odzyskiwanie tarczy chronografu i szczotkowanej stali",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Rekonstruuje ostre grawerowane cyfry na tarczy, fazowanie szczotkowanego tytanu i szwy na skórze z rozpikselowanego wycinka 200 px."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Ostrość portretu",
+        "beforeLabel": "Miękki wycinek",
+        "afterLabel": "Powiększenie 4K",
+        "title": "Bliki w tęczówce, rzęsy i wełna w jodełkę",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Wyostrza detal oczu, pojedyncze rzęsy oraz splot wełnianego płaszcza bez zamieniania skóry w sztuczną woskową maskę."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Faktura i druk",
+        "beforeLabel": "Skompresowany JPEG",
+        "afterLabel": "Powiększenie 4K",
+        "title": "Nakrapiane szkliwo kamionki i surowy splot lnu",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "Usuwa artefakty kompresji JPEG i przywraca drobne nakrapianie ceramiki oraz nitki tkaniny pod przybliżenie w sklepie na ekranach Retina."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Dla kogo jest to narzędzie",
+    "title": "Kto korzysta z powiększania i poprawy jakości zdjęć 4K AI",
+    "subtitle": "Stworzone dla zespołów otrzymujących małe, skompresowane lub mocno przycięte pliki, które muszą w krótkim terminie opublikować ostre materiały w wysokiej rozdzielczości.",
+    "personas": [
+      {
+        "badge": "E-Commerce",
+        "title": "Menedżerowie sklepów i marketplace’ów",
+        "description": "Zespoły katalogowe zamieniające małe miniatury od dostawców w ostre zdjęcia produktowe 2000 px+, które spełniają wymogi powiększenia na Allegro, Amazon i Shopify.",
+        "outcome": "Koniec z odrzuconymi lub rozmytymi zdjęciami w starych katalogach"
+      },
+      {
+        "badge": "Druk i Wydawnictwa",
+        "title": "Projektanci druku i studia redakcyjne",
+        "description": "Graficy przygotowujący rozkładówki, plakaty i makiety opakowań z mocno wykadrowanych zdjęć redakcyjnych lub wizualizacji koncepcyjnych 1K.",
+        "outcome": "Czysty mikrokontrast gotowy do druku bez białych obwódek wyostrzania"
+      },
+      {
+        "badge": "Praca z AI",
+        "title": "Dyrektorzy kreatywni i twórcy grafik AI",
+        "description": "Projektanci skalujący generowane w 1K sceny produktowe i banery hero do ostrego 4K przy zachowaniu naturalnej typografii i faktury powierzchni.",
+        "outcome": "Zamienia szybkie szkice 1K w panoramiczne banery Retina"
+      },
+      {
+        "badge": "Archiwa",
+        "title": "Fotografowie i opiekunowie rodzinnych archiwów",
+        "description": "Fotografowie ratujący dalekie kadrowania z teleobiektywu oraz rodziny odnawiające małe skany lub zdjęcia skompresowane przez komunikatory przed oprawieniem.",
+        "outcome": "Odzyskuje czytelność krawędzi z zachowaniem naturalnego ziarna"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Jak powiększyć zdjęcie i poprawić jego jakość w trzech krokach",
+    "items": [
+      {
+        "number": "01",
+        "title": "Prześlij małe, wykadrowane lub skompresowane zdjęcie",
+        "description": "Upuść plik JPG, PNG lub WebP do narzędzia powyżej. Świetnie sprawdza się przy powiększaniu małych miniatur (400–1200 px) pod ekrany Retina i 4K."
+      },
+      {
+        "number": "02",
+        "title": "Uruchom rekonstrukcję detali Super-Resolution",
+        "description": "Silnik powiększania najpierw usuwa kwadraty kompresji JPEG, a następnie odbudowuje czysty mikrokontrast tkanin, szkieł, metalu i rysów twarzy."
+      },
+      {
+        "number": "03",
+        "title": "Sprawdź ostrość w skali 1:1 i pobierz wynik",
+        "description": "Oceń krawędzie na drobnych detalach i pobierz czysty plik w wysokiej rozdzielczości gotowy do sklepu, na baner główny lub do wydruku."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Dlaczego Affinity Studio",
+    "title": "Dlaczego warto powiększać zdjęcia do 4K w Affinity Studio",
+    "intro": "Zwykłe powiększanie bikubiczne po prostu rozciąga rozmyte piksele, a agresywne aplikacje wyostrzające malują plastikową skórę i ostre obwódki. Affinity Studio odbudowuje wiarygodną fakturę fotograficzną.",
+    "items": [
+      {
+        "title": "Odszumia kompresję JPEG jeszcze przed skalowaniem",
+        "description": "Najpierw usuwa artefakty blokowe z komunikatorów i sieci, dzięki czemu brud kompresji nigdy nie zostaje powiększony do 4K."
+      },
+      {
+        "title": "Wiarygodna faktura skóry i materiałów",
+        "description": "Zachowuje naturalne pory skóry, splot wełny w jodełkę oraz nakrapianie kamionki zamiast wygładzać obraz na gładko."
+      },
+      {
+        "title": "Skalowanie 2× do 4× w każdej przeglądarce",
+        "description": "Korzystaj z serwerów GPU Super-Resolution na zwykłym laptopie lub tablecie bez drogiej karty graficznej i instalacji programów."
+      },
+      {
+        "title": "Płynne połączenie z wycinaniem tła i retuszem",
+        "description": "Najpierw powiększ małe zdjęcie produktowe do 4K, a potem jednym kliknięciem przejdź do usuwania tła lub ulepszania kolorów w tej samej pracowni."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Powiększanie AI Super-Resolution a zwykłe skalowanie bikubiczne",
+    "leftTitle": "Powiększanie 4K AI AffinityStudio",
+    "leftPoints": [
+      "Usuwa bloki kompresji JPEG przed odbudową ostrych krawędzi",
+      "Zachowuje naturalny splot tkanin, pasma włosów i metaliczne refleksy",
+      "Działa prosto w przeglądarce z natychmiastowym podglądem",
+      "Idealne do powiększania zdjęć i renderów 2×–4× bez rozmycia"
+    ],
+    "rightTitle": "Standardowe skalowanie bikubiczne",
+    "rightPoints": [
+      "Rozciąga istniejącą nieostrość i uwydatnia artefakty kompresji",
+      "Pozostawia schodkowe skosy i rozmyte krawędzie napisów",
+      "Wymaga ręcznego wieloetapowego wyostrzania generującego białe obwódki",
+      "Nadaje się wyłącznie do drobnych korekt skali poniżej 15%"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opinie użytkowników",
+    "title": "Co twórcy mówią o naszym powiększaniu zdjęć 4K AI",
+    "subtitle": "Opinie menedżerów e-commerce, sprzedawców zegarków i dyrektorów artystycznych pracujących na prawdziwych katalogach.",
+    "items": [
+      {
+        "quote": "Dostawca zegarków przesłał nam tylko miniatury katalogowe 600 px. Affinity Studio odtworzyło cyfry na tarczy i szczotkowanie bezela tak czysto, że świetnie wyglądają w lupie sklepu.",
+        "author": "Oliver Grant",
+        "role": "Kierownik merchandisingu cyfrowego",
+        "workflow": "Katalog luksusowych zegarków 4K"
+      },
+      {
+        "quote": "Większość narzędzi do powiększania AI zamienia dzianinę i skórę w błyszczące CGI. Tutaj wełniany płaszcz w jodełkę i bliki w oczach pozostały autentycznie fotograficzne.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Retuszerka edytorska",
+        "workflow": "Ratowanie mocnych kadrowań portretów"
+      },
+      {
+        "quote": "Co tydzień skaluję tu koncepcyjne banery z 1K do ostrego 4K na strony produktowe. Zero wycia wentylatorów karty graficznej i za każdym razem czysty PNG.",
+        "author": "Kenji Takahashi",
+        "role": "Niezależny projektant produktu",
+        "workflow": "Banery hero na ekrany Retina"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Nie przesadzaj ze skalowaniem mocno poruszonych zdjęć",
+    "body": "Powiększanie AI najlepiej sprawdza się na małych, lecz w miarę ostrych kadrach oraz plikach po kompresji JPEG. Jeśli zdjęcie jest mocno poruszone lub całkowicie nieostre, połącz powiększanie z delikatną rekonstrukcją promptem w narzędziu do ulepszania zdjęć AI."
+  },
+  "limits": {
+    "title": "Uczciwe ograniczenia, o których warto pamiętać",
+    "points": [
+      "Super-Resolution nie potrafi odgadnąć całkowicie nieczytelnego mikroskopijnego tekstu (np. odległych tablic rejestracyjnych lub napisów o wysokości 4 px).",
+      "Pliki wyjściowe zapisywane są w standardowej przestrzeni sRGB (PNG/WebP) do publikacji cyfrowych i druku RGB."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ile razy mogę powiększyć zdjęcie w Affinity Studio?",
+      "answer": "W zależności od rozdzielczości wyjściowej możesz czysto powiększyć zdjęcia od 2× do 4×, osiągając wyrazisty format 4K."
+    },
+    {
+      "question": "Czy powiększanie AI wygładzi skórę do nienaturalnego plastiku?",
+      "answer": "Nasz silnik koncentruje się na usuwaniu artefaktów kompresji i ostrości krawędzi, a nie agresywnym wygładzaniu urody, dzięki czemu ziarno i faktura skóry pozostają naturalne."
+    },
+    {
+      "question": "Lepiej najpierw usunąć tło czy powiększyć zdjęcie?",
+      "answer": "W przypadku bardzo małych plików (< 600 px) najpierw wykonaj powiększanie 4K, aby narzędzie do usuwania tła mogło wyznaczyć ostrzejsze kontury obiektu."
+    },
+    {
+      "question": "Czy mogę poprawić jakość starych zeskanowanych zdjęć rodzinnych?",
+      "answer": "Tak. Zeskanuj odbitkę w najwyższej natywnej rozdzielczości optycznej DPI, a potem użyj powiększania 4K lub narzędzia do ulepszania zdjęć AI, aby oczyścić mgiełkę i miękkie ziarno."
+    }
+  ]
+}

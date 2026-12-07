@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useTranslations } from "next-intl";
 import {
   Crop,
   Download,
@@ -390,6 +391,7 @@ export default function PixelCanvasLab({
 }: {
   onSendToAi?: (prompt: string) => void;
 }) {
+  const t = useTranslations("pixelLab");
   const [imageSrc, setImageSrc] = useState(SAMPLE_FRAMES[0].src);
   const [settings, setSettings] = useState<PixelSettings>(DEFAULT_SETTINGS);
   const [transform, setTransform] = useState<TransformState>(DEFAULT_TRANSFORM);
@@ -534,6 +536,21 @@ export default function PixelCanvasLab({
     });
   };
 
+  const presetLabelMap: Record<string, string> = {
+    "Neutral Raw": t("presets.neutralRaw"),
+    "Obsidian Editorial": t("presets.obsidianEditorial"),
+    "Warm Daylight": t("presets.warmDaylight"),
+    "Monochrome Film": t("presets.monochromeFilm"),
+    "Cool Architectural": t("presets.coolArchitectural"),
+    "Soft Portrait": t("presets.softPortrait"),
+  };
+
+  const sampleLabelMap: Record<string, string> = {
+    "Studio Portrait": t("samples.portrait"),
+    "Espresso Product": t("samples.product"),
+    "Concrete Arch": t("samples.architecture"),
+  };
+
   const sliders: {
     key: keyof PixelSettings;
     label: string;
@@ -541,16 +558,16 @@ export default function PixelCanvasLab({
     max: number;
     unit: string;
   }[] = [
-    { key: "exposure", label: "Exposure", min: 50, max: 160, unit: "%" },
-    { key: "contrast", label: "Contrast", min: 60, max: 160, unit: "%" },
-    { key: "highlights", label: "Highlights", min: -50, max: 50, unit: "" },
-    { key: "shadows", label: "Shadows", min: -50, max: 50, unit: "" },
-    { key: "clarity", label: "Clarity", min: 0, max: 50, unit: "" },
-    { key: "saturation", label: "Saturation", min: 0, max: 180, unit: "%" },
-    { key: "warmth", label: "Color Temp", min: -40, max: 40, unit: "" },
-    { key: "tint", label: "Tint", min: -30, max: 30, unit: "" },
-    { key: "vignette", label: "Vignette", min: 0, max: 80, unit: "%" },
-    { key: "grain", label: "Film Grain", min: 0, max: 40, unit: "" },
+    { key: "exposure", label: t("sliders.exposure"), min: 50, max: 160, unit: "%" },
+    { key: "contrast", label: t("sliders.contrast"), min: 60, max: 160, unit: "%" },
+    { key: "highlights", label: t("sliders.highlights"), min: -50, max: 50, unit: "" },
+    { key: "shadows", label: t("sliders.shadows"), min: -50, max: 50, unit: "" },
+    { key: "clarity", label: t("sliders.clarity"), min: 0, max: 50, unit: "" },
+    { key: "saturation", label: t("sliders.saturation"), min: 0, max: 180, unit: "%" },
+    { key: "warmth", label: t("sliders.warmth"), min: -40, max: 40, unit: "" },
+    { key: "tint", label: t("sliders.tint"), min: -30, max: 30, unit: "" },
+    { key: "vignette", label: t("sliders.vignette"), min: 0, max: 80, unit: "%" },
+    { key: "grain", label: t("sliders.grain"), min: 0, max: 40, unit: "" },
   ];
 
   return (
@@ -562,7 +579,7 @@ export default function PixelCanvasLab({
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-[#a7f175]">
                 <SlidersHorizontal className="size-3.5" aria-hidden="true" />
-                <span>Pixel Darkroom · 0-Credit</span>
+                <span>{t("badge")}</span>
               </div>
               <button
                 type="button"
@@ -570,14 +587,14 @@ export default function PixelCanvasLab({
                 className="inline-flex items-center gap-1 rounded-lg border border-white/10 px-2 py-1 text-xs text-[#b7b2a9] hover:border-white/25 hover:text-white"
               >
                 <RotateCcw className="size-3" aria-hidden="true" />
-                <span>Reset</span>
+                <span>{t("reset")}</span>
               </button>
             </div>
 
             {/* Live RGB / Luminance Histogram */}
             <div className="mt-3 rounded-xl border border-white/[0.08] bg-[#070706] p-2">
               <div className="mb-1 flex items-center justify-between text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8d887f]">
-                <span>Live RGB Histogram</span>
+                <span>{t("histogram")}</span>
                 <span className="font-mono text-[#a7f175]" translate="no">
                   R·G·B·L
                 </span>
@@ -604,7 +621,7 @@ export default function PixelCanvasLab({
                       : "border-white/10 bg-white/[0.04] text-[#dfd9ce] hover:border-white/25 hover:text-white"
                   }`}
                 >
-                  <span>{preset.label}</span>
+                  <span>{presetLabelMap[preset.label] || preset.label}</span>
                 </button>
               ))}
             </div>
@@ -646,7 +663,7 @@ export default function PixelCanvasLab({
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#a8a39b]">
                   <Crop className="size-3 text-[#a7f175]" aria-hidden="true" />
-                  <span>Transform &amp; Crop</span>
+                  <span>{t("transformCrop")}</span>
                 </span>
                 <div className="flex items-center gap-1">
                   <button
@@ -720,7 +737,7 @@ export default function PixelCanvasLab({
                     }`}
                   >
                     <span translate={ratio.id === "original" ? undefined : "no"}>
-                      {ratio.label}
+                      {ratio.id === "original" ? t("originalRatio") : ratio.label}
                     </span>
                   </button>
                 ))}
@@ -749,7 +766,7 @@ export default function PixelCanvasLab({
               </div>
               {exportFormat !== "png" && (
                 <label className="flex items-center gap-1.5 text-[11px] text-[#b7b2a9]">
-                  <span>Quality</span>
+                  <span>{t("quality")}</span>
                   <input
                     type="range"
                     min={70}
@@ -772,7 +789,7 @@ export default function PixelCanvasLab({
                 className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.06] px-3 py-2 text-xs font-semibold text-white transition hover:bg-white/[0.12]"
               >
                 <Upload className="size-3.5" aria-hidden="true" />
-                <span>Upload Photo</span>
+                <span>{t("uploadPhoto")}</span>
               </button>
               <button
                 type="button"
@@ -780,7 +797,7 @@ export default function PixelCanvasLab({
                 className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-[#a7f175] px-3 py-2 text-xs font-bold text-[#0c100b] transition hover:bg-[#baf690]"
               >
                 <Download className="size-3.5" aria-hidden="true" />
-                <span>Export {exportFormat.toUpperCase()}</span>
+                <span>{t("exportLabel", { format: exportFormat.toUpperCase() })}</span>
               </button>
             </div>
             {onSendToAi && (
@@ -794,7 +811,7 @@ export default function PixelCanvasLab({
                 className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-[#a7f175]/35 bg-[#a7f175]/10 px-3 py-2 text-xs font-semibold text-[#a7f175] transition hover:bg-[#a7f175]/20"
               >
                 <Sparkles className="size-3.5" aria-hidden="true" />
-                <span>Continue with AI Prompt Retouch</span>
+                <span>{t("sendToAi")}</span>
               </button>
             )}
             <input
@@ -811,7 +828,7 @@ export default function PixelCanvasLab({
         <div className="flex flex-col justify-between gap-3 lg:col-span-8">
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#a8a39b]">
             <div className="flex flex-wrap items-center gap-1.5">
-              <span>Sample frames:</span>
+              <span>{t("sampleFrames")}</span>
               {SAMPLE_FRAMES.map((sample) => (
                 <button
                   key={sample.label}
@@ -826,7 +843,7 @@ export default function PixelCanvasLab({
                       : "border border-white/10 bg-white/[0.04] text-[#c8c3ba] hover:text-white"
                   }`}
                 >
-                  <span>{sample.label}</span>
+                  <span>{sampleLabelMap[sample.label] || sample.label}</span>
                 </button>
               ))}
             </div>
@@ -841,7 +858,7 @@ export default function PixelCanvasLab({
                 }`}
               >
                 <SplitSquareHorizontal className="size-3.5" aria-hidden="true" />
-                <span>Split Curtain</span>
+                <span>{t("splitCurtain")}</span>
               </button>
               <button
                 type="button"
@@ -856,7 +873,7 @@ export default function PixelCanvasLab({
                 }`}
               >
                 <span>
-                  {compareOriginal ? "Viewing Original" : "Hold Original"}
+                  {compareOriginal ? t("viewingOriginal") : t("holdOriginal")}
                 </span>
               </button>
             </div>
@@ -864,6 +881,7 @@ export default function PixelCanvasLab({
 
           <div
             ref={stageRef}
+            dir="ltr"
             className="relative flex min-h-[320px] items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#070706] p-2 sm:min-h-[460px]"
           >
             <div
@@ -910,10 +928,10 @@ export default function PixelCanvasLab({
                     </div>
                   </div>
                   <span className="pointer-events-none absolute left-2.5 top-2.5 rounded-md bg-black/75 px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em] text-white/85 backdrop-blur-xs">
-                    <span>Original</span>
+                    <span>{t("originalBadge")}</span>
                   </span>
                   <span className="pointer-events-none absolute right-2.5 top-2.5 rounded-md bg-[#a7f175] px-2 py-0.5 text-[10px] font-black uppercase tracking-[0.14em] text-[#0c100b]">
-                    <span>Graded</span>
+                    <span>{t("gradedBadge")}</span>
                   </span>
                 </>
               )}
@@ -921,10 +939,7 @@ export default function PixelCanvasLab({
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#8d887f]">
-            <span>
-              Non-destructive browser darkroom with live histogram, split
-              curtain, crop &amp; multi-format export — zero cloud upload.
-            </span>
+            <span>{t("footerNote")}</span>
             {imageDims && (
               <span className="font-mono text-[#b7b2a9]" translate="no">
                 {imageDims.w} × {imageDims.h} px · {transform.cropRatio}

@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "AI Billedopskalering 4K Online — Opskaler Billede | AffinityStudio",
+    "description": "Opskaler billede 2× til 4× uden slørede kanter med AffinityStudio AI billedopskalering 4K online. Forbedre billedkvalitet til webshops, bannere og tryk."
+  },
+  "hero": {
+    "badge": "Motor til superopløsning",
+    "h1": "Affinity Studio — AI Billedopskalering 4K",
+    "subtitle": "Opskaler små komprimerede web-thumbnails, stramme portrætbeskæringer og produktfotos til skarp 4K-opløsning med klare kanter, typografi og autentisk fototekstur."
+  },
+  "beforeAfter": {
+    "eyebrow": "Ægte superopløsningsresultater",
+    "title": "Se ægte før- og efterresultater med Affinity Studio AI billedopskalering 4K",
+    "subtitle": "Træk hver skyder for at sammenligne hårdt komprimerede lavtopløste billeder med knivskarp 4K-detaljegendannelse på urskiver, portrætter og keramik.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "4× produktmakro",
+        "beforeLabel": "Lav opløsning",
+        "afterLabel": "Opskaleret til 4K",
+        "title": "Gendannelse af kronografskive og børstet stål",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Genskaber knivskarpe indgraverede tal, børstede titankanter og lædersyninger ud fra et pixeleret udsnit på 200 px."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Portrætskarphed",
+        "beforeLabel": "Blødt udsnit",
+        "afterLabel": "Opskaleret til 4K",
+        "title": "Øjenreflekser, øjenvipper og sildebensvævet uld",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Skærper øjendetaljer, enkelte øjenvipper og vævet uldstof uden at udglatte huden til en kunstig voksoverflade."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Tekstur & trykklargøring",
+        "beforeLabel": "Komprimeret JPEG",
+        "afterLabel": "Opskaleret til 4K",
+        "title": "Stentøjsglasur og rå hørvævning i høj opløsning",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "Fjerner JPEG-komprimeringsstøj og genskaber finplettet keramikglasur samt stoftråde til knivskarp produktzoom på retinaskærme."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Hvem bruger dette værktøj",
+    "title": "Hvem bruger Affinity Studio AI billedopskalering 4K",
+    "subtitle": "Bygget til teams, der modtager små, komprimerede eller hårdt beskårne billeder og skal levere skarpe højopløselige filer under stramme deadlines.",
+    "personas": [
+      {
+        "badge": "E-handel",
+        "title": "E-handels- og markedspladsansvarlige",
+        "description": "Driftsteams der opskalerer små leverandørbilleder til skarpe zoombare produktfotos på over 2000 px, som opfylder kravene hos Shopify og Amazon.",
+        "outcome": "Undgår afviste og slørede zoombilleder i gamle produktkataloger"
+      },
+      {
+        "badge": "Tryk & udgivelse",
+        "title": "Grafiske designere og redaktioner",
+        "description": "Layoutere der klargør magasinopslag, plakater og emballagemockups fra tæt beskårne redaktionelle fotos eller 1K-konceptbilleder.",
+        "outcome": "Leverer ren trykklar mikrokontrast uden hvide skarphedsglorier"
+      },
+      {
+        "badge": "AI-arbejdsgange",
+        "title": "AI art directors og konceptdesignere",
+        "description": "Designere der opskalerer 1K AI-genererede produktmiljøer og topbilleder til skarpe 4K-webbannere med naturlig typografi og overflade.",
+        "outcome": "Forvandler hurtige 1K-udkast til knivskarpe bredformatsbannere"
+      },
+      {
+        "badge": "Arkiv & foto",
+        "title": "Fotografer og familiearkivarer",
+        "description": "Fotografer der redder lange telebeskæringer, og familier der vil forbedre billedkvalitet på chat-komprimerede eller indscannede ældre fotos før indramning.",
+        "outcome": "Genvinder læsbar kantskarphed med bevaret naturligt fotokorn"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Sådan opskalerer du et billede til 4K i tre trin",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload et lille, beskåret eller komprimeret billede",
+        "description": "Træk din JPG-, PNG- eller WebP-fil ind i opskaleringsfeltet ovenfor. Fungerer særligt godt til billeder på 400–1200 px til højtopløste skærme."
+      },
+      {
+        "number": "02",
+        "title": "Kør superopløsning og detaljegendannelse",
+        "description": "AI-opskaleringen dæmper JPEG-blokstøj og genopbygger skarp mikrokontrast i tekstiler, optik, metaldetaljer og ansigtstræk."
+      },
+      {
+        "number": "03",
+        "title": "Kontrollér kantskarphed i 1:1 og download",
+        "description": "Tjek skarpheden i de fine detaljer, og hent en ren højopløselig fil klar til webshops, kampagnebannere eller print."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Derfor vælger brugere Affinity Studio",
+    "title": "Derfor skal du vælge Affinity Studio til 4K AI billedopskalering",
+    "intro": "Almindelig bikubisk forstørrelse strækker blot slørede pixels større, mens aggressive skarphedsapps giver plastikhud og hårde glorier. Affinity Studio genskaber ægte fotografisk struktur.",
+    "items": [
+      {
+        "title": "Fjerner JPEG-komprimeringsstøj før opskalering",
+        "description": "Renser blokkede komprimeringsfejl fra beskedapps først, så støjen aldrig forstørres med op i din færdige 4K-fil."
+      },
+      {
+        "title": "Naturlig hud- og tekstilstruktur",
+        "description": "Bevarer hudporer, sildebensvævet uld og stentøjsglasur i stedet for at udglatte detaljerne."
+      },
+      {
+        "title": "2× til 4× opskalering i enhver browser",
+        "description": "Kør cloud-baseret GPU-superopløsning direkte fra en bærbar eller tablet uden krav om lokalt grafikkort eller installation."
+      },
+      {
+        "title": "Spiller direkte sammen med fritlægning og retouch",
+        "description": "Opskaler små produktbilleder først, og send dem derefter direkte videre til baggrundsfjernelse eller AI fotoforbedring i samme studie."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "AI-superopløsning vs. standard bikubisk forstørrelse",
+    "leftTitle": "AffinityStudio AI Billedopskalering",
+    "leftPoints": [
+      "Fjerner JPEG-blokstøj, før skarpe kanter genopbygges",
+      "Bevarer naturlige stofvævninger, hårstrå og metalliske reflekser",
+      "Kører direkte i browseren med øjeblikkelig forhåndsvisning",
+      "Ideel til 2×–4× forbedring af fotos og designrenderinger"
+    ],
+    "rightTitle": "Almindelig bikubisk forstørrelse",
+    "rightPoints": [
+      "Strækker eksisterende uskarphed og forstørrer komprimeringsfejl",
+      "Efterlader trappekanter på diagonaler og uldne tekstkanter",
+      "Kræver manuel uskarp maskering i flere trin, som let giver hvide glorier",
+      "Kun egnet til små skaleringer under 15 %"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Brugeranmeldelser",
+    "title": "Hvad skabere siger om vores 4K AI billedopskalering",
+    "subtitle": "Tilbagemeldinger fra e-handelsansvarlige, urforhandlere og art directors, der opskalerer rigtige produktionsbilleder.",
+    "items": [
+      {
+        "quote": "Vores urleverandør sendte kun 600 px katalogbilleder. Affinity Studio hentede urskivens tal og børstede stålstruktur så skarpt frem, at vores produktzoom ser fejlfri ud.",
+        "author": "Oliver Grant",
+        "role": "Digital Merchandising Lead",
+        "workflow": "4K-opskalering af urkatalog"
+      },
+      {
+        "quote": "De fleste AI-opskalerere gør strik og hud til blank 3D-grafik. Her forblev både uldfrakken og øjenreflekserne ægte fotografiske.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Redaktionel retouchør",
+        "workflow": "Redning af tætte portrætudsnit"
+      },
+      {
+        "quote": "Jeg bruger det hver uge til at opskalere 1K studiekoncepter til skarpe 4K landingsbannere. Ingen larmende blæser og rene PNG-downloads hver gang.",
+        "author": "Kenji Takahashi",
+        "role": "Selvstændig produktdesigner",
+        "workflow": "Retina-bannere i 4K"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Undgå overopskalering af kraftigt rystede billeder",
+    "body": "AI-billedopskalering giver det skarpeste resultat på små men skarpe fotos og JPEG-komprimerede filer. Hvis et foto er kraftigt rystet eller helt ude af fokus, bør du kombinere opskaleringen med en forsigtig promptgendannelse i vores AI fotoforbedring."
+  },
+  "limits": {
+    "title": "Ærlige grænser at have in mente",
+    "points": [
+      "Superopløsning kan ikke pålideligt opfinde ulæselig mikroskrift (som nummerplader på afstand eller skilte på 4 px).",
+      "Færdige filer leveres i standard sRGB PNG/WebP til digital brug og RGB-print."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Hvor meget kan Affinity Studio opskalere mit billede?",
+      "answer": "Afhængigt af startopløsningen kan du opskalere billeder rent med 2× til 4× helt op til knivskarp 4K-opløsning."
+    },
+    {
+      "question": "Får AI-opskalering hud til at se kunstig eller overudglattet ud?",
+      "answer": "Vores motor fokuserer på at fjerne komprimeringsstøj og genskabe kantskarphed frem for tung skønhedsudglatning, så naturligt korn og huddetaljer bevares."
+    },
+    {
+      "question": "Skal jeg fjerne baggrunden før eller efter opskalering?",
+      "answer": "Ved meget små billeder (< 600 px) anbefales det at opskalere først, så baggrundsfjerneren får skarpere motivkanter at arbejde ud fra."
+    },
+    {
+      "question": "Kan jeg opskalere gamle indscannede familiefotos?",
+      "answer": "Ja. Scan i den højeste optiske DPI, scanneren understøtter, og kør derefter billedet gennem opskaleringen eller AI fotoforbedring for at fjerne slør og kornstøj."
+    }
+  ]
+}

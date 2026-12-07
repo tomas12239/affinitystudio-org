@@ -1,37 +1,48 @@
 import Link from "next/link";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Mail } from "lucide-react";
 import { SITE_EMAIL } from "@/lib/seo";
+import { localizePath } from "@/i18n/locale";
+import AffinityLocaleSwitcher from "@/components/sites/affinity-studio/locale-switcher";
 
-const TOOL_LINKS = [
-  { href: "/#studio", label: "AI Photo Editor" },
-  { href: "/ai-background-remover/", label: "AI Background Remover" },
-  { href: "/ai-object-remover/", label: "AI Object Remover" },
-  { href: "/ai-photo-upscaler/", label: "AI Photo Upscaler" },
-  { href: "/ai-photo-enhancer/", label: "AI Photo Enhancer" },
-];
+export default async function AffinityFooter() {
+  const locale = await getLocale();
+  const t = await getTranslations("affinityFooter");
+  const navT = await getTranslations("affinityNav");
+  const footerT = await getTranslations("footer");
 
-const PLATFORM_LINKS = [
-  { href: "/pricing/", label: "Pricing & Credit Packs" },
-  { href: "/about/", label: "About AffinityStudio" },
-  { href: "/contact/", label: "Contact Support" },
-  { href: "/cookie-settings/", label: "Cookie Settings" },
-];
+  const toolLinks = [
+    { href: "/#studio", label: t("aiPhotoEditor") },
+    { href: "/ai-background-remover/", label: navT("tools.bgLabel") },
+    { href: "/ai-object-remover/", label: navT("tools.objLabel") },
+    { href: "/ai-photo-upscaler/", label: navT("tools.upLabel") },
+    { href: "/ai-photo-enhancer/", label: navT("tools.enhLabel") },
+  ];
 
-const LEGAL_LINKS = [
-  { href: "/privacy-policy/", label: "Privacy Policy" },
-  { href: "/terms-of-service/", label: "Terms of Service" },
-  { href: "/refund-policy/", label: "Refund Policy" },
-  { href: "/cookie-policy/", label: "Cookie Policy" },
-];
+  const platformLinks = [
+    { href: "/pricing/", label: t("pricingCreditPacks") },
+    { href: "/about/", label: t("aboutAffinityStudio") },
+    { href: "/contact/", label: t("contactSupport") },
+    { href: "/cookie-settings/", label: t("cookieSettings") },
+  ];
 
-export default function AffinityFooter() {
+  const legalLinks = [
+    { href: "/privacy-policy/", label: footerT("privacy_policy") },
+    { href: "/terms-of-service/", label: footerT("terms_of_service") },
+    { href: "/refund-policy/", label: footerT("refund_policy") },
+    { href: "/cookie-policy/", label: footerT("cookie_policy") },
+  ];
+
   return (
     <footer className="relative overflow-hidden border-t border-white/[0.08] bg-[#050505] pt-16 text-[#d6d1c8]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 pb-14 lg:grid-cols-12">
           {/* Brand + Independence disclosure */}
           <div className="lg:col-span-5">
-            <Link href="/" className="inline-flex items-center gap-2.5">
+            <Link
+              href={localizePath(locale, "/")}
+              className="inline-flex items-center gap-2.5"
+            >
               <img
                 src="/logo.svg"
                 alt="AffinityStudio logo"
@@ -48,18 +59,14 @@ export default function AffinityFooter() {
             </Link>
 
             <p className="mt-4 max-w-md text-sm leading-6 text-[#a8a39b]">
-              <span>
-                Independent browser-based AI photo editor for prompt retouching,
-                pixel color grading, alpha cutouts, object erasure, and 4K
-                super-resolution exports.
-              </span>
+              <span>{t("tagline")}</span>
             </p>
 
             <div className="mt-5 inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#121110] px-3.5 py-2 text-sm text-[#e5e0d8]">
               <Mail className="size-4 text-[#a7f175]" aria-hidden="true" />
               <a
                 href={`mailto:${SITE_EMAIL}`}
-                className="hover:text-[#a7f175] transition-colors"
+                className="transition-colors hover:text-[#a7f175]"
               >
                 <span translate="no" className="notranslate">
                   {SITE_EMAIL}
@@ -68,11 +75,7 @@ export default function AffinityFooter() {
             </div>
 
             <p className="mt-5 max-w-md text-xs leading-5 text-[#7f7a72]">
-              <span>
-                Independent web service: AffinityStudio (affinitystudio.org) is
-                not affiliated with, endorsed by, or sponsored by Serif (Europe)
-                Ltd. or Canva Pty Ltd.
-              </span>
+              <span>{t("independence")}</span>
             </p>
           </div>
 
@@ -80,13 +83,13 @@ export default function AffinityFooter() {
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#a7f175]">
-                <span>Studio Tools</span>
+                <span>{t("colTools")}</span>
               </p>
               <ul className="mt-4 space-y-2.5 text-sm">
-                {TOOL_LINKS.map((item) => (
+                {toolLinks.map((item) => (
                   <li key={item.href}>
                     <Link
-                      href={item.href}
+                      href={localizePath(locale, item.href)}
                       className="text-[#c5c0b7] transition hover:text-white"
                     >
                       <span>{item.label}</span>
@@ -98,13 +101,13 @@ export default function AffinityFooter() {
 
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#a7f175]">
-                <span>Platform</span>
+                <span>{t("colPlatform")}</span>
               </p>
               <ul className="mt-4 space-y-2.5 text-sm">
-                {PLATFORM_LINKS.map((item) => (
+                {platformLinks.map((item) => (
                   <li key={item.href}>
                     <Link
-                      href={item.href}
+                      href={localizePath(locale, item.href)}
                       className="text-[#c5c0b7] transition hover:text-white"
                     >
                       <span>{item.label}</span>
@@ -116,13 +119,13 @@ export default function AffinityFooter() {
 
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#a7f175]">
-                <span>Legal & Trust</span>
+                <span>{t("colLegal")}</span>
               </p>
               <ul className="mt-4 space-y-2.5 text-sm">
-                {LEGAL_LINKS.map((item) => (
+                {legalLinks.map((item) => (
                   <li key={item.href}>
                     <Link
-                      href={item.href}
+                      href={localizePath(locale, item.href)}
                       className="text-[#c5c0b7] transition hover:text-white"
                     >
                       <span>{item.label}</span>
@@ -134,17 +137,17 @@ export default function AffinityFooter() {
           </div>
         </div>
 
-        {/* Bottom copyright bar */}
+        {/* Bottom copyright bar + compact language selector */}
         <div className="flex flex-col items-start justify-between gap-3 border-t border-white/[0.08] py-5 text-xs text-[#8a857d] sm:flex-row sm:items-center">
           <p>
-            <span>
-              © 2026 AffinityStudio (www.affinitystudio.org). All rights
-              reserved.
-            </span>
+            <span>{t("copyright")}</span>
           </p>
-          <p>
-            <span>Browser AI Photo Editor · Support: {SITE_EMAIL}</span>
-          </p>
+          <div className="flex flex-wrap items-center gap-3">
+            <p>
+              <span>{t("supportLine")}</span>
+            </p>
+            <AffinityLocaleSwitcher placement="footer" />
+          </div>
         </div>
       </div>
 

@@ -13,7 +13,7 @@ export default function SignIn() {
       type="button"
       variant="default"
       onClick={() => setShowSignModal(true)}
-      className="h-9 rounded-full bg-green-700 px-4 text-sm font-bold text-white shadow-xs transition hover:bg-green-800"
+      className="h-9 whitespace-nowrap rounded-full bg-green-700 px-3 text-xs font-bold text-white shadow-xs transition hover:bg-green-800 sm:px-4 sm:text-sm"
     >
       <span>{t("user.sign_in")}</span>
     </Button>

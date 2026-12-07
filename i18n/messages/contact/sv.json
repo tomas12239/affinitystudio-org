@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Kontakta Affinity Studio — Support och faktureringshjälp",
+    "description": "Kontakta AffinityStudios support på support@affinitystudio.org för kontofrågor, fakturering, återbetalningar, tekniska felrapporter och integritetsärenden."
+  },
+  "hero": {
+    "badge": "Direkt personlig support",
+    "h1": "Kontakta Affinity Studio Support",
+    "subtitle": "Har du frågor om ditt konto, krediter, kvitton eller en specifik bildredigering? Skriv direkt till vårt supportteam så återkommer vi inom en arbetsdag."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "Måndag–fredag, 09:00–18:00 UTC (normal svarstid inom 24 timmar på arbetsdagar).",
+  "channels": [
+    {
+      "title": "Fakturering, krediter och återbetalningar",
+      "tag": "Prioriterad fakturering",
+      "description": "Behöver du ett kvitto, hjälp med förnyelse av en prenumeration eller prövning av återbetalning? Ange din inloggade e-postadress, ordernummer och inköpsdatum så granskar vi ditt kontoutdrag direkt.",
+      "actionHint": "Tips för ämnesrad: Billing / Order #<nummer>"
+    },
+    {
+      "title": "Tekniska problem och misslyckade körningar",
+      "tag": "Teknisk support",
+      "description": "Om en uppladdning fastnade, en bakgrundsfriläggning missade kanter eller webbläsaren visade ett fel, skicka med din webbläsarversion (Chrome, Safari, Firefox, Edge), ungefärlig tid i UTC och länken till verktyget.",
+      "actionHint": "Tips för ämnesrad: Technical Issue — <verktygsnamn>"
+    },
+    {
+      "title": "Integritet, dataradering och upphovsrätt",
+      "tag": "Trygghet & efterlevnad",
+      "description": "För att begära radering av konto, export av personuppgifter enligt GDPR eller CCPA, eller lämna in ett upphovsrätts-/DMCA-ärende, mejla support@affinitystudio.org och ange tydligt vilket konto eller material det gäller.",
+      "actionHint": "Tips för ämnesrad: Privacy Request eller Legal Notice"
+    }
+  ],
+  "checklistTitle": "Ta med detta så kan vi lösa ditt ärende i ett enda svar",
+  "checklistItems": [
+    "Den exakta Google-e-postadress du använde för att logga in i AffinityStudio.",
+    "Vilken sida eller vilket verktyg du använde (AI Fotoredigering, Bakgrundsborttagare, Objektborttagare, 4K-uppskalare eller Priser).",
+    "Vid betalningsfrågor: inköpsdatum, namn på plan eller kreditpaket samt order-ID från Mina beställningar.",
+    "Vid bild- eller uppladdningsfel: filformat (JPG/PNG/WebP), ungefärlig filstorlek samt om du använder dator eller mobil."
+  ],
+  "ui": {
+    "breadcrumbHome": "Hem",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Kontakt",
+    "heroImageAlt": "Affinity Studios direkta supportkanaler och svarstider",
+    "channelsTitle": "Så fördelar vi supportärenden",
+    "quickLinksTitle": "Snabblänkar till villkor och priser",
+    "quickLinksBody": "Letar du efter vår 7-dagars återbetalningspolicy, villkor för radering av personuppgifter eller prisplaner? Läs respektive policy direkt innan du skriver.",
+    "pricingLink": "Priser & krediter",
+    "refundLink": "Återbetalningspolicy",
+    "privacyLink": "Integritetspolicy",
+    "termsLink": "Användarvillkor"
+  }
+}

@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
+  extractSupportedLocale,
   isGoneLegacyPath,
   isPhaseOnePublicPath,
 } from "./lib/phase-one-routes";
@@ -56,6 +57,30 @@ export default function middleware(request: NextRequest) {
     return NextResponse.redirect(target, 301);
   }
 
+  // Published non-English locale prefix (e.g. /fr/..., /de/..., /ar/...)
+  // NEVER auto-redirect root "/" based on Accept-Language or cookies!
+  const matchedLocale = extractSupportedLocale(pathname);
+  if (matchedLocale && matchedLocale !== "en") {
+    const requestHeaders = new Headers(request.headers);
+    requestHeaders.set("x-next-intl-locale", matchedLocale);
+
+    const response = NextResponse.next({
+      request: { headers: requestHeaders },
+    });
+    response.cookies.set("NEXT_LOCALE", matchedLocale, {
+      path: "/",
+      sameSite: "lax",
+    });
+
+    if (isPreviewWorkersHost) {
+      return applyNoIndex(response, "noindex, nofollow");
+    }
+
+    return isPhaseOnePublicPath(pathname)
+      ? response
+      : applyNoIndex(response, "noindex, follow");
+  }
+
   // Rewrite clean English URLs to internal /en/... segment with trailingSlash preserved
   const rewriteUrl = request.nextUrl.clone();
   const normalized = pathname.endsWith("/") ? pathname : `${pathname}/`;
@@ -82,7 +107,7 @@ export default function middleware(request: NextRequest) {
 export const config = {
   matcher: [
     "/",
-    "/(en)/:path*",
+    "/(en|fr|de|es|pt|it|nl|pl|sv|da|tr|ru|ja|ko|ar)/:path*",
     "/((?!llms\\.txt|llms-full\\.txt|robots\\.txt|sitemap\\.xml|api/|_next|_vercel|.*\\..*).*)",
   ],
 };

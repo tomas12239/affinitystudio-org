@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "AI Foto Verbeteren Online — Belichting & Kleurcorrectie | AffinityStudio",
+    "description": "Fotokwaliteit verbeteren online met AffinityStudio: herstel onderbelichte portretten, corrigeer witbalans en verfijn kleurcontrast met promptgestuurde AI in je browser."
+  },
+  "hero": {
+    "badge": "Prompt- & Kleurdoka",
+    "h1": "Affinity Studio — AI Foto Verbeteren Online",
+    "subtitle": "Haal donkere onderbelichte schaduwen op, neutraliseer grauwe of gele binnenzweem en verander vlakke bewolkte opnamen in helder redactioneel licht direct in je browser."
+  },
+  "beforeAfter": {
+    "eyebrow": "Echte resultaten voor licht & kleur",
+    "title": "Bekijk echte Voor & Na-resultaten van Affinity Studio AI Foto Verbeteren",
+    "subtitle": "Schuif over elk beeldpaar voor natuurlijk hoofdlicht op portretten, zuivere daglichtwitbalans en sfeervolle schemerbelichting voor architectuur.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Portretbelichting",
+        "beforeLabel": "Donkere opname",
+        "afterLabel": "Studio verbeterd",
+        "title": "Onderbelicht loftportret naar warm raamlicht",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Haalt vlakke bewolkte schaduwen op met warm gericht raamlicht terwijl gezichtskenmerken, ogen en kasjmiertextuur volkomen echt blijven."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "Witbalans Herstel",
+        "beforeLabel": "Gele gloeilampzweem",
+        "afterLabel": "Daglichtcorrectie",
+        "title": "Van gele caféverlichting naar helder daglicht",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Neutraliseert zware geel-amber binnenzweem zodat wit keramiek weer echt wit oogt en vers gebak fris en smakelijk naar voren komt."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Sfeer & Contrast",
+        "beforeLabel": "Grauwe nevel",
+        "afterLabel": "Schemer verbeterd",
+        "title": "Wazige kustvilla omgezet naar heldere gouden schemering",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Verwijdert fletse grijze kustnevel en brengt diepe schaduwen, warm binnenlicht en strakke betonnen architectuurlijnen terug."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Wie deze tool gebruikt",
+    "title": "Wie gebruikt Affinity Studio om fotokwaliteit online te verbeteren",
+    "subtitle": "Ontworpen voor makers en teams die geloofwaardig lichtherstel en rustige kleurcorrectie willen — nooit schreeuwerige auto-HDR-filters.",
+    "personas": [
+      {
+        "badge": "Portretten",
+        "title": "Evenement- & redactionele portretfotografen",
+        "description": "Fotografen die donkere binnenlocaties, bewolkte raamportretten en menglicht herstellen met behoud van natuurlijke huidtinten en expressie.",
+        "outcome": "Brengt gericht hoofdlicht in balans zonder gezichten te veranderen"
+      },
+      {
+        "badge": "Horeca & Food",
+        "title": "Restaurants, cafés & foodmerken",
+        "description": "Foodstylisten en horecamarketeers die geel gloeilamplicht of groenige tl-verlichting corrigeren voor menukaarten en social posts.",
+        "outcome": "Herstelt smakelijke daglichtwitbalans met één prompt"
+      },
+      {
+        "badge": "Architectuur",
+        "title": "Vastgoed- & architectuurstudio's",
+        "description": "Vastgoedmarketeers die grauwe buitenfoto's omzetten in strakke schemerbeelden met warme interieurverlichting.",
+        "outcome": "Maakt van regenachtige opnamedagen tijdschriftwaardige presentaties"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Oprichters & contentteams",
+        "description": "Ondernemers die onderweg portretten en productupdates met hun telefoon schieten en een consistente merkkleur willen.",
+        "outcome": "Tilt losse snapshots naar een strak redactioneel niveau"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Belichting en kleuren van een foto verbeteren in drie stappen",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload je referentiefoto",
+        "description": "Sleep een onderbelicht portret, donkere binnenfoto of fletse buitenopname in de Affinity Studio prompt-editor hierboven."
+      },
+      {
+        "number": "02",
+        "title": "Kies een voorinstelling of geef exacte richting",
+        "description": "Beschrijf het gewenste licht, de witbalans, scherptediepte of materiaalkleur — hoe gerichter je prompt, hoe trouwer je onderwerp blijft."
+      },
+      {
+        "number": "03",
+        "title": "Genereer, vergelijk en exporteer strak resultaat",
+        "description": "Vergelijk de verbeterde foto direct naast je bronbestand en download het afgewerkte beeld in hoge resolutie."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Waarom Affinity Studio",
+    "title": "Waarom kiezen voor Affinity Studio voor AI Foto Verbeteren Online",
+    "intro": "Simpele auto-verbeterknoppen draaien verzadiging en contrast blindelings open, waardoor luchten uitbijten en huid oranje wordt. Affinity Studio begrijpt het licht in de scène.",
+    "items": [
+      {
+        "title": "Gerichte herbelichting, geen nep-HDR",
+        "description": "Licht donkere onderwerpen op en klaart nevel gericht op zonder diepe zwarten dicht te trekken of ramen te overbelichten."
+      },
+      {
+        "title": "Echt neutraal herstel van de witbalans",
+        "description": "Verwijdert gele gloeilamp- of groene tl-zweem terwijl warme accenten op gerechten, hout en huid natuurlijk blijven."
+      },
+      {
+        "title": "Creatieve regie in gewone taal",
+        "description": "Vraag om zacht zijlicht van een raam, warme avondgloed of fris studiocontrast in plaats van twintig schuifjes uit te pluizen."
+      },
+      {
+        "title": "Flexibele studio met meerdere AI-modellen",
+        "description": "Wissel van AI-model of stap over naar de lokale schuifregelaars van Pixel Lab zodra je belichting of uitsnede handmatig wilt verfijnen."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Promptgestuurde AI-verbetering vs. standaard één-klik-filters",
+    "leftTitle": "AffinityStudio AI Foto Verbeteren",
+    "leftPoints": [
+      "Past voorgrondonderwerp en achtergrond onafhankelijk van elkaar aan",
+      "Begrijpt concrete opdrachten zoals 'verzacht raamschittering' of 'neutraliseer gele zweem'",
+      "Behoudt natuurlijke schaduwen en optische diepte",
+      "Ondersteunt meerdere AI-modellen binnen één werkruimte"
+    ],
+    "rightTitle": "Standaard auto-filters",
+    "rightPoints": [
+      "Passen één globale curve toe die luchten uitbijt of huid oververzadigt",
+      "Kunnen gerichte schittering, slecht kamerlicht of ongelijke schaduwen niet oplossen",
+      "Geven elke foto hetzelfde harde en oververscherpte uiterlijk",
+      "Geen inhoudelijke controle over lichtrichting"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Gebruikersreviews",
+    "title": "Wat makers zeggen over Affinity Studio AI Foto Verbeteren",
+    "subtitle": "Echte feedback van portretfotografen, horecamarketeers en architectuurstudio's.",
+    "items": [
+      {
+        "quote": "Onze bewolkte shoot van een kustvilla oogde rechtstreeks uit de camera volledig futloos. Eén schemerbewerking bracht het warme binnenlicht tot leven en bespaarde een volledige heropname.",
+        "author": "Claire Henderson",
+        "role": "Directeur Architectuurmarketing",
+        "workflow": "Van bewolkt naar schemerlicht"
+      },
+      {
+        "quote": "De warme cafélampen maakten ons witte servies altijd grauw geel. De witbalans herstellen terwijl de croissant goudbruin bleef kostte nog geen minuut.",
+        "author": "Mateo Alvarez",
+        "role": "Creative Lead, Roast & Crumb",
+        "workflow": "Witbalans voor horeca & food"
+      },
+      {
+        "quote": "Zodra je aangeeft dat het gezicht ongewijzigd moet blijven en alleen het raamlicht omhoog mag, komt het portret terug alsof we met een echte studioflitser werkten.",
+        "author": "Priya Nair",
+        "role": "Zakelijk & oprichtersfotograaf",
+        "workflow": "Natuurlijke portretbelichting"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Prompttip voor realistische fotobewerking",
+    "body": "Benoem eerst wat onveranderd moet blijven — bijvoorbeeld: 'Behoud het gezicht, de houding en de trui exact zoals op de foto; licht de donkere schaduwen op met warm gericht raamlicht en een neutrale witbalans.'"
+  },
+  "limits": {
+    "title": "Eerlijke grenzen om rekening mee te houden",
+    "points": [
+      "Cloud-AI-verbetering verbruikt credits per generatie; gebruik het gratis Pixel Lab op de homepage als je alleen handmatige schuiven voor helderheid, contrast of uitsnede nodig hebt.",
+      "Houd bij journalistieke of documentaire fotografie met strikte onbewerkte herkomstplicht vast aan eenvoudige handmatige belichtingscorrecties."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wat is het verschil tussen AI Foto Verbeteren en Pixel Lab?",
+      "answer": "Pixel Lab draait lokaal op je apparaat met directe handmatige schuifregelaars (belichting, contrast, warmte, verzadiging, uitsnijden). AI Foto Verbeteren gebruikt generatieve modellen om scènes opnieuw te belichten, kleurzweem weg te halen en details te herstellen via prompts."
+    },
+    {
+      "question": "Kan ik zelf kiezen welk AI-model mijn foto verwerkt?",
+      "answer": "Ja. Met de modelkiezer in de werkbalk schakel je direct tussen de ondersteunde AI-bewerkingsmodellen."
+    },
+    {
+      "question": "Werkt AI Foto Verbeteren zowel voor portretten als voor productfoto's?",
+      "answer": "Ja. Je kunt studioportretten, productfoto's, interieurs of reisfoto's uploaden in JPG-, PNG- of WebP-formaat."
+    },
+    {
+      "question": "Hoe voorkom ik dat iemands gezicht verandert tijdens het verbeteren?",
+      "answer": "Vermeld expliciet in je prompt dat gelaatstrekken, gezichtsuitdrukking en kleding ongewijzigd moeten blijven en alleen belichting, kleurbalans of achtergrond worden aangepast."
+    }
+  ]
+}

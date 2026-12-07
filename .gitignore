@@ -39,7 +39,8 @@ yarn-error.log*
 /.codex-backups/
 /.playwright-mcp/
 /tmp/
-/docs/
+/docs/*
+!/docs/i18n-keyword-glossary.md
 
 # local env files
 .env

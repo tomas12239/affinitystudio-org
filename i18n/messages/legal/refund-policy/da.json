@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Refusionspolitik — AffinityStudio Kreditter & Planer",
+    "description": "Klart 7-dages refusionsvindue, regler for ubrugte kreditpakker, opsigelse af abonnement og vores 4-trins refusionsproces hos AffinityStudio."
+  },
+  "h1": "Refusionspolitik",
+  "intro": "Betaling hos AffinityStudio (https://www.affinitystudio.org) skal føles rimelig og forudsigelig. Denne refusionspolitik forklarer, hvornår abonnementer og engangspakker med kreditter er berettiget til refusion, og hvordan du indsender en anmodning.",
+  "glance": [
+    {
+      "label": "Refusionsfrist",
+      "value": "7 dage fra købsdato for ubrugte abonnementer eller kreditpakker."
+    },
+    {
+      "label": "Dobbeltopkrævning / fejl",
+      "value": "100 % refunderes hurtigt efter bekræftelse uanset forbrug."
+    },
+    {
+      "label": "Opsigelse af abonnement",
+      "value": "Opsig når som helst under Mit abonnement for at stoppe alle fremtidige fornyelser."
+    },
+    {
+      "label": "Behandlingstid",
+      "value": "Godkendte refusioner tilbageføres til din oprindelige betalingsmetode inden for 5–10 hverdage."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Standard 7-dages ret til refusion",
+      "paragraphs": [
+        "Førstegangsabonnementer og engangspakker med kreditter er berettiget til fuld refusion inden for 7 kalenderdage fra købet, hvis mindre end 10 % af de tildelte kreditter er blevet brugt.",
+        "Da cloud-GPU-beregning medfører direkte omkostninger, så snart kreditter forbruges, kan stærkt benyttede planer eller fuldt forbrugte kreditpakker som udgangspunkt ikke refunderes, medmindre årsagen er et dokumenteret driftsnedbrud eller en faktureringsfejl."
+      ]
+    },
+    {
+      "heading": "2. Automatisk dækning ved tekniske fejl eller fejlfakturering",
+      "paragraphs": [
+        "Du er altid berettiget til fuld korrektion eller refusion, hvis du ved en fejl er blevet opkrævet dobbelt, opkrævet efter en bekræftet opsigelse, eller betalt for kreditter, som aldrig blev leveret på grund af en webhook- eller systemfejl."
+      ]
+    },
+    {
+      "heading": "3. Opsigelse af abonnementer",
+      "paragraphs": [
+        "Opsigelse af et måneds- eller årsabonnement stopper straks alle fremtidige betalinger, mens du bevarer adgangen til dine resterende betalte kreditter indtil udløbet af din igangværende betalingsperiode. Opsigelse alene giver ikke tilbagevirkende refusion for allerede afsluttede perioder."
+      ]
+    },
+    {
+      "heading": "4. Refusionsanmodning i fire trin",
+      "paragraphs": [
+        "Trin 1: Send en e-mail til support@affinitystudio.org fra den kontoadresse, der er knyttet til dit køb, med emnelinjen 'Refund Request'.",
+        "Trin 2: Oplys dit ordrenummer (kan ses under Mine ordrer), købsdato og en kort note om årsagen til anmodningen.",
+        "Trin 3: Vores faktureringsteam gennemgår din kreditoversigt og transaktionskvittering inden for 1–2 hverdage og bekræfter godkendelsen pr. e-mail.",
+        "Trin 4: Når refusionen er godkendt, tilbagefører vi beløbet via vores betalingsudbyder til din oprindelige betalingsmetode, hvilket normalt går igennem på 5–10 hverdage afhængigt af din bank eller kortudsteder."
+      ]
+    }
+  ]
+}

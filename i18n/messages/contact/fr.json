@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Contacter le support Affinity Studio — Aide & Facturation",
+    "description": "Contactez le support AffinityStudio à support@affinitystudio.org pour l'accès à votre compte, la facturation, les remboursements, les incidents techniques ou vos demandes de confidentialité."
+  },
+  "hero": {
+    "badge": "Support humain direct",
+    "h1": "Contacter le support Affinity Studio",
+    "subtitle": "Une question sur votre compte, vos crédits, une facture ou une retouche photo ? Écrivez directement à notre équipe et recevez une réponse sous un jour ouvré."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "Du lundi au vendredi, 09 h 00 – 18 h 00 UTC (réponse habituelle sous 24 heures ouvrées).",
+  "channels": [
+    {
+      "title": "Facturation, crédits & remboursements",
+      "tag": "Priorité facturation",
+      "description": "Besoin d'une facture, d'aide sur un renouvellement d'abonnement ou d'un examen de remboursement éligible ? Indiquez l'adresse e-mail de votre compte, la référence de commande et la date d'achat pour une vérification immédiate.",
+      "actionHint": "Objet conseillé : Facturation / Commande #<numéro>"
+    },
+    {
+      "title": "Incidents techniques & échecs de génération",
+      "tag": "Support technique",
+      "description": "Si un import d'image reste bloqué, si un détourage échoue ou si un onglet affiche une erreur, précisez votre navigateur (Chrome, Safari, Firefox, Edge), l'heure approximative UTC et l'URL de l'outil utilisé.",
+      "actionHint": "Objet conseillé : Incident technique — <nom de l'outil>"
+    },
+    {
+      "title": "Confidentialité, suppression de données & droits d'auteur",
+      "tag": "Confiance & Conformité",
+      "description": "Pour demander la suppression d'un compte, exporter vos données personnelles au titre du RGPD ou du CCPA, ou signaler un contenu protégé par le droit d'auteur (DMCA), écrivez à support@affinitystudio.org en identifiant clairement le compte ou le fichier concerné.",
+      "actionHint": "Objet conseillé : Demande RGPD ou Notification légale"
+    }
+  ],
+  "checklistTitle": "Les éléments à joindre pour résoudre votre demande en une seule réponse",
+  "checklistItems": [
+    "L'adresse e-mail Google exacte utilisée pour vous connecter à AffinityStudio.",
+    "La page ou l'outil concerné (Éditeur Photo IA, Supprimer l'arrière-plan, Effacer un objet, Upscaler 4K ou Tarifs).",
+    "Pour la facturation : la date du paiement, le nom du forfait ou du pack et le numéro de commande visible dans Mes commandes.",
+    "Pour un bug visuel ou d'import : le format du fichier (JPG/PNG/WebP), sa taille approximative et votre appareil (ordinateur ou mobile)."
+  ],
+  "ui": {
+    "breadcrumbHome": "Accueil",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Contact",
+    "heroImageAlt": "Canaux de support direct Affinity Studio et délai de réponse",
+    "channelsTitle": "Comment nous traitons vos demandes",
+    "quickLinksTitle": "Accès rapide aux politiques et tarifs",
+    "quickLinksBody": "Vous cherchez notre délai de remboursement de 7 jours, les modalités de suppression des données ou le détail des forfaits ? Consultez directement la page correspondante avant d'écrire.",
+    "pricingLink": "Tarifs & Crédits",
+    "refundLink": "Politique de remboursement",
+    "privacyLink": "Politique de confidentialité",
+    "termsLink": "Conditions d'utilisation"
+  }
+}

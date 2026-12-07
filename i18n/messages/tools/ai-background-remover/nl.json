@@ -1,0 +1,194 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "Achtergrond Verwijderen AI Online — Transparante PNG | AffinityStudio",
+    "description": "Maak portretten, haarlokken en productfoto's haarscherp vrijstaand met AffinityStudio achtergrond verwijderen AI online. Transparante PNG direct in je browser."
+  },
+  "hero": {
+    "badge": "Alfa-uitsnijding Studio",
+    "h1": "Affinity Studio — Achtergrond Verwijderen AI Online",
+    "subtitle": "Maak portretten, krullend haar, glaswerk en productfoto's in één stap vrijstaand van een drukke achtergrond en exporteer direct een transparante PNG vanuit je browser."
+  },
+  "beforeAfter": {
+    "eyebrow": "Echte uitsnijresultaten",
+    "title": "Bekijk echte Voor & Na-resultaten van Affinity Studio Achtergrond Verwijderen AI",
+    "subtitle": "Sleep de schuifregelaar over elk voorbeeld om zuivere transparante randen rondom schoenen, krullend portrethaar en glanzend glaswerk te beoordelen.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "Webshop Schoenen",
+        "beforeLabel": "Werkbank",
+        "afterLabel": "Transparante PNG",
+        "title": "Van drukke werkbank naar vrijstaande productfoto",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Haalt gereedschap, stellingen en baksteen strak weg langs geweven mesh en rubberen zolen, zodat de sneaker direct op elke webshopbanner past."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Haar & Portretten",
+        "beforeLabel": "Drukke straat",
+        "afterLabel": "Transparante PNG",
+        "title": "Krullend haar nauwkeurig uitsnijden uit drukke bokeh",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Behoudt fijne krullen in tegenlicht en wollen revers terwijl de drukke straatachtergrond volledig schoon wordt weggehaald."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Glas & Cosmetica",
+        "beforeLabel": "Badkamerblad",
+        "afterLabel": "Transparante PNG",
+        "title": "Transparante isolatie voor gefacetteerde parfumfles",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "Scheidt strakke glazen schouders en geborstelde messing doppen in enkele seconden van spiegels, handdoeken en potjes."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Wie deze tool gebruikt",
+    "title": "Wie gebruikt Affinity Studio om foto's vrijstaand te maken met AI",
+    "subtitle": "Gebouwd voor makers die dagelijks strakke beelden moeten opleveren en geen 15 minuten per foto kunnen besteden aan handmatig uitknippen met het pengereedschap.",
+    "personas": [
+      {
+        "badge": "E-Commerce",
+        "title": "Shopify-, bol.com-, Amazon- & Etsy-verkopers",
+        "description": "Webshopeigenaren en catalogusmedewerkers die nieuwe voorraad op een tafel fotograferen en productfoto's snel vrijstaand willen maken voor marktplaatsen.",
+        "outcome": "Levert uniforme witte of merkgebonden SKU-galerijen in minuten"
+      },
+      {
+        "badge": "Fotografie",
+        "title": "Portret- & bedrijfsfotografen",
+        "description": "Studio- en locatiefotografen die teamportretten uit verschillende kantoren samenbrengen op één consistente achtergrondtint.",
+        "outcome": "Behoudt losse haarlokken natuurlijk zonder harde witte randen"
+      },
+      {
+        "badge": "Design",
+        "title": "Merk- & socialmedia-ontwerpers",
+        "description": "Creatieven die YouTube-thumbnails, advertentiecarrousels, lookbooks en presentaties bouwen en direct transparante PNG-onderwerpen nodig hebben.",
+        "outcome": "Sleep schone alfa-assets direct in Figma- of Canva-layouts"
+      },
+      {
+        "badge": "Doorverkoop & Retail",
+        "title": "Sneaker-, kleding- & vintageverkopers",
+        "description": "Zelfstandige verkopers die schoenen, tassen en verzamelobjecten thuis fotograferen zonder een permanente fotostudio te huren.",
+        "outcome": "Verandert alledaagse kamersnapshots in strakke catalogusfoto's"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Foto achtergrond weghalen in drie eenvoudige stappen",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload een JPG-, PNG- of WebP-foto",
+        "description": "Sleep een productfoto, portret of graphic naar het canvas hierboven. Helder lichtcontrast langs de randen levert het scherpste alfamasker op."
+      },
+      {
+        "number": "02",
+        "title": "Controleer haar, glas en productranden",
+        "description": "Onze browserpipeline scheidt het voorgrondonderwerp van drukke studio- of binnenruimtes met behoud van zachte, natuurlijke overgangen."
+      },
+      {
+        "number": "03",
+        "title": "Download transparante PNG of kies een nieuwe scène",
+        "description": "Sla een echte PNG met alfakanaal op voor webshops en decks, of zet het vrijstaande onderwerp direct door naar Affinity Studio voor een nieuwe studioachtergrond."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Waarom Affinity Studio",
+    "title": "Waarom kiezen voor Affinity Studio voor achtergrond verwijderen AI",
+    "intro": "Standaard uitknip-apps snijden fijne haren af of laten gekartelde witte randjes achter rond donkere jassen. Affinity Studio combineert nauwkeurige alfa-matting met een directe browserworkflow.",
+    "items": [
+      {
+        "title": "Echte alfaverzachting op haar en textiel",
+        "description": "Zachte randovergangen behouden realistische krullen, bontkragen en geweven stoffen in plaats van harde gekartelde randen."
+      },
+      {
+        "title": "Geen watermerken op transparante exports",
+        "description": "Download schone transparante PNG-bestanden die direct geschikt zijn voor webshops, betaalde advertenties en klantpresentaties."
+      },
+      {
+        "title": "Direct door naar AI-scènegeneratie",
+        "description": "Blijf in hetzelfde browsertabblad werken wanneer je een vrijstaande sneaker of fles wilt plaatsen op natuursteen, linnen of studiolicht."
+      },
+      {
+        "title": "Geen desktop-plugins of GPU-installatie",
+        "description": "Draait soepel in Chrome, Safari, Firefox en Edge op elke laptop zonder gigabytes aan desktopsoftware te installeren."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Automatisch vrijstaand maken met AI vs. handmatig uitknippen",
+    "leftTitle": "AffinityStudio Browser Vrijstaand Maken",
+    "leftPoints": [
+      "Genereert binnen seconden een transparante PNG met alfakanaal",
+      "Verwerkt fijne haarlokken en zachte stofovergangen zonder moeite",
+      "Geen desktopsoftware of GPU-stuurprogramma's nodig",
+      "Direct door te zetten naar AI-achtergrondvervanging"
+    ],
+    "rightTitle": "Handmatig uitknippen op desktop",
+    "rightPoints": [
+      "Kost 5 tot 20 minuten secuur Bézier-tekenen per foto",
+      "Sterk wanneer pixelprecieze vector-uitknippaden verplicht zijn voor drukwerk",
+      "Vereist lokale creatieve licentie en krachtige werkplek",
+      "Vooral zinvol voor maatwerk verpakkingsdrukwerk"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Gebruikersreviews",
+    "title": "Wat makers zeggen over onze AI Achtergrond Verwijderaar",
+    "subtitle": "Echte praktijkervaringen van webshopbeheerders, portretfotografen en ontwerpers die dagelijks beelden vrijstaand maken in de browser.",
+    "items": [
+      {
+        "quote": "We uploadden veertig nieuwe schoenkleuren vanaf onze werkbank en hadden vóór de lunch alle transparante PNG's klaar voor Shopify. De zoolranden bleven vlijmscherp.",
+        "author": "Hannah Lindqvist",
+        "role": "Oprichter, Nordic Sole Studio",
+        "workflow": "Productfoto's vrijstaand maken"
+      },
+      {
+        "quote": "Krullend haar is meestal het punt waarop online tools door de mand vallen. Affinity Studio liet alle krullen in tegenlicht intact, zodat ik ons hele remote team op één strakke antracietachtergrond kon plaatsen.",
+        "author": "Devon Brooks",
+        "role": "Merkfotograaf",
+        "workflow": "Uniforme teamportretten"
+      },
+      {
+        "quote": "Ik bouw campagnedecks onderweg op een Chromebook. Glazen parfumflessen schoon vrijstaand maken zonder een zwaar desktoppakket scheelde twee uur op onze lanceringsbriefing.",
+        "author": "Camila Ortega",
+        "role": "Senior Visual Designer",
+        "workflow": "Campagne- en pitchdecks"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Tip voor lastig transparant en spiegelend glaswerk",
+    "body": "Helder glas en dunne rook laten achtergrondkleuren dwars door het materiaal heen schijnen. Fotografeer sterk spiegelend glas eerst tegen een neutrale grijze wand, maak hier de contouren vrijstaand en werk reflecties bij in AI Foto Verbeteren."
+  },
+  "limits": {
+    "title": "Eerlijke grenzen om rekening mee te houden",
+    "points": [
+      "Het uitvoerformaat is een RGB-transparante PNG; vector-SVG-paden en CMYK-TIFF-uitknippaden worden niet geëxporteerd.",
+      "Zeer kleine beelden (< 300 px breed) met sterke bewegingsonscherpte kunnen zachte randen geven; vergroot eerst met de 4K Upscaler voor scherpere contouren."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Behoudt Affinity Studio echte transparantie na het verwijderen van de achtergrond?",
+      "answer": "Ja. Verwijderde gebieden worden opgeslagen met een echt transparant alfakanaal in PNG-formaat, zodat je het onderwerp op elke gewenste kleur of lay-out kunt plaatsen."
+    },
+    {
+      "question": "Kan ik de verwijderde achtergrond vervangen door een eigen studio-omgeving?",
+      "answer": "Ja. Schakel over naar de AI Foto Editor-werkruimte op de homepage, upload je vrijstaande onderwerp en beschrijf exact de ondergrond en belichting die je wilt."
+    },
+    {
+      "question": "Wordt er een watermerk toegevoegd aan transparante uitsneden?",
+      "answer": "Nee, op standaard browserexports van achtergrond verwijderen wordt geen merkwatermerk geplaatst."
+    },
+    {
+      "question": "Welke beeldformaten leveren de strakste uitsneden op?",
+      "answer": "Foto's tussen 800 px en 4000 px aan de langste zijde in JPG-, PNG- of WebP-formaat geven het scherpste resultaat voor haar en productranden."
+    }
+  ]
+}

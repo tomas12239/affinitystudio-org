@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Gizlilik Politikası — AffinityStudio Yapay Zeka Foto Düzenleyici",
+    "description": "AffinityStudio'nun GDPR ve CCPA ilkeleri kapsamında hesap verilerini, yüklenen fotoğrafları ve fatura kayıtlarını nasıl topladığı, işlediği, koruduğu ve sildiği."
+  },
+  "h1": "Gizlilik Politikası",
+  "intro": "Bu Gizlilik Politikası, bağımsız yapay zeka fotoğraf düzenleyicimiz AffinityStudio'yu (https://www.affinitystudio.org) kullandığınızda hesap bilgilerinizin, yüklediğiniz fotoğrafların, ödeme üst verilerinin ve tarayıcı tercihlerinizin nasıl işlendiğini açıklar.",
+  "glance": [
+    {
+      "label": "Şifre Saklanmaz",
+      "value": "Oturum açma Google OAuth ile yapılır; AffinityStudio Google şifrenizi asla görmez veya saklamaz."
+    },
+    {
+      "label": "Görsel Haklarınız",
+      "value": "Yüklenen fotoğraflar yalnızca talep ettiğiniz düzenlemeleri üretmek amacıyla işlenir."
+    },
+    {
+      "label": "Ödeme Güvenliği",
+      "value": "Kart ve fatura bilgileri ödeme iş ortağımız tarafından işlenir; ham kart numaraları asla saklanmaz."
+    },
+    {
+      "label": "Silme Hakları",
+      "value": "Hesabınızın ve geçmişinizin tamamen silinmesini dilediğiniz zaman support@affinitystudio.org üzerinden talep edebilirsiniz."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Topladığımız Bilgiler",
+      "paragraphs": [
+        "Hesap bilgileri: Google OAuth ile giriş yaptığınızda hesabınızı oluşturmak, kredi bakiyenizi takip etmek ve düzenleme geçmişinizi geri yüklemek için e-posta adresinizi, görünen adınızı, profil fotoğrafı bağlantınızı ve benzersiz sağlayıcı kimliğinizi alırız.",
+        "Yüklenen medya ve komutlar: Bulut tabanlı yapay zeka düzenleme, netleştirme veya rötuş araçlarını kullandığınızda istediğiniz çıktıyı oluşturmak için yüklediğiniz fotoğrafı ve metin komutunu HTTPS üzerinden iletiriz. Yerel Pixel Lab ayarları, görseli açıkça bir yapay zeka aracına göndermediğiniz sürece buluta yüklenmeden doğrudan tarayıcınızda çalışır.",
+        "Faturalandırma ve sipariş kayıtları: Abonelik veya kredi paketi satın aldığınızda tam kart veya cüzdan bilgilerini ödeme sağlayıcımız işler. AffinityStudio yalnızca işlem referanslarını, plan kimliklerini, ödeme durumunu ve kredi defteri kayıtlarını saklar.",
+        "Teknik tanılama: Standart sunucu günlükleri (IP adresi, ülke kodu üst bilgisi, tarayıcı kullanıcı aracısı, istek zaman damgaları ve hata kayıtları) kötüye kullanımı önlemeye, hız sınırlarını uygulamaya ve başarısız işlemleri gidermeye yardımcı olur."
+      ]
+    },
+    {
+      "heading": "2. Bilgileri Nasıl Kullanıyoruz",
+      "paragraphs": [
+        "Toplanan verileri yalnızca oturumunuzu doğrulamak, talep ettiğiniz yapay zeka fotoğraf düzenlemelerini gerçekleştirmek, Görsellerim kütüphanenizi yönetmek, satın alımları ve kredileri işlemek, otomatik kötüye kullanımı veya yasaklı içerikleri engellemek ve support@affinitystudio.org adresine gönderilen destek taleplerini yanıtlamak için kullanırız.",
+        "Kişisel bilgilerinizi veya yüklediğiniz fotoğrafları veri aracılarına ya da üçüncü taraf reklam ağlarına asla satmayız."
+      ]
+    },
+    {
+      "heading": "3. Üçüncü Taraf Altyapı ve Alt İşleyiciler",
+      "paragraphs": [
+        "AffinityStudio güvenilir hizmet sunmak için doğrulanmış bulut altyapılarından yararlanır: kenar dağıtımı ve üretilen görsel barındırma için Cloudflare Workers ve nesne depolama, hesap ve kredi defteri kayıtları için Supabase PostgreSQL, OAuth oturum açma için Google Identity Services, ödeme işlemleri için Anyway ve yalnızca talep edilen düzenlemeleri üretmek amacıyla yapay zeka çıkarım API'leri.",
+        "Her sağlayıcı, şifreli aktarım altında yalnızca kendi görevini yerine getirmek için gereken asgari veri yükünü işler."
+      ]
+    },
+    {
+      "heading": "4. Veri Saklama ve Silme",
+      "paragraphs": [
+        "Hesap kayıtları ve sipariş makbuzları, hesabınız açık kaldığı sürece veya muhasebe ve dolandırıcılık önleme yükümlülüklerinin gerektirdiği süre boyunca saklanır. Kayıtlı e-posta adresinizden support@affinitystudio.org adresine yazarak oluşturulan görsellerin silinmesini veya hesabınızın kalıcı olarak kapatılmasını istediğiniz zaman talep edebilirsiniz; doğrulanan silme talepleri 30 gün içinde tamamlanır."
+      ]
+    },
+    {
+      "heading": "5. GDPR, CCPA ve Uluslararası Gizlilik Hakları",
+      "paragraphs": [
+        "Bulunduğunuz yargı alanına bağlı olarak (AEA, Birleşik Krallık ve Kaliforniya dahil) hakkınızda tuttuğumuz kişisel verilere erişme, hatalı profil bilgilerini düzeltme, silme talep etme, Çerez Ayarları sayfamızdan zorunlu olmayan analitik çerezleri kısıtlama ve denetim makamına şikayette bulunma hakkına sahipsiniz.",
+        "Avrupa Ekonomik Alanı ziyaretçileri için zorunlu olmayan analitik betikleri, çerez bildiriminde veya /cookie-settings/ sayfasında açık onay verilmediği sürece kapalı kalır."
+      ]
+    },
+    {
+      "heading": "6. İletişim ve Politika Güncellemeleri",
+      "paragraphs": [
+        "Platformumuz geliştikçe bu Gizlilik Politikasını sayfanın üstündeki yürürlük tarihini güncelleyerek yenileyebiliriz. Tüm gizlilik veya veri koruma sorularınızı support@affinitystudio.org adresine iletebilirsiniz."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1607 @@
+{
+  "checkoutReturn": {
+    "eyebrow": "特別なご案内",
+    "title": "あなた限定の割引クーポンをお届けします",
+    "description": "下のクーポンコードをコピーして決済画面で入力すると割引が適用されます。月額・年額プランおよび買い切りクレジットパックのいずれにも利用できます。",
+    "badge": "10% OFF",
+    "couponLabel": "専用クーポンコード",
+    "copyButton": "クーポンコードをコピー",
+    "copied": "クーポンコードをコピーしました",
+    "copyFailed": "コピーに失敗しました。上のコードを選択してコピーしてください。",
+    "continue": "割引を適用して決済へ進む",
+    "checkoutHint": "初回のお支払いが10%オフ。決済画面でコードを入力してください。",
+    "dismiss": "また後で",
+    "error": "決済画面を再度開けませんでした。もう一度お試しください。"
+  },
+  "my_invites": {
+    "invite_code": "招待コード",
+    "copy_invite_link": "招待リンクをコピー",
+    "invite_tip": "招待リンクを友人や同僚にシェアしましょう。",
+    "invite_balance": "報酬残高",
+    "total_invite_count": "招待人数合計",
+    "total_paid_count": "有料紹介件数",
+    "total_award_amount": "累計報酬",
+    "update_invite_code": "招待コードを変更",
+    "update_invite_code_tip": "招待リンクに使用する任意のコードを設定できます。",
+    "update_invite_button": "招待コードを保存"
+  },
+  "feedback": {
+    "title": "フィードバックを送信",
+    "description": "AffinityStudioの使い心地やご要望をお聞かせください。",
+    "placeholder": "ご感想や気づいた不具合などをご記入ください...",
+    "rating_tip": "ご利用の満足度はいかがでしたか？",
+    "contact_tip": "お問い合わせ",
+    "loading": "送信中...",
+    "submit": "フィードバックを送信"
+  },
+  "share_creation": {
+    "button_label": "シェア",
+    "default_message": "AIでこんなビジュアルを作ってみました！どうでしょう？ ✨",
+    "dialog_title": "作品をシェアする",
+    "dialog_description": "仕上がった画像を友人に送ったり、招待リンクをシェアしたりできます。",
+    "close": "閉じる",
+    "reward_eyebrow": "1回限定特典",
+    "reward_title": "画像1枚を無料プレゼント",
+    "reward_description": "作品をシェアすると無料枠が解放されます",
+    "reward_after_sharing": "シェア後に付与",
+    "reward_badge": "無料画像1枚プレゼント",
+    "preparing_link": "シェアリンクを準備中",
+    "ready_to_share": "シェアの準備ができました",
+    "creation_preview": "作品のプレビュー",
+    "media_image": "画像",
+    "media_video": "動画",
+    "message_label": "メッセージ",
+    "message_aria": "シェア用メッセージ",
+    "share_via": "シェア先を選択",
+    "share_on_x": "Xでシェア",
+    "share_on_facebook": "Facebookでシェア",
+    "share_on_whatsapp": "WhatsAppでシェア",
+    "share_on_telegram": "Telegramでシェア",
+    "copy_share_link": "シェアリンクをコピー",
+    "copy_link": "リンクをコピー",
+    "copied": "コピー済み",
+    "share_link_copied": "シェアリンクをコピーしました。",
+    "more_sharing_options": "その他のシェア方法",
+    "prompt_hidden": "プロンプト非表示",
+    "download_complete": "ダウンロード完了",
+    "nudge_title": "1回シェアして、無料画像をもう1枚。",
+    "nudge_description": "この作品をシェアすると無料の生成枠が1回分アンロックされます。",
+    "nudge_mobile_title": "無料画像を1枚ゲット",
+    "nudge_mobile_description": "この作品をシェアするともう1枚無料で生成できます。",
+    "nudge_primary": "シェアして無料画像をもらう",
+    "nudge_mobile_primary": "シェアして受け取る",
+    "not_now": "今はしない",
+    "close_share_suggestion": "シェア案内を閉じる",
+    "prepare_failed": "シェアリンクを作成できませんでした。もう一度お試しください。",
+    "sharing_unavailable": "現在シェア機能を利用できません。しばらくしてから再度お試しください。"
+  },
+  "metadata": {
+    "title": "Affinity Studio — オンラインAI写真編集・画像加工スタジオ",
+    "description": "Affinity Studioはインストール不要の独立系AI画像編集ブラウザスタジオ。プロンプトAI写真補正、Pixel Lab色調補正、背景透過AI、不要なものを消すオブジェクト消去、4K画像高画質化が1つのタブで完結します。",
+    "keywords": "Affinity Studio, オンラインAI写真編集, AI画像編集ブラウザ, 画像加工 AI 無料 ブラウザ, 背景透過 AI, 背景切り抜きオンライン, 不要なものを消す AI, オブジェクト消去, 画像高画質化 4K AI, AI写真補正オンライン"
+  },
+  "auth_error": {
+    "title": "ログインを完了できませんでした",
+    "description": "Googleでの認証処理が途中で中断されました。アカウントやクレジットは安全ですので、もう一度お試しください。",
+    "retry_google": "Googleログインを再試行",
+    "retrying": "Googleを開いています...",
+    "back_home": "トップページへ戻る",
+    "error_code": "エラーコード：{code}",
+    "hint": "解消しない場合は、開いている他のGoogleログイン用タブを閉じてから、このページよりやり直してください。"
+  },
+  "user": {
+    "sign_in": "ログイン",
+    "sign_out": "ログアウト",
+    "credits": "クレジット",
+    "api_keys": "APIキー",
+    "my_orders": "注文履歴",
+    "user_center": "マイページ",
+    "admin_system": "管理画面"
+  },
+  "header": {
+    "brand": "AffinityStudio",
+    "tools": "AIツール",
+    "studio": "ワークベンチ",
+    "pricing": "料金プラン",
+    "about": "運営情報",
+    "contact": "お問い合わせ",
+    "startCta": "今すぐ編集する",
+    "signIn": "ログイン",
+    "credits_remaining": "残り {count} クレジット",
+    "credits": "クレジット",
+    "get_more_credits_title": "無料AIクレジット30枠を受け取る",
+    "get_more_credits_desc": "ログインしてAI写真補正や4K高画質化を試せる初回クレジットを解放しましょう。"
+  },
+  "sign_modal": {
+    "sign_in_title": "ログイン",
+    "sign_in_description": "アカウントにログイン",
+    "bonus_banner": "今すぐログインして無料クレジットを受け取りましょう！",
+    "sign_up_title": "新規登録",
+    "sign_up_description": "アカウントを作成",
+    "email_title": "メールアドレス",
+    "email_placeholder": "メールアドレスを入力",
+    "password_title": "パスワード",
+    "password_placeholder": "パスワードを入力",
+    "forgot_password": "パスワードをお忘れですか？",
+    "or": "または",
+    "continue": "続行",
+    "no_account": "アカウントをお持ちでないですか？",
+    "email_sign_in": "メールでログイン",
+    "google_sign_in": "Googleでログイン",
+    "github_sign_in": "GitHubでログイン",
+    "signing_in": "ログイン中...",
+    "eyebrow": "ブラウザで広がる写真表現",
+    "welcome_title": "AffinityStudio へようこそ",
+    "countdown_prefix": "あと",
+    "countdown_suffix": "以内にログインして特典を獲得：",
+    "benefit_free_credits": "ログインですぐ使える150無料クレジット",
+    "benefit_video_models": "オンラインAI写真編集で人物・商品写真を自在にレタッチ",
+    "benefit_image_models": "透かしなし・フル解像度で画像をダウンロード",
+    "benefit_library": "編集したすべての作品をマイライブラリで一元管理",
+    "one_account": "1つのアカウントで、あらゆるAI編集モデルを利用可能。",
+    "showcase_region_label": "注目AIモデルの仕上がりサンプル",
+    "showcase_select_model": "{model} のサンプルを表示",
+    "showcase_badge": "AIフォトラボ",
+    "showcase_title": "ブラウザで広がる写真表現",
+    "showcase_description": "写真補正、背景透過、4Kアップスケール、透かしなし書き出しまでを1つのワークスペースで完結。",
+    "close_title": "閉じる",
+    "cancel_title": "キャンセル",
+    "features_title": "AffinityStudioが選ばれる理由",
+    "feature_ai_tools": "高精度なAI写真編集・画像生成機能",
+    "feature_quality": "最大4Kの高精細出力に対応",
+    "feature_speed": "対応モデル全体でスピーディーに生成",
+    "feature_secure": "安全なログイン・クレジットカード登録不要",
+    "feature_download": "生成後すぐにダウンロード可能",
+    "feature_updates": "最新AIモデルを随時追加",
+    "disclaimer": "続行することで、当社の",
+    "terms": "利用規約",
+    "and": "および",
+    "privacy": "プライバシーポリシー",
+    "showcase_studio_badge": "AffinityStudio オンライン",
+    "showcase_studio_title": "細部まで思い通りに整える",
+    "showcase_studio_description": "撮って出し写真やプロンプトから、数秒でスタジオ品質のクリーンなビジュアルへ仕上げます。",
+    "showcase_color_badge": "Pixel 暗室ラボ",
+    "showcase_color_title": "すべての1枚を際立たせる",
+    "showcase_color_description": "自然なトーン調整、暗部復元、ワンクリック補正をブラウザ上だけで軽快に行えます。"
+  },
+  "hero": {
+    "kicker": "独立系ブラウザ暗室 · インストール不要",
+    "title": "Affinity Studio オンラインAI写真編集",
+    "titleLead": "Affinity Studio",
+    "titleAccent": "オンラインAI写真編集",
+    "subtitle": "プロンプトによるAI写真補正、リアルタイムのPixel Lab色調調整、背景透過AI・不要なものを消すオブジェクト消去、そして4K画像高画質化まで、すべてブラウザ1つで完結します。",
+    "primaryCta": "スタジオワークベンチを開く",
+    "secondaryCta": "料金プランを見る",
+    "badges": [
+      "ソフトインストール不要",
+      "プロンプト＆Pixel暗室",
+      "高精度な背景透過・消去",
+      "非破壊・4K高画質書き出し"
+    ]
+  },
+  "upload": {
+    "reference_limit": "画像は最大 {count} 枚までアップロードできます",
+    "model_qwen_image": "Qwen Image",
+    "model_seedream_5_flash": "Seedream 5.0 Flash",
+    "model_qwen_image_desc": "画像生成および単一画像のAI編集向けベースモデル",
+    "model_seedream_5_flash_desc": "低コストで軽快な生成・参照画像編集モデル",
+    "qwen_single_reference": "Qwen Imageは参照画像1枚のみ対応しています。余分な画像を削除してから選択してください。",
+    "file_read_error": "画像を読み込めませんでした。もう一度アップロードをお試しください。",
+    "title": "AffinityStudioで写真をAI編集＆画像生成",
+    "description": "補正プロンプトを入力するか写真をアップロードし、モデルとスタイルを選ぶだけで、ブラウザから高解像度画像を書き出せます。",
+    "change": "クリックしてプロンプトを変更",
+    "prompt": "施したい写真編集や作りたい画像のイメージを入力してください",
+    "formats": "書き出し形式：JPG、PNG、WEBP（最大4K解像度）",
+    "style_label": "スタイル",
+    "style_placeholder": "スタイルを選択...",
+    "elements_label": "追加の指示（任意）",
+    "elements_placeholder": "例：映画的なライティング、アニメ調、白背景の商品撮影、特定の色味など...",
+    "generating": "AffinityStudioが画像を生成しています...",
+    "generate_button": "画像を生成",
+    "result_title": "仕上がった画像",
+    "ai_complete": "AffinityStudio 生成完了",
+    "download": "画像をダウンロード",
+    "placeholder_title": "AffinityStudio プレビュー",
+    "placeholder_text": "プロンプトを入力するか画像をアップロードして開始してください",
+    "sample_title": "サンプル出力",
+    "sample_desc": "生成された画像がここに表示されます",
+    "sample_tip": "クリックで拡大表示 • スワイプまたは矢印で他のサンプルを見る",
+    "error_selection": "先にプロンプトを入力し、スタイルを選択してください",
+    "prompt_label": "プロンプト",
+    "prompt_placeholder": "作りたいイメージや編集内容を入力... 例：「夕暮れの静かな山岳風景、シネマティックな光、4K」",
+    "smart_expansion": "スマートプロンプト拡張",
+    "number_of_images_label": "生成枚数",
+    "seed_label": "シード値",
+    "seed_placeholder": "-1",
+    "image_style_label": "画像スタイル",
+    "image_style_placeholder": "スタイルを選択...",
+    "additional_details_label": "詳細指定（任意）",
+    "additional_details_placeholder": "例：光の向き、雰囲気、構図、カラーパレットなど...",
+    "generate_with_studio": "画像を生成",
+    "generate_with_ai_editor": "画像を生成",
+    "generating_text": "生成中...",
+    "credits_per_gen": "{count} クレジット",
+    "tab_edit": "AI画像編集",
+    "tab_t2i": "テキストから画像生成",
+    "t2i_coming": "テキスト画像生成が利用可能です。シーンを言葉で入力するだけでAffinityStudioが描きます。",
+    "generated_image_title": "生成画像",
+    "enter_prompt_error": "プロンプトを入力してください",
+    "upload_image_required": "画像をアップロードしてください",
+    "login_required": "生成を始めるにはログインしてください",
+    "progress_start": "AIがリクエストを解析しています...",
+    "progress_15s": "残り約15秒...",
+    "progress_40s": "残り約40秒...",
+    "progress_creating": "AIがビジュアルを生成しています...",
+    "progress_almost": "まもなく完了します。そのままお待ちください...",
+    "preview_processing_title": "AIがビジュアルを生成しています...",
+    "preview_processing_desc": "処理が完了するまで少々お待ちください...",
+    "preview_processing_tip": "高速生成を実行中",
+    "single_image_duration_fixed": "1枚画像のStudio Fast動画は8秒固定となります。",
+    "single_image_fast_only": "1枚画像からの動画生成はStudio Fastのみ対応しています。Fastを選ぶか終了フレームを追加してください。",
+    "upload_image_label": "画像をアップロード",
+    "upload_image_click_text": "クリックして選択、または画像をドラッグ＆ドロップ",
+    "upload_image_formats": "JPG・PNG・WEBP対応（最大10MB）",
+    "upload_image_alt": "アップロード画像のプレビュー",
+    "remove_image": "画像を削除",
+    "image_uploaded": "アップロード完了：{filename}",
+    "aspect_ratio_label": "アスペクト比",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "3_2": "3:2",
+      "2_3": "2:3",
+      "5_4": "5:4",
+      "4_5": "4:5",
+      "21_9": "21:9",
+      "auto": "自動"
+    },
+    "download_success": "ダウンロードが完了しました！",
+    "download_failed": "ダウンロードに失敗しました",
+    "stock_image_match_success": "条件に一致するライセンス写真の準備ができました。",
+    "reference_images": "参照画像",
+    "max_images": "最大10枚までアップロードできます",
+    "add_image_progress": "画像を追加 {count}/{max}",
+    "generation_success": "生成が完了しました！",
+    "generation_failed": "生成に失敗しました",
+    "generation_failed_retry": "生成に失敗しました。もう一度お試しください",
+    "file_type_error": "有効な画像ファイルを選択してください",
+    "file_size_error": "画像サイズは10MB以下にしてください",
+    "upload_success": "アップロードが完了しました！",
+    "unknown_filename": "ファイル名不明",
+    "api_errors": {
+      "missing_prompt": "プロンプトを入力してください。",
+      "prompt_required": "生成にはプロンプトの入力が必要です",
+      "image_required": "このモードでは画像のアップロードが必要です",
+      "invalid_data_url": "画像データの形式が無効です",
+      "fetch_image_failed": "画像の取得に失敗しました",
+      "no_image_generated": "画像が生成されませんでした",
+      "invalid_response": "サーバー応答の形式が不正です",
+      "no_image_found": "応答データ内に画像が見つかりませんでした",
+      "no_image_data": "応答に画像データが含まれていません",
+      "upload_failed": "画像のアップロードに失敗しました",
+      "authentication_required": "動画を生成するにはログインしてください。",
+      "insufficient_credits": "クレジットが不足しています",
+      "daily_limit_exceeded": "1日の利用上限に達しました",
+      "generation_failed": "画像の生成に失敗しました",
+      "api_key_missing": "APIキーが設定されていません",
+      "unexpected_output_format": "AIモデルから想定外の出力形式が返されました",
+      "replicate_api_error": "Replicate APIエラーが発生しました",
+      "prompt_too_long_for_image_model": "プロンプトが長すぎます。短く整理して再度お試しください。",
+      "prompt_too_long_for_video_model": "選択した動画モデルに対してプロンプトが長すぎます。1つの明確なシーンに絞って短くしてください。",
+      "prompt_too_complex_for_video_model": "選択した動画モデルに対してプロンプトが複雑すぎます。1つの明確なシーンに絞ってください。",
+      "prompt_public_figure_not_supported": "実在の著名人を含むプロンプトはこの動画モデルではサポートされていません。",
+      "prompt_copyrighted_brand_not_supported": "著作権のあるキャラクターやブランドを含むプロンプトはこの動画モデルではサポートされていません。",
+      "prompt_adult_content_not_supported": "成人向けまたは露骨な表現はサポートされていません。",
+      "prompt_sexualized_minor_not_supported": "未成年者または年齢が不明確な若年層を性的に扱う表現は一切禁止されています。",
+      "prompt_hateful_content_not_supported": "ヘイト表現や侮辱的なコンテンツはサポートされていません。",
+      "prompt_sensitive_document_not_supported": "身分証・パスポート・免許証など重要書類の改変リクエストはサポートされていません。",
+      "first_last_frames_require_two_images": "開始・終了フレームモードには有効な画像が2枚必要です。両方アップロードして再度お試しください。",
+      "generation_provider_temporarily_failed_refunded": "動画生成サービスが一時的に利用できません。消費予定のクレジットは返還されました。",
+      "generation_provider_failed_refunded": "動画生成に失敗しました。クレジットは返還されました。",
+      "generation_provider_invalid_response_refunded": "動画サービスから無効な応答が返されました。クレジットは返還されました。",
+      "generation_processing_failed_refunded": "動画の処理に失敗しました。クレジットは返還されました。",
+      "generation_failed_refunded": "動画生成に失敗しました。クレジットは返還されました。",
+      "credit_rules_query_failed": "動画生成コストを計算できませんでした。もう一度お試しください。",
+      "video_concurrency_limit": "直近15分以内に処理中の動画が8件あります。いずれかが完了するまでお待ちいただくか、少し時間をおいてお試しください。",
+      "video_concurrency_limit_action": "マイ動画を確認",
+      "unsupported_audio_format": "選択中のStudio AIモデルはこの音声形式に対応していません。対応形式のファイルをアップロードしてください。",
+      "trial_video_in_progress": "無料お試し動画が生成中です。完了してから次のリクエストを行ってください。",
+      "trial_video_limit_reached": "無料動画トライアルの上限に達しました。残りのクレジットで画像生成を引き続きご利用いただけます。",
+      "prompt_nsfw_not_supported": "裸体または露骨な性的表現が含まれている可能性があります。安全で健全な内容へ書き換えてお試しください。",
+      "edit_image_required": "編集モードを使う前に画像を1枚以上アップロードしてください。",
+      "too_many_images": "アップロードされた画像が多すぎます。枚数を減らして再度お試しください。"
+    },
+    "paywall_title": "クレジットが不足しています。アップグレードして編集を続けましょう（年額プランなら50%オフ）。",
+    "paywall_redirecting": "料金ページへ移動しています...",
+    "model_version_label": "モデルバージョン",
+    "model_nano_banana_2": "Nano Banana 2",
+    "model_nano_banana_2_desc": "シャープな細部描写と柔軟な画像編集・生成",
+    "model_nano_banana_pro": "Nano Banana Pro",
+    "model_nano_banana_pro_desc": "商用案件向けの高精細プレミアムモデル",
+    "model_nano_banana": "Nano Banana",
+    "model_nano_banana_desc": "高速かつ安定した画像生成・写真編集モデル",
+    "model_gpt_image_2": "GPT Image 2",
+    "model_gpt_image_2_desc": "明瞭な文字描写と精密な指示再現",
+    "model_credits": "{count} クレジット",
+    "model_estimated_time": "約 {count} 秒",
+    "model_tag_new": "新登場",
+    "model_tag_pro": "Pro",
+    "model_tag_fast": "高速",
+    "model_tag_hot": "人気",
+    "output_count_label": "出力枚数",
+    "output_count_option": "{count} 枚",
+    "output_count_cost": "消費クレジット：{credits} クレジット",
+    "batch_results": "一括生成結果",
+    "batch_progress": "{total} 枚中 {completed} 枚完了",
+    "batch_download": "すべてダウンロード",
+    "batch_download_item": "画像をダウンロード",
+    "batch_download_complete": "{count} 枚の画像をダウンロードしました。",
+    "batch_download_failed": "一部の画像をダウンロードできませんでした。もう一度お試しください。",
+    "batch_regenerate": "再生成",
+    "batch_retry_failed": "失敗分を再試行",
+    "batch_finished": "一括処理が完了しました。",
+    "batch_item_generating": "生成中…",
+    "batch_item_failed": "生成に失敗しました",
+    "batch_status_unavailable": "接続が途切れました。結果を再確認してください。",
+    "batch_fast_mode": "高速モード",
+    "batch_view_image": "原寸サイズで表示",
+    "batch_image_actions_hint": "この画像のダウンロードまたは再生成が可能です。今後さらにアクションを追加予定です。",
+    "batch_more_actions_soon": "その他の画像操作も近日追加予定",
+    "progress_analyzing": "AIが指示内容を解析中...",
+    "generating_magic": "画像を生成しています...",
+    "progress_complete": "生成が完了しました！",
+    "generation_timeout": "生成がタイムアウトしました。もう一度お試しください",
+    "skip_queue_hint": "プランをアップグレードすると優先キューでさらに高速に生成できます",
+    "skip_queue_cta": "今すぐアップグレード",
+    "failure_preview": {
+      "title": "生成に失敗しました",
+      "refund_note": "今回消費されたクレジットは自動的に返還されました。",
+      "retry_button": "もう一度生成する",
+      "messages": {
+        "generation_timeout_refunded": "自動リトライ後もタイムアウトしました。しばらくしてから再度お試しください。",
+        "generation_policy_refunded": "プロンプトまたは画像がコンテンツ規定に抵触した可能性があります。内容を調整して再試行してください。",
+        "generation_image_format_refunded": "画像を正常に処理できませんでした。別の画像形式にするか再度お試しください。",
+        "generation_failed_refunded": "生成中にエラーが発生しました。もう一度お試しください。"
+      }
+    },
+    "prompt_optimizer_button": "AI最適化",
+    "prompt_optimizer_title": "最適化されたプロンプトを確認",
+    "prompt_optimizer_expand": "選択した動画設定に合わせて詳細を補強しました",
+    "prompt_optimizer_condense": "選択した再生時間に収まるよう簡潔化しました",
+    "prompt_optimizer_polish": "選択した動画設定に合わせて表現をブラッシュアップしました",
+    "prompt_optimizer_original": "元のプロンプト",
+    "prompt_optimizer_recommended": "おすすめ案",
+    "prompt_optimizer_characters": "文字",
+    "prompt_optimizer_changes": "変更ポイント",
+    "prompt_optimizer_warnings": "注意点",
+    "prompt_optimizer_keep_original": "元のまま使う",
+    "prompt_optimizer_use": "最適化プロンプトを適用",
+    "prompt_optimizer_applied": "最適化されたプロンプトを適用しました",
+    "prompt_optimizer_failed": "プロンプトを最適化できませんでした。もう一度お試しください。",
+    "prompt_optimizer_timeout": "プロンプト最適化がタイムアウトしました。再度お試しください。",
+    "prompt_optimizer_hint_expand": "動きやカメラワークの描写を足すと狙い通りの結果に近づきます。",
+    "prompt_optimizer_hint_multiscene": "複数のシーンが含まれています。AI最適化で指定秒数に収まるよう整理できます。",
+    "prompt_optimizer_hint_condense": "選択した秒数に対してプロンプトが複雑な可能性があります。AI最適化で簡潔化できます。",
+    "prompt_preflight_title": "このプロンプトを最適化しますか？",
+    "prompt_preflight_description": "選択した動画秒数で安定して表現できる量より情報が多い可能性があります。先に最適化するか、そのまま生成を選べます。",
+    "prompt_preflight_generate_original": "元のまま生成"
+  },
+  "pricing": {
+    "title": "Affinity Studio 料金プラン＆クレジット",
+    "description": "ブラウザ内のPixel Labは無料・クレジット不要。プロンプトAI写真補正、背景透過、4K画像高画質化に必要な分だけクラウドクレジットを追加できます。",
+    "marketing_banner": {
+      "title_line_1": "年額プランなら50%オフで使える",
+      "title_line_2": "Affinity Studio オンラインAI写真編集",
+      "models": "AI写真補正、Pixel Lab、背景透過AI、オブジェクト消去＆4K高画質化",
+      "description": "すべてが1つのブラウザタブに集約。"
+    },
+    "value_banner": {
+      "title": "Affinity Studio 年額プランは月あたり {price}〜",
+      "description": "年額払いで半額オフ。撮影や商品入稿が重なる繁忙期も年間クレジットで安心"
+    },
+    "models_included": {
+      "title": "Affinity Studio 有料アカウントに含まれる機能",
+      "image_upscaler": "4K超解像アップスケールエンジン",
+      "watermark_remover": "文脈認識オブジェクト消去",
+      "background_remover": "高精度アルファ背景透過",
+      "studio_fast": "高速プロンプトリタッチモデル",
+      "studio_pro": "高精細エディトリアルモデル"
+    },
+    "countdown": {
+      "title": "期間限定オファー終了まで：",
+      "subtitle": "お得な特別割引をお見逃しなく！",
+      "hours": "時間",
+      "minutes": "分",
+      "seconds": "秒",
+      "limited_offer": "期間限定オファー",
+      "black_friday_special": "残り {count} 枠のみ",
+      "save_50_annual": "年額プラン50%オフ"
+    },
+    "annual_badge": {
+      "title": "年額払いで50%お得",
+      "save_tag": "50%オフ"
+    },
+    "yearly_credits": "年間 {count} クレジット",
+    "credits": "クレジット",
+    "credits_included": "付与クレジット",
+    "monthly_suffix": "/月",
+    "yearly_suffix": "/年",
+    "per_month": "/月",
+    "save_percent": "{percent}%オフ",
+    "discount_label": "{payPercent}%のお支払い · {savePercent}%オフ",
+    "checkout_reassurance": "暗号化決済 · いつでも解約可能 · 処理ごとの明瞭なクレジット履歴",
+    "output_estimate": {
+      "label": "編集可能枚数の目安",
+      "images": "クラウドAI編集 約 {count} 回分",
+      "image_note": "標準リタッチは1回あたり10クレジット消費"
+    },
+    "comparison": {
+      "credits_month": "毎月 {count} クレジット",
+      "credits_year": "年間 {count} クレジット",
+      "credits_once": "有効期限なし {count} クレジット",
+      "image_generations": "スタジオ編集 約 {count} 回分",
+      "save_vs_monthly": "年額払いで {amount} お得",
+      "no_recurring": "1回買い切り · 自動更新なし",
+      "core_features": "スタジオ基本機能",
+      "image_models": "収録AIエンジン",
+      "full_access": "利用可能",
+      "most_popular": "おすすめプラン"
+    },
+    "enterprise_unlimited": {
+      "top_badge": "Studio Pro スイート",
+      "eyebrow": "大量処理向けスタジオ環境",
+      "title": "Affinity Studio プロダクションスイート",
+      "enterprise_only": "Enterprise限定",
+      "subtitle": "大量の商品背景切り抜き、4Kアップスケール、AIリタッチをスムーズに運用できます。",
+      "unlimited": "無制限",
+      "background_remover": "高精度アルファ背景透過",
+      "image_upscaler": "4K画像高画質化",
+      "one_image": "1回あたり1枚生成",
+      "fair_use": "フェアユース規約が適用されます",
+      "studio_fast": "プロンプトリタッチエンジン",
+      "studio_pro": "エディトリアル品質モデル"
+    },
+    "billing": {
+      "monthly": "月額サブスクリプション · いつでも自動更新を停止できます。",
+      "yearly": "年1回 {amount} を一括決済 · 12か月間いつでもクレジットを利用できます。",
+      "one_time": "1回のみの買い切り決済 · クレジット残高に有効期限はありません。"
+    },
+    "cost_per_100_credits_label": "100クレジット単価",
+    "credit_pack": {
+      "credits": "{count} クレジット",
+      "never_expires": "有効期限なし"
+    },
+    "cancel_anytime": "いつでも解約可能",
+    "one_time_description": "案件が増えたときだけ必要な分をチャージ。残高はずっとアカウントに残ります。",
+    "manage_subscription_prefix": "プラン変更や自動更新の停止はいつでもこちらから：",
+    "manage_subscription_link": "契約管理（My Subscription）",
+    "header": {
+      "benefits": {
+        "start_free": "初回クレジット付きですぐ試せる",
+        "cancel_anytime": "処理エラー時はクレジット自動返還",
+        "secure_payment": "暗号化された安全なカード決済"
+      }
+    },
+    "plan_countdown": {
+      "label": "期間限定オファー"
+    },
+    "countdown_bar": {
+      "limited_offer": "期間限定",
+      "spots_left": "残り {count} 枠",
+      "annual_off": "年額プラン50%オフ"
+    },
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "年額プラン",
+        "description": "半額でお得",
+        "label": "50%オフ"
+      },
+      {
+        "name": "monthly",
+        "title": "月額プラン",
+        "description": "1か月単位で柔軟に"
+      },
+      {
+        "name": "one-time",
+        "title": "買い切りパック",
+        "description": "1回払い・期限なし"
+      }
+    ],
+    "paywall_notice": "クラウドAI写真補正や4K書き出しを続けるにはAffinityStudioクレジットを追加してください。",
+    "save_50": "50%オフ",
+    "plans": [
+      {
+        "title": "Basic",
+        "description": "毎週の画像編集やブログ・SNS制作を行う個人クリエイター向け",
+        "price": "$14.90",
+        "original_price": "",
+        "unit": "/月",
+        "group": "monthly",
+        "features_title": "Basic 月額プランに含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "標準クラウドGPU処理キュー",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Basicを選ぶ",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "現役フォトグラファーやECサイト運営者に最適な定番プラン",
+        "price": "$39.90",
+        "original_price": "",
+        "unit": "/月",
+        "group": "monthly",
+        "label": "一番人気",
+        "features_title": "Pro 月額プランに含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "高速リタッチを実現する優先クラウドGPUレーン",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Proを選ぶ",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "大量の商品カタログ制作やデザインエージェンシー向け",
+        "price": "$79.90",
+        "original_price": "",
+        "unit": "/月",
+        "group": "monthly",
+        "features_title": "Enterprise 月額プランに含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "最速クラスの専用スタジオGPUレーン",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Enterpriseを選ぶ",
+        "tip": ""
+      },
+      {
+        "title": "Basic",
+        "description": "日常の写真補正・切り抜きをお得に使える年額50%オフプラン",
+        "price": "$7.45",
+        "original_price": "$14.90",
+        "unit": "/月",
+        "group": "yearly",
+        "features_title": "Basic 年額プランに含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "標準クラウドGPU処理キュー",
+          "12か月分のクレジットを一括付与していつでも利用可能",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Basic 年額を始める",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "プロの写真家・デザイナーに最もコスパの高い年間プラン",
+        "price": "$19.95",
+        "original_price": "$39.90",
+        "unit": "/月",
+        "group": "yearly",
+        "label": "最もお得",
+        "features_title": "Pro 年額プランに含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "高速リタッチを実現する優先クラウドGPUレーン",
+          "12か月分のクレジットを一括付与していつでも利用可能",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Pro 年額を始める",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "スタジオや制作チーム向けの最大スループット年額プラン",
+        "price": "$39.95",
+        "original_price": "$79.90",
+        "unit": "/月",
+        "group": "yearly",
+        "features_title": "Enterprise 年額プランに含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "最速クラスの専用スタジオGPUレーン",
+          "12か月分のクレジットを一括付与していつでも利用可能",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Enterprise 年額を始める",
+        "tip": ""
+      },
+      {
+        "title": "Starter Pack",
+        "description": "不定期な撮影やスポット案件にぴったりの買い切りチャージ",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Starter Pack に含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "標準クラウドGPU処理キュー",
+          "有効期限なし・自動更新なし",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Starter Packを購入",
+        "tip": ""
+      },
+      {
+        "title": "Growth Pack",
+        "description": "新商品リリースが定期的に続くEC・ブランドに人気の買い切り枠",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "最もお得",
+        "features_title": "Growth Pack に含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "高速リタッチを実現する優先クラウドGPUレーン",
+          "有効期限なし・自動更新なし",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Growth Packを購入",
+        "tip": ""
+      },
+      {
+        "title": "Professional Pack",
+        "description": "大量レタッチをまとめて処理したい方向けの大容量パック",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Professional Pack に含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "高速リタッチを実現する優先クラウドGPUレーン",
+          "有効期限なし・自動更新なし",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Pro Packを購入",
+        "tip": ""
+      },
+      {
+        "title": "Business Pack",
+        "description": "月額課金なしでチーム共有・大規模案件に備える大容量クレジット",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Business Pack に含まれる内容",
+        "features": [
+          "透かしなしのPNG・JPG・WebP書き出し",
+          "作業に集中できるブラウザ暗室ワークスペース",
+          "書き出し画像の完全な商用利用権",
+          "劣化を抑えたネイティブ4K高解像度ダウンロード",
+          "最速クラスの専用スタジオGPUレーン",
+          "有効期限なし・自動更新なし",
+          "処理失敗時のクレジット自動返還"
+        ],
+        "button_title": "Business Packを購入",
+        "tip": ""
+      }
+    ],
+    "paywall_title": "クラウドクレジットが不足しています — 年額プランなら50%オフで継続できます。",
+    "payment": {},
+    "plans_badge": "Affinity Studio 料金プラン",
+    "opening_checkout": "決済画面を開いています…",
+    "continue_to_checkout": "決済画面へ進む",
+    "checkout_activating": "AffinityStudioのカード決済を準備中です。無料の初回AIクレジットは今すぐそのままご利用いただけます。"
+  },
+  "faq": {
+    "title": "Affinity Studio オンラインAI写真編集 よくある質問",
+    "subtitle": "サービスの独立性、ファイルプライバシー、対応解像度、クレジットの仕組みについて分かりやすくお答えします。",
+    "items": [
+      {
+        "question": "Affinity StudioはSerifやCanvaのデスクトップ版Affinityアプリと関係がありますか？",
+        "answer": "いいえ。Affinity Studio（affinitystudio.org）は、Serif (Europe) Ltd. および Canva Pty Ltd. とは一切無関係の独立系オンラインAI写真編集サービスです。デスクトップ版Affinityインストーラーの配布やホスティングは行っておりません。"
+      },
+      {
+        "question": "ソフトをインストールせずにブラウザだけでオンライン写真編集できますか？",
+        "answer": "はい。プロンプトによるAI写真補正、ローカル動作のPixel Lab色調補正、背景透過AI、不要なものを消すオブジェクト消去、4K画像高画質化まですべてPCおよびスマホの最新ブラウザで動作します。"
+      },
+      {
+        "question": "どの機能を無料で試すことができますか？",
+        "answer": "ブラウザ内のPixel Lab（露出・コントラスト・色温度・彩度・トリミング・PNG書き出し）はクレジット消費ゼロでローカル利用できます。また、Googleログインした新規アカウントにはクラウドAI編集や4K高画質化を試せる初回クレジットが付与されます。"
+      },
+      {
+        "question": "対応している画像形式とファイルサイズの上限を教えてください。",
+        "answer": "標準的なRGBのJPG・PNG・WebP写真（1ファイル最大10MB）に対応しています。有料プランおよびローカル書き出しの出力画像は、強制的なブランド透かしなしの高解像度PNGまたはWebPで保存されます。"
+      },
+      {
+        "question": "Affinity Studioで編集した写真の権利は自分のものになりますか？",
+        "answer": "はい。適用法令および利用規約の範囲内において、アップロードした元画像とAffinity Studioで書き出した編集後の画像の権利はお客様に帰属します。"
+      },
+      {
+        "question": "ブラウザ版AI写真編集の制約・できないことはありますか？",
+        "answer": "Affinity StudioはWeb・EC商品写真、ポートレート、SNSビジュアルなどのRGB写真制作に特化しています。商業印刷用のCMYK分版プロファイル、複数ページの書籍組版、またはネイティブの .af / .psd 多層レイヤー編集には対応していません。"
+      },
+      {
+        "question": "サブスクリプション、買い切りクレジットパック、解約の仕組みは？",
+        "answer": "月額・年額の定期プランと、自動更新のない買い切りクレジットパックから選べます。定期プランはアカウントの契約管理画面からいつでも解約でき、条件を満たす返金申請には返金ポリシーに基づき対応いたします。"
+      },
+      {
+        "question": "生成エラーやクレジット残高の不具合があった場合はどこへ連絡すればよいですか？",
+        "answer": "ご登録のアカウントメールアドレスとおおよその発生時刻を添えて support@affinitystudio.org までご連絡ください。サーバー側の処理失敗時はクレジットが消費されない仕組みとなっており、サポートチームが通常1営業日以内に返信いたします。"
+      }
+    ]
+  },
+  "home_pricing_preview": {
+    "label": "料金プラン",
+    "title": "シンプルで透明な料金体系",
+    "description": "まずは無料クレジットで体験し、用途に合わせて最適なプランを選べます。",
+    "view_pricing": "料金プランを見る"
+  },
+  "footer": {
+    "features": "機能一覧",
+    "pricing": "料金プラン",
+    "faq": "よくある質問",
+    "about": "運営情報",
+    "refund_policy": "返金ポリシー",
+    "brand_description": "AffinityStudioは、プロンプトAI写真補正、高精度な背景透過、不要なものを消すオブジェクト消去、4K画像高画質化をブラウザで完結できる独立系オンラインAI写真編集スタジオです。",
+    "copyright": "© 2026 AffinityStudio (affinitystudio.org). 無断複写・転載を禁じます。",
+    "product": "AIツール",
+    "background_remover": "AI背景透過・切り抜き",
+    "object_remover": "AIオブジェクト消去",
+    "photo_upscaler": "AI画像高画質化 4K",
+    "photo_enhancer": "AI写真補正",
+    "legal": "法務情報",
+    "privacy_policy": "プライバシーポリシー",
+    "terms_of_service": "利用規約",
+    "cookie_policy": "Cookieポリシー"
+  },
+  "my_credits": {
+    "title": "クレジット履歴",
+    "left_tip": "残りクレジット：{left_credits}",
+    "no_credits": "クレジット履歴はまだありません",
+    "recharge": "チャージする",
+    "table": {
+      "trans_no": "取引番号",
+      "trans_type": "種別",
+      "credits": "クレジット",
+      "updated_at": "更新日時"
+    }
+  },
+  "my_orders": {
+    "title": "注文履歴",
+    "description": "ご購入いただいたプランやクレジットパックの履歴を確認できます",
+    "no_orders": "注文履歴はまだありません",
+    "table": {
+      "order_no": "注文番号",
+      "email": "Email",
+      "product_name": "商品名",
+      "amount": "金額",
+      "paid_at": "決済日時"
+    }
+  },
+  "my_images": {
+    "title": "マイ生成画像・動画ライブラリ",
+    "no_images": "まだ生成された画像はありません",
+    "download": "ダウンロード",
+    "downloading": "ダウンロード中...",
+    "copy": "コピー",
+    "generation_date": "生成日時",
+    "theme": "スタイル",
+    "elements": "生成詳細",
+    "credits_used": "使用クレジット",
+    "status": "ステータス"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "try_again": "もう一度試す",
+    "success": "完了しました！",
+    "cancel": "キャンセル",
+    "confirm": "確定",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "view": "表示",
+    "download": "ダウンロード",
+    "upload": "アップロード",
+    "search": "検索",
+    "filter": "絞り込み",
+    "sort": "並び替え",
+    "next": "次へ",
+    "previous": "前へ",
+    "close": "閉じる"
+  },
+  "cookie": {
+    "common": {
+      "cancel": "キャンセル"
+    },
+    "banner": {
+      "title": "🍪 Cookieの利用について",
+      "description": "利便性向上とサイト利用状況の分析のためCookieを使用しています。設定はいつでも変更できます。",
+      "privacy_link": "プライバシーポリシー",
+      "accept_all": "すべて許可",
+      "reject_all": "任意Cookieを拒否",
+      "settings": "Cookie設定",
+      "saved": "✓ 設定を保存しました"
+    },
+    "settings": {
+      "title": "Cookie設定",
+      "description": "Cookieの許可範囲を管理できます。設定はいつでも見直せます。",
+      "necessary": {
+        "title": "必須Cookie",
+        "description": "Webサイトの基本機能とセキュリティ維持に不可欠なため無効化できません。",
+        "always_enabled": "常時有効",
+        "purposes": [
+          "ユーザー認証およびログインセッションの維持",
+          "Webサイトのセキュリティ保護と不正対策",
+          "基本機能とページ遷移の動作保証",
+          "お客様の設定選択の保持"
+        ]
+      },
+      "analytics": {
+        "title": "分析Cookie",
+        "description": "サイトの利用状況を把握し、使いやすさや読み込み速度の改善に役立てます。",
+        "services": [
+          "Google Analytics 4：匿名化されたトラフィックおよびパフォーマンス計測"
+        ],
+        "data_collected": "収集データ：ページ閲覧数、滞在時間、操作傾向、端末情報（匿名化済み）"
+      },
+      "marketing": {
+        "title": "マーケティングCookie",
+        "description": "関連性の高い広告やご案内を表示するために使用されます。",
+        "purposes": [
+          "Google広告およびSNS広告の配信",
+          "リターゲティングおよびパーソナライズ提案",
+          "広告効果の測定",
+          "SNS連携機能"
+        ],
+        "retention": "保管期間：最大365日間。同意はいつでも撤回できます。"
+      },
+      "save_settings": "設定を保存",
+      "reset_all": "すべてのCookieをリセット",
+      "info": {
+        "title": "詳細情報",
+        "points": [
+          "Cookieの設定選択は365日間保存されます",
+          "いつでもこの画面またはブラウザ設定から変更・削除できます",
+          "一部のCookieを無効にすると機能に影響が出る場合があります",
+          "ご不明点は {privacyLink} をご覧いただくかサポートまでご連絡ください"
+        ]
+      }
+    }
+  },
+  "pricing_faq": {
+    "title": "お支払い・クレジットに関するよくある質問",
+    "subtitle": "AffinityStudioの料金プラン、クレジット消費計算、解約手続きについて明確にお答えします。",
+    "questions": [
+      {
+        "question": "AffinityStudioのクラウドクレジットはどのように計算されますか？",
+        "answer": "ローカル動作のPixel Lab調整はクレジット消費ゼロで無制限に使えます。クラウドAIによるプロンプト写真補正や4K超解像アップスケールでは、実行ボタンの横にあらかじめ表示される固定クレジット数が消費されます。"
+      },
+      {
+        "question": "AI写真編集の処理中にエラーが起きた場合、クレジットはどうなりますか？",
+        "answer": "クラウド処理で完成画像を出力できなかった場合、確保されたクレジットは自動的にAffinityStudioの残高へ返還されます。"
+      },
+      {
+        "question": "契約後にプラン変更や解約はできますか？",
+        "answer": "はい。アカウント内の「契約管理（My Subscription）」からいつでも自動更新を停止できます。残りのクレジットは現在の契約期間終了まで引き続き利用可能です。"
+      },
+      {
+        "question": "どの支払い方法に対応していますか？",
+        "answer": "暗号化されたHTTPS決済画面にて主要なクレジットカードおよびデビットカードに対応しています。カード番号は決済代行パートナーのみが処理し、AffinityStudioのサーバーには一切保存されません。"
+      },
+      {
+        "question": "買い切りクレジットパックに有効期限はありますか？",
+        "answer": "いいえ。Starter・Growth・Professional・Businessの各買い切りパックで購入したクレジットは、自動更新や月額費用なしでアカウントに永久保持されます。"
+      }
+    ]
+  },
+  "seo_breadcrumbs": {
+    "aria_label": "パンくずリスト",
+    "home": "ホーム",
+    "category": "AIツール"
+  },
+  "checkout_exit_offer": {
+    "close": "閉じる",
+    "title": "このご注文が {amount} お得になります",
+    "expires": "でオファー終了",
+    "discount": "割引額",
+    "limited_offer": "期間限定オファー",
+    "leaving_expires": "このページを離れると失効します",
+    "continue_checkout": "割引で決済を続ける",
+    "decline": "結構です、割引を放棄します",
+    "expired": "オファーは終了しました",
+    "checkout_failed": "決済画面を再度開けませんでした。もう一度お試しください。"
+  },
+  "browser_tools": {
+    "upscale_tab": "画像高画質化",
+    "background_tab": "背景透過",
+    "watermark_tab": "オブジェクト消去",
+    "upscale_title": "AI画像高画質化",
+    "background_title": "AI背景透過・切り抜き",
+    "watermark_title": "不要なものを消すAI",
+    "upscale_description": "ブラウザ上で画像を2倍・4倍に高画質化（一括処理対応）。",
+    "background_description": "ブラウザ上で動くAIモデルで綺麗な透過PNGを切り抜きます。",
+    "watermark_description": "不要な要素や印字をブラシでなぞるだけで、ブラウザ上のAIが自然に修復します。",
+    "free_badge": "無料ブラウザツール",
+    "privacy_note": "画像はお使いの端末内で処理されます。ログインもクレジットも不要です。",
+    "upload_label": "クリックまたは画像をドロップ",
+    "upload_hint": "PNG・JPG・WebP対応 · 最大12MB",
+    "file_type_error": "PNG、JPG、またはWebP形式の画像を選択してください。",
+    "file_size_error": "画像サイズは {size} MB以下にしてください。",
+    "image_too_large": "このブラウザツールで処理できる画素数の上限を超えています。",
+    "upscale_hint": "2倍AI高画質化。最大400万画素（4MP）までの画像に対応しています。",
+    "brush_hint": "元画像の上で消したい箇所だけをブラシで塗ってください。",
+    "brush_size": "ブラシサイズ",
+    "clear_selection": "選択をクリア",
+    "select_watermark": "先に消したい箇所をブラシで指定してください。",
+    "process_button": "画像を処理",
+    "loading_model": "ローカルモデルを読み込み中…",
+    "processing": "お使いの端末上で処理中…",
+    "zero_credits": "0クレジット · ログイン不要",
+    "original": "元画像",
+    "result": "処理後",
+    "preview_empty": "画像をアップロードするとプレビューが表示されます",
+    "result_empty": "画像を追加するとここに結果が表示されます。",
+    "download": "PNGをダウンロード",
+    "complete": "画像の準備ができました",
+    "processing_failed": "画像を処理できませんでした。小さいサイズにするか別のブラウザでお試しください。",
+    "image_open_failed": "この画像を開けませんでした。選び直すかJPG・PNG形式で保存してからアップロードしてください。",
+    "memory_failed": "メモリが不足しました。2倍拡大を試すか、他のアプリやタブを閉じて再試行してください。",
+    "batch_limit": "一度に追加できるのは最大 {max} 枚までです。",
+    "batch_file": "ファイル",
+    "batch_status": "状態",
+    "batch_action": "操作",
+    "batch_partial": "{total} 枚中 {completed} 枚が完了しました。失敗した画像を再試行できます。",
+    "retry_failed": "失敗分を再試行",
+    "clear_all": "すべてクリア",
+    "drop_title": "画像をここへドラッグ、またはファイルを選択",
+    "drop_hint": "PNG・JPG・WebP · 各最大 {size} MB · 一括最大 {max} 枚",
+    "add_images": "画像を追加",
+    "selected_count": "{count, plural, one {1枚の画像を選択中} other {#枚の画像を選択中}}",
+    "max_batch": "最大 {max} 枚",
+    "edit_mask": "選択範囲を編集",
+    "mark_watermark": "消去範囲を指定",
+    "remove_image": "画像を削除",
+    "status_ready": "準備完了",
+    "status_queued": "待機中",
+    "status_processing": "処理中",
+    "status_completed": "完了",
+    "status_failed": "失敗",
+    "resolution": "解像度",
+    "processing_mode": "処理モード",
+    "local_zero": "ローカル処理 · 0クレジット",
+    "output_format": "出力形式",
+    "upscale_private": "{scale}倍ブラウザ拡大 · この端末での最大入力 {megapixels} MP",
+    "background_fill": "保存時の背景色",
+    "transparent": "透過",
+    "white": "白",
+    "black": "黒",
+    "background_model_hint": "AIモデルはブラウザ上で動作します。メモリの少ない端末では自動的に軽量モデルが使用されます。",
+    "process_batch": "まとめて処理する",
+    "results_title": "処理結果",
+    "results_description": "仕上がった画像がここに並びます。1枚ずつまたは一括でダウンロードできます。",
+    "download_all": "すべてダウンロード",
+    "completed_summary": "{total} 枚中 {completed} 枚完了",
+    "refine_cutout": "輪郭を微調整",
+    "retry": "再試行",
+    "close": "閉じる",
+    "undo_mask": "元に戻す",
+    "clear_mask": "クリア",
+    "save_mask": "選択を保存",
+    "refine_description": "不要な部分を消したり、欠けた部分を復元したりできます。",
+    "erase": "消去",
+    "restore": "復元",
+    "apply": "変更を適用",
+    "upscale_auto_fit": "大きな画像は端末メモリに合わせて出力サイズを自動調整します。元のファイルは変更されません。",
+    "upscale_fit_notice": "出力サイズを {width} × {height}（元画像の約 {scale} 倍）に最適化しました。",
+    "upscale_reduced_notice": "この出力は元画像より小さくなっています。より高解像度で保存するにはPCブラウザをご利用ください。"
+  },
+  "mediaRecovery": {
+    "failed": "画像を一時的に読み込めません。",
+    "reload": "画像を再読み込み",
+    "videoFailed": "動画を一時的に読み込めません。",
+    "reloadVideo": "動画を再読み込み"
+  },
+  "submissionRecovery": {
+    "pending": "前回のリクエストがまだ確定していません。再実行する前に状態を確認してください。",
+    "check": "前回のリクエストを確認",
+    "checking": "確認中…",
+    "stop": "確認を中止",
+    "stopWarning": "前回の処理が裏で完了しクレジットが消費される場合があります。確認を中止しますか？新しく生成すると再度消費される可能性があります。",
+    "rejected": "前回のリクエストは却下されました。もう一度お試しいただけます。"
+  },
+  "affinityHome": {
+    "modesSection": {
+      "eyebrow": "1タブ完結のブラウザ暗室",
+      "title": "アプリを切り替えずに使えるAffinity Studioの4大編集モード",
+      "subtitle": "プロンプトによるAI写真補正、ローカルPixel Labの色調調整、高精度な背景透過AI、4K画像高画質化まで、同じブラウザタブのまま一貫して仕上げられます。",
+      "modes": [
+        {
+          "id": "prompt",
+          "label": "AIプロンプト編集",
+          "accent": "lime",
+          "headline": "照明・背景・衣装を言葉で自在に整えるオンラインAI写真編集",
+          "description": "JPG・PNG・WebP写真をアップロードし、変えたいポイントを自然な言葉で指定するだけ。人物の顔立ち、肌の質感、自然な接地影を保ちながら、暗い照明や雑多な背景を綺麗に再構成します。",
+          "bullets": [
+            "日本語・英語の自然な指示で部分補正から全体リタッチまで対応",
+            "被写体の一貫性を保ったポートレート照明＆スタジオ背景差し替え",
+            "ダウンロード前にビフォー・アフターを並べて即比較"
+          ],
+          "image": "/images/affinity-studio/studio-portrait.webp",
+          "imageAlt": "Affinity StudioのオンラインAI写真編集で仕上げたスタジオポートレート",
+          "ctaLabel": "AI写真補正を開く",
+          "ctaHref": "/ai-photo-enhancer/"
+        },
+        {
+          "id": "pixel",
+          "label": "Pixel Lab",
+          "accent": "cyan",
+          "headline": "露出・コントラスト・トリミングをリアルタイム調整するローカルPixel Lab",
+          "description": "明るさ、コントラスト、彩度、色温度、ビネット、シャープネス、縦横比をブラウザ上のHTML5キャンバスで即座に補正。アップロード待ちなしで素早くトーンを整え、綺麗なPNGで書き出せます。",
+          "bullets": [
+            "露出・ホワイトバランス・明瞭度をリアルタイムにスライダー操作",
+            "非破壊リセットおよび分割カーテンによる前後比較プレビュー",
+            "調整後の画像をワンクリックでAIプロンプト編集へ引き継ぎ"
+          ],
+          "image": "/images/affinity-studio/studio-editorial-workspace.webp",
+          "imageAlt": "Affinity StudioブラウザPixel Labでのカラーグレーディング画面",
+          "ctaLabel": "上のPixel Labを開く",
+          "ctaHref": "/#studio"
+        },
+        {
+          "id": "cutout",
+          "label": "背景透過＆消去",
+          "accent": "violet",
+          "headline": "高精度な背景切り抜きオンライン＆不要なものを消すAI",
+          "description": "EC商品写真やポートレートを透過PNGレイヤーへ綺麗に切り抜くほか、電線・看板・デスクのケーブルなど不要な写り込みを自然な質感を保ったまま消去できます。",
+          "bullets": [
+            "髪の毛の繊細な輪郭から硬質な商品エッジまで自然なアルファ透過",
+            "ブラシでなぞるだけのオブジェクト消去・シミ・写り込み削除",
+            "EC出品やデザイン資料にすぐ使える透過PNG書き出し"
+          ],
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "トラバーチン石台上に綺麗に切り抜き配置されたエスプレッソグラインダーと陶器カップ",
+          "ctaLabel": "AI背景透過を試す",
+          "ctaHref": "/ai-background-remover/"
+        },
+        {
+          "id": "upscale",
+          "label": "4K高画質化",
+          "accent": "amber",
+          "headline": "プラスチック感を出さず輪郭を鮮明化する画像高画質化 4K AI",
+          "description": "圧縮されたWeb画像、強トリミングのポートレート、商品の接写写真を2倍〜4倍にアップスケール。布地、金属、ガラス、文字の微細なディテールまで自然に復元します。",
+          "bullets": [
+            "Webバナーや印刷レイアウト向けの2倍・4倍4Kアップスケール",
+            "JPEG圧縮ノイズを抑えつつ過剰な縁取りを防ぐ丁寧な鮮明化",
+            "写真本来の自然なフィルムグレインを保持"
+          ],
+          "image": "/images/affinity-studio/studio-macro.webp",
+          "imageAlt": "Affinity Studio 4K画像高画質化で鮮明に復元されたカメラレンズ光学ガラスのディテール",
+          "ctaLabel": "4K画像高画質化を試す",
+          "ctaHref": "/ai-photo-upscaler/"
+        }
+      ]
+    },
+    "bentoSection": {
+      "eyebrow": "選ばれる理由",
+      "title": "AI画像編集ブラウザとしてAffinity Studioが選ばれる理由",
+      "subtitle": "派手な加工フィルターではなく、実務で本当に時間を奪う工程――背景切り抜き、自然なライティング復元、写り込み消去、4K鮮明化――を明快な料金で解決します。",
+      "cards": [
+        {
+          "tone": "dark",
+          "tag": "01 · AI写真補正",
+          "title": "元の写真質感を尊重する、破綻しないAI写真編集",
+          "body": "Affinity Studioなら、強すぎる窓際の影を和らげたり、室内の黄色い色かぶりを整えたり、背景のシワを消したりしても、人物の肌が不自然なプラスチック調にならず自然に仕上がります。",
+          "image": "/images/affinity-studio/studio-fashion-retouch.webp",
+          "imageAlt": "自然な肌の質感とシャープなリムライトを保ったファッションスタジオポートレート",
+          "href": "/ai-photo-enhancer/",
+          "linkLabel": "AI写真補正を詳しく見る"
+        },
+        {
+          "tone": "cream",
+          "tag": "02 · EC商品切り抜き",
+          "title": "ECサイト・フリマ・提案資料に即投入できる商品背景透過",
+          "body": "マットな金属、陶器エッジ、ガラス瓶も雑多な室内背景からワンクリックで綺麗に分離。透過PNGをそのまま保存するだけでなく、新しいスタジオ台座へ自然に配置できます。",
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "綺麗に背景切り抜きされ天然石台座へ配置された商業商品写真",
+          "href": "/ai-background-remover/",
+          "linkLabel": "AI背景透過を開く"
+        },
+        {
+          "tone": "cream",
+          "tag": "03 · 不要なものを消す",
+          "title": "遠近感と影を崩さない建築・旅行写真のオブジェクト消去",
+          "body": "電線、非常口看板、通行人、センサーゴミをブラシでなぞるだけ。文脈認識AIがコンクリートの直線、陽光の壁面、繊細な影まで違和感なく再構成します。",
+          "image": "/images/affinity-studio/studio-architecture.webp",
+          "imageAlt": "背景の不要物を綺麗に消去したミニマルなコンクリート建築写真",
+          "href": "/ai-object-remover/",
+          "linkLabel": "AIオブジェクト消去を開く"
+        },
+        {
+          "tone": "dark",
+          "tag": "04 · 4K高解像度復元",
+          "title": "暗所写真や強トリミング画像もくっきり蘇る4Kアップスケール",
+          "body": "荒いサムネイルや高感度ノイズのある夕暮れ写真も印刷・Retina表示に耐える鮮明さへ引き上げます。高コントラスト境界の白いハローを抑えながら引き締まった描写を実現します。",
+          "image": "/images/affinity-studio/studio-street-grade.webp",
+          "imageAlt": "Affinity Studioでノイズ除去とトーン補正を行った夕暮れのストリートポートレート",
+          "href": "/ai-photo-upscaler/",
+          "linkLabel": "4K画像高画質化を開く"
+        }
+      ]
+    },
+    "whoUsesSection": {
+      "eyebrow": "活用ユーザー層",
+      "title": "オンラインAI写真編集Affinity Studioを活用している現場",
+      "subtitle": "重いデスクトップソフトを毎回開かずに、商業品質のビジュアルをスピーディーに仕上げたい個人・チームに選ばれています。",
+      "personas": [
+        {
+          "badge": "EC・フリマ運営",
+          "title": "ネットショップ運営者・商品登録チーム",
+          "description": "Shopify・Amazon・Etsyやフリマ出品向けに、デスク撮影の商品写真を背景切り抜きし、配線やゴミを消去、仕入れ先サムネイルをズーム対応の4Kへ高画質化できます。",
+          "outcome": "統一感ある商品ページ画像を数分で公開",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "AI背景透過を開く"
+        },
+        {
+          "badge": "写真撮影",
+          "title": "ポートレート＆商業フォトグラファー",
+          "description": "逆光で暗くなった人物の明るさ補正、街角の電線消去、出先のノートPCからの軽快なPixel Lab色調調整までブラウザ1つで完結します。",
+          "outcome": "重いソフトなしで難しい光環境の写真を救済",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "AI写真補正を開く"
+        },
+        {
+          "badge": "デザイン・SNS",
+          "title": "ブランドデザイナー・動画＆SNSクリエイター",
+          "description": "広告バナー、YouTubeサムネイル、ルックブック制作に欠かせない透過PNG素材や高精細キービジュアルをオンラインで手早く量産できます。",
+          "outcome": "Figma・Canvaに即投入できる透かしなしPNG",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "4K画像高画質化を開く"
+        },
+        {
+          "badge": "不動産・スタートアップ",
+          "title": "不動産撮影チーム・スモールブランド運営者",
+          "description": "物件や店舗の室内から電源コードやカラーコーン、曇天の霞みを取り除き、現場スナップをそのまま公開品質のビジュアルへ整えます。",
+          "outcome": "クリーンな物件写真・キービジュアルを即納品",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "AIオブジェクト消去を開く"
+        }
+      ]
+    },
+    "manifestoSection": {
+      "quote": "ソフトウェアは写真の邪魔をしてはならない。私たちが作るのは、細部のディテール、粒子感、そして撮り手の意図をまっすぐ尊重するブラウザ暗室ツールです。",
+      "attribution": "Affinity Studio 開発ポリシー",
+      "role": "独立系オンラインAI写真編集スタジオ · affinitystudio.org",
+      "specs": [
+        {
+          "label": "対応フォーマット",
+          "value": "JPG · PNG · WebP",
+          "detail": "1ファイル最大10MBまでドラッグ＆ドロップで即読み込み"
+        },
+        {
+          "label": "動作環境",
+          "value": "100% ブラウザ完結",
+          "detail": "macOS・Windows・ChromebookのChrome / Safari / Firefox / Edge対応"
+        },
+        {
+          "label": "明快な料金設計",
+          "value": "無料開始 ＋ クレジット制",
+          "detail": "無料Pixel Labに加え、処理ごとの明朗クレジット＆いつでも解約OK"
+        }
+      ]
+    },
+    "beforeAfterSection": {
+      "eyebrow": "ビフォー・アフター実例",
+      "title": "Affinity Studio オンラインAI写真編集のリアルな仕上がり比較",
+      "subtitle": "スライダーを左右に動かして、背景透過AIの精密エッジ、電線消去、4Kマクロ高画質化、ポートレート照明補正の差を直接ご確認ください。",
+      "items": [
+        {
+          "id": "bg-sneaker",
+          "title": "作業台の撮影写真から透過PNG商品切り抜きへ",
+          "toolTag": "AI背景透過",
+          "beforeLabel": "元の撮影写真",
+          "afterLabel": "透過PNG",
+          "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+          "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+          "caption": "雑多な作業台からスニーカーの輪郭だけを綺麗に背景切り抜きし、どのECショップにもすぐ使える透過PNGへ仕上げます。",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "AI背景透過を試す"
+        },
+        {
+          "id": "obj-wires",
+          "title": "海辺の街並みから電線・電柱を自然に消去",
+          "toolTag": "AIオブジェクト消去",
+          "beforeLabel": "電線あり",
+          "afterLabel": "自然に消去済み",
+          "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+          "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+          "caption": "夕空のグラデーションや瓦屋根の細部を損なわず、入り組んだ黒い電線と電柱だけを文脈認識AIで綺麗に消去します。",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "オブジェクト消去を試す"
+        },
+        {
+          "id": "up-watch",
+          "title": "クロノグラフ文字盤＆金属質感の4倍4K高画質化",
+          "toolTag": "AI画像高画質化",
+          "beforeLabel": "低解像度クロップ",
+          "afterLabel": "4K高画質化済み",
+          "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+          "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+          "caption": "圧縮された小さな元画像から、刻印された文字盤数字、金属のローレット加工、革ステッチまで鮮明に4Kアップスケールします。",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "4K高画質化を試す"
+        },
+        {
+          "id": "enh-portrait",
+          "title": "暗く沈んだポートレートを温かなスタジオ光へ補正",
+          "toolTag": "AI写真補正",
+          "beforeLabel": "暗い元写真",
+          "afterLabel": "スタジオ補正済み",
+          "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+          "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+          "caption": "顔立ちとカシミヤニットの質感をそのままに、曇天の平坦な影を温かみのある指向性スタジオライトで立体的に持ち上げます。",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "AI写真補正を試す"
+        }
+      ]
+    },
+    "reviewsSection": {
+      "eyebrow": "ユーザーの声",
+      "title": "Affinity Studio 導入クリエイターからのレビュー",
+      "subtitle": "ECショップ創業者、商業フォトグラファー、プロダクトデザイナーによる日々の制作現場での声です。",
+      "items": [
+        {
+          "quote": "背景切り抜き、電線消去、4K高画質化、Pixel Labがすべて1つのブラウザタブに揃ったおかげで、少人数のEC運営で契約していた3つの別ツールを1本化できました。",
+          "author": "Elena Vance",
+          "role": "Atelier Vance Goods 共同創業者",
+          "workflow": "EC商品カタログ制作全般"
+        },
+        {
+          "quote": "雨の午後に撮った暗めのクライアント写真でAI写真補正を試したところ、肌をプラスチックっぽく潰すことなく窓からの光だけを綺麗に起こしてくれました。",
+          "author": "Marcus Reid",
+          "role": "商業ポートレートカメラマン",
+          "workflow": "ポートレート照明補正・レタッチ"
+        },
+        {
+          "quote": "出張中のノートPCでインストール不要なのは本当に助かります。背景のケーブル消去、ヒーロー画像の4Kアップスケール、透かしなしPNG書き出しまで5分で終わりました。",
+          "author": "Kenji Watanabe",
+          "role": "プロダクトマーケティングデザイナー",
+          "workflow": "ローンチ用キービジュアル制作"
+        }
+      ]
+    },
+    "workflowSection": {
+      "eyebrow": "使い方はシンプル",
+      "title": "アップロードから高解像度書き出しまで、迷わない3ステップ",
+      "subtitle": "数GBのソフトダウンロード、GPUドライバー確認、複雑なレイヤー階層に時間を取られず、すぐ写真仕上げに集中できます。",
+      "steps": [
+        {
+          "number": "01",
+          "title": "写真をドロップして編集モードを選択",
+          "description": "上のAffinity StudioワークベンチへJPG・PNG・WebP画像をアップロードするか、プロンプト入力から新しいスタジオビジュアルを作成します。"
+        },
+        {
+          "number": "02",
+          "title": "AIプロンプト指示、Pixel Lab、またはブラシで編集",
+          "description": "言葉でAI写真補正を指示するほか、Pixel Labで露出や比率を追い込んだり、背景透過・オブジェクト消去で不要箇所を綺麗に整えたりできます。"
+        },
+        {
+          "number": "03",
+          "title": "前後比較で確認し、高解像度ファイルを書き出し",
+          "description": "等倍表示で輪郭や質感をチェックし、必要に応じてモデルを切り替え、そのまま公開に使える透かしなしのPNG・WebP形式で保存します。"
+        }
+      ],
+      "comparisonTitle": "正直な比較：Affinity Studio（Web） vs デスクトップソフト vs スマホアプリ",
+      "comparisonSubtitle": "用途に合う環境を選ぶための比較です。オンラインAI写真編集が圧倒的に速い領域と、デスクトップソフトが適する領域を明示します。",
+      "comparisonColumns": [
+        "作業ニーズ",
+        "Affinity Studio（ブラウザ）",
+        "デスクトップ制作スイート",
+        "一般的なスマホフィルターアプリ"
+      ],
+      "comparisonRows": [
+        [
+          "導入の手軽さ・対応端末",
+          "macOS・Windows・Linux・Chromebookでタブを開くだけ",
+          "数GBのインストールと高性能GPU搭載PCを推奨",
+          "スマホへのアプリ導入が必要で小画面の制約あり"
+        ],
+        [
+          "AI写真補正・背景透過・4K高画質化",
+          "マルチモデルAI編集、背景切り抜き、4Kアップスケール標準搭載",
+          "追加プラグインや上位クラウド課金が必要になる場合が多い",
+          "画一的なフィルター中心で構造的な編集に限界あり"
+        ],
+        [
+          "商業印刷CMYK・多ページDTP組版",
+          "Web・EC・デジタル向けRGB写真制作に最適化",
+          "CMYK製版や数百ページの書籍組版向けに特化",
+          "非対応"
+        ],
+        [
+          "料金体系の分かりやすさ",
+          "無料ブラウザPixel Lab ＋ 明朗クレジット制",
+          "高額なフルスイート継続契約またはライセンス購入",
+          "広告表示が多く無料枠に強い透かしが入る傾向"
+        ]
+      ]
+    },
+    "faqSection": {
+      "eyebrow": "よくある質問と誠実な仕様公開",
+      "title": "Affinity Studio オンラインAI写真編集 よくある質問",
+      "subtitle": "サービスの独立性、ファイルプライバシー、対応解像度、クレジットの仕組みについて分かりやすくお答えします。",
+      "items": [
+        {
+          "question": "Affinity StudioはSerifやCanvaのデスクトップ版Affinityアプリと関係がありますか？",
+          "answer": "いいえ。Affinity Studio（affinitystudio.org）は、Serif (Europe) Ltd. および Canva Pty Ltd. とは一切無関係の独立系オンラインAI写真編集サービスです。デスクトップ版Affinityインストーラーの配布やホスティングは行っておりません。"
+        },
+        {
+          "question": "ソフトをインストールせずにブラウザだけでオンライン写真編集できますか？",
+          "answer": "はい。プロンプトによるAI写真補正、ローカル動作のPixel Lab色調補正、背景透過AI、不要なものを消すオブジェクト消去、4K画像高画質化まですべてPCおよびスマホの最新ブラウザで動作します。"
+        },
+        {
+          "question": "どの機能を無料で試すことができますか？",
+          "answer": "ブラウザ内のPixel Lab（露出・コントラスト・色温度・彩度・トリミング・PNG書き出し）はクレジット消費ゼロでローカル利用できます。また、Googleログインした新規アカウントにはクラウドAI編集や4K高画質化を試せる初回クレジットが付与されます。"
+        },
+        {
+          "question": "対応している画像形式とファイルサイズの上限を教えてください。",
+          "answer": "標準的なRGBのJPG・PNG・WebP写真（1ファイル最大10MB）に対応しています。有料プランおよびローカル書き出しの出力画像は、強制的なブランド透かしなしの高解像度PNGまたはWebPで保存されます。"
+        },
+        {
+          "question": "Affinity Studioで編集した写真の権利は自分のものになりますか？",
+          "answer": "はい。適用法令および利用規約の範囲内において、アップロードした元画像とAffinity Studioで書き出した編集後の画像の権利はお客様に帰属します。"
+        },
+        {
+          "question": "ブラウザ版AI写真編集の制約・できないことはありますか？",
+          "answer": "Affinity StudioはWeb・EC商品写真、ポートレート、SNSビジュアルなどのRGB写真制作に特化しています。商業印刷用のCMYK分版プロファイル、複数ページの書籍組版、またはネイティブの .af / .psd 多層レイヤー編集には対応していません。"
+        },
+        {
+          "question": "サブスクリプション、買い切りクレジットパック、解約の仕組みは？",
+          "answer": "月額・年額の定期プランと、自動更新のない買い切りクレジットパックから選べます。定期プランはアカウントの契約管理画面からいつでも解約でき、条件を満たす返金申請には返金ポリシーに基づき対応いたします。"
+        },
+        {
+          "question": "生成エラーやクレジット残高の不具合があった場合はどこへ連絡すればよいですか？",
+          "answer": "ご登録のアカウントメールアドレスとおおよその発生時刻を添えて support@affinitystudio.org までご連絡ください。サーバー側の処理失敗時はクレジットが消費されない仕組みとなっており、サポートチームが通常1営業日以内に返信いたします。"
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "プロンプトAI写真補正、Pixel Lab色調補正、背景透過AI、オブジェクト消去、4K画像高画質化をブラウザで完結できる独立系オンラインAI写真編集スタジオ。",
+      "disclaimer": "独立運営Webサービス：AffinityStudio（affinitystudio.org）は Serif (Europe) Ltd. および Canva Pty Ltd. と一切提携・推奨・スポンサー関係にありません。",
+      "email": "support@affinitystudio.org",
+      "copyright": "© 2026 AffinityStudio (affinitystudio.org). 無断複写・転載を禁じます。"
+    },
+    "h1Accent": "オンラインAI写真編集",
+    "studioTabs": {
+      "image": "AI写真編集",
+      "canvas": "Pixel Lab",
+      "background": "背景透過",
+      "watermark": "オブジェクト消去",
+      "upscale": "4K高画質化",
+      "freeImage": "無料AI生成"
+    },
+    "quickPromptsLabel": "スタジオプリセット：",
+    "quickPrompts": [
+      {
+        "label": "スタジオ・リムライト",
+        "prompt": "自然な肌の質感、衣服のディテール、写真本来の粒子感を保ちながら、指向性の高いスタジオのリムライトで暗い影を立体的に整える"
+      },
+      {
+        "label": "天然石の商品台座",
+        "prompt": "落ち着いたニュートラルなスタジオ壁を背景に、温かみのあるトラバーチン天然石の台座上へ商品を配置し、自然な柔らかい接地影を加える"
+      },
+      {
+        "label": "電線・ケーブル消去",
+        "prompt": "建築の遠近感と自然光の影を崩さずに、絡まった電線・ケーブル・看板・背景の不要な写り込みを跡形なく自然に消去する"
+      },
+      {
+        "label": "自然なホワイトバランス",
+        "prompt": "室内の強い黄色かぶりをニュートラルに補正し、暗部のディテールを引き出し、不自然なHDRハローを出さずクリアなコントラストに整える"
+      }
+    ],
+    "beforeLabel": "編集前",
+    "afterLabel": "編集後",
+    "openTool": "ツールを開く",
+    "starsAria": "5段階評価中5つ星",
+    "pricingPreview": {
+      "eyebrow": "明瞭なスタジオ料金",
+      "title": "Affinity Studioを無料で始め、必要に応じてクレジットを追加",
+      "subtitle": "ブラウザPixel Labはクレジット消費ゼロでローカル利用可能。クラウドAI写真補正や4Kアップスケールには月額・年額プランまたは期限なしクレジットパックを選べます。",
+      "starter": {
+        "badge": "無料ブラウザ暗室",
+        "title": "スターター利用",
+        "price": "$0",
+        "unit": "/ ローカルツール",
+        "features": [
+          "ローカル動作のPixel Lab色調調整＆PNG書き出し無制限",
+          "Googleログインで初回お試しクレジット付与",
+          "デスクトップソフトのインストール一切不要"
+        ],
+        "cta": "無料でPixel Labを開く"
+      },
+      "pro": {
+        "badge": "一番人気 · 年額50%オフ",
+        "title": "Pro ダークルーム",
+        "price": "$9.95",
+        "unit": "/ 月（年額一括払い）",
+        "features": [
+          "年間12,000クレジットでAI写真編集・補正をたっぷり利用",
+          "優先レーンでの背景透過・オブジェクト消去・4K高画質化",
+          "透かしなし商用書き出し · いつでも解約可能"
+        ],
+        "cta": "全プランを比較する"
+      },
+      "packs": {
+        "badge": "都度チャージ型",
+        "title": "買い切りクレジットパック",
+        "price": "$4.99",
+        "unit": "スターターパック · 自動更新なし",
+        "features": [
+          "150〜5,000クレジットまで有効期限なしで保持",
+          "Affinity Studio内のすべてのAIツールで共通利用可能",
+          "定期課金なしの1回安全決済"
+        ],
+        "cta": "クレジットパックを見る"
+      }
+    }
+  },
+  "mobile_starter_pricing_modal": {
+    "choose_title": "編集を続ける",
+    "choose_description": "ご希望のお支払い方法を選択してください",
+    "plan_selector_label": "料金プラン",
+    "monthly_option": "月額",
+    "one_time_option": "買い切り",
+    "monthly_plan_name": "月額プラン",
+    "monthly_usage": "{credits} クレジット",
+    "one_time_plan_name": "買い切りパック",
+    "one_time_usage": "{credits} クレジット",
+    "best_value": "最もお得",
+    "per_month": "/ 月",
+    "once": "1回払い",
+    "credits": "{credits} クレジット",
+    "cancel_anytime": "いつでも解約可能",
+    "never_expires": "有効期限なし",
+    "continue_monthly": "月額プランで進む",
+    "continue_one_time": "買い切りパックで進む",
+    "view_more_plans": "すべてのプランを見る",
+    "back": "戻る",
+    "payment_title": "お支払いを完了する",
+    "payment_description": "安全な決済方法をお選びください",
+    "selected_plan": "選択中のプラン",
+    "processing": "処理中…",
+    "pay_by_card": "カードで支払う",
+    "checkout_failed": "決済を開始できませんでした。もう一度お試しください。",
+    "secure_subscription": "安全な暗号化決済 · いつでも解約可能",
+    "secure_one_time": "安全な1回買い切り決済",
+    "purchase_type": "購入タイプ",
+    "subscription_option": "サブスクリプション",
+    "billing_period": "請求サイクル",
+    "billing_monthly": "月額",
+    "billing_yearly": "年額",
+    "per_year": "/ 年",
+    "charged_monthly": "毎月 {amount} をご請求",
+    "charged_yearly": "毎年 {amount} をご請求",
+    "charged_once": "{amount} を1回のみご請求",
+    "credits_label": "利用可能クレジット",
+    "other_payment_methods": "その他のお支払い方法",
+    "included_title": "含まれる内容"
+  },
+  "affinityNav": {
+    "primaryNavLabel": "メインナビゲーション",
+    "studioTools": "AIツール",
+    "pricing": "料金プラン",
+    "about": "運営情報",
+    "contact": "お問い合わせ",
+    "openStudio": "スタジオを開く",
+    "openStudioWorkbench": "スタジオワークベンチを開く",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "tools": {
+      "bgLabel": "AI背景透過・切り抜き",
+      "bgDesc": "人物や商品写真を綺麗な透過PNGへ瞬時に切り抜き",
+      "objLabel": "AIオブジェクト消去",
+      "objDesc": "電線・通行人・不要な写り込みを自然に消去",
+      "upLabel": "AI画像高画質化 4K",
+      "upDesc": "Web・印刷向けに2倍〜4倍の超解像アップスケール",
+      "enhLabel": "AI写真補正",
+      "enhDesc": "プロンプト指示による明るさ・照明・色調補正"
+    }
+  },
+  "affinityFooter": {
+    "tagline": "プロンプトAI写真補正、Pixel Lab色調補正、高精度な背景透過、オブジェクト消去、4K超解像書き出しを備えた独立系ブラウザAI写真編集スタジオ。",
+    "independence": "独立運営Webサービス：AffinityStudio（affinitystudio.org）は Serif (Europe) Ltd. および Canva Pty Ltd. と一切提携・推奨・スポンサー関係にありません。",
+    "colTools": "AIツール",
+    "colPlatform": "サービス",
+    "colLegal": "法務・信頼性",
+    "aiPhotoEditor": "オンラインAI写真編集",
+    "pricingCreditPacks": "料金プラン＆クレジットパック",
+    "aboutAffinityStudio": "AffinityStudio について",
+    "contactSupport": "サポートへのお問い合わせ",
+    "cookieSettings": "Cookie設定",
+    "copyright": "© 2026 AffinityStudio (www.affinitystudio.org). 無断複写・転載を禁じます。",
+    "supportLine": "オンラインAI写真編集ブラウザ · サポート：support@affinitystudio.org"
+  },
+  "toolShell": {
+    "home": "ホーム",
+    "brand": "Affinity Studio",
+    "stepWorkflow": "3ステップの使い方",
+    "studioCraftNote": "スタジオ仕上げのコツ",
+    "honestScope": "仕様と制約のご案内",
+    "faqTitle": "よくある質問",
+    "continueTitle": "Affinity Studio 内で続けて編集",
+    "continueSubtitle": "ページを離れず、他のオンラインAI写真編集ツールへスムーズに切り替えられます。",
+    "openFullWorkbench": "フルワークベンチを開く",
+    "starsAria": "5段階評価中5つ星",
+    "toolNames": {
+      "ai-background-remover": "AI背景透過・切り抜き",
+      "ai-object-remover": "AIオブジェクト消去",
+      "ai-photo-upscaler": "AI画像高画質化 4K",
+      "ai-photo-enhancer": "AI写真補正"
+    }
+  },
+  "pixelLab": {
+    "badge": "Pixel 暗室 · 0クレジット",
+    "reset": "リセット",
+    "histogram": "リアルタイムRGBヒストグラム",
+    "presets": {
+      "neutralRaw": "ニュートラルRAW",
+      "obsidianEditorial": "オブシディアン・エディトリアル",
+      "warmDaylight": "ウォーム自然光",
+      "monochromeFilm": "モノクロフィルム",
+      "coolArchitectural": "クール建築トーン",
+      "softPortrait": "ソフトポートレート"
+    },
+    "sliders": {
+      "exposure": "露出",
+      "contrast": "コントラスト",
+      "highlights": "ハイライト",
+      "shadows": "シャドウ",
+      "clarity": "明瞭度",
+      "saturation": "彩度",
+      "warmth": "色温度",
+      "tint": "色かぶり補正",
+      "vignette": "周辺減光",
+      "grain": "フィルムグレイン"
+    },
+    "transformCrop": "変形・トリミング",
+    "originalRatio": "元の比率",
+    "quality": "書き出し画質",
+    "uploadPhoto": "写真をアップロード",
+    "exportLabel": "{format} で書き出し",
+    "sendToAi": "続けてAIプロンプト補正へ送る",
+    "sampleFrames": "サンプル写真：",
+    "samples": {
+      "portrait": "スタジオ人物",
+      "product": "エスプレッソ商品",
+      "architecture": "コンクリート建築"
+    },
+    "splitCurtain": "分割比較",
+    "viewingOriginal": "元画像を表示中",
+    "holdOriginal": "長押しで元画像",
+    "originalBadge": "元画像",
+    "gradedBadge": "補正後",
+    "footerNote": "リアルタイムヒストグラム・分割比較・トリミング・複数形式書き出し対応の非破壊ブラウザ暗室（クラウド送信なし）。"
+  }
+}

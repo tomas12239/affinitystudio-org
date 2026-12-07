@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, ChevronRight } from "lucide-react";
-import copy from "@/i18n/messages/about/en.json";
-import { BASE_URL, buildPageMetadata } from "@/lib/seo";
+import { buildCanonical, buildPageMetadata } from "@/lib/seo";
+import { loadAboutCopy } from "@/lib/i18n-loaders";
+import { localizePath, normalizeLocale } from "@/i18n/locale";
 
 export async function generateMetadata({
   params,
@@ -9,8 +10,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadAboutCopy(safeLocale);
   return buildPageMetadata({
-    locale,
+    locale: safeLocale,
     pathname: "/about",
     title: copy.meta.title,
     description: copy.meta.description,
@@ -19,18 +22,33 @@ export async function generateMetadata({
   });
 }
 
-export default function AboutPage() {
-  const baseUrl = BASE_URL.replace(/\/+$/, "");
+export default async function AboutPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadAboutCopy(safeLocale);
+  const ui = copy.ui || {};
+  const homeUrl = buildCanonical(safeLocale, "");
+  const pageUrl = buildCanonical(safeLocale, "/about");
+
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: `${baseUrl}/` },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: ui.breadcrumbHome || "Home",
+        item: homeUrl,
+      },
       {
         "@type": "ListItem",
         position: 2,
-        name: "About",
-        item: `${baseUrl}/about/`,
+        name: ui.breadcrumbCurrent || "About",
+        item: pageUrl,
       },
     ],
   };
@@ -47,11 +65,19 @@ export default function AboutPage() {
           aria-label="Breadcrumb"
           className="mb-6 flex items-center gap-1.5 text-xs text-[#9e9990]"
         >
-          <Link href="/" className="hover:text-white transition">
+          <Link
+            href={localizePath(safeLocale, "/")}
+            className="transition hover:text-white"
+          >
             <span>Affinity Studio</span>
           </Link>
-          <ChevronRight className="size-3.5" aria-hidden="true" />
-          <span className="text-[#a7f175] font-medium">About</span>
+          <ChevronRight
+            className="size-3.5 rtl:rotate-180"
+            aria-hidden="true"
+          />
+          <span className="font-medium text-[#a7f175]">
+            {ui.breadcrumbCurrent || "About"}
+          </span>
         </nav>
 
         <header className="border-b border-white/10 pb-8">
@@ -69,16 +95,19 @@ export default function AboutPage() {
         <figure className="mt-8 overflow-hidden rounded-3xl border border-white/10 bg-[#121110]">
           <img
             src="/images/affinity-studio/og/about-studio.jpg"
-            alt="Affinity Studio independent browser darkroom architecture"
+            alt={
+              ui.heroImageAlt ||
+              "Affinity Studio independent browser darkroom architecture"
+            }
             width={1200}
             height={630}
             className="h-auto w-full object-cover"
           />
         </figure>
 
-        <section aria-label="At a Glance" className="mt-8">
+        <section aria-label={ui.atAGlance || "At a Glance"} className="mt-8">
           <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-[#a7f175]">
-            <span>At a Glance</span>
+            <span>{ui.atAGlance || "At a Glance"}</span>
           </h2>
           <div className="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2">
             {copy.glance.map((item) => (
@@ -120,20 +149,24 @@ export default function AboutPage() {
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-white/10 bg-[#141312] p-6 sm:p-8">
           <div>
             <h2 className="font-serif text-2xl font-bold text-white">
-              <span>Ready to test the browser workbench?</span>
+              <span>{ui.ctaTitle || "Ready to test the browser workbench?"}</span>
             </h2>
             <p className="mt-1 text-sm text-[#aba69d]">
               <span>
-                Open Pixel Lab or run a prompt edit with zero desktop setup.
+                {ui.ctaSubtitle ||
+                  "Open Pixel Lab or run a prompt edit with zero desktop setup."}
               </span>
             </p>
           </div>
           <Link
-            href="/#studio"
+            href={localizePath(safeLocale, "/#studio")}
             className="inline-flex items-center gap-2 rounded-xl bg-[#a7f175] px-5 py-3 text-sm font-bold text-[#0b0e09] hover:bg-[#baf690]"
           >
-            <span>Open Affinity Studio</span>
-            <ArrowRight className="size-4" aria-hidden="true" />
+            <span>{ui.ctaButton || "Open Affinity Studio"}</span>
+            <ArrowRight
+              className="size-4 rtl:rotate-180"
+              aria-hidden="true"
+            />
           </Link>
         </div>
       </div>

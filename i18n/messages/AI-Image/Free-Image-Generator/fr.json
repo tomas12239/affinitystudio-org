@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "Générateur & Éditeur d'Images IA Gratuit — Sans Inscription, Sans Limite",
+    "description": "Générez et retouchez des images IA en ligne gratuitement, sans inscription, sans connexion et sans paiement. Testez vos prompts, modifiez vos photos, changez de format et téléchargez vos résultats.",
+    "keywords": "générateur image IA gratuit, éditeur photo IA gratuit sans inscription, créer image IA sans compte, texte en image gratuit, retouche photo IA gratuite en ligne"
+  },
+  "nav": {
+    "title": "Générateur d'Images IA Gratuit",
+    "short_title": "Image IA Gratuite",
+    "standard_title": "Image IA"
+  },
+  "generator": {
+    "badge": "Image IA Gratuite",
+    "hero_title": "Générateur & Éditeur d'Images IA Gratuit — Sans Inscription",
+    "description": "Créez des images IA gratuites instantanément, sans inscription ni carte bancaire.",
+    "panel_title": "Texte en image",
+    "panel_description": "Création par prompt avec modèles de secours automatiques.",
+    "model_label": "Modèle",
+    "model_placeholder": "Choisir un modèle",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Décrivez l'image que vous souhaitez générer...",
+    "aspect_ratio_label": "Format d'image",
+    "aspect_ratios": {
+      "1_1": "Carré (1:1)",
+      "9_16": "Portrait (9:16)",
+      "16_9": "Paysage (16:9)"
+    },
+    "fixed_ratio_note": "Ce modèle utilise son propre format de sortie fixe.",
+    "generate_button": "Générer l'image",
+    "generating_button": "Génération...",
+    "success": "Image générée avec succès !",
+    "result_title": "Votre image générée",
+    "model_used": "Générée avec {model}",
+    "result_loading_title": "Génération de l'image...",
+    "result_loading": "Le modèle gratuit peut nécessiter un bref démarrage ou une courte file d'attente aux heures d'affluence.",
+    "hf": {
+      "guest_status": "GPU invité · 2 min/jour",
+      "guest_summary": "Connectez Hugging Face pour disposer de plus de temps GPU quotidien et d'une meilleure priorité.",
+      "failure_connect_prompt": "Connectez Hugging Face pour continuer à générer avec votre propre quota GPU.",
+      "connected_as": "HF connecté · @{username}",
+      "connected_summary": "Votre quota GPU Hugging Face et votre accès prioritaire sont actifs.",
+      "connect_button": "Connecter HF",
+      "connected_button": "HF connecté",
+      "connecting": "Connexion...",
+      "disconnect": "Déconnecter",
+      "loading_connected": "Utilisation de votre quota GPU Hugging Face",
+      "loading_guest": "Utilisation de l'accès GPU invité Hugging Face",
+      "connected_success": "Compte Hugging Face connecté avec succès.",
+      "disconnected_success": "Compte Hugging Face déconnecté.",
+      "connection_failed": "Impossible de connecter Hugging Face. Veuillez réessayer.",
+      "popup_blocked": "Autorisez les fenêtres contextuelles pour connecter votre compte Hugging Face.",
+      "not_configured": "La connexion Hugging Face n'est pas encore configurée."
+    },
+    "download": "Télécharger",
+    "new_image": "Nouvelle image",
+    "errors": {
+      "prompt_required": "Saisissez un prompt.",
+      "prompt_too_long": "Raccourcissez votre prompt.",
+      "generation_failed": "Génération impossible. Changez de modèle et réessayez.",
+      "quota": "La capacité gratuite est saturée. Réessayez un peu plus tard.",
+      "busy": "Les modèles sont sollicités. Changez de modèle ou réessayez bientôt.",
+      "nsfw": "Reformulez votre prompt puis réessayez.",
+      "timeout": "Le modèle démarre. Réessayez dans un instant ou changez de modèle.",
+      "network": "Connexion perdue. Vérifiez votre réseau puis réessayez.",
+      "model_unavailable": "Ce modèle a évolué. Choisissez-en un autre.",
+      "image_parse": "Impossible de lire l'image. Réimportez-la ou changez de modèle.",
+      "download_failed": "Échec du téléchargement. Veuillez réessayer.",
+      "image_required": "Importez une image à retoucher.",
+      "image_type": "Utilisez un fichier PNG, JPG ou WebP.",
+      "image_too_large": "L'image doit faire moins de 8 Mo.",
+      "hf_connection_expired": "Votre connexion Hugging Face a expiré. Reconnectez HF puis réessayez.",
+      "hf_quota_exhausted": "Votre quota GPU Hugging Face est épuisé pour le moment. Attendez sa réinitialisation ou continuez en accès invité.",
+      "daily_limit_exceeded": "Les 10 générations gratuites du jour ont été utilisées. Passez au forfait supérieur pour continuer."
+    },
+    "tabs": {
+      "text_to_image": "Texte en image",
+      "ai_image_editor": "Éditeur Photo IA"
+    },
+    "editor_panel_description": "Importez une photo et indiquez à l'IA ce que vous souhaitez modifier.",
+    "editor_image_label": "Image de référence",
+    "editor_image_upload_text": "Cliquez pour importer une image à modifier",
+    "editor_prompt_placeholder": "Décrivez la retouche, le style ou le changement souhaité...",
+    "editor_hint": "Utilisez l'onglet Éditeur pour des retouches rapides par prompt, essais de style et ajustements légers sans connexion.",
+    "editor_button": "Générer l'image",
+    "image_formats": "PNG, JPG ou WEBP, jusqu'à 8 Mo"
+  },
+  "how_it_works": {
+    "title": "Comment utiliser le générateur d'images IA gratuit",
+    "description": "Rédigez un prompt, choisissez un format et générez une image IA en quelques secondes.",
+    "steps": {
+      "prompt": {
+        "title": "Rédigez votre prompt",
+        "description": "Décrivez ce que vous imaginez : sujet, style visuel, ambiance lumineuse et détails clés."
+      },
+      "generate": {
+        "title": "Choisissez un format et générez",
+        "description": "Sélectionnez carré, portrait ou paysage, puis cliquez sur générer pour lancer le modèle gratuit."
+      },
+      "download": {
+        "title": "Téléchargez le résultat",
+        "description": "Vérifiez l'image produite, téléchargez-la immédiatement ou ajustez votre prompt pour tester une variante."
+      }
+    }
+  },
+  "features": {
+    "title": "Pourquoi utiliser ce générateur d'images IA gratuit",
+    "description": "Créez des images IA à partir de texte en quelques secondes — sans compte, sans paiement et sans blocage.",
+    "features": {
+      "no_account": {
+        "title": "Sans inscription requise",
+        "description": "Lancez vos créations immédiatement : ni e-mail, ni mot de passe, ni carte bancaire."
+      },
+      "multi_model": {
+        "title": "Bascule multi-modèles continue",
+        "description": "Si une file gratuite est occupée, le générateur bascule automatiquement vers un autre modèle pour vous permettre de continuer."
+      },
+      "fast_previews": {
+        "title": "Essais visuels rapides",
+        "description": "Explorez rapidement sujets, ambiances et palettes jusqu'à obtenir exactement le rendu attendu."
+      },
+      "aspect_ratios": {
+        "title": "Formats adaptés à vos supports",
+        "description": "Générez en carré, portrait ou paysage selon la destination de votre visuel."
+      }
+    }
+  },
+  "cta": {
+    "title": "Envie d'un atelier photo plus stable et complet ?",
+    "description": "Pour retrouver votre historique sauvegardé, des modèles premium et une retouche photo IA 4K constante, ouvrez AffinityStudio.",
+    "button": "Ouvrir AffinityStudio"
+  },
+  "faq": {
+    "title": "FAQ — Générateur d'Images IA Gratuit",
+    "description": "Réponses rapides sur l'utilisation du générateur d'images IA gratuit sans connexion.",
+    "cta_title": "Prêt à générer votre image ?",
+    "cta_description": "Saisissez un prompt, choisissez un format et créez une image gratuitement.",
+    "cta_button": "Générer l'image",
+    "questions": [
+      {
+        "question": "Ce générateur d'images IA est-il vraiment gratuit ?",
+        "answer": "Oui, entièrement gratuit. Ouvrez la page, tapez votre prompt et lancez la génération sans connexion préalable."
+      },
+      {
+        "question": "Dois-je créer un compte pour l'utiliser ?",
+        "answer": "Pas du tout. Saisissez directement votre prompt et générez votre visuel — sans adresse e-mail ni mot de passe."
+      },
+      {
+        "question": "Puis-je modifier une image déjà existante ?",
+        "answer": "Tout à fait. Passez sur l'onglet Éditeur Photo IA, importez un fichier PNG, JPG ou WEBP et indiquez à l'IA les changements souhaités."
+      },
+      {
+        "question": "Pourquoi ma génération d'image a-t-elle échoué ?",
+        "answer": "Les modèles gratuits peuvent être très sollicités aux heures de pointe, ou votre prompt a peut-être déclenché un filtre de sécurité. Essayez de le reformuler ou de changer de modèle."
+      },
+      {
+        "question": "Que faut-il écrire dans un bon prompt ?",
+        "answer": "Décrivez précisément l'image recherchée : sujet principal, style, éclairage, couleurs dominantes et cadrage pour obtenir un rendu fidèle."
+      }
+    ]
+  }
+}

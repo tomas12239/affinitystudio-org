@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Over Affinity Studio — AI Foto Editor Online in je Browser",
+    "description": "Ontdek hoe AffinityStudio snelle, onafhankelijke AI-fotobewerking in de browser bouwt: onze architectuur, privacygrenzen en verklaring van onafhankelijkheid."
+  },
+  "hero": {
+    "badge": "Over AffinityStudio",
+    "h1": "Een onafhankelijke browser-doka gebouwd voor echt fotowerk",
+    "subtitle": "AffinityStudio (affinitystudio.org) brengt promptgestuurde AI-retouche, lokale kleurcorrectie op pixelniveau, zuiver vrijstaand maken en 4K-upscaling samen in één snel browsertabblad."
+  },
+  "glance": [
+    {
+      "label": "Platform",
+      "value": "100% Browser Web-app (Geen desktopinstallatie)"
+    },
+    {
+      "label": "Kernarchitectuur",
+      "value": "Lokaal HTML5-canvas + Multi-Model Cloud AI"
+    },
+    {
+      "label": "Onafhankelijkheid",
+      "value": "Niet verbonden aan Serif (Europe) Ltd. of Canva Pty Ltd."
+    },
+    {
+      "label": "Supportdesk",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Waarom we AffinityStudio bouwden",
+      "paragraphs": [
+        "Voor het merendeel van alledaags fotowerk — een productfoto vrijstaand maken, een onderbelicht portret redden, een krappe uitsnede naar 4K vergroten of contrast verfijnen voor een lancering — wil je geen gigabytes grote desktopsuite hoeven opstarten.",
+        "AffinityStudio richt zich op directe, nauwkeurige webworkflows. Elk scherm gebruikt een rustige donkere werkruimte zodat kleuren en toongradaties betrouwbaar blijven voor het oog en elke tool één klik weg is."
+      ]
+    },
+    {
+      "heading": "Wat lokaal draait vs. in de cloud",
+      "paragraphs": [
+        "Aanpassingen in Pixel Lab (belichting, contrast, verzadiging, warmte, vignet, scherpte en uitsnijden) draaien direct op het canvas in je eigen browser voor onmiddellijke feedback zonder credits te verbruiken.",
+        "Zwaardere generatieve retouche, herbelichting via prompts en 4K super-resolution lopen via cloud-AI-modellen over versleutelde HTTPS, met strikte accountscheiding en inzichtelijke creditregistratie."
+      ]
+    },
+    {
+      "heading": "Onafhankelijke dienst & merkenverklaring",
+      "paragraphs": [
+        "AffinityStudio (https://www.affinitystudio.org) is een onafhankelijke AI foto editor online. Wij zijn niet gelieerd aan, goedgekeurd door, geautoriseerd door of gesponsord door Serif (Europe) Ltd. of Canva Pty Ltd., en wij hosten, verspreiden of wijzigen geen desktopsoftware van Affinity.",
+        "Eventuele verwijzingen naar creatieve desktopsuites in vergelijkingstabellen zijn uitsluitend beschrijvend, zodat makers de juiste omgeving kunnen kiezen tussen RGB-fotobewerking op het web en CMYK-drukwerk op desktop."
+      ]
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Home",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Over ons",
+    "heroImageAlt": "Architectuur van de onafhankelijke browser-doka Affinity Studio",
+    "atAGlance": "In één oogopslag",
+    "ctaTitle": "Klaar om de browserwerkruimte te testen?",
+    "ctaSubtitle": "Open Pixel Lab of start direct een AI-bewerking zonder installatie.",
+    "ctaButton": "Open Affinity Studio"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Cookiepolitik — AffinityStudio Privatlivsindstillinger",
+    "description": "Læs om de nødvendige login-, præference- og valgfrie analysecookies hos AffinityStudio, og hvordan du styrer dit samtykke."
+  },
+  "h1": "Cookiepolitik",
+  "intro": "Denne cookiepolitik forklarer, hvordan AffinityStudio (https://www.affinitystudio.org) bruger cookies og lokal browserlagring til at beskytte loginsessioner, huske indstillinger i arbejdsfeltet og respektere regionale samtykkevalg.",
+  "glance": [
+    {
+      "label": "Nødvendige cookies",
+      "value": "Kræves til Google OAuth-login, CSRF-beskyttelse og sikker betaling."
+    },
+    {
+      "label": "Præferencelagring",
+      "value": "Husker din studietilstand, dit samtykkevalg og gendannelse af kladder."
+    },
+    {
+      "label": "Valgfri analyse",
+      "value": "Slået fra for besøgende i EØS og Storbritannien indtil udtrykkeligt samtykke."
+    },
+    {
+      "label": "Din kontrol",
+      "value": "Opdatér dine valg når som helst på /cookie-settings/ eller i browserens indstillinger."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Strengt nødvendige cookies",
+      "paragraphs": [
+        "Nødvendige cookies driver centrale sikkerheds- og kontofunktioner — herunder krypterede NextAuth-sessionstokens, CSRF-beskyttelse, sammenhæng i betalingsforløbet og forebyggelse af misbrug af prøvekreditter. Da editoren ikke kan godkende sessioner eller forhindre forfalskede forespørgsler uden dem, forbliver strengt nødvendige cookies aktive ved login og brug af betalte funktioner."
+      ]
+    },
+    {
+      "heading": "2. Lagring af arbejdsfeltspræferencer",
+      "paragraphs": [
+        "Vi bruger letvægts-cookies og localStorage-poster til at huske dit cookiesamtykke, bevare ufærdige promptkladder under login-omdirigeringer og holde brugerfladeindstillinger ensartede mellem sideindlæsninger."
+      ]
+    },
+    {
+      "heading": "3. Valgfrie analysecookies",
+      "paragraphs": [
+        "Når det er aktiveret med dit samtykke, hjælper aggregeret statistik os med at se, hvilke redigeringsværktøjer der indlæses langsomt eller har fejl. Besøgende fra EØS og Storbritannien indlæser aldrig valgfrie analysescripts uden udtrykkeligt samtykke."
+      ]
+    },
+    {
+      "heading": "4. Administration af dine cookieindstillinger",
+      "paragraphs": [
+        "Du kan til enhver tid ændre eller trække dit samtykke til valgfrie cookies tilbage på siden for cookieindstillinger (/cookie-settings/) eller slette cookies direkte i din browsers privatlivsindstillinger. Ved spørgsmål om privatliv kan du skrive til support@affinitystudio.org."
+      ]
+    }
+  ]
+}

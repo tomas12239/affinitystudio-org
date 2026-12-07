@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Erstattungsrichtlinie — AffinityStudio Credits & Tarife",
+    "description": "Klare 7-Tage-Erstattungsfrist, Regeln für ungenutzte Credit-Pakete, Abo-Kündigung und unser 4-Schritte-Erstattungsprozess bei AffinityStudio."
+  },
+  "h1": "Erstattungsrichtlinie",
+  "intro": "Abrechnungen bei AffinityStudio (https://www.affinitystudio.org) sollen fair und nachvollziehbar bleiben. Diese Richtlinie erklärt, wann Abonnements und einmalige Credit-Pakete erstattungsfähig sind und wie Sie eine Anfrage einreichen.",
+  "glance": [
+    {
+      "label": "Erstattungsfrist",
+      "value": "7 Tage ab Kaufdatum für ungenutzte Abonnements oder Credit-Pakete."
+    },
+    {
+      "label": "Doppel- / Abrechnungsfehler",
+      "value": "100 % unverzügliche Rückerstattung nach Prüfung, unabhängig von der Nutzung."
+    },
+    {
+      "label": "Abo-Kündigung",
+      "value": "Jederzeit unter „Mein Abonnement“ kündbar, um alle künftigen Verlängerungen zu stoppen."
+    },
+    {
+      "label": "Bearbeitungsdauer",
+      "value": "Genehmigte Erstattungen gehen binnen 5–10 Werktagen auf Ihre ursprüngliche Zahlungsmethode zurück."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Reguläre 7-Tage-Erstattungsberechtigung",
+      "paragraphs": [
+        "Erstmalige Abonnements und einmalige Credit-Pakete qualifizieren sich innerhalb von 7 Kalendertagen nach dem Kauf für eine vollständige Rückerstattung, sofern weniger als 10 % der gutgeschriebenen Credits verbraucht wurden.",
+        "Da Cloud-GPU-Inferenz beim Verbrauch von Credits unmittelbare Rechenkosten verursacht, sind stark genutzte Tarife oder aufgebrauchte Credit-Pakete grundsätzlich nicht erstattungsfähig, es sei denn, ein bestätigter Plattformausfall oder Abrechnungsfehler liegt vor."
+      ]
+    },
+    {
+      "heading": "2. Automatische Abdeckung bei technischen oder Abrechnungsfehlern",
+      "paragraphs": [
+        "Sie haben jederzeit Anspruch auf vollständige Korrektur oder Erstattung, wenn Sie versehentlich doppelt belastet wurden, nach einer bestätigten Kündigung abgerechnet wurden oder bezahlte Credits aufgrund eines Webhook- oder Systemfehlers nicht gutgeschrieben wurden."
+      ]
+    },
+    {
+      "heading": "3. Kündigung von Abonnements",
+      "paragraphs": [
+        "Die Kündigung eines Monats- oder Jahresabonnements stoppt sofort alle zukünftigen Abbuchungen, während Sie Ihre verbleibenden bezahlten Credits bis zum Ende des laufenden Abrechnungszeitraums weiter nutzen können. Eine Kündigung allein erstattet keine bereits abgeschlossenen Vorperioden rückwirkend."
+      ]
+    },
+    {
+      "heading": "4. Erstattungsantrag in vier Schritten",
+      "paragraphs": [
+        "Schritt 1: Senden Sie von der mit Ihrem Kauf verknüpften E-Mail-Adresse eine Nachricht an support@affinitystudio.org mit dem Betreff „Refund Request“.",
+        "Schritt 2: Geben Sie Ihre Bestellnummer (einsehbar unter „Meine Bestellungen“), das Kaufdatum sowie eine kurze Begründung an.",
+        "Schritt 3: Unser Abrechnungsteam prüft Ihr Credit-Konto und den Zahlungsbeleg binnen 1–2 Werktagen und bestätigt die Freigabe per E-Mail.",
+        "Schritt 4: Nach Genehmigung veranlassen wir die Rückerstattung über unseren Zahlungsdienstleister auf Ihre ursprüngliche Zahlungsmethode; die Gutschrift dauert je nach Bank oder Kartenanbieter meist 5–10 Werktage."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "Usuwanie Tła ze Zdjęcia AI Online — Przezroczyste PNG | AffinityStudio",
+    "description": "Usuwanie tła ze zdjęcia AI online z precyzyjnym wycinaniem włosów, portretów i zdjęć produktowych do sklepu e-commerce. Przezroczyste PNG prosto w przeglądarce."
+  },
+  "hero": {
+    "badge": "Studio Wycinania Alfa",
+    "h1": "Affinity Studio — Usuwanie Tła ze Zdjęcia AI",
+    "subtitle": "Oddziel portrety, kręcone włosy, szkło i zdjęcia produktowe od zagraconego tła w jednym przebiegu, a następnie pobierz czysty plik przezroczystego PNG prosto z przeglądarki."
+  },
+  "beforeAfter": {
+    "eyebrow": "Realne efekty wycinania tła",
+    "title": "Zobacz efekty usuwania tła ze zdjęcia AI przed i po w Affinity Studio",
+    "subtitle": "Przesuń suwak na każdym przykładzie, aby sprawdzić precyzyjne krawędzie przezroczystości wokół obuwia, kręconych włosów i bursztynowego szkła.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "Obuwie E-Commerce",
+        "beforeLabel": "Stół warsztatowy",
+        "afterLabel": "Przezroczyste PNG",
+        "title": "Od zagraconego stołu do czystego zdjęcia produktowego",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Usuwa narzędzia, półki i fakturę cegły dokładnie wokół siateczki i gumowej podeszwy, dzięki czemu but od razu pasuje na baner sklepu."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Włosy i portrety",
+        "beforeLabel": "Ulica przy kawiarni",
+        "afterLabel": "Przezroczyste PNG",
+        "title": "Precyzyjne wycinanie włosów i portretów na tle bokeh",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Zachowuje podświetlone loki oraz fakturę wełnianego płaszcza bez białej otoczki, czysto usuwając zatłoczone tło europejskiej ulicy."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Szkło i kosmetyki",
+        "beforeLabel": "Blat w łazience",
+        "afterLabel": "Przezroczyste PNG",
+        "title": "Wycinanie tła ze zdjęcia szklanego flakonu perfum",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "W kilka sekund oddziela fasetowane krawędzie szkła i szczotkowany korek od luster, ręczników oraz słoiczków na blacie."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Dla kogo jest to narzędzie",
+    "title": "Kto korzysta z usuwania tła ze zdjęcia AI w Affinity Studio",
+    "subtitle": "Stworzone dla osób publikujących czyste materiały wizualne każdego dnia, które nie mają 15 minut na ręczne obrysowywanie piórem każdego kadru.",
+    "personas": [
+      {
+        "badge": "E-Commerce",
+        "title": "Sprzedawcy na Allegro, Shopify, Amazon i Etsy",
+        "description": "Właściciele sklepów i asystenci katalogowi robiący zdjęcia nowego asortymentu na stole lub w magazynie, którzy potrzebują szybkiego wycinania tła ze zdjęć produktowych.",
+        "outcome": "Spójne galerie SKU na białym lub markowym tle w kilka minut"
+      },
+      {
+        "badge": "Fotografia",
+        "title": "Fotografowie portretowi i biznesowi",
+        "description": "Fotografowie studyjni i mobilni ujednolicający portrety pracowników wykonane w różnych biurach na jednym czystym tle firmowym.",
+        "outcome": "Precyzyjne wycinanie włosów bez poszarpanych krawędzi i otoczki"
+      },
+      {
+        "badge": "Projektowanie",
+        "title": "Graficy marek i twórcy social media",
+        "description": "Projektanci składający miniatury YouTube, karuzele reklamowe, lookbooki i prezentacje ofertowe, którzy potrzebują gotowych obiektów PNG bez tła.",
+        "outcome": "Czyste warstwy z kanałem alfa gotowe do wrzucenia do Figmy lub Canvy"
+      },
+      {
+        "badge": "Sprzedaż i Vintage",
+        "title": "Sprzedawcy sneakersów, odzieży i antyków",
+        "description": "Niezależni sprzedawcy wystawiający limitowane obuwie, torebki i przedmioty kolekcjonerskie z domu bez wynajmowania cykloramy.",
+        "outcome": "Zamienia zwykłe zdjęcia z pokoju w estetyczne ujęcia katalogowe"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Jak usunąć tło ze zdjęcia w trzech krokach",
+    "items": [
+      {
+        "number": "01",
+        "title": "Prześlij zdjęcie JPG, PNG lub WebP",
+        "description": "Przeciągnij zdjęcie produktowe, portret lub grafikę do obszaru roboczego powyżej. Wyraźny kontrast oświetlenia na krawędziach zapewnia najostrzejszą maskę alfa."
+      },
+      {
+        "number": "02",
+        "title": "Sprawdź kontury włosów, szkła i produktu",
+        "description": "Nasz silnik maskowania w przeglądarce oddziela pierwszy plan od złożonych wnętrz i tła studyjnego, zachowując naturalną miękkość krawędzi."
+      },
+      {
+        "number": "03",
+        "title": "Pobierz przezroczyste PNG lub zmień scenę",
+        "description": "Zapisz prawdziwy plik PNG z kanałem alfa do sklepu i prezentacji albo przenieś wycięty obiekt do Affinity Studio, aby wygenerować nowe tło studyjne."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Dlaczego Affinity Studio",
+    "title": "Dlaczego warto usuwać tło ze zdjęcia w Affinity Studio",
+    "intro": "Zwykłe aplikacje do usuwania tła jednym kliknięciem ucinają drobne pasma włosów lub zostawiają białą obwódkę wokół ciemnych ubrań. Affinity Studio łączy precyzyjne maskowanie alfa z kompletną pracownią w przeglądarce.",
+    "items": [
+      {
+        "title": "Prawdziwe miękkie przejścia na włosach i tkaninach",
+        "description": "Płynna półprzezroczystość krawędzi zachowuje naturalne loki, futerko i fakturę tkanin zamiast twardej schodkowej maski."
+      },
+      {
+        "title": "Zero znaków wodnych na przezroczystych PNG",
+        "description": "Pobieraj czyste pliki PNG bez tła gotowe do sklepów internetowych, kampanii reklamowych i materiałów dla klientów."
+      },
+      {
+        "title": "Natychmiastowe przejście do generowania tła AI",
+        "description": "Nie zamykaj karty przeglądarki, gdy chcesz postawić wycięty but albo flakon na kamieniu, lnie lub w profesjonalnym świetle studyjnym."
+      },
+      {
+        "title": "Bez wtyczek desktopowych i konfiguracji GPU",
+        "description": "Działa płynnie w Chrome, Safari, Firefox i Edge na każdym laptopie bez instalowania ciężkich pakietów graficznych."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Automatyczne wycinanie AI w przeglądarce a ręczna ścieżka piórem",
+    "leftTitle": "Wycinanie tła w AffinityStudio",
+    "leftPoints": [
+      "Tworzy plik PNG z prawdziwym kanałem alfa w kilka sekund",
+      "Czysto radzi sobie z pojedynczymi włosami i miękkim futerkiem",
+      "Bez pobierania programów na dysk i instalowania sterowników GPU",
+      "Natychmiastowe przejście do podmiany tła za pomocą AI"
+    ],
+    "rightTitle": "Ręczne maskowanie ścieżką na komputerze",
+    "rightPoints": [
+      "Wymaga 5–20 minut żmudnego obrysowywania krzywymi Béziera na jedno zdjęcie",
+      "Niezastąpione tam, gdzie drukarnia wymaga wektorowej ścieżki przycinającej",
+      "Wymaga płatnej licencji pakietu desktopowego i mocnego komputera",
+      "Najlepiej zostawić je na specjalne zlecenia opakowań do druku"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opinie użytkowników",
+    "title": "Co twórcy mówią o naszym narzędziu do usuwania tła AI",
+    "subtitle": "Prawdziwe opinie osób obsługujących sklepy, retuszerów portretów i projektantów marek pracujących w przeglądarce.",
+    "items": [
+      {
+        "quote": "Wgraliśmy czterdzieści nowych wariantów kolorystycznych butów sfotografowanych na stole warsztatowym i przed obiadem mieliśmy gotowe przezroczyste PNG pod Shopify. Krawędzie podeszwy pozostały ostre jak brzytwa.",
+        "author": "Hannah Lindqvist",
+        "role": "Założycielka, Nordic Sole Studio",
+        "workflow": "Wycinanie zdjęć obuwia e-commerce"
+      },
+      {
+        "quote": "Kręcone włosy to moment, w którym większość narzędzi online polegnie. Affinity Studio zachowało podświetlone loki bez otoczki, więc bez problemu ustawiłem cały zdalny zespół na jednolitym grafitowym tle.",
+        "author": "Devon Brooks",
+        "role": "Fotograf wizerunkowy",
+        "workflow": "Spójne portrety firmowe"
+      },
+      {
+        "quote": "Prezentacje kampanii składam na Chromebooku w podróży. Możliwość czystego wycięcia szklanych flakonów perfum bez uruchamiania ciężkiego pakietu zaoszczędziła mi dwie godziny przy premierowym briefie.",
+        "author": "Camila Ortega",
+        "role": "Starsza projektantka wizualna",
+        "workflow": "Prezentacje ofertowe i kampanie"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Wskazówka dla trudnego przezroczystego szkła",
+    "body": "Przezroczyste szkło i delikatny dym przenoszą kolor tła przez sam obiekt. Przy mocno refleksyjnym szkle zrób zdjęcie na neutralnej szarej ścianie, wytnij sylwetkę tutaj, a potem dopracuj bliki w narzędziu do ulepszania zdjęć AI."
+  },
+  "limits": {
+    "title": "Uczciwe ograniczenia, o których warto pamiętać",
+    "points": [
+      "Plik wynikowy to przezroczysty PNG w przestrzeni RGB; wektorowe ścieżki SVG oraz ścieżki przycinające CMYK TIFF nie są eksportowane.",
+      "Zdjęcia o bardzo niskiej rozdzielczości (< 300 px szerokości) z dużym poruszeniem mogą mieć miękkie krawędzie — najpierw powiększ je w 4K, aby wyostrzyć obrys."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Czy usuwanie tła ze zdjęcia AI w Affinity Studio zachowuje pełną przezroczystość?",
+      "answer": "Tak. Usunięte obszary zapisywane są z prawdziwym kanałem przezroczystości alfa w formacie PNG, dzięki czemu możesz nałożyć obiekt na dowolny kolor lub projekt graficzny."
+    },
+    {
+      "question": "Czy mogę zastąpić usunięte tło własną sceną studyjną?",
+      "answer": "Tak. Przejdź do głównej pracowni Edytora zdjęć AI na stronie startowej, wgraj wycięty obiekt i opisz dokładnie powierzchnię oraz oświetlenie, jakie chcesz uzyskać."
+    },
+    {
+      "question": "Czy do przezroczystych wycięć dodawany jest znak wodny?",
+      "answer": "Nie. Standardowe eksporty przezroczystego PNG z narzędzia do usuwania tła w przeglądarce są całkowicie pozbawione znaków wodnych."
+    },
+    {
+      "question": "Jaka rozdzielczość zdjęcia daje najczystsze wycinanie tła?",
+      "answer": "Najczystsze kontury włosów i produktów uzyskasz na zdjęciach o dłuższym boku od 800 px do 4000 px w formacie JPG, PNG lub WebP."
+    }
+  ]
+}

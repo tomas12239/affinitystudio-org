@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Affinity Studio 소개 — 브라우저 기반 온라인 AI 사진 편집 사이트",
+    "description": "독립형 온라인 AI 사진 편집 스튜디오 AffinityStudio의 아키텍처, 로컬·클라우드 처리 구분, 개인정보 보호 원칙 및 비제휴 고지 사항을 확인하세요."
+  },
+  "hero": {
+    "badge": "AffinityStudio 소개",
+    "h1": "실전 사진 작업을 위해 설계된 독립형 브라우저 암실 스튜디오",
+    "subtitle": "AffinityStudio(affinitystudio.org)는 프롬프트 기반 AI 사진 보정, 브라우저 로컬 Pixel Lab 색감 조정, 정밀 배경 제거(누끼 따기), 4K 사진 업스케일링을 빠른 웹 탭 하나에 통합했습니다."
+  },
+  "glance": [
+    {
+      "label": "플랫폼",
+      "value": "100% 브라우저 웹 앱 (PC 프로그램 설치 불필요)"
+    },
+    {
+      "label": "핵심 기술",
+      "value": "로컬 HTML5 캔버스 + 멀티 모델 클라우드 AI"
+    },
+    {
+      "label": "독립 운영",
+      "value": "Serif (Europe) Ltd. 및 Canva Pty Ltd. 와 무관한 독립 서비스"
+    },
+    {
+      "label": "고객 지원",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "AffinityStudio를 만든 이유",
+      "paragraphs": [
+        "쇼핑몰 상품 사진 누끼 따기, 어둡게 찍힌 인물 사진 조명 보정, 배너용으로 자른 저화질 썸네일의 4K 화질 개선, 업로드 직전의 명암 미세 조정까지—일상적인 사진 작업 대부분은 수 GB에 달하는 무거운 데스크톱 프로그램을 켤 필요가 없습니다.",
+        "AffinityStudio는 속도와 완성도를 모두 챙기는 실용적인 웹 워크플로에 집중합니다. 색감 판단을 방해하지 않는 차분한 다크룸 인터페이스 위에 핵심 도구들을 클릭 한 번 거리에 배치했습니다."
+      ]
+    },
+    {
+      "heading": "브라우저 로컬 처리와 클라우드 AI 처리의 구분",
+      "paragraphs": [
+        "Pixel Lab의 기본 보정(노출, 대비, 채도, 색온도, 비네팅, 선명도, 자르기)은 사용자 브라우저 캔버스에서 즉시 실행되므로 업로드 대기 시간도 없고 크레딧도 전혀 차감되지 않습니다.",
+        "고연산이 필요한 프롬프트 기반 AI 리터칭, 조명 재구성, 4K 초해상도 업스케일링은 암호화된 HTTPS 통신을 통해 클라우드 이미징 모델에서 처리되며, 계정별 엄격한 데이터 격리와 투명한 크레딧 기록으로 관리됩니다."
+      ]
+    },
+    {
+      "heading": "독립 서비스 및 상표권 고지",
+      "paragraphs": [
+        "AffinityStudio(https://www.affinitystudio.org)는 독립적으로 운영되는 웹 기반 온라인 AI 사진 편집 서비스입니다. Serif (Europe) Ltd. 또는 Canva Pty Ltd. 와 제휴, 보증, 승인 또는 후원 관계가 전혀 없으며, 데스크톱 Affinity 소프트웨어 설치 파일을 배포·호스팅·변조하지 않습니다.",
+        "비교표에 언급되는 데스크톱 디자인 스위트는 웹·쇼핑몰용 RGB 사진 편집과 인쇄용 CMYK 데스크톱 작업 중 목적에 맞는 환경을 선택하실 수 있도록 객관적 설명을 제공하기 위한 것입니다."
+      ]
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "홈",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "소개",
+    "heroImageAlt": "Affinity Studio 독립형 브라우저 암실 스튜디오 아키텍처",
+    "atAGlance": "한눈에 보기",
+    "ctaTitle": "브라우저 워크벤치를 직접 사용해 보시겠어요?",
+    "ctaSubtitle": "설치 과정 없이 지금 바로 Pixel Lab이나 AI 프롬프트 보정을 시작해 보세요.",
+    "ctaButton": "Affinity Studio 열기"
+  }
+}

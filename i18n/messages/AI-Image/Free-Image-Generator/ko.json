@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "무료 AI 이미지 생성기 & AI 사진 편집 — 가입 없이 무제한 체험",
+    "description": "회원가입·로그인·결제 없이 무료로 쓰는 온라인 AI 이미지 생성 및 사진 편집 도구. 프롬프트 입력, 이미지 수정, 비율 선택 후 바로 다운로드하세요.",
+    "keywords": "무료 AI 이미지 생성기, 가입 없는 AI 이미지 생성, 무료 AI 사진 편집, 텍스트 이미지 변환 무료, 온라인 AI 그림 생성"
+  },
+  "nav": {
+    "title": "무료 AI 이미지 생성기",
+    "short_title": "무료 AI 이미지",
+    "standard_title": "AI 이미지"
+  },
+  "generator": {
+    "badge": "무료 AI 이미지",
+    "hero_title": "가입·로그인 없이 바로 쓰는 무료 AI 이미지 생성기 & 편집기",
+    "description": "회원가입도 결제도 필요 없이 브라우저에서 즉시 무료 AI 이미지를 생성하세요.",
+    "panel_title": "텍스트로 이미지 생성",
+    "panel_description": "예비 모델 자동 전환을 지원하는 프롬프트 이미지 생성.",
+    "model_label": "모델",
+    "model_placeholder": "모델 선택",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "프롬프트",
+    "prompt_placeholder": "생성하고 싶은 이미지의 장면과 스타일을 입력하세요...",
+    "aspect_ratio_label": "화면 비율",
+    "aspect_ratios": {
+      "1_1": "정사각형 (1:1)",
+      "9_16": "세로형 (9:16)",
+      "16_9": "가로형 (16:9)"
+    },
+    "fixed_ratio_note": "이 모델은 자체 고정 출력 크기를 사용합니다.",
+    "generate_button": "이미지 생성",
+    "generating_button": "생성 중...",
+    "success": "이미지가 성공적으로 생성되었습니다!",
+    "result_title": "생성된 이미지",
+    "model_used": "{model} 모델로 생성됨",
+    "result_loading_title": "이미지를 생성하는 중...",
+    "result_loading": "무료 모델은 혼잡 시간대나 초기 구동 시 잠시 대기 시간이 생길 수 있습니다.",
+    "hf": {
+      "guest_status": "게스트 GPU · 하루 2분",
+      "guest_summary": "Hugging Face를 연결하면 하루 GPU 사용 시간과 대기열 우선순위가 늘어납니다.",
+      "failure_connect_prompt": "본인의 GPU 할당량으로 계속 생성하려면 Hugging Face를 연결하세요.",
+      "connected_as": "HF 연결됨 · @{username}",
+      "connected_summary": "본인의 Hugging Face GPU 할당량과 우선 대기열이 활성화되었습니다.",
+      "connect_button": "HF 연결",
+      "connected_button": "HF 연결됨",
+      "connecting": "연결 중...",
+      "disconnect": "연결 해제",
+      "loading_connected": "본인의 Hugging Face GPU 할당량 사용 중",
+      "loading_guest": "게스트 Hugging Face GPU 사용 중",
+      "connected_success": "Hugging Face가 성공적으로 연결되었습니다.",
+      "disconnected_success": "Hugging Face 연결이 해제되었습니다.",
+      "connection_failed": "Hugging Face에 연결하지 못했습니다. 다시 시도해 주세요.",
+      "popup_blocked": "Hugging Face 계정을 연결하려면 팝업 차단을 해제해 주세요.",
+      "not_configured": "Hugging Face 연동이 아직 설정되지 않았습니다."
+    },
+    "download": "다운로드",
+    "new_image": "새 이미지 만들기",
+    "errors": {
+      "prompt_required": "프롬프트를 입력해 주세요.",
+      "prompt_too_long": "프롬프트를 조금 더 짧게 입력해 주세요.",
+      "generation_failed": "생성에 실패했습니다. 다른 모델로 변경해 다시 시도하세요.",
+      "quota": "무료 처리 용량이 모두 소진되었습니다. 잠시 후 다시 시도해 주세요.",
+      "busy": "현재 모델이 혼잡합니다. 모델을 바꾸거나 잠시 후 시도해 주세요.",
+      "nsfw": "프롬프트 표현을 수정한 뒤 다시 시도해 주세요.",
+      "timeout": "모델이 시작 중입니다. 잠시 후 재시도하거나 모델을 변경해 보세요.",
+      "network": "연결이 끊겼습니다. 네트워크 상태를 확인하고 다시 시도해 주세요.",
+      "model_unavailable": "해당 모델이 변경되었습니다. 다른 모델을 선택해 주세요.",
+      "image_parse": "이미지를 읽지 못했습니다. 다시 업로드하거나 모델을 변경해 주세요.",
+      "download_failed": "다운로드에 실패했습니다. 다시 시도해 주세요.",
+      "image_required": "편집할 이미지를 업로드해 주세요.",
+      "image_type": "PNG, JPG 또는 WebP 형식만 지원합니다.",
+      "image_too_large": "이미지 용량은 8MB 이하여야 합니다.",
+      "hf_connection_expired": "Hugging Face 연결이 만료되었습니다. 다시 연결 후 시도해 주세요.",
+      "hf_quota_exhausted": "Hugging Face GPU 할당량을 모두 사용했습니다. 초기화 후 이용하거나 게스트 모드로 계속해 보세요.",
+      "daily_limit_exceeded": "오늘의 무료 생성 10회를 모두 사용했습니다. 계속하려면 플랜을 업그레이드하세요."
+    },
+    "tabs": {
+      "text_to_image": "텍스트로 이미지 생성",
+      "ai_image_editor": "AI 이미지 편집"
+    },
+    "editor_panel_description": "이미지를 올리고 AI에게 바꿀 내용을 자연어로 지시하세요.",
+    "editor_image_label": "참조 이미지",
+    "editor_image_upload_text": "클릭해서 편집할 이미지 업로드",
+    "editor_prompt_placeholder": "원하는 수정 사항, 스타일 또는 변경 내용을 입력하세요...",
+    "editor_hint": "로그인 없이 빠른 프롬프트 보정, 스타일 테스트, 소소한 사진 수정을 바로 시도해 보세요.",
+    "editor_button": "이미지 생성",
+    "image_formats": "PNG, JPG 또는 WEBP (최대 8MB)"
+  },
+  "how_it_works": {
+    "title": "무료 AI 이미지 생성기 사용 방법",
+    "description": "프롬프트를 적고 비율만 고르면 몇 초 만에 AI 이미지가 완성됩니다.",
+    "steps": {
+      "prompt": {
+        "title": "프롬프트 작성",
+        "description": "원하는 피사체, 화풍, 분위기, 조명 등 머릿속 이미지를 구체적으로 적어 주세요."
+      },
+      "generate": {
+        "title": "비율 선택 후 생성",
+        "description": "정사각형·세로형·가로형 중 용도에 맞는 비율을 고르고 생성을 누르면 무료 모델이 이미지를 그립니다."
+      },
+      "download": {
+        "title": "결과 확인 및 저장",
+        "description": "완성된 이미지를 바로 다운로드하거나 프롬프트를 조금 바꿔 다른 버전도 테스트해 보세요."
+      }
+    }
+  },
+  "features": {
+    "title": "이 무료 AI 이미지 생성기가 편리한 이유",
+    "description": "로그인도 결제도 없이 텍스트만으로 몇 초 만에 AI 이미지를 만들어 보세요.",
+    "features": {
+      "no_account": {
+        "title": "회원가입·로그인 불필요",
+        "description": "이메일, 비밀번호, 카드 등록 없이 페이지에 들어오자마자 바로 생성할 수 있습니다."
+      },
+      "multi_model": {
+        "title": "끊김 없는 멀티 모델 전환",
+        "description": "특정 무료 경로가 혼잡할 때 다른 모델로 손쉽게 전환해 작업을 이어갈 수 있습니다."
+      },
+      "fast_previews": {
+        "title": "빠른 시안·컨셉 테스트",
+        "description": "피사체, 스타일, 색감 조합을 빠르게 반복 시도하며 원하는 비주얼을 찾아낼 수 있습니다."
+      },
+      "aspect_ratios": {
+        "title": "실전용 화면 비율 지원",
+        "description": "SNS 피드용 정사각형, 쇼츠·릴스 세로형, 웹 배너 가로형까지 용도에 맞춰 생성합니다."
+      }
+    }
+  },
+  "cta": {
+    "title": "작업 기록 저장과 4K 고화질 편집까지 한 번에 원하시나요?",
+    "description": "생성 히스토리 보관, 프리미엄 AI 모델, 누끼 따기 및 4K 화질 개선까지 안정적인 워크스페이스가 필요하다면 AffinityStudio를 이용해 보세요.",
+    "button": "AffinityStudio 열기"
+  },
+  "faq": {
+    "title": "무료 AI 이미지 생성기 자주 묻는 질문",
+    "description": "로그인 없이 사용하는 무료 AI 이미지 생성·편집 도구에 대한 핵심 답변입니다.",
+    "cta_title": "지금 바로 이미지를 만들어 볼까요?",
+    "cta_description": "프롬프트를 입력하고 비율을 고르면 무료로 AI 이미지를 생성할 수 있습니다.",
+    "cta_button": "이미지 생성",
+    "questions": [
+      {
+        "question": "이 AI 이미지 생성기는 정말 무료인가요?",
+        "answer": "네, 완전 무료로 체험할 수 있습니다. 페이지를 열고 프롬프트만 입력하면 로그인 없이 바로 이미지를 생성할 수 있습니다."
+      },
+      {
+        "question": "계정을 꼭 만들어야 하나요?",
+        "answer": "아니요. 이메일이나 비밀번호를 입력하지 않아도 즉시 프롬프트 생성과 간단한 편집을 시작할 수 있습니다."
+      },
+      {
+        "question": "가지고 있는 기존 사진도 편집할 수 있나요?",
+        "answer": "물론입니다. ‘AI 이미지 편집’ 탭으로 전환해 PNG, JPG 또는 WEBP 이미지를 업로드하고 원하는 변경 사항을 입력해 보세요."
+      },
+      {
+        "question": "이미지 생성이 실패하는 이유는 무엇인가요?",
+        "answer": "피크 시간대에는 무료 모델 대기열이 혼잡할 수 있으며, 프롬프트가 안전 필터에 걸렸을 가능성도 있습니다. 표현을 다듬거나 다른 모델로 바꿔 다시 시도해 보세요."
+      },
+      {
+        "question": "프롬프트를 어떻게 작성하면 결과물이 잘 나오나요?",
+        "answer": "핵심 피사체뿐 아니라 스타일(실사, 일러스트 등), 조명 방향, 색감, 배경 디테일까지 구체적으로 적을수록 의도에 가까운 이미지가 나옵니다."
+      }
+    ]
+  }
+}

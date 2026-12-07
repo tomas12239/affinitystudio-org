@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Politica di rimborso — Crediti e Piani AffinityStudio",
+    "description": "Finestra chiara di idoneità al rimborso di 7 giorni, regole sui pacchetti crediti inutilizzati, disdetta abbonamenti e procedura di rimborso in 4 passaggi."
+  },
+  "h1": "Politica di rimborso",
+  "intro": "Vogliamo che la fatturazione su AffinityStudio (https://www.affinitystudio.org) sia chiara e corretta. Questa Politica di rimborso spiega quando abbonamenti e pacchetti crediti una tantum danno diritto al rimborso e come inviare la richiesta.",
+  "glance": [
+    {
+      "label": "Finestra di rimborso",
+      "value": "7 giorni dall'acquisto per abbonamenti o pacchetti crediti non utilizzati."
+    },
+    {
+      "label": "Doppi addebiti o errori",
+      "value": "Rimborso integrale del 100% dopo verifica, a prescindere dall'utilizzo."
+    },
+    {
+      "label": "Disdetta abbonamento",
+      "value": "Disdici in qualsiasi momento da Il mio abbonamento per bloccare i rinnovi futuri."
+    },
+    {
+      "label": "Tempi di accredito",
+      "value": "I rimborsi approvati tornano sul metodo di pagamento originale in 5–10 giorni lavorativi."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Idoneità standard al rimborso entro 7 giorni",
+      "paragraphs": [
+        "I primi abbonamenti e i pacchetti crediti una tantum sono idonei a un rimborso integrale entro 7 giorni di calendario dall'acquisto se è stato utilizzato meno del 10% dei crediti assegnati.",
+        "Poiché l'inferenza su GPU cloud comporta costi di calcolo immediati al consumo dei crediti, i piani usati in misura rilevante o i pacchetti completamente consumati non sono generalmente rimborsabili, salvo guasti verificati della piattaforma o errori di fatturazione."
+      ]
+    },
+    {
+      "heading": "2. Copertura automatica per errori tecnici o di fatturazione",
+      "paragraphs": [
+        "Hai sempre diritto a una rettifica o a un rimborso completo in caso di doppio addebito accidentale, addebito successivo a una disdetta confermata oppure pagamento di crediti mai accreditati a causa di un errore di webhook o di sistema."
+      ]
+    },
+    {
+      "heading": "3. Disdetta degli abbonamenti",
+      "paragraphs": [
+        "La disdetta di un abbonamento mensile o annuale interrompe subito tutti i futuri addebiti ricorrenti, permettendoti comunque di utilizzare i crediti residui fino al termine del ciclo già pagato. La sola disdetta non comporta il rimborso retroattivo di periodi precedenti già conclusi."
+      ]
+    },
+    {
+      "heading": "4. Procedura di richiesta rimborso in quattro passaggi",
+      "paragraphs": [
+        "Passaggio 1: scrivi a support@affinitystudio.org dall'indirizzo email associato all'acquisto indicando nell'oggetto «Richiesta di rimborso».",
+        "Passaggio 2: inserisci il numero dell'ordine (visibile nella sezione I miei ordini), la data di acquisto e una breve spiegazione del motivo della richiesta.",
+        "Passaggio 3: il nostro team di fatturazione esamina il registro crediti e la ricevuta entro 1–2 giorni lavorativi e conferma l'esito via email.",
+        "Passaggio 4: una volta approvato, emettiamo il rimborso tramite il gestore dei pagamenti sul metodo originale; l'accredito compare in genere entro 5–10 giorni lavorativi in base alla tua banca o carta."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Gebruiksvoorwaarden — AffinityStudio AI Foto Editor",
+    "description": "Lees de Gebruiksvoorwaarden van AffinityStudio over onze onafhankelijke dienstverlening, uploadrechten, toegestaan gebruik, credits en aansprakelijkheid."
+  },
+  "h1": "Gebruiksvoorwaarden",
+  "intro": "Door AffinityStudio (https://www.affinitystudio.org) te bezoeken of te gebruiken ga je akkoord met deze Gebruiksvoorwaarden. Lees onze verklaring van onafhankelijkheid, inhoudsregels en facturatievoorwaarden zorgvuldig door.",
+  "glance": [
+    {
+      "label": "Onafhankelijke studio",
+      "value": "AffinityStudio is onafhankelijk en niet gelieerd aan Serif (Europe) Ltd. of Canva Pty Ltd."
+    },
+    {
+      "label": "Eigendom van inhoud",
+      "value": "Je behoudt het eigendom over je originele uploads en bewerkte resultaten."
+    },
+    {
+      "label": "Toegestaan gebruik",
+      "value": "Geen onwettige beelden, misbruik zonder toestemming of diefstal van watermerken van derden."
+    },
+    {
+      "label": "Facturatiesupport",
+      "value": "Abonnementen zijn altijd opzegbaar; neem voor hulp contact op via support@affinitystudio.org."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Verklaring van onafhankelijke dienstverlening",
+      "paragraphs": [
+        "AffinityStudio (affinitystudio.org) is een onafhankelijk geëxploiteerd online platform voor AI-fotobewerking. AffinityStudio is niet gelieerd aan, onderschreven door, gesponsord door of officieel verbonden met Serif (Europe) Ltd. of Canva Pty Ltd., en levert of distribueert geen desktopsoftware van Affinity."
+      ]
+    },
+    {
+      "heading": "2. Toegangsvoorwaarden & accountverantwoordelijkheid",
+      "paragraphs": [
+        "Je moet ten minste 13 jaar oud zijn (of voldoen aan de wettelijke minimumleeftijd voor digitale toestemming in jouw land) om AffinityStudio te gebruiken. Je bent zelf verantwoordelijk voor de toegang tot het gekoppelde Google-account en voor alle bewerkingen en creditverbruik die via jouw account plaatsvinden."
+      ]
+    },
+    {
+      "heading": "3. Eigendom van uploads & resultaten",
+      "paragraphs": [
+        "Je behoudt alle intellectuele eigendomsrechten die je al bezit op foto's die je uploadt. Zolang je je houdt aan deze Voorwaarden en de toepasselijke wetgeving, draagt AffinityStudio alle eventuele rechten op de bewerkte resultaten die uit jouw prompts en uploads voortkomen aan jou over, inclusief commercieel gebruik bij betaalde pakketten en lokale exports.",
+        "Je verleent AffinityStudio een beperkte, tijdelijke technische licentie om je geüploade foto's en prompts uitsluitend op te slaan, te verwerken en door te sturen om jouw bewerkingsopdracht uit te voeren en de veiligheid van het platform te waarborgen."
+      ]
+    },
+    {
+      "heading": "4. Verboden gebruik & veiligheidsregels",
+      "paragraphs": [
+        "Je stemt ermee in geen onwettige inhoud, niet-consensueel intiem beeldmateriaal, materiaal rond uitbuiting van minderjarigen, misleidende identiteitsvervalsing met frauduleus doel, malware of beelden die inbreuk maken op auteursrechten of merken van derden te uploaden of genereren.",
+        "Daarnaast stem je ermee in geen auteursrechtelijke watermerken van ongelicentieerde stockmedia te verwijderen, geen API-limieten te omzeilen of te scrapen en geen geautomatiseerde bulkaccounts aan te maken om startcredits te misbruiken."
+      ]
+    },
+    {
+      "heading": "5. Credits, abonnementen & beschikbaarheid",
+      "paragraphs": [
+        "Cloud-AI-tools verbruiken credits volgens het tarief dat in de studio-interface wordt getoond. Mislukte servertaken zijn zo ingericht dat ze geen credits afschrijven, of worden na controle hersteld. Hoewel we streven naar hoge beschikbaarheid, kunnen AI-modellen en externe infrastructuur incidenteel vertraging of storing ondervinden; de dienst wordt aangeboden 'zoals deze is' en 'zoals beschikbaar'."
+      ]
+    },
+    {
+      "heading": "6. Beperking van aansprakelijkheid & contact",
+      "paragraphs": [
+        "Voor zover wettelijk toegestaan bedraagt de totale gezamenlijke aansprakelijkheid van AffinityStudio voortvloeiend uit of verband houdend met de dienst nooit meer dan het totale bedrag dat je in de twaalf (12) maanden voorafgaand aan de claim aan AffinityStudio hebt betaald. Vragen over deze Voorwaarden kun je richten aan support@affinitystudio.org."
+      ]
+    }
+  ]
+}

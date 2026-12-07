@@ -1,0 +1,194 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "Quitar Fondo de Imagen IA Online — PNG Transparente | AffinityStudio",
+    "description": "Quita el fondo de fotos con cabello rizado, retratos y productos con bordes alfa nítidos usando AffinityStudio. Borra el fondo de imagen IA y descarga PNG transparente sin instalar software."
+  },
+  "hero": {
+    "badge": "Estudio de recorte alfa",
+    "h1": "Quitar Fondo de Imagen IA Online con Affinity Studio",
+    "subtitle": "Separa retratos, cabello rizado, frascos de vidrio y productos comerciales de fondos recargados en una sola pasada y descarga archivos PNG transparentes directamente desde tu navegador."
+  },
+  "beforeAfter": {
+    "eyebrow": "Resultados reales de recorte",
+    "title": "Antes y después al quitar fondo de imagen IA en Affinity Studio",
+    "subtitle": "Desliza el divisor en cada ejemplo para inspeccionar los bordes de transparencia alfa en calzado, retratos con cabello rizado y cristalería ámbar reflectante.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "Calzado E-Commerce",
+        "beforeLabel": "Escena de taller",
+        "afterLabel": "PNG transparente",
+        "title": "De banco de taller a recorte de producto impecable",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Elimina herramientas, estanterías y ladrillo alrededor de la malla y la suela de goma para colocar la zapatilla sobre cualquier banner de tienda online."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Cabello y retratos",
+        "beforeLabel": "Calle con cafetería",
+        "afterLabel": "PNG transparente",
+        "title": "Quitar fondo con cabello rizado frente a bokeh complejo",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Conserva los rizos a contraluz y las solapas de lana mientras borra con limpieza calles europeas concurridas."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Vidrio y cosmética",
+        "beforeLabel": "Encimera de tocador",
+        "afterLabel": "PNG transparente",
+        "title": "Separación alfa de frasco de perfume facetado",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "Aísla bordes de cristal pulido y tapones de latón cepillado frente a espejos, toallas y frascos en cuestión de segundos."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Quién usa esta herramienta",
+    "title": "Quién usa Affinity Studio para quitar fondo de imagen IA",
+    "subtitle": "Pensado para quienes publican imágenes limpias todos los días y no pueden dedicar 15 minutos de pluma manual a cada fotografía.",
+    "personas": [
+      {
+        "badge": "E-Commerce",
+        "title": "Vendedores de Shopify, Amazon y Etsy",
+        "description": "Propietarios de tiendas y equipos de catálogo que fotografían nuevo stock sobre mesas o bancos y necesitan recortar fotos de productos para tienda online en minutos.",
+        "outcome": "Publica galerías SKU con fondo blanco o de marca en tiempo récord"
+      },
+      {
+        "badge": "Fotografía",
+        "title": "Fotógrafos de retrato corporativo",
+        "description": "Fotógrafos de estudio y exteriores que unifican retratos de equipos realizados en distintas oficinas sobre un mismo tono de fondo.",
+        "outcome": "Mantiene mechones sueltos naturales sin halos blancos duros"
+      },
+      {
+        "badge": "Diseño",
+        "title": "Diseñadores de marca y redes sociales",
+        "description": "Creativos que arman miniaturas de YouTube, carruseles de anuncios, catálogos y presentaciones con sujetos en PNG transparente al instante.",
+        "outcome": "Arrastra recortes alfa limpios directo a Figma o Canva"
+      },
+      {
+        "badge": "Reventa y retail",
+        "title": "Vendedores de calzado, moda y vintage",
+        "description": "Vendedores independientes que fotografían zapatillas, bolsos y piezas de colección desde casa sin alquilar un ciclorama profesional.",
+        "outcome": "Convierte fotos caseras en imágenes listas para catálogo"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Cómo quitar el fondo a una imagen en tres pasos",
+    "items": [
+      {
+        "number": "01",
+        "title": "Sube una foto en JPG, PNG o WebP",
+        "description": "Arrastra una foto de producto, un retrato o un gráfico al lienzo superior. Un buen contraste de luz en los contornos logra la máscara alfa más limpia."
+      },
+      {
+        "number": "02",
+        "title": "Comprueba bordes de cabello, cristal y producto",
+        "description": "Nuestro motor web de recorte separa el sujeto principal de fondos de estudio o interiores complejos manteniendo la suavidad natural del borde."
+      },
+      {
+        "number": "03",
+        "title": "Descarga PNG transparente o cambia el escenario",
+        "description": "Guarda un PNG con canal alfa real para fichas de producto y presentaciones, o lleva el sujeto aislado a Affinity Studio para crear un fondo nuevo con IA."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Por qué elegir Affinity Studio",
+    "title": "Por qué elegir Affinity Studio para borrar el fondo de fotos IA",
+    "intro": "Muchas apps automáticas cortan los mechones finos o dejan rebordes blancos irregulares en prendas oscuras. Affinity Studio une recorte alfa preciso con un flujo inmediato en el navegador.",
+    "items": [
+      {
+        "title": "Transición alfa real en cabello y tejidos",
+        "description": "Los bordes suavizados conservan rizos, cuellos de pelo y telas tejidas en lugar de aplicar máscaras binarias dentadas."
+      },
+      {
+        "title": "Sin marcas de agua en PNG transparentes",
+        "description": "Descarga archivos PNG transparentes listos para tiendas online, anuncios de pago y presentaciones para clientes."
+      },
+      {
+        "title": "Paso directo a fondos generados con IA",
+        "description": "Sigue editando en la misma pestaña cuando quieras situar una zapatilla o un frasco sobre piedra, lino o luz de estudio."
+      },
+      {
+        "title": "Sin plugins ni instalación de software",
+        "description": "Funciona con fluidez en Chrome, Safari, Firefox y Edge desde cualquier portátil sin instalar programas pesados."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Recorte alfa automático en el navegador frente a trazado manual",
+    "leftTitle": "Recorte web AffinityStudio",
+    "leftPoints": [
+      "Genera un PNG con canal alfa transparente en segundos",
+      "Conserva hebras finas de cabello y bordes suaves de tejidos",
+      "Sin instalar software de escritorio ni configurar GPU",
+      "Integración inmediata con cambio de fondo por IA"
+    ],
+    "rightTitle": "Máscara manual con pluma en escritorio",
+    "rightPoints": [
+      "Exige entre 5 y 20 minutos de trazado Bézier por cada foto",
+      "Imprescindible solo cuando imprenta pide trazados vectoriales exactos",
+      "Requiere licencia de suite local y equipo potente",
+      "Más recomendable para empaques de impresión a medida"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opiniones de usuarios",
+    "title": "Qué dicen los creadores sobre nuestra herramienta para quitar fondo IA",
+    "subtitle": "Experiencias reales de equipos de catálogo, retocadores de retrato y diseñadores de marca que recortan fotos en el navegador.",
+    "items": [
+      {
+        "quote": "Subimos cuarenta modelos nuevos de zapatillas fotografiados en el taller y tuvimos los PNG transparentes listos para Shopify antes del mediodía. Los bordes de la suela quedaron impecables.",
+        "author": "Hannah Lindqvist",
+        "role": "Fundadora, Nordic Sole Studio",
+        "workflow": "Recortes de calzado e-commerce"
+      },
+      {
+        "quote": "El cabello rizado suele ser donde fallan las herramientas web para borrar fondos. Affinity Studio conservó los rizos a contraluz y pude unificar a todo el equipo sobre fondo gris carbón.",
+        "author": "Devon Brooks",
+        "role": "Fotógrafo de marca",
+        "workflow": "Retratos corporativos uniformes"
+      },
+      {
+        "quote": "Preparo presentaciones de campaña desde un Chromebook en viaje. Poder aislar frascos de perfume de vidrio sin abrir software pesado me ahorró dos horas de entrega.",
+        "author": "Camila Ortega",
+        "role": "Diseñadora visual sénior",
+        "workflow": "Presentaciones de campaña"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Consejo para cristalería translúcida compleja",
+    "body": "El vidrio transparente y el humo fino dejan pasar el color del fondo a través del material. Para objetos reflectantes exigentes, fotografíalos sobre pared gris neutra, recorta la silueta aquí y afina reflejos en Mejorar fotos online IA."
+  },
+  "limits": {
+    "title": "Límites reales que conviene conocer",
+    "points": [
+      "El formato de salida es PNG transparente en RGB; no se exportan rutas vectoriales SVG ni trazados de recorte TIFF en CMYK.",
+      "Imágenes muy pequeñas (< 300 px de ancho) con fuerte desenfoque de movimiento pueden dejar bordes blandos; mejora primero la calidad a 4K para perfiles más nítidos."
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Affinity Studio conserva la transparencia real al quitar el fondo?",
+      "answer": "Sí. Las zonas eliminadas se guardan con un canal alfa transparente real en formato PNG para que puedas colocar el sujeto sobre cualquier color o diseño."
+    },
+    {
+      "question": "¿Puedo reemplazar el fondo borrado por un escenario de estudio?",
+      "answer": "Sí. Pasa al editor de fotos IA online en la página principal, sube tu sujeto y describe con precisión la superficie y la iluminación que buscas."
+    },
+    {
+      "question": "¿Se añade alguna marca de agua a los recortes transparentes?",
+      "answer": "No. Las exportaciones estándar de nuestra herramienta web para quitar fondo salen completamente limpias y sin marca de agua."
+    },
+    {
+      "question": "¿Qué dimensiones de imagen dan los recortes más precisos?",
+      "answer": "Las fotografías de entre 800 px y 4000 px en su lado mayor en formato JPG, PNG o WebP ofrecen los contornos de cabello y producto más nítidos."
+    }
+  ]
+}

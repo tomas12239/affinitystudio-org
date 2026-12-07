@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Objekte & Wasserzeichen aus Bild entfernen KI — AffinityStudio",
+    "description": "Stromleitungen, Passanten, Flecken und Kabel per KI aus Fotos entfernen. Kontextsensitives Browser-Retuschieren mit natürlicher Textur in AffinityStudio."
+  },
+  "hero": {
+    "badge": "Kontextsensitives Inpainting",
+    "h1": "Affinity Studio — Objekte aus Bild entfernen mit KI",
+    "subtitle": "Markieren Sie Stromleitungen, Touristen im Hintergrund, Baustellenhütchen, Ladekabel oder Störelemente und rekonstruieren Sie Himmel, Stein, Holzmaserung und Schatten nahtlos."
+  },
+  "beforeAfter": {
+    "eyebrow": "Echte Retusche-Ergebnisse",
+    "title": "Vorher & Nachher: Objekte per KI aus Fotos entfernen",
+    "subtitle": "Schieben Sie den Trenner über jedes Bild, um zu prüfen, wie kontextsensitives KI-Inpainting Störobjekte entfernt und dabei Architektur, Schatten und Holzstruktur bewahrt.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Stromleitungen & Masten",
+        "beforeLabel": "Mit Kabeln",
+        "afterLabel": "Sauber entfernt",
+        "title": "Freileitungen und Strommasten entfernen",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Entfernt wirre schwarze Leitungen und Masten vor einem abendlichen Küstenhimmel, während Ziegeldächer und Fenster völlig unberührt bleiben."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Passanten & Hütchen",
+        "beforeLabel": "Mit Störelementen",
+        "afterLabel": "Sauber entfernt",
+        "title": "Touristen und Baustellenhütchen im Hintergrund entfernen",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Entfernt Passanten und grelle orangefarbene Pylonen aus einem sonnigen Kalkstein-Innenhof und erhält die natürlichen Lichtbögen der Architektur."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Interieur & Tisch",
+        "beforeLabel": "Unruhiger Tisch",
+        "afterLabel": "Sauber entfernt",
+        "title": "USB-Kabel, Ladegerät und Becher entfernen",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Beseitigt Kabelsalat, Netzteile und Einwegbecher von einem skandinavischen Eichentisch und stellt die durchgehende Holzmaserung nahtlos wieder her."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Für wen dieses Tool gedacht ist",
+    "title": "Wer mit Affinity Studio Objekte per KI aus Bildern entfernt",
+    "subtitle": "Gemacht für Fotografen, Immobilien-Teams und Content-Creator, die Störfaktoren entfernen wollen – ganz ohne sichtbare Klonstempel-Flecken.",
+    "personas": [
+      {
+        "badge": "Immobilien",
+        "title": "Immobilienfotografen & Home-Staging-Teams",
+        "description": "Objektfotografen, die Bodenkabel, Mülleimer, Alarmanlagen und provisorische Schilder vor der Veröffentlichung von Exposés entfernen.",
+        "outcome": "Liefert aufgeräumte Innenräume ohne erneuten Fototermin"
+      },
+      {
+        "badge": "Reise & Editorial",
+        "title": "Reise- & Architekturfotografen",
+        "description": "Fotografen unterwegs, die Stromleitungen, Absperrhütchen und zufällige Passanten aus historischen Straßenzügen und Innenhöfen entfernen.",
+        "outcome": "Stellt klare Architektur-Linien und freie Horizonte wieder her"
+      },
+      {
+        "badge": "Kommerziell",
+        "title": "Produkt- & Interior-Stylisten",
+        "description": "Stilllife-Teams, die Stativbeine, Klebestreifen, Kaffeeränder und Verpackungsreste aus fertigen Lookbook-Aufnahmen tilgen.",
+        "outcome": "Rekonstruiert durchgängige Holz-, Marmor- und Leinenstrukturen"
+      },
+      {
+        "badge": "Creator",
+        "title": "Social-Media- & Alltagsfotografen",
+        "description": "Kreative, die Fusseln, Staubpunkte, Datumsstempel oder zufällige Personen im Hintergrund eigener Aufnahmen sauber wegretuschieren.",
+        "outcome": "Macht beinahe perfekte Schnappschüsse zu sauberen Hero-Motiven"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Störende Objekte in drei Schritten sauber entfernen",
+    "items": [
+      {
+        "number": "01",
+        "title": "Foto in die Retusche-Fläche laden",
+        "description": "Ziehen Sie ein JPG-, PNG- oder WebP-Bild in das interaktive Tool oben. Passen Sie den Pinselradius exakt an die Größe des Störelements an."
+      },
+      {
+        "number": "02",
+        "title": "Leicht über den Objektrand hinaus malen",
+        "description": "Übermalen Sie auch den Schlagschatten und einen schmalen Saum rund um das Objekt, damit die KI-Füllung umliegende Flächen nahtlos angleicht."
+      },
+      {
+        "number": "03",
+        "title": "Kontextfüllung starten und exportieren",
+        "description": "Prüfen Sie den rekonstruierten Bereich im Vollzoom, führen Sie bei überlappenden Kanten optional einen zweiten Durchgang aus und laden Sie Ihr sauberes PNG herunter."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Warum Affinity Studio wählen",
+    "title": "Warum Affinity Studio zum Entfernen von Bildobjekten überzeugt",
+    "intro": "Klassische Kopierstempel wiederholen auffällige Muster über Himmel, Steinböden und Holztische. Affinity Studio berechnet direkt im Browser frische, perspektivgerechte Hintergrundpixel.",
+    "items": [
+      {
+        "title": "Keine sich wiederholenden Klonstempel-Muster",
+        "description": "Rekonstruiert natürliche Himmelsverläufe, Natursteinfliesen und Tischmaserungen ohne sichtbare Stempel-Flecken."
+      },
+      {
+        "title": "Beachtet Lichteinfall und Perspektive",
+        "description": "Analysiert Schattenwinkel und Geometrie, damit Bögen, Fensterschatten und Tischkanten glaubwürdig gerade bleiben."
+      },
+      {
+        "title": "100 % Originalschärfe außerhalb der Maske",
+        "description": "Nur die übermalten Bereiche werden neu berechnet – Hauptmotiv, Gesichter und feine Details bleiben vollständig unverändert."
+      },
+      {
+        "title": "Schnelle Mehrfach-Retusche direkt im Browser",
+        "description": "Entfernen Sie dünne diagonale Kabel wie auch große Vordergrund-Hütchen in Sekunden ohne schwere Desktop-Programme."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Kontextsensitives KI-Entfernen vs. manueller Kopierstempel",
+    "leftTitle": "AffinityStudio KI Objekt-Entferner",
+    "leftPoints": [
+      "Erzeugt nicht-wiederholende Texturen auf Wänden, Laub und Himmel",
+      "Gleicht lokale Helligkeitsverläufe automatisch an",
+      "Ein Pinselstrich reicht für Kabel, Schilder und Hintergrund-Unruhe",
+      "Läuft direkt im Browser ganz ohne Installation"
+    ],
+    "rightTitle": "Manueller Kopierstempel",
+    "rightPoints": [
+      "Hinterlässt bei Himmel oder Beton oft erkennbare Wiederholungsmuster",
+      "Erfordert ständiges Nachsetzen der Quelle und Anpassung der Pinselhärte",
+      "Zeitaufwendig bei überlappenden Schatten und diagonalen Leitungen",
+      "Vor allem sinnvoll für rein geometrische Muster-Duplikate"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Nutzerstimmen",
+    "title": "Das sagen Kreative zum KI Objekt-Entferner",
+    "subtitle": "Wie Immobilienfotografen, Reisefotografen und Stylisten Aufnahmen ohne Kopierstempel-Spuren bereinigen.",
+    "items": [
+      {
+        "quote": "In fast jeder südeuropäischen Altstadt kreuzen Stromleitungen den Abendhimmel. Ein Pinselstrich hat Mast und Kabel entfernt, ohne die Dächer weichzuzeichnen.",
+        "author": "Marco Bellini",
+        "role": "Architektur- & Reisefotograf",
+        "workflow": "Kabel-Retusche in Altstädten"
+      },
+      {
+        "quote": "Wir fotografieren dreißig möblierte Wohnungen pro Monat. TV-Kabel, Netzteile und Etiketten direkt im Browser zu entfernen hat unsere Nachbearbeitung halbiert.",
+        "author": "Rachel Kim",
+        "role": "Chef-Bildredakteurin, Brightspace Listings",
+        "workflow": "Immobilien-Interieur-Bereinigung"
+      },
+      {
+        "quote": "Genau als der Schatten perfekt im Hofbogen lag, lief ein Tourist ins Bild. Affinity Studio hat die Person samt orangener Pylonen spurlos entfernt.",
+        "author": "Tomasz Nowak",
+        "role": "Editorial Location Scout",
+        "workflow": "Passanten-Retusche im Innenhof"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Urheberrecht und Nutzungsrechte beachten",
+    "body": "Entfernen Sie Einblendungen, Datumsstempel oder Markierungen ausschließlich aus Fotos, die Ihnen gehören oder für die eine ausdrückliche Bearbeitungsfreigabe vorliegt. Das Entfernen fremder Urheberrechts-Wasserzeichen aus unlizenziertem Stockmaterial ist in AffinityStudio untersagt."
+  },
+  "limits": {
+    "title": "Ehrliche Grenzen im Überblick",
+    "points": [
+      "Wenn ein sehr großes Objekt über 40 % eines komplexen Gesichts oder feiner Schrift verdeckt, empfiehlt sich eine Prompt-geführte Bearbeitung im Haupt-KI-Fotoeditor.",
+      "Übermalen Sie immer auch den Schatten eines Objekts, damit kein alleinstehender Restschatten im Bild zurückbleibt."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Warum sollte ich etwas über den Rand des zu entfernenden Objekts malen?",
+      "answer": "Ein schmaler Rand um das Störelement erfasst Farbsäume und Schlagschatten, sodass das Inpainting-Modell saubere Nachbarpixel als Referenz nutzen kann."
+    },
+    {
+      "question": "Kann ich mehrere Störelemente im selben Foto entfernen?",
+      "answer": "Ja. Markieren Sie entweder mehrere kleinere Objekte in einem Schritt oder führen Sie für sich kreuzende Elemente wie Leitungen vor Dächern zwei kurze Durchgänge aus."
+    },
+    {
+      "question": "Verringert das Entfernen von Objekten die allgemeine Bildschärfe?",
+      "answer": "Nein. Pixel außerhalb Ihrer gemalten Maske bleiben komplett unberührt, sodass Ihr Foto seine volle Originalschärfe behält."
+    },
+    {
+      "question": "Was, wenn ich ein Objekt durch etwas Neues ersetzen statt nur löschen möchte?",
+      "answer": "Öffnen Sie die Affinity Studio KI-Bildbearbeitung auf der Startseite und beschreiben Sie das gewünschte Ersatzobjekt einfach per Text-Prompt."
+    }
+  ]
+}

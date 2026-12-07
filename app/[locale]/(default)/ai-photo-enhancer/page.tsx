@@ -1,6 +1,7 @@
 import UploadSection from "@/components/blocks/upload-section";
 import ToolPageShell from "@/components/sites/affinity-studio/tool-page-shell";
-import copy from "@/i18n/messages/tools/ai-photo-enhancer/en.json";
+import { loadToolCopy } from "@/lib/i18n-loaders";
+import { normalizeLocale } from "@/i18n/locale";
 import { buildPageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -9,8 +10,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadToolCopy("ai-photo-enhancer", safeLocale);
   return buildPageMetadata({
-    locale,
+    locale: safeLocale,
     pathname: "/ai-photo-enhancer",
     title: copy.meta.title,
     description: copy.meta.description,
@@ -19,9 +22,17 @@ export async function generateMetadata({
   });
 }
 
-export default function AiPhotoEnhancerPage() {
+export default async function AiPhotoEnhancerPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadToolCopy("ai-photo-enhancer", safeLocale);
   return (
     <ToolPageShell
+      locale={safeLocale}
       copy={copy}
       workbench={
         <UploadSection

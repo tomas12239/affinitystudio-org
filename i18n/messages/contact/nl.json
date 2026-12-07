@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Contact met Affinity Studio Support & Facturatiehulp",
+    "description": "Bereik AffinityStudio support via support@affinitystudio.org voor accounttoegang, facturen, terugbetalingen, technische meldingen en privacyvragen."
+  },
+  "hero": {
+    "badge": "Directe Persoonlijke Hulp",
+    "h1": "Contact met Affinity Studio Support",
+    "subtitle": "Vragen over je account, credits, betaalbewijzen of een specifieke fotobewerking? Mail rechtstreeks naar ons supportteam en we reageren binnen één werkdag."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "Maandag – vrijdag, 09:00 – 18:00 UTC (gemiddelde reactietijd binnen 24 uur op werkdagen).",
+  "channels": [
+    {
+      "title": "Facturatie, credits & terugbetalingen",
+      "tag": "Prioriteit Facturatie",
+      "description": "Een factuur nodig, hulp bij verlenging of een verzoek om terugbetaling binnen de voorwaarden? Vermeld het e-mailadres van je account, bestelnummer en aankoopdatum zodat we je saldo direct kunnen nakijken.",
+      "actionHint": "Tip voor onderwerp: Facturatie / Bestelling #<nummer>"
+    },
+    {
+      "title": "Technische problemen & mislukte bewerkingen",
+      "tag": "Technisch Team",
+      "description": "Liep een upload vast, miste een uitsnede randen of gaf een tabblad een foutmelding? Vermeld je browserversie (Chrome, Safari, Firefox, Edge), het geschatte UTC-tijdstip en de URL van de gebruikte tool.",
+      "actionHint": "Tip voor onderwerp: Technisch probleem — <naam van de tool>"
+    },
+    {
+      "title": "Privacy, gegevensverwijdering & auteursrecht",
+      "tag": "Privacy & Compliance",
+      "description": "Wil je accountverwijdering aanvragen, je gegevens opvragen onder de AVG/GDPR of CCPA, of een auteursrecht- of DMCA-melding indienen? Mail naar support@affinitystudio.org met een duidelijke aanduiding van het account of bestand.",
+      "actionHint": "Tip voor onderwerp: Privacyverzoek of Juridische melding"
+    }
+  ],
+  "checklistTitle": "Wat je best meestuurt zodat we je in één antwoord helpen",
+  "checklistItems": [
+    "Het exacte Google-e-mailadres waarmee je inlogt bij AffinityStudio.",
+    "De pagina of tool die je gebruikte (AI Foto Editor, Achtergrond Verwijderen, Objecten Verwijderen, 4K Upscaler of Prijzen).",
+    "Bij factuurvragen: de betaaldatum, naam van het abonnement of creditpakket en het bestelnummer uit Mijn bestellingen.",
+    "Bij beeld- of uploadproblemen: bestandsformaat (JPG/PNG/WebP), geschatte bestandsgrootte en of je desktop of mobiel gebruikt."
+  ],
+  "ui": {
+    "breadcrumbHome": "Home",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Contact",
+    "heroImageAlt": "Directe supportkanalen en reactietijden van Affinity Studio",
+    "channelsTitle": "Zo verwerken we supportaanvragen",
+    "quickLinksTitle": "Snelle links naar beleid & facturatie",
+    "quickLinksBody": "Op zoek naar onze 7-daagse terugbetalingstermijn, privacyverwijdering of abonnementsopties? Raadpleeg het betreffende beleid direct voordat je mailt.",
+    "pricingLink": "Prijzen & Credits",
+    "refundLink": "Terugbetalingsbeleid",
+    "privacyLink": "Privacybeleid",
+    "termsLink": "Gebruiksvoorwaarden"
+  }
+}

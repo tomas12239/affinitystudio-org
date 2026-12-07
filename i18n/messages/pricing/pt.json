@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Preços do Affinity Studio — Início Grátis e Planos Pro",
+    "description": "Compare as ferramentas gratuitas no navegador do Affinity Studio, assinaturas Pro mensais ou anuais e pacotes de créditos avulsos. Preços transparentes sem fidelidade."
+  },
+  "hero": {
+    "badge": "Cobrança transparente",
+    "h1": "Preços simples para editar foto com IA no Affinity Studio",
+    "subtitle": "Comece com o Pixel Lab gratuito no navegador e créditos iniciais, e migre para uma assinatura recorrente ou pacote avulso apenas quando precisar de mais volume."
+  },
+  "guarantees": [
+    {
+      "title": "Conta clara de créditos",
+      "description": "Cada edição IA na nuvem mostra o custo exato em créditos antes de você clicar em executar — sem cobranças surpresa."
+    },
+    {
+      "title": "Cancele quando quiser",
+      "description": "Gerencie ou cancele assinaturas recorrentes em um clique diretamente no painel Minha assinatura."
+    },
+    {
+      "title": "Direitos de uso comercial",
+      "description": "Exportações pagas saem limpas e sem marca d'água para lojas virtuais, campanhas de clientes e publicação na web."
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Início",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Preços",
+    "ledgerAriaLabel": "Visão geral do extrato de créditos do estúdio",
+    "ledgerImageAlt": "Visão geral transparente de créditos e preços anuais do Affinity Studio",
+    "guaranteesAriaLabel": "Garantias de cobrança"
+  }
+}

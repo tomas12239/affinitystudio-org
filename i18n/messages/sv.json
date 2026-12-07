@@ -1,0 +1,1607 @@
+{
+  "checkoutReturn": {
+    "eyebrow": "EN LITEN PRESENT TILL DIG",
+    "title": "Specialerbjudande bara för dig!",
+    "description": "Kopiera rabattkoden nedan och ange den i kassan för att aktivera din rabatt. Gäller för månadsplaner, årsplaner och engångsköp.",
+    "badge": "10 % RABATT",
+    "couponLabel": "DIN RABATTKOD",
+    "copyButton": "Kopiera rabattkod",
+    "copied": "Rabattkoden har kopierats",
+    "copyFailed": "Kunde inte kopiera. Markera och kopiera koden ovan manuellt.",
+    "continue": "Använd rabatten och betala nu",
+    "checkoutHint": "10 % rabatt på din första betalning. Ange koden i kassan.",
+    "dismiss": "Kanske senare",
+    "error": "Vi kunde inte öppna kassan igen. Försök på nytt."
+  },
+  "my_invites": {
+    "invite_code": "Din inbjudningskod",
+    "copy_invite_link": "Kopiera inbjudningslänk",
+    "invite_tip": "Dela din inbjudningslänk med vänner.",
+    "invite_balance": "Belöningssaldo",
+    "total_invite_count": "Totalt antal inbjudningar",
+    "total_paid_count": "Betalande värvningar",
+    "total_award_amount": "Totala belöningar",
+    "update_invite_code": "Uppdatera inbjudningskod",
+    "update_invite_code_tip": "Välj en kod att använda i din inbjudningslänk.",
+    "update_invite_button": "Spara inbjudningskod"
+  },
+  "feedback": {
+    "title": "Skicka återkoppling",
+    "description": "Berätta om din upplevelse av AffinityStudio.",
+    "placeholder": "Dela dina synpunkter eller beskriv ett problem...",
+    "rating_tip": "Hur var din upplevelse?",
+    "contact_tip": "Kontakta oss",
+    "loading": "Skickar...",
+    "submit": "Skicka återkoppling"
+  },
+  "share_creation": {
+    "button_label": "Dela",
+    "default_message": "Jag skapade den här med AI — vad tycker du? ✨",
+    "dialog_title": "Dela din bild",
+    "dialog_description": "Skicka ditt resultat till en vän eller bjud in dem att skapa något eget.",
+    "close": "Stäng",
+    "reward_eyebrow": "Engångsbelöning",
+    "reward_title": "Få 1 bild gratis",
+    "reward_description": "Dela ditt resultat för att låsa upp den",
+    "reward_after_sharing": "Efter delning",
+    "reward_badge": "Få 1 gratis bild",
+    "preparing_link": "Förbereder din länk",
+    "ready_to_share": "Klar att dela",
+    "creation_preview": "Förhandsvisning",
+    "media_image": "Bild",
+    "media_video": "Video",
+    "message_label": "Meddelande",
+    "message_aria": "Delningsmeddelande",
+    "share_via": "Dela via",
+    "share_on_x": "Dela på X",
+    "share_on_facebook": "Dela på Facebook",
+    "share_on_whatsapp": "Dela på WhatsApp",
+    "share_on_telegram": "Dela på Telegram",
+    "copy_share_link": "Kopiera delningslänk",
+    "copy_link": "Kopiera länk",
+    "copied": "Kopierad",
+    "share_link_copied": "Delningslänken har kopierats.",
+    "more_sharing_options": "Fler delningsalternativ",
+    "prompt_hidden": "Prompt dold",
+    "download_complete": "Nedladdningen är klar",
+    "nudge_title": "Dela en gång. Få 1 gratis bild.",
+    "nudge_description": "Dela det här verket för att låsa upp din kostnadsfria bild.",
+    "nudge_mobile_title": "Få 1 gratis bild",
+    "nudge_mobile_description": "Dela ditt verk och lås upp ännu en bild — helt gratis.",
+    "nudge_primary": "Dela och få gratis bild",
+    "nudge_mobile_primary": "Dela och lås upp",
+    "not_now": "Inte nu",
+    "close_share_suggestion": "Stäng delningsförslag",
+    "prepare_failed": "Vi kunde inte förbereda delningslänken. Försök igen.",
+    "sharing_unavailable": "Delning är tillfälligt otillgänglig. Försök igen."
+  },
+  "metadata": {
+    "title": "Affinity Studio — AI Fotoredigering Online & Bildredigering",
+    "description": "Affinity Studio är ett oberoende verktyg för AI fotoredigering online och bildredigering i webbläsaren: promptretusch, pixelgradering, ta bort bakgrund på bild, ta bort objekt och 4K-bilduppskalare.",
+    "keywords": "Affinity Studio, AI fotoredigering online, bildredigering online, ta bort bakgrund på bild AI, frilägga bild, ta bort objekt från bild AI, AI bilduppskalare 4K, förbättra bildkvalitet AI, AI fotoförbättrare"
+  },
+  "auth_error": {
+    "title": "Inloggningen slutfördes inte",
+    "description": "Google kunde inte slutföra inloggningsförsöket. Försök igen — ditt konto och dina krediter är i säkert förvar.",
+    "retry_google": "Försök med Google igen",
+    "retrying": "Öppnar Google...",
+    "back_home": "Tillbaka till startsidan",
+    "error_code": "Felkod: {code}",
+    "hint": "Om problemet kvarstår, stäng extra Google-inloggningsflikar och börja om från den här sidan."
+  },
+  "user": {
+    "sign_in": "Logga in",
+    "sign_out": "Logga ut",
+    "credits": "Krediter",
+    "api_keys": "API-nycklar",
+    "my_orders": "Mina beställningar",
+    "user_center": "Kontocenter",
+    "admin_system": "Adminpanel"
+  },
+  "header": {
+    "brand": "AffinityStudio",
+    "tools": "Studioverktyg",
+    "studio": "Arbetsyta",
+    "pricing": "Priser",
+    "about": "Om oss",
+    "contact": "Kontakt",
+    "startCta": "Börja redigera",
+    "signIn": "Logga in",
+    "credits_remaining": "{count} krediter",
+    "credits": "Krediter",
+    "get_more_credits_title": "Hämta 30 gratis AI-krediter",
+    "get_more_credits_desc": "Logga in för att låsa upp startkrediter till promptretusch och 4K-exporter."
+  },
+  "sign_modal": {
+    "sign_in_title": "Logga in",
+    "sign_in_description": "Logga in på ditt konto",
+    "bonus_banner": "Logga in nu och få gratis krediter!",
+    "sign_up_title": "Skapa konto",
+    "sign_up_description": "Registrera ett nytt konto",
+    "email_title": "E-post",
+    "email_placeholder": "Ange din e-postadress",
+    "password_title": "Lösenord",
+    "password_placeholder": "Ange ditt lösenord",
+    "forgot_password": "Glömt lösenordet?",
+    "or": "Eller",
+    "continue": "Fortsätt",
+    "no_account": "Har du inget konto?",
+    "email_sign_in": "Logga in med e-post",
+    "google_sign_in": "Logga in med Google",
+    "github_sign_in": "Logga in med GitHub",
+    "signing_in": "Loggar in...",
+    "eyebrow": "Skapa utan gränser",
+    "welcome_title": "Välkommen till AffinityStudio",
+    "countdown_prefix": "Logga in inom",
+    "countdown_suffix": "för att låsa upp:",
+    "benefit_free_credits": "150 gratis krediter när du loggar in",
+    "benefit_video_models": "Redigera porträtt och produktbilder med AI fotoredigering",
+    "benefit_image_models": "Ladda ner bilder utan vattenstämpel i full upplösning",
+    "benefit_library": "Spara och hantera alla dina redigeringar i ditt bibliotek",
+    "one_account": "Ett konto. Alla kreativa modeller.",
+    "showcase_region_label": "Utvalda skapelser med AI-modeller",
+    "showcase_select_model": "Visa exempel med {model}",
+    "showcase_badge": "AI Fotolabb",
+    "showcase_title": "Skapa utan gränser",
+    "showcase_description": "Redigera, skala upp och exportera skarpa fotografier utan vattenstämpel på en enda arbetsyta.",
+    "close_title": "Stäng",
+    "cancel_title": "Avbryt",
+    "features_title": "Varför välja oss?",
+    "feature_ai_tools": "AI-generering och bildredigering",
+    "feature_quality": "HD-kvalitet ända upp till 4K",
+    "feature_speed": "Snabb bearbetning med flera AI-modeller",
+    "feature_secure": "Säker inloggning utan bankkort",
+    "feature_download": "Omedelbara nedladdningar",
+    "feature_updates": "Nya modeller läggs till löpande",
+    "disclaimer": "Genom att fortsätta godkänner du våra",
+    "terms": "Användarvillkor",
+    "and": "och",
+    "privacy": "Integritetspolicy",
+    "showcase_studio_badge": "AffinityStudio Online",
+    "showcase_studio_title": "Forma varje detalj",
+    "showcase_studio_description": "Förvandla råa foton och prompter till polerade studiobilder på sekunder.",
+    "showcase_color_badge": "Pixelmörkrum",
+    "showcase_color_title": "Lyft varje bildruta",
+    "showcase_color_description": "Använd balanserade tonkurvor, skuggåterhämtning och retusch med ett klick direkt i webbläsaren."
+  },
+  "hero": {
+    "kicker": "Oberoende mörkrum i webbläsaren · Ingen programinstallation",
+    "title": "Affinity Studio — AI Fotoredigering Online",
+    "titleLead": "Affinity Studio",
+    "titleAccent": "AI fotoredigering online",
+    "subtitle": "Justera ljus med prompter, finslipa färg i Pixel Lab, ta bort bakgrund eller störande objekt och förbättra bildkvalitet till skarp 4K direkt i webbläsaren.",
+    "primaryCta": "Öppna studioarbetsytan",
+    "secondaryCta": "Se priser",
+    "badges": [
+      "Ingen installation krävs",
+      "Prompt- & pixelmörkrum",
+      "Snabb friläggning & radering",
+      "4K-export utan kvalitetsförlust"
+    ]
+  },
+  "upload": {
+    "reference_limit": "Du kan ladda upp upp till {count} bilder",
+    "model_qwen_image": "Qwen Image",
+    "model_seedream_5_flash": "Seedream 5.0 Flash",
+    "model_qwen_image_desc": "Grundmodell för bildgenerering och enkelbildsredigering",
+    "model_seedream_5_flash_desc": "Kostnadseffektiv generering och redigering med referensbilder",
+    "qwen_single_reference": "Qwen Image stöder en referensbild. Ta bort extra bilder innan du väljer denna modell.",
+    "file_read_error": "Kunde inte läsa bilden. Försök ladda upp den igen.",
+    "title": "Redigera och skapa bilder med AffinityStudio",
+    "description": "Skriv en retuschprompt eller ladda upp ett foto, välj studiomodell och stil och exportera högupplösta bilder direkt i webbläsaren.",
+    "change": "Klicka för att ändra prompt",
+    "prompt": "Beskriv bildredigeringen eller bilden du vill skapa",
+    "formats": "Export: JPG, PNG, WEBP upp till 4K-upplösning",
+    "style_label": "Stil",
+    "style_placeholder": "Välj en stil...",
+    "elements_label": "Extra instruktioner (valfritt)",
+    "elements_placeholder": "t.ex. filmiskt ljus, studioporträtt, ren produktbakgrund, specifika färgtoner...",
+    "generating": "AffinityStudio bearbetar din bild...",
+    "generate_button": "Skapa bild",
+    "result_title": "Din redigerade bild",
+    "ai_complete": "AffinityStudio klar",
+    "download": "Ladda ner bild",
+    "placeholder_title": "Förhandsvisning i AffinityStudio",
+    "placeholder_text": "Skriv en prompt eller ladda upp en bild för att komma igång",
+    "sample_title": "Exempelresultat",
+    "sample_desc": "Din färdiga bild visas här",
+    "sample_tip": "Klicka på bilden för full storlek • Svep eller använd pilarna för att se fler",
+    "error_selection": "Ange en prompt och välj en stil först",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Beskriv vad du vill skapa eller ändra... t.ex. 'Ett stilla fjällandskap i solnedgång, varmt filmiskt ljus, 4K'",
+    "smart_expansion": "Smart utvidgning",
+    "number_of_images_label": "Antal bilder",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "image_style_label": "Bildstil",
+    "image_style_placeholder": "Välj en stil...",
+    "additional_details_label": "Extra detaljer (valfritt)",
+    "additional_details_placeholder": "t.ex. ljussättning, stämning, komposition eller färgpalett...",
+    "generate_with_studio": "Skapa bild",
+    "generate_with_ai_editor": "Skapa bild",
+    "generating_text": "Bearbetar...",
+    "credits_per_gen": "{count} krediter",
+    "tab_edit": "AI Bildredigerare",
+    "tab_t2i": "Text till bild",
+    "t2i_coming": "Text till bild är redo. Beskriv valfri scen så tar AffinityStudio fram den åt dig.",
+    "generated_image_title": "Genererad bild",
+    "enter_prompt_error": "Skriv en prompt",
+    "upload_image_required": "Ladda upp en bild",
+    "login_required": "Logga in för att börja skapa",
+    "progress_start": "AI analyserar din instruktion...",
+    "progress_15s": "Cirka 15 sekunder kvar...",
+    "progress_40s": "Cirka 40 sekunder kvar...",
+    "progress_creating": "AI skapar din bild...",
+    "progress_almost": "Nästan klar, vänta ett ögonblick...",
+    "preview_processing_title": "AI skapar din bild...",
+    "preview_processing_desc": "Vänta medan bearbetningen slutförs...",
+    "preview_processing_tip": "Snabb bearbetning pågår",
+    "single_image_duration_fixed": "Enkelbildsvideor med Studio Fast är fasta på 8 sekunder.",
+    "single_image_fast_only": "Bild till video med en bild stöder endast Studio Fast. Välj Fast eller ladda upp en slutbild.",
+    "upload_image_label": "Ladda upp bild",
+    "upload_image_click_text": "Klicka för att ladda upp eller dra in en bild här",
+    "upload_image_formats": "Stöder formaten JPG, PNG, WEBP, max 10 MB",
+    "upload_image_alt": "Förhandsvisning av uppladdad bild",
+    "remove_image": "Ta bort bild",
+    "image_uploaded": "Uppladdad: {filename}",
+    "aspect_ratio_label": "Bildförhållande",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "3_2": "3:2",
+      "2_3": "2:3",
+      "5_4": "5:4",
+      "4_5": "4:5",
+      "21_9": "21:9",
+      "auto": "Auto"
+    },
+    "download_success": "Nedladdningen lyckades!",
+    "download_failed": "Nedladdningen misslyckades",
+    "stock_image_match_success": "En matchande licensierad bild är redo.",
+    "reference_images": "Referensbilder",
+    "max_images": "Du kan ladda upp upp till 10 bilder",
+    "add_image_progress": "Lägg till bild {count}/{max}",
+    "generation_success": "Genereringen lyckades!",
+    "generation_failed": "Genereringen misslyckades",
+    "generation_failed_retry": "Genereringen misslyckades, försök igen",
+    "file_type_error": "Välj en giltig bildfil",
+    "file_size_error": "Bildstorleken får inte överstiga 10 MB",
+    "upload_success": "Uppladdningen lyckades!",
+    "unknown_filename": "Okänd fil",
+    "api_errors": {
+      "missing_prompt": "Skriv en prompt.",
+      "prompt_required": "En prompt krävs för att generera",
+      "image_required": "En uppladdad bild krävs i detta läge",
+      "invalid_data_url": "Ogiltigt bilddataformat",
+      "fetch_image_failed": "Kunde inte hämta bilden",
+      "no_image_generated": "Ingen bild genererades",
+      "invalid_response": "Ogiltig svarsstruktur",
+      "no_image_found": "Ingen bild hittades i svaret",
+      "no_image_data": "Ingen bilddata i svaret",
+      "upload_failed": "Bilduppladdningen misslyckades",
+      "authentication_required": "Logga in för att generera en video.",
+      "insufficient_credits": "Otillräckligt antal krediter",
+      "daily_limit_exceeded": "Dagsgränsen har nåtts",
+      "generation_failed": "Det gick inte att generera bilden",
+      "api_key_missing": "API-nyckeln är inte konfigurerad",
+      "unexpected_output_format": "Oväntat utdataformat från AI-modellen",
+      "replicate_api_error": "Fel hos Replicate API",
+      "prompt_too_long_for_image_model": "Prompten är för lång. Korta ner den och försök igen.",
+      "prompt_too_long_for_video_model": "Prompten är för lång för vald videomodell. Korta ner den och fokusera på en tydlig scen.",
+      "prompt_too_complex_for_video_model": "Prompten är för komplex för vald videomodell. Fokusera på en tydlig scen.",
+      "prompt_public_figure_not_supported": "Prompter med offentliga personer stöds inte av den här videomodellen.",
+      "prompt_copyrighted_brand_not_supported": "Upphovsrättsskyddade figurer eller varumärken stöds inte av den här videomodellen.",
+      "prompt_adult_content_not_supported": "Vuxet eller explicit innehåll stöds inte.",
+      "prompt_sexualized_minor_not_supported": "Sexualiserat innehåll med minderåriga eller unga personer med oklar ålder är strikt förbjudet.",
+      "prompt_hateful_content_not_supported": "Hatiskt eller kränkande innehåll stöds inte.",
+      "prompt_sensitive_document_not_supported": "Förfrågningar om att ändra ID-handlingar, pass, körkort eller andra känsliga dokument stöds inte.",
+      "first_last_frames_require_two_images": "Start-/slutbildsläget kräver två giltiga bilder. Ladda upp båda bilderna och försök igen.",
+      "generation_provider_temporarily_failed_refunded": "Videotjänsten är tillfälligt otillgänglig. Dina krediter har återbetalats.",
+      "generation_provider_failed_refunded": "Videogenereringen misslyckades. Dina krediter har återbetalats.",
+      "generation_provider_invalid_response_refunded": "Videotjänsten gav ett ogiltigt svar. Dina krediter har återbetalats.",
+      "generation_processing_failed_refunded": "Videobearbetningen misslyckades. Dina krediter har återbetalats.",
+      "generation_failed_refunded": "Videogenereringen misslyckades. Dina krediter har återbetalats.",
+      "credit_rules_query_failed": "Kunde inte beräkna videokostnaden. Försök igen.",
+      "video_concurrency_limit": "Du har åtta videor under bearbetning från de senaste 15 minuterna. Vänta tills en är klar eller försök strax igen.",
+      "video_concurrency_limit_action": "Visa mina videor",
+      "unsupported_audio_format": "Detta ljudformat stöds inte av den valda Studio AI-modellen. Ladda upp en fil som stöds och försök igen.",
+      "trial_video_in_progress": "Din gratisvideo genereras fortfarande. Vänta tills den är klar innan du startar nästa.",
+      "trial_video_limit_reached": "Din kostnadsfria provvideo är använd. Du kan fortfarande använda kvarvarande krediter för att skapa bilder.",
+      "prompt_nsfw_not_supported": "Den här förfrågan kan innehålla nakenhet eller sexuellt explicit innehåll. Skriv om den till en trygg, icke-explicit bild.",
+      "edit_image_required": "Ladda upp minst en bild innan du använder redigeringsläget.",
+      "too_many_images": "Du laddade upp för många bilder. Ta bort några och försök igen."
+    },
+    "paywall_title": "Krediterna räcker inte. Uppgradera för att fortsätta — årsplaner sparar 50 %.",
+    "paywall_redirecting": "Skickar dig till prissidan...",
+    "model_version_label": "Modellversion",
+    "model_nano_banana_2": "Nano Banana 2",
+    "model_nano_banana_2_desc": "Skarpare detaljer och flexibel bildgenerering",
+    "model_nano_banana_pro": "Nano Banana Pro",
+    "model_nano_banana_pro_desc": "Premiumkvalitet för polerade, produktionsklara bilder",
+    "model_nano_banana": "Nano Banana",
+    "model_nano_banana_desc": "Snabb och pålitlig bildgenerering och fotoredigering",
+    "model_gpt_image_2": "GPT Image 2",
+    "model_gpt_image_2_desc": "Tydlig textåtergivning och exakt bildskapande",
+    "model_credits": "{count} krediter",
+    "model_estimated_time": "≈ {count} s",
+    "model_tag_new": "Ny",
+    "model_tag_pro": "Pro",
+    "model_tag_fast": "Snabb",
+    "model_tag_hot": "POPULÄR",
+    "output_count_label": "Antal utbilder",
+    "output_count_option": "{count} bild(er)",
+    "output_count_cost": "Kreditkostnad: {credits} krediter",
+    "batch_results": "Batchresultat",
+    "batch_progress": "{completed} av {total} klara",
+    "batch_download": "Ladda ner alla",
+    "batch_download_item": "Ladda ner bild",
+    "batch_download_complete": "Laddade ner {count} bild(er).",
+    "batch_download_failed": "Vissa bilder kunde inte laddas ner. Försök igen.",
+    "batch_regenerate": "Skapa igen",
+    "batch_retry_failed": "Försök generera igen",
+    "batch_finished": "Batchbearbetningen är klar.",
+    "batch_item_generating": "Bearbetar…",
+    "batch_item_failed": "Genereringen misslyckades",
+    "batch_status_unavailable": "Anslutningen avbröts. Kontrollera resultatet igen.",
+    "batch_fast_mode": "Snabbläge",
+    "batch_view_image": "Visa bild i full storlek",
+    "batch_image_actions_hint": "Ladda ner eller skapa om bilden. Fler åtgärder kommer här inom kort.",
+    "batch_more_actions_soon": "Fler bildåtgärder kommer snart",
+    "progress_analyzing": "AI analyserar din instruktion...",
+    "generating_magic": "Skapar din bild...",
+    "progress_complete": "Klart!",
+    "generation_timeout": "Genereringen tog för lång tid, försök igen",
+    "skip_queue_hint": "Uppgradera för att gå före i kön och få snabbare bildgenerering",
+    "skip_queue_cta": "Uppgradera nu",
+    "failure_preview": {
+      "title": "Genereringen misslyckades",
+      "refund_note": "Krediterna för detta försök har återförts automatiskt.",
+      "retry_button": "Försök generera igen",
+      "messages": {
+        "generation_timeout_refunded": "Genereringen nådde tidsgränsen efter automatiska omförsök. Försök igen.",
+        "generation_policy_refunded": "Prompten eller bilden uppfyller eventuellt inte våra innehållsregler. Justera den och försök igen.",
+        "generation_image_format_refunded": "Bilden kunde inte bearbetas. Försök generera igen.",
+        "generation_failed_refunded": "Något gick fel under genereringen. Försök igen."
+      }
+    },
+    "prompt_optimizer_button": "AI-optimera",
+    "prompt_optimizer_title": "Granska optimerad prompt",
+    "prompt_optimizer_expand": "Utökad för valda videoinställningar",
+    "prompt_optimizer_condense": "Komprimerad för att passa vald längd",
+    "prompt_optimizer_polish": "Finslipad för valda videoinställningar",
+    "prompt_optimizer_original": "Original",
+    "prompt_optimizer_recommended": "Rekommenderad",
+    "prompt_optimizer_characters": "tecken",
+    "prompt_optimizer_changes": "Vad som ändrades",
+    "prompt_optimizer_warnings": "Kräver uppmärksamhet",
+    "prompt_optimizer_keep_original": "Behåll original",
+    "prompt_optimizer_use": "Använd optimerad prompt",
+    "prompt_optimizer_applied": "Optimerad prompt tillämpad",
+    "prompt_optimizer_failed": "Kunde inte optimera den här prompten. Försök igen.",
+    "prompt_optimizer_timeout": "Promptoptimeringen tog för lång tid. Försök igen.",
+    "prompt_optimizer_hint_expand": "Lägg till rörelse- och kameradetaljer för mer förutsägbara resultat.",
+    "prompt_optimizer_hint_multiscene": "Flera scener upptäcktes. AI-optimera kan anpassa dem till vald längd.",
+    "prompt_optimizer_hint_condense": "Den här prompten kan vara för komplex för vald längd. AI-optimera kan korta ner den.",
+    "prompt_preflight_title": "Vill du optimera prompten?",
+    "prompt_preflight_description": "Den här prompten innehåller kanske fler detaljer än vald videolängd hinner visa. Du kan optimera den först eller köra den som den är.",
+    "prompt_preflight_generate_original": "Kör originalet"
+  },
+  "pricing": {
+    "title": "Affinity Studio Planer & Krediter",
+    "description": "Använd Pixel Lab lokalt helt gratis, eller lägg till molnbaserade AI-krediter för promptretusch, friläggning och 4K-bilduppskalare.",
+    "marketing_banner": {
+      "title_line_1": "Spara 50 % på årsplaner i Affinity Studio",
+      "title_line_2": "för AI fotoredigering online",
+      "models": "Promptretusch, Pixel Lab, friläggning, objektborttagning & 4K-uppskalare",
+      "description": "allt i en enda webbläsarflik."
+    },
+    "value_banner": {
+      "title": "Årsplaner för Affinity Studio från {price}/månad",
+      "description": "Halvera kostnaden med årskrediter redo så snart nya fotojobb landar"
+    },
+    "models_included": {
+      "title": "Ingår i betalda Affinity Studio-konton",
+      "image_upscaler": "4K superupplösningsmotor",
+      "watermark_remover": "Sammanhangsmedveten objektborttagare",
+      "background_remover": "AI-friläggning med alfakanal",
+      "studio_fast": "Snabb promptretuschmodell",
+      "studio_pro": "Studiomodell med hög detaljtrohet"
+    },
+    "countdown": {
+      "title": "Tidsbegränsat erbjudande slutar om:",
+      "subtitle": "Missa inte vår största rabatt!",
+      "hours": "tim",
+      "minutes": "min",
+      "seconds": "sek",
+      "limited_offer": "Tidsbegränsat erbjudande",
+      "black_friday_special": "Bara {count} platser kvar",
+      "save_50_annual": "Spara 50 % på årsplaner"
+    },
+    "annual_badge": {
+      "title": "Spara 50 % med årsbetalning",
+      "save_tag": "Spara 50 %"
+    },
+    "yearly_credits": "{count} krediter/år",
+    "credits": "krediter",
+    "credits_included": "Krediter som ingår",
+    "monthly_suffix": "/månad",
+    "yearly_suffix": "/år",
+    "per_month": "/månad",
+    "save_percent": "Spara {percent} %",
+    "discount_label": "Betala {payPercent} % · Spara {savePercent} %",
+    "checkout_reassurance": "Krypterad betalning · Avsluta när du vill · Tydlig kreditlogg per redigering",
+    "output_estimate": {
+      "label": "Beräknad studiovolym",
+      "images": "Cirka {count} molnbaserade AI-redigeringar",
+      "image_note": "En standardretusch kostar 10 krediter per körning"
+    },
+    "comparison": {
+      "credits_month": "{count} krediter per månad",
+      "credits_year": "{count} årskrediter",
+      "credits_once": "{count} krediter utan utgångsdatum",
+      "image_generations": "Ca {count} studioredigeringar",
+      "save_vs_monthly": "Spara {amount} med årsbetalning",
+      "no_recurring": "Engångspåfyllning · ingen förnyelse",
+      "core_features": "Studiofunktioner",
+      "image_models": "Mörkrumsmotorer som ingår",
+      "full_access": "Ingår",
+      "most_popular": "Rekommenderad studionivå"
+    },
+    "enterprise_unlimited": {
+      "top_badge": "Studio Pro Suite",
+      "eyebrow": "Mörkrum för höga volymer",
+      "title": "Affinity Studio Production Suite",
+      "enterprise_only": "Endast Enterprise",
+      "subtitle": "Kör högfrekvent friläggning, 4K-uppskalning och promptretusch smidigt.",
+      "unlimited": "Obegränsat",
+      "background_remover": "AI-friläggning med alfakanal",
+      "image_upscaler": "AI Bilduppskalare 4K",
+      "one_image": "1 bild per generering",
+      "fair_use": "Policy för skälig användning gäller",
+      "studio_fast": "Motor för promptretusch",
+      "studio_pro": "Redaktionell studiomodell"
+    },
+    "billing": {
+      "monthly": "Månadsprenumeration · avsluta förnyelsen när du vill.",
+      "yearly": "{amount} betalas i förskott en gång om året · krediterna gäller i 12 månader.",
+      "one_time": "Engångsbetalning · kreditsaldot stannar permanent på ditt konto."
+    },
+    "cost_per_100_credits_label": "Per 100 krediter",
+    "credit_pack": {
+      "credits": "{count} krediter",
+      "never_expires": "Löper aldrig ut"
+    },
+    "cancel_anytime": "Avsluta när du vill",
+    "one_time_description": "Fyll bara på krediter när kundjobben toppar — saldot ligger kvar utan tidsgräns.",
+    "manage_subscription_prefix": "Byt plan eller stoppa automatisk förnyelse när som helst under",
+    "manage_subscription_link": "Min prenumeration",
+    "header": {
+      "benefits": {
+        "start_free": "Startkrediter ingår",
+        "cancel_anytime": "Automatisk kreditretur vid fel",
+        "secure_payment": "Krypterad kortbetalning"
+      }
+    },
+    "plan_countdown": {
+      "label": "Tidsbegränsat erbjudande"
+    },
+    "countdown_bar": {
+      "limited_offer": "Tidsbegränsat erbjudande",
+      "spots_left": "Bara {count} platser kvar",
+      "annual_off": "Spara 50 % på årsplan"
+    },
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Årsvis",
+        "description": "Betala 50 %",
+        "label": "Spara 50 %"
+      },
+      {
+        "name": "monthly",
+        "title": "Månadsvis",
+        "description": "Flexibelt månad för månad"
+      },
+      {
+        "name": "one-time",
+        "title": "Engångsköp",
+        "description": "Betala en gång"
+      }
+    ],
+    "paywall_notice": "Lägg till AffinityStudio-krediter för att fortsätta med molnretusch och 4K-exporter.",
+    "save_50": "Spara 50 %",
+    "plans": [
+      {
+        "title": "Basic",
+        "description": "Byggt för solokreatörer med regelbunden bildredigering varje vecka",
+        "price": "$14.90",
+        "original_price": "",
+        "unit": "/månad",
+        "group": "monthly",
+        "features_title": "Ingår i Basic Månadsvis",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Standardkö för molnbaserad GPU-bearbetning",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Välj Basic",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Skräddarsytt för aktiva fotografer och e-handlare",
+        "price": "$39.90",
+        "original_price": "",
+        "unit": "/månad",
+        "group": "monthly",
+        "label": "Mest populär",
+        "features_title": "Ingår i Pro Månadsvis",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Prioriterad moln-GPU-kö för snabbare retusch",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Välj Pro",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Dimensionerat för katalogteam och byråer med stora bildvolymer",
+        "price": "$79.90",
+        "original_price": "",
+        "unit": "/månad",
+        "group": "monthly",
+        "features_title": "Ingår i Enterprise Månadsvis",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Snabbaste högprioriterade studio-GPU-filen",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Välj Enterprise",
+        "tip": ""
+      },
+      {
+        "title": "Basic",
+        "description": "Halva priset med årsplan för löpande fotostädning",
+        "price": "$7.45",
+        "original_price": "$14.90",
+        "unit": "/månad",
+        "group": "yearly",
+        "features_title": "Ingår i Basic Årsvis",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Standardkö för molnbaserad GPU-bearbetning",
+          "12 månaders kreditbank tillgänglig direkt",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Starta Basic Årsvis",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Bästa priset per redigering för yrkesfotografer och designers",
+        "price": "$19.95",
+        "original_price": "$39.90",
+        "unit": "/månad",
+        "group": "yearly",
+        "label": "Bäst värde",
+        "features_title": "Ingår i Pro Årsvis",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Prioriterad moln-GPU-kö för snabbare retusch",
+          "12 månaders kreditbank tillgänglig direkt",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Starta Pro Årsvis",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Maximal årskapacitet för fotostudior och kreativa team",
+        "price": "$39.95",
+        "original_price": "$79.90",
+        "unit": "/månad",
+        "group": "yearly",
+        "features_title": "Ingår i Enterprise Årsvis",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Snabbaste högprioriterade studio-GPU-filen",
+          "12 månaders kreditbank tillgänglig direkt",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Starta Enterprise Årsvis",
+        "tip": ""
+      },
+      {
+        "title": "Startpaket",
+        "description": "Flexibel engångspåfyllning för enstaka fotojobb",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Ingår i Startpaket",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Standardkö för molnbaserad GPU-bearbetning",
+          "Saldo utan utgångsdatum och noll förnyelseavgifter",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Köp Startpaket",
+        "tip": ""
+      },
+      {
+        "title": "Tillväxtpaket",
+        "description": "Populär kreditreserv för återkommande produktlanseringar",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Bäst värde",
+        "features_title": "Ingår i Tillväxtpaket",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Prioriterad moln-GPU-kö för snabbare retusch",
+          "Saldo utan utgångsdatum och noll förnyelseavgifter",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Köp Tillväxtpaket",
+        "tip": ""
+      },
+      {
+        "title": "Proffspaket",
+        "description": "Generös kreditreserv byggd för tunga retuschbatcher",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Ingår i Proffspaket",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Prioriterad moln-GPU-kö för snabbare retusch",
+          "Saldo utan utgångsdatum och noll förnyelseavgifter",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Köp Proffspaket",
+        "tip": ""
+      },
+      {
+        "title": "Företagspaket",
+        "description": "Stor byråpott med krediter utan månadsfakturering",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Ingår i Företagspaket",
+        "features": [
+          "Rena exporter i PNG, JPG och WebP utan vattenstämpel",
+          "Störningsfritt mörkrum direkt i webbläsaren",
+          "Fulla kommersiella publiceringsrättigheter på exporter",
+          "Nedladdning i äkta 4K-upplösning utan komprimering",
+          "Snabbaste högprioriterade studio-GPU-filen",
+          "Saldo utan utgångsdatum och noll förnyelseavgifter",
+          "Automatisk kreditåterställning om en körning misslyckas"
+        ],
+        "button_title": "Köp Företagspaket",
+        "tip": ""
+      }
+    ],
+    "paywall_title": "Slut på molnkrediter — välj en årsplan i studion och spara 50 %.",
+    "payment": {},
+    "plans_badge": "Affinity Studio Planer",
+    "opening_checkout": "Öppnar kassan…",
+    "continue_to_checkout": "Gå till kassan",
+    "checkout_activating": "Kortbetalning aktiveras för AffinityStudio. Dina gratis startkrediter för AI är klara att användas direkt."
+  },
+  "faq": {
+    "title": "Vanliga frågor om Affinity Studio AI Fotoredigering",
+    "subtitle": "Tydliga svar om oberoende, filintegritet, upplösningsgränser och kontokrediter.",
+    "items": [
+      {
+        "question": "Är Affinity Studio kopplat till Serif eller Canvas skrivbordsapp Affinity?",
+        "answer": "Nej. Affinity Studio (affinitystudio.org) är ett oberoende verktyg för AI fotoredigering online som drivs helt separat från Serif (Europe) Ltd. och Canva Pty Ltd. Vi distribuerar eller lagrar inga skrivbordsinstallatörer för Affinity."
+      },
+      {
+        "question": "Kan jag använda Affinity Studio online utan att ladda ner programvara?",
+        "answer": "Ja. Alla verktyg — promptstyrd AI-fotoredigering, lokal färggradering i Pixel Lab, ta bort bakgrund på bild, ta bort objekt och 4K-bilduppskalare — körs direkt i moderna webbläsare på dator och mobil."
+      },
+      {
+        "question": "Vilka delar av AI-fotoredigeraren är gratis att testa?",
+        "answer": "Pixel Lab i webbläsaren (exponering, kontrast, värme, färgmättnad, beskärning och PNG-export) fungerar lokalt utan att förbruka krediter, och nya inloggade konton får startkrediter för att testa molnbaserad AI-retusch och uppskalning."
+      },
+      {
+        "question": "Vilka filformat och bildstorlekar stöds?",
+        "answer": "Affinity Studio tar emot vanliga RGB-bilder i JPG, PNG och WebP upp till 10 MB per fil. Färdiga bilder exporteras rent som högupplöst PNG eller WebP utan tvingande vattenstämplar på betalda eller lokala exporter."
+      },
+      {
+        "question": "Behåller jag äganderätten till bilder som redigeras i Affinity Studio?",
+        "answer": "Ja. Du behåller fulla rättigheter till både dina uppladdade originalfoton och de redigerade bilder du exporterar, i enlighet med tillämplig lag och våra användarvillkor."
+      },
+      {
+        "question": "Vilka är de ärliga begränsningarna med AI-bildredigering i webbläsaren?",
+        "answer": "Affinity Studio är byggt för RGB-fotografi, e-handelsbilder, porträtt och snabb kreativ produktion. Det stöder inte CMYK-tryckseparation, flersidig boksättning eller inbyggda flerlagersfiler i .af- eller .psd-format."
+      },
+      {
+        "question": "Hur fungerar prenumerationer, kreditpaket och uppsägning?",
+        "answer": "Du kan välja mellan löpande månads-/årsplaner eller engångspaket utan automatisk förnyelse. Prenumerationer kan avslutas när som helst under din faktureringspanel, och berättigade återbetalningar hanteras enligt vår återbetalningspolicy."
+      },
+      {
+        "question": "Hur når jag support om en generering misslyckas eller krediterna inte stämmer?",
+        "answer": "Mejla support@affinitystudio.org med din kontoe-postadress i Affinity Studio och ungefärlig tidpunkt. Misslyckade serverkörningar drar inga krediter och vårt team svarar inom en arbetsdag."
+      }
+    ]
+  },
+  "home_pricing_preview": {
+    "label": "Priser",
+    "title": "Enkla och tydliga priser",
+    "description": "Börja med gratis krediter och välj sedan en plan för AI-bildredigering och skapande.",
+    "view_pricing": "Se priser"
+  },
+  "footer": {
+    "features": "Funktioner",
+    "pricing": "Priser",
+    "faq": "Vanliga frågor",
+    "about": "Om oss",
+    "refund_policy": "Återbetalningspolicy",
+    "brand_description": "AffinityStudio är ett oberoende webbaserat verktyg för AI fotoredigering online: promptretusch, ren bakgrundsfriläggning, objektborttagning och 4K-bilduppskalning.",
+    "copyright": "© 2026 AffinityStudio (affinitystudio.org). Alla rättigheter förbehållna.",
+    "product": "Verktyg",
+    "background_remover": "Ta bort bakgrund AI",
+    "object_remover": "Ta bort objekt AI",
+    "photo_upscaler": "AI Bilduppskalare 4K",
+    "photo_enhancer": "AI Fotoförbättrare",
+    "legal": "Juridik",
+    "privacy_policy": "Integritetspolicy",
+    "terms_of_service": "Användarvillkor",
+    "cookie_policy": "Cookiepolicy"
+  },
+  "my_credits": {
+    "title": "Mina krediter",
+    "left_tip": "Kvarvarande krediter: {left_credits}",
+    "no_credits": "Inga kreditposter hittades",
+    "recharge": "Fyll på",
+    "table": {
+      "trans_no": "Transaktionsnr",
+      "trans_type": "Typ",
+      "credits": "Krediter",
+      "updated_at": "Uppdaterad"
+    }
+  },
+  "my_orders": {
+    "title": "Mina beställningar",
+    "description": "Visa din orderhistorik",
+    "no_orders": "Inga beställningar hittades",
+    "table": {
+      "order_no": "Ordernr",
+      "email": "Email",
+      "product_name": "Produkt",
+      "amount": "Belopp",
+      "paid_at": "Betald"
+    }
+  },
+  "my_images": {
+    "title": "Mina genererade bilder & videor",
+    "no_images": "Inga bilder genererade ännu",
+    "download": "Ladda ner",
+    "downloading": "Laddar ner...",
+    "copy": "Kopiera",
+    "generation_date": "Skapad",
+    "theme": "Stil",
+    "elements": "Genereringsdetaljer",
+    "credits_used": "Använda krediter",
+    "status": "Status"
+  },
+  "common": {
+    "loading": "Laddar...",
+    "error": "Något gick fel",
+    "try_again": "Försök igen",
+    "success": "Klart!",
+    "cancel": "Avbryt",
+    "confirm": "Bekräfta",
+    "save": "Spara",
+    "delete": "Ta bort",
+    "edit": "Redigera",
+    "view": "Visa",
+    "download": "Ladda ner",
+    "upload": "Ladda upp",
+    "search": "Sök",
+    "filter": "Filtrera",
+    "sort": "Sortera",
+    "next": "Nästa",
+    "previous": "Föregående",
+    "close": "Stäng"
+  },
+  "cookie": {
+    "common": {
+      "cancel": "Avbryt"
+    },
+    "banner": {
+      "title": "🍪 Cookiemeddelande",
+      "description": "Vi använder cookies för att förbättra din upplevelse och analysera trafik. Du kan ändra dina val när som helst.",
+      "privacy_link": "Integritetspolicy",
+      "accept_all": "Godkänn alla",
+      "reject_all": "Avvisa valfria",
+      "settings": "Hantera cookies",
+      "saved": "✓ Inställningar sparade"
+    },
+    "settings": {
+      "title": "Cookieinställningar",
+      "description": "Hantera dina cookiepreferenser. Du kan justera dem när som helst.",
+      "necessary": {
+        "title": "Nödvändiga cookies",
+        "description": "Dessa cookies krävs för att webbplatsen ska fungera och kan inte stängas av.",
+        "always_enabled": "Alltid aktiva",
+        "purposes": [
+          "Inloggning och sessionshantering",
+          "Webbplatssäkerhet och skydd",
+          "Grundläggande funktionalitet och sidnavigering",
+          "Sparande av dina inställningar"
+        ]
+      },
+      "analytics": {
+        "title": "Analyscookies",
+        "description": "Hjälper oss att förstå hur webbplatsen används så att vi kan förbättra upplevelsen.",
+        "services": [
+          "Google Analytics 4: Anonymiserad trafik- och prestandamätning"
+        ],
+        "data_collected": "Insamlad data: Sidvisningar, sessionslängd, klickmönster, enhetsinfo (anonymiserad)"
+      },
+      "marketing": {
+        "title": "Marknadsföringscookies",
+        "description": "Används för att visa relevanta annonser och marknadsföringsinnehåll.",
+        "purposes": [
+          "Google Ads och annonsering i sociala medier",
+          "Återmarknadsföring och anpassade rekommendationer",
+          "Mätning av annonseffekt",
+          "Integration med sociala medier"
+        ],
+        "retention": "Lagringstid: Upp till 365 dagar. Du kan återkalla samtycket när som helst."
+      },
+      "save_settings": "Spara inställningar",
+      "reset_all": "Återställ alla cookies",
+      "info": {
+        "title": "Läs mer",
+        "points": [
+          "Dina cookieval sparas i 365 dagar",
+          "Du kan ändra inställningarna eller rensa cookies via webbläsaren när som helst",
+          "Att stänga av vissa cookies kan påverka webbplatsens funktioner",
+          "Vid frågor, läs vår {privacyLink} eller kontakta supporten"
+        ]
+      }
+    }
+  },
+  "pricing_faq": {
+    "title": "Frågor om fakturering & krediter",
+    "subtitle": "Raka svar om AffinityStudios planer, kreditförbrukning och uppsägning.",
+    "questions": [
+      {
+        "question": "Hur beräknas molnkrediter i AffinityStudio?",
+        "answer": "Lokala justeringar i Pixel Lab körs direkt i webbläsaren utan kreditkostnad. Molnbaserad AI-promptretusch och 4K-superupplösning drar ett fast antal krediter som alltid visas bredvid Kör-knappen innan du startar."
+      },
+      {
+        "question": "Vad händer om en AI-bildredigering drabbas av ett bearbetningsfel?",
+        "answer": "Om vår molnpipeline inte kan leverera en färdig bild återförs de reserverade krediterna automatiskt till ditt AffinityStudio-saldo."
+      },
+      {
+        "question": "Kan jag byta eller avsluta en prenumeration senare?",
+        "answer": "Ja. Öppna Min prenumeration i ditt konto för att stoppa automatisk förnyelse när du vill. Kvarvarande krediter fungerar ända tills innevarande betalningsperiod löper ut."
+      },
+      {
+        "question": "Vilka betalningsmetoder stöds i kassan?",
+        "answer": "Vi accepterar vanliga betal- och kreditkort via krypterad HTTPS-kassa. Kortnummer hanteras uteslutande av vår betalningspartner och lagras aldrig på AffinityStudios servrar."
+      },
+      {
+        "question": "Går engångspaket med krediter ut efter en viss tid?",
+        "answer": "Nej. Krediter du köper i Start-, Tillväxt-, Proffs- eller Företagspaket ligger kvar på kontot på obestämd tid utan några löpande avgifter."
+      }
+    ]
+  },
+  "seo_breadcrumbs": {
+    "aria_label": "Brödsmulor",
+    "home": "Hem",
+    "category": "AI-verktyg"
+  },
+  "checkout_exit_offer": {
+    "close": "Stäng",
+    "title": "Du sparade {amount} på den här beställningen",
+    "expires": "tills erbjudandet löper ut",
+    "discount": "Din besparing",
+    "limited_offer": "Tidsbegränsat erbjudande",
+    "leaving_expires": "Upphör när du lämnar sidan",
+    "continue_checkout": "Fortsätt till betalning",
+    "decline": "Nej tack, avstå från rabatten",
+    "expired": "Erbjudandet har gått ut",
+    "checkout_failed": "Vi kunde inte öppna kassan igen. Försök igen."
+  },
+  "browser_tools": {
+    "upscale_tab": "Bilduppskalare",
+    "background_tab": "Ta bort bakgrund",
+    "watermark_tab": "Ta bort vattenstämpel",
+    "upscale_title": "Bilduppskalare",
+    "background_title": "Ta bort bakgrund",
+    "watermark_title": "Ta bort vattenstämpel",
+    "upscale_description": "Skala upp bilder 2× eller 4× direkt i webbläsaren, med stöd för batchbearbetning.",
+    "background_description": "Skapa en transparent friläggning med en AI-modell som körs lokalt i webbläsaren.",
+    "watermark_description": "Måla över ett störande märke eller objekt och låt en AI-modell återskapa ytan i webbläsaren.",
+    "free_badge": "Gratis webbläsarverktyg",
+    "privacy_note": "Din bild stannar på din enhet. Ingen inloggning och inga krediter krävs.",
+    "upload_label": "Klicka eller släpp en bild",
+    "upload_hint": "PNG, JPG eller WebP · upp till 12 MB",
+    "file_type_error": "Välj en bild i PNG-, JPG- eller WebP-format.",
+    "file_size_error": "Bilden får vara högst {size} MB.",
+    "image_too_large": "Bildens dimensioner är för stora för det här webbläsarverktyget.",
+    "upscale_hint": "2× AI-förstoring. Bilder upp till 4 megapixel stöds.",
+    "brush_hint": "Måla bara över märket eller området du vill ta bort i originalbilden.",
+    "brush_size": "Penselstorlek",
+    "clear_selection": "Rensa markering",
+    "select_watermark": "Markera området först.",
+    "process_button": "Bearbeta bild",
+    "loading_model": "Laddar lokal modell…",
+    "processing": "Bearbetar på din enhet…",
+    "zero_credits": "0 krediter · inget konto behövs",
+    "original": "Original",
+    "result": "Resultat",
+    "preview_empty": "Ladda upp en bild för att förhandsvisa",
+    "result_empty": "Lägg till bilder för att se dina resultat här.",
+    "download": "Ladda ner PNG",
+    "complete": "Bilden är klar att ladda ner",
+    "processing_failed": "Kunde inte bearbeta bilden. Testa en mindre bild eller en annan webbläsare.",
+    "image_open_failed": "Vi kunde inte öppna bilden. Välj den igen eller spara den som JPG/PNG och ladda upp på nytt.",
+    "memory_failed": "Bilden kräver mer arbetsminne. Prova 2× förstoring eller stäng andra flikar och försök igen.",
+    "batch_limit": "Du kan lägga till upp till {max} bilder åt gången.",
+    "batch_file": "Fil",
+    "batch_status": "Status",
+    "batch_action": "Åtgärder",
+    "batch_partial": "{completed} av {total} bilder klara. Försök igen med de misslyckade bilderna.",
+    "retry_failed": "Försök igen",
+    "clear_all": "Rensa alla",
+    "drop_title": "Dra bilder hit eller bläddra bland filer",
+    "drop_hint": "PNG, JPG eller WebP · upp till {size} MB styck · {max} bilder per batch",
+    "add_images": "Lägg till bilder",
+    "selected_count": "{count, plural, one {1 bild vald} other {# bilder valda}}",
+    "max_batch": "Max {max}",
+    "edit_mask": "Redigera markering",
+    "mark_watermark": "Markera område",
+    "remove_image": "Ta bort bild",
+    "status_ready": "Redo",
+    "status_queued": "I kö",
+    "status_processing": "Bearbetar",
+    "status_completed": "Klar",
+    "status_failed": "Misslyckades",
+    "resolution": "Upplösning",
+    "processing_mode": "Bearbetningsläge",
+    "local_zero": "Lokalt · 0 krediter",
+    "output_format": "Utdataformat",
+    "upscale_private": "{scale}× förstoring i webbläsaren · högst {megapixels} MP original på denna enhet.",
+    "background_fill": "Bakgrund vid nedladdning",
+    "transparent": "Transparent",
+    "white": "Vit",
+    "black": "Svart",
+    "background_model_hint": "Modellen körs i webbläsaren. Enheter med mindre minne använder en lättare modell.",
+    "process_batch": "Bearbeta bilder",
+    "results_title": "Resultat",
+    "results_description": "Färdiga bilder visas här. Ladda ner dem en och en eller alla tillsammans.",
+    "download_all": "Ladda ner alla",
+    "completed_summary": "{completed} av {total} klara",
+    "refine_cutout": "Finjustera kanter",
+    "retry": "Försök igen",
+    "close": "Stäng",
+    "undo_mask": "Ångra",
+    "clear_mask": "Rensa",
+    "save_mask": "Spara markering",
+    "refine_description": "Måla bort oönskade partier eller återställ saknade delar.",
+    "erase": "Radera",
+    "restore": "Återställ",
+    "apply": "Tillämpa ändringar",
+    "upscale_auto_fit": "Stora bilder anpassas automatiskt till en mindre utdata för att passa din enhet. Originalfilen förblir oförändrad.",
+    "upscale_fit_notice": "Utdatan justerades till {width} × {height} (ungefär {scale}× originalet).",
+    "upscale_reduced_notice": "Resultatet är mindre än originalet. Använd en dator för större upplösning."
+  },
+  "mediaRecovery": {
+    "failed": "Bilden är tillfälligt otillgänglig.",
+    "reload": "Ladda om bild",
+    "videoFailed": "Videon är tillfälligt otillgänglig.",
+    "reloadVideo": "Ladda om video"
+  },
+  "submissionRecovery": {
+    "pending": "Din föregående förfrågan har ännu inte bekräftats. Kontrollera den innan du genererar på nytt.",
+    "check": "Kontrollera föregående förfrågan",
+    "checking": "Kontrollerar…",
+    "stop": "Sluta kontrollera",
+    "stopWarning": "Det ursprungliga jobbet kan fortfarande slutföras och dra krediter. Vill du sluta kontrollera? En ny generering kan debiteras på nytt.",
+    "rejected": "Den ursprungliga förfrågan nekades. Du kan försöka igen."
+  },
+  "affinityHome": {
+    "modesSection": {
+      "eyebrow": "Samlat mörkrum i webbläsaren",
+      "title": "Fyra redigeringslägen i Affinity Studio utan att byta app",
+      "subtitle": "Håll din källbild i samma webbläsarsession när du växlar från promptstyrd AI fotoredigering till pixelgradering, friläggning och 4K-bilduppskalning.",
+      "modes": [
+        {
+          "id": "prompt",
+          "label": "AI Prompt Studio",
+          "accent": "lime",
+          "headline": "Promptstyrd AI fotoredigering online för ljus, bakgrund och stiljusteringar",
+          "description": "Ladda upp valfri JPG-, PNG- eller WebP-bild och beskriv exakt vad du vill ändra i vanlig text. Bevara ansiktsdrag, hudstruktur och naturliga kontaktskuggor medan hårt ljus eller stökiga rum byggs om.",
+          "bullets": [
+            "Lokal och global AI-retusch med vanligt språk",
+            "Konsekvent porträttbelysning och nya studiobakgrunder",
+            "Snabb sida-vid-sida-jämförelse före nedladdning"
+          ],
+          "image": "/images/affinity-studio/studio-portrait.webp",
+          "imageAlt": "Studioporträtt retuscherat i Affinity Studio AI fotoredigering online",
+          "ctaLabel": "Öppna AI Fotoförbättrare",
+          "ctaHref": "/ai-photo-enhancer/"
+        },
+        {
+          "id": "pixel",
+          "label": "Pixel Lab",
+          "accent": "cyan",
+          "headline": "Lokal bildredigering online med direkt kontroll över exponering, kontrast och beskärning",
+          "description": "Finjustera ljusstyrka, kontrast, färgmättnad, värme, vinjett, skärpa och bildformat direkt på en HTML5-canvas i webbläsaren. Ingen uppladdningsväntan för snabba tonjusteringar och skarpa PNG-exporter.",
+          "bullets": [
+            "Omedelbara reglage för exponering, vitbalans och mikrokontrast",
+            "Icke-destruktiv återställning och delad förhandsvisning",
+            "Skicka vidare med ett klick till AI-fotoredigerarens promptkö"
+          ],
+          "image": "/images/affinity-studio/studio-editorial-workspace.webp",
+          "imageAlt": "Färggraderingsskärm i Affinity Studio Pixel Lab i webbläsaren",
+          "ctaLabel": "Öppna Pixel Lab ovan",
+          "ctaHref": "/#studio"
+        },
+        {
+          "id": "cutout",
+          "label": "Frilägg & radera",
+          "accent": "violet",
+          "headline": "Ta bort bakgrund på bild med AI och radera störande objekt sömlöst",
+          "description": "Frilägg produktbilder, porträtt och grafik till transparenta PNG-lager, eller måla över elledningar, skyltar och stök samtidigt som naturligt fotokorn bevaras.",
+          "bullets": [
+            "Exakt alfamaskning för lockigt hår och skarpa produktkanter",
+            "Penselstyrd borttagning av objekt, kablar och störningar",
+            "Transparent PNG-export redo för e-handel och presentationer"
+          ],
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Borstad espressokvarn och keramikkopp frilagda på travertinsten",
+          "ctaLabel": "Testa Ta bort bakgrund AI",
+          "ctaHref": "/ai-background-remover/"
+        },
+        {
+          "id": "upscale",
+          "label": "4K-uppskalning",
+          "accent": "amber",
+          "headline": "AI bilduppskalare 4K som förbättrar bildkvalitet utan plastig slöja",
+          "description": "Skala upp komprimerade webbilder, beskurna porträtt och produktdetaljer 2× eller 4× samtidigt som verklig mikrostruktur i tyg, metall, glas och text återställs.",
+          "bullets": [
+            "2× och 4× upplösningsskalning för webbanners och tryck",
+            "Rensar komprimeringsbrus med balanserad kantskärpning",
+            "Bevarar autentiskt fotografiskt filmkorn"
+          ],
+          "image": "/images/affinity-studio/studio-macro.webp",
+          "imageAlt": "Makrodetalj av optiskt kameralinsglas uppskalad med Affinity Studio 4K bilduppskalare",
+          "ctaLabel": "Testa AI Bilduppskalare 4K",
+          "ctaHref": "/ai-photo-upscaler/"
+        }
+      ]
+    },
+    "bentoSection": {
+      "eyebrow": "Därför väljer kreatörer Affinity Studio",
+      "title": "Därför ska du välja Affinity Studio för AI fotoredigering online",
+      "subtitle": "Byggt kring verkliga flaskhalsar i daglig bildproduktion snarare än ytliga filter: äkta alfakanaler, trovärdig ljussättning och tydliga kreditkostnader.",
+      "cards": [
+        {
+          "tone": "dark",
+          "tag": "01 · AI-retusch",
+          "title": "Kontrollerad AI-fotoredigering som respekterar verklig textur",
+          "body": "Beskriv riktade ändringar i Affinity Studio — mjuka upp skarpa fönsterskuggor, neutralisera gulstick från lampor eller städa veck — utan att riktiga porträtt förvandlas till släta plastillustrationer.",
+          "image": "/images/affinity-studio/studio-fashion-retouch.webp",
+          "imageAlt": "Redaktionellt modeporträtt med bevarad hudstruktur och skarpt kantljus",
+          "href": "/ai-photo-enhancer/",
+          "linkLabel": "Utforska AI Fotoförbättrare"
+        },
+        {
+          "tone": "cream",
+          "tag": "02 · Produktfriläggning",
+          "title": "Frilägga produktbilder redo för e-handel och presentationer",
+          "body": "Använd Affinity Studio för att ta bort bakgrund på bild med AI kring matt metall, keramik och glas med ett klick. Ladda ner ren transparent PNG eller placera produkten på en ny studiobakgrund.",
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Kommersiell produktbild på travertinyta efter ren friläggning",
+          "href": "/ai-background-remover/",
+          "linkLabel": "Öppna Ta bort bakgrund"
+        },
+        {
+          "tone": "cream",
+          "tag": "03 · Störningsrensning",
+          "title": "Ta bort objekt från bild med bibehållet perspektiv",
+          "body": "Måla bort elledningar, utgångsskyltar, turister eller sensordamm i Affinity Studio. Sammanhangsmedveten AI återuppbygger betonglinjer, solbelysta väggar och mjuka skuggor helt rent.",
+          "image": "/images/affinity-studio/studio-architecture.webp",
+          "imageAlt": "Minimalistisk betongarkitektur rensad från störande objekt",
+          "href": "/ai-object-remover/",
+          "linkLabel": "Öppna Ta bort objekt"
+        },
+        {
+          "tone": "dark",
+          "tag": "04 · 4K-återställning",
+          "title": "Förbättra bildkvalitet till skarp 4K även för beskurna foton",
+          "body": "Lyft hårt beskurna redaktionella foton och brusiga skymningsbilder till tryckklar skärpa. Affinity Studio balanserar skärpa och skuggdjup utan vita glorior längs kontrastrika kanter.",
+          "image": "/images/affinity-studio/studio-street-grade.webp",
+          "imageAlt": "Skymningsporträtt färggraderat och brusreducerat i Affinity Studio",
+          "href": "/ai-photo-upscaler/",
+          "linkLabel": "Öppna 4K Bilduppskalare"
+        }
+      ]
+    },
+    "whoUsesSection": {
+      "eyebrow": "Vem som använder Affinity Studio",
+      "title": "Vem som använder Affinity Studio för bildredigering online",
+      "subtitle": "Utformat för riktiga team och frilansare som publicerar kommersiella bilder varje dag utan tunga skrivbordsprogram.",
+      "personas": [
+        {
+          "badge": "E-handel",
+          "title": "Webbutiksägare och katalogteam",
+          "description": "Shopify-, Amazon- och Etsy-säljare som frilägger produktbilder från arbetsbord, städar bort sladdar och skalar upp leverantörsbilder till zoomklar 4K.",
+          "outcome": "Publicera rena produktsidor på några minuter",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Öppna Ta bort bakgrund"
+        },
+        {
+          "badge": "Fotografi",
+          "title": "Porträtt- och reklamfotografer",
+          "description": "Oberoende fotografer som räddar underexponerade porträtt, tar bort elledningar på gatan och gör snabb färggradering i Pixel Lab på vilken dator som helst.",
+          "outcome": "Rädda knepigt ljus utan tunga programpaket",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Öppna AI Fotoförbättrare"
+        },
+        {
+          "badge": "Design & socialt",
+          "title": "Varumärkesdesigners och kreatörer",
+          "description": "Formgivare som skapar annonser, omslagsbilder och lookbooks och behöver pålitlig AI fotoredigering online för transparenta PNG-filer och redaktionella bilder.",
+          "outcome": "Vattenstämpelfria PNG-filer klara för Figma & slides",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Öppna 4K Bilduppskalare"
+        },
+        {
+          "badge": "Bostad & varumärken",
+          "title": "Mäklarteam och egna företagare",
+          "description": "Fastighets-, hotell- och startup-team som städar bostadsfoton från sladdar, trafikkoner och grått dis för att snabbt få lanseringsklara bilder.",
+          "outcome": "Leverera skarpa bostads- och kampanjbilder snabbt",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Öppna Ta bort objekt"
+        }
+      ]
+    },
+    "manifestoSection": {
+      "quote": "Programvara ska hålla sig ur vägen för bilden. Vi bygger direkta mörkrumsverktyg för webbläsaren som respekterar skärpa, korn och fotografens avsikt.",
+      "attribution": "Affinity Studios konstruktionsprincip",
+      "role": "Oberoende AI fotoredigering online · affinitystudio.org",
+      "specs": [
+        {
+          "label": "Filformat som stöds",
+          "value": "JPG · PNG · WebP",
+          "detail": "Direkt dra-och-släpp upp till 10 MB per originalbild"
+        },
+        {
+          "label": "Plattform",
+          "value": "100 % webbläsare",
+          "detail": "Körs i Chrome, Safari, Firefox och Edge på macOS, Windows eller Chromebook"
+        },
+        {
+          "label": "Pristransparens",
+          "value": "Gratis start + krediter",
+          "detail": "Gratis pixelverktyg i webbläsaren samt tydliga krediter och planer utan bindningstid"
+        }
+      ]
+    },
+    "beforeAfterSection": {
+      "eyebrow": "Före & efter",
+      "title": "Se verkliga före- och efterresultat med Affinity Studio AI fotoredigering",
+      "subtitle": "Dra i reglagen för att granska skarpa transparenta friläggningar, borttagning av elledningar, 4K-makrouppskalning och porträttbelysning.",
+      "items": [
+        {
+          "id": "bg-sneaker",
+          "title": "Från arbetsbänk till transparent produktfriläggning",
+          "toolTag": "Ta bort bakgrund AI",
+          "beforeLabel": "Originalbild",
+          "afterLabel": "Transparent PNG",
+          "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+          "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+          "caption": "Affinity Studio frilägger skosiluetter rent från stökiga verkstadsbänkar till transparenta PNG-filer klara för varje webbutik.",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Testa Ta bort bakgrund"
+        },
+        {
+          "id": "obj-wires",
+          "title": "Ta bort luftledningar och elstolpe ur kustgata",
+          "toolTag": "Ta bort objekt AI",
+          "beforeLabel": "Med elledningar",
+          "afterLabel": "Rent borttaget",
+          "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+          "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+          "caption": "Sammanhangsmedveten AI tar bort trassliga svarta kablar och stolpar samtidigt som kvällshimlen och tegeltaken förblir helt intakta.",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Testa Ta bort objekt"
+        },
+        {
+          "id": "up-watch",
+          "title": "4× uppskalning av kronograftavla och borstat stål",
+          "toolTag": "AI Bilduppskalare 4K",
+          "beforeLabel": "Lågupplöst beskärning",
+          "afterLabel": "Uppskalad till 4K",
+          "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+          "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+          "caption": "Affinity Studio återställer knivskarpa graverade urtavlesiffror, räfflad metall och lädersömmar från komprimerade bilder.",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Testa 4K Bilduppskalare"
+        },
+        {
+          "id": "enh-portrait",
+          "title": "Underexponerat loftporträtt till varmt huvudljus",
+          "toolTag": "AI Fotoförbättrare",
+          "beforeLabel": "Mörk råbild",
+          "afterLabel": "Studioförbättrad",
+          "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+          "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+          "caption": "Affinity Studio lyfter platta skuggor till varmt riktat studioljus samtidigt som ansiktsidentitet och kashmirtextur bevaras.",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Testa AI Fotoförbättrare"
+        }
+      ]
+    },
+    "reviewsSection": {
+      "eyebrow": "Användaromdömen",
+      "title": "Vad kreatörer säger om Affinity Studio",
+      "subtitle": "Raka omdömen från e-handelsgrundare, fotografer och designers som använder vårt webbmörkrum i sin dagliga produktion.",
+      "items": [
+        {
+          "quote": "Att ha bakgrundsfriläggning, objektborttagning, 4K-uppskalning och Pixel Lab i samma webbläsarflik ersatte tre olika prenumerationer för vårt lilla e-handelsteam.",
+          "author": "Elena Vance",
+          "role": "Medgrundare, Atelier Vance Goods",
+          "workflow": "Komplett katalogflöde"
+        },
+        {
+          "quote": "Jag testade AI-fotoredigeraren på mörka kundporträtt fotade en regnig eftermiddag. Den lyfte fönsterljuset naturligt utan att göra huden plastig.",
+          "author": "Marcus Reid",
+          "role": "Kommersiell porträttfotograf",
+          "workflow": "Porträttbelysning & retusch"
+        },
+        {
+          "quote": "Att slippa tung installation gör enorm skillnad på en rese-laptop. Jag rensade sladdar, skalade upp en beskärning till 4K och exporterade rena PNG-filer på fem minuter.",
+          "author": "Kenji Watanabe",
+          "role": "Produktmarknadsdesigner",
+          "workflow": "Huvudbilder för lanseringar"
+        }
+      ]
+    },
+    "workflowSection": {
+      "eyebrow": "Så fungerar det",
+      "title": "Tre raka steg från rå uppladdning till färdig export",
+      "subtitle": "Inga tunga programnedladdningar, grafikkortsinställningar eller röriga lagermenyer behövs för att leverera skarpa bilder.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Släpp in ett foto eller välj studioläge",
+          "description": "Öppna Affinity Studios arbetsyta ovan och ladda upp en JPG-, PNG- eller WebP-fil — eller börja med en prompt för ett nytt studiokoncept."
+        },
+        {
+          "number": "02",
+          "title": "Styr AI-retuschen eller måla direkt",
+          "description": "Skriv enkla instruktioner i Affinity Studio AI fotoredigering online, finjustera exponering och beskärning i Pixel Lab eller markera bakgrunder och objekt."
+        },
+        {
+          "number": "03",
+          "title": "Jämför och exportera i hög upplösning",
+          "description": "Granska fina kanter i full skala direkt i Affinity Studio, byt modell vid behov och ladda ner vattenstämpelfria PNG- eller WebP-filer klara för publicering."
+        }
+      ],
+      "comparisonTitle": "Ärlig jämförelse: Affinity Studio online jämfört med skrivbordssviter",
+      "comparisonSubtitle": "Välj rätt verktyg för uppdraget. Här sparar vår AI fotoredigering online mest tid — och här är traditionella datorprogram fortfarande rätt val.",
+      "comparisonColumns": [
+        "Arbetsbehov",
+        "Affinity Studio (Webb)",
+        "Skrivbordssviter",
+        "Enkla mobilfilter"
+      ],
+      "comparisonRows": [
+        [
+          "Installation & enhetsstöd",
+          "Öppnas direkt i flik på macOS, Windows, Linux & Chromebook",
+          "Flera GB nedladdning + stark lokal GPU rekommenderas",
+          "Mobilapp med begränsad skärmyta"
+        ],
+        [
+          "AI-promptretusch & bildstädning",
+          "Inbyggd flermodells-AI för retusch, friläggning & 4K-uppskalning",
+          "Kräver ofta betalda tillägg eller separat molnprenumeration",
+          "Bara fasta filter med begränsad strukturell kontroll"
+        ],
+        [
+          "Avancerat CMYK-tryck / flersidig DTP",
+          "Bäst för RGB-webb, e-handel & digitala fotofiler",
+          "Specialbyggt för CMYK-prepress och 200-sidiga böcker",
+          "Stöds inte"
+        ],
+        [
+          "Prismodell",
+          "Gratis pixelverktyg + tydliga kreditplaner",
+          "Löpande svitlicens eller dyra månadsabonnemang",
+          "Reklamtunga gratislägen med stora vattenstämplar"
+        ]
+      ]
+    },
+    "faqSection": {
+      "eyebrow": "Frågor & ärliga gränser",
+      "title": "Vanliga frågor om Affinity Studio AI Fotoredigering",
+      "subtitle": "Tydliga svar om oberoende, filintegritet, upplösningsgränser och kontokrediter.",
+      "items": [
+        {
+          "question": "Är Affinity Studio kopplat till Serif eller Canvas skrivbordsapp Affinity?",
+          "answer": "Nej. Affinity Studio (affinitystudio.org) är ett oberoende verktyg för AI fotoredigering online som drivs helt separat från Serif (Europe) Ltd. och Canva Pty Ltd. Vi distribuerar eller lagrar inga skrivbordsinstallatörer för Affinity."
+        },
+        {
+          "question": "Kan jag använda Affinity Studio online utan att ladda ner programvara?",
+          "answer": "Ja. Alla verktyg — promptstyrd AI-fotoredigering, lokal färggradering i Pixel Lab, ta bort bakgrund på bild, ta bort objekt och 4K-bilduppskalare — körs direkt i moderna webbläsare på dator och mobil."
+        },
+        {
+          "question": "Vilka delar av AI-fotoredigeraren är gratis att testa?",
+          "answer": "Pixel Lab i webbläsaren (exponering, kontrast, värme, färgmättnad, beskärning och PNG-export) fungerar lokalt utan att förbruka krediter, och nya inloggade konton får startkrediter för att testa molnbaserad AI-retusch och uppskalning."
+        },
+        {
+          "question": "Vilka filformat och bildstorlekar stöds?",
+          "answer": "Affinity Studio tar emot vanliga RGB-bilder i JPG, PNG och WebP upp till 10 MB per fil. Färdiga bilder exporteras rent som högupplöst PNG eller WebP utan tvingande vattenstämplar på betalda eller lokala exporter."
+        },
+        {
+          "question": "Behåller jag äganderätten till bilder som redigeras i Affinity Studio?",
+          "answer": "Ja. Du behåller fulla rättigheter till både dina uppladdade originalfoton och de redigerade bilder du exporterar, i enlighet med tillämplig lag och våra användarvillkor."
+        },
+        {
+          "question": "Vilka är de ärliga begränsningarna med AI-bildredigering i webbläsaren?",
+          "answer": "Affinity Studio är byggt för RGB-fotografi, e-handelsbilder, porträtt och snabb kreativ produktion. Det stöder inte CMYK-tryckseparation, flersidig boksättning eller inbyggda flerlagersfiler i .af- eller .psd-format."
+        },
+        {
+          "question": "Hur fungerar prenumerationer, kreditpaket och uppsägning?",
+          "answer": "Du kan välja mellan löpande månads-/årsplaner eller engångspaket utan automatisk förnyelse. Prenumerationer kan avslutas när som helst under din faktureringspanel, och berättigade återbetalningar hanteras enligt vår återbetalningspolicy."
+        },
+        {
+          "question": "Hur når jag support om en generering misslyckas eller krediterna inte stämmer?",
+          "answer": "Mejla support@affinitystudio.org med din kontoe-postadress i Affinity Studio och ungefärlig tidpunkt. Misslyckade serverkörningar drar inga krediter och vårt team svarar inom en arbetsdag."
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "Oberoende AI fotoredigering online i webbläsaren för promptretusch, pixelgradering, ren friläggning, objektborttagning och 4K-bilduppskalning.",
+      "disclaimer": "Oberoende webbtjänst: AffinityStudio (affinitystudio.org) är inte anslutet till, godkänt av eller sponsrat av Serif (Europe) Ltd. eller Canva Pty Ltd.",
+      "email": "support@affinitystudio.org",
+      "copyright": "© 2026 AffinityStudio (affinitystudio.org). Alla rättigheter förbehållna."
+    },
+    "h1Accent": "AI fotoredigering online",
+    "studioTabs": {
+      "image": "AI Fotoredigerare",
+      "canvas": "Pixel Lab",
+      "background": "Ta bort bakgrund",
+      "watermark": "Ta bort objekt",
+      "upscale": "4K-uppskalning",
+      "freeImage": "Gratis AI-studio"
+    },
+    "quickPromptsLabel": "Studioförval:",
+    "quickPrompts": [
+      {
+        "label": "Studiokantljus",
+        "prompt": "Balansera skuggor med skarpt riktat studiokantljus samtidigt som naturlig hudstruktur, kläddetaljer och autentiskt kamerakorn bevaras"
+      },
+      {
+        "label": "Produktpodie i travertin",
+        "prompt": "Placera produkten på en ren varm travertinsten mot en lugn neutral studiovägg med realistiska mjuka kontaktskuggor"
+      },
+      {
+        "label": "Ta bort kablar & stök",
+        "prompt": "Ta bort lösa kablar, skyltar och stök i bakgrunden sömlöst med bibehållet arkitektoniskt perspektiv och dagsljusskuggor"
+      },
+      {
+        "label": "Neutral vitbalans",
+        "prompt": "Neutralisera kraftigt gulstick från inomhusbelysning, lyft skarpa skuggdetaljer och finslipa mikrokontrast rent utan konstgjorda HDR-glorior"
+      }
+    ],
+    "beforeLabel": "Före",
+    "afterLabel": "Efter",
+    "openTool": "Öppna verktyg",
+    "starsAria": "5 av 5 stjärnor",
+    "pricingPreview": {
+      "eyebrow": "Transparenta studioplaner",
+      "title": "Börja gratis i Affinity Studio, skala upp krediter vid behov",
+      "subtitle": "Kör Pixel Lab lokalt i webbläsaren utan att spendera krediter, eller välj en månadsplan eller ett engångspaket med krediter för molnretusch och 4K-uppskalning.",
+      "starter": {
+        "badge": "Gratis mörkrum i webbläsaren",
+        "title": "Startåtkomst",
+        "price": "$0",
+        "unit": "/ lokala verktyg",
+        "features": [
+          "Obegränsad lokal gradering och PNG-export i Pixel Lab",
+          "Startkrediter vid inloggning med Google",
+          "Ingen skrivbordsinstallation krävs"
+        ],
+        "cta": "Öppna gratis Pixel Lab"
+      },
+      "pro": {
+        "badge": "Mest populär · Spara 50 % årsvis",
+        "title": "Pro Mörkrum",
+        "price": "$9.95",
+        "unit": "/ mån vid årsbetalning",
+        "features": [
+          "12 000 årskrediter för AI fotoredigering och retusch",
+          "Prioriterad bakgrundsfriläggning, objektborttagning & 4K-uppskalning",
+          "Kommersiella exporter utan vattenstämpel · avsluta när du vill"
+        ],
+        "cta": "Jämför alla studioplaner"
+      },
+      "packs": {
+        "badge": "Påfyllning efter behov",
+        "title": "Engångspaket med krediter",
+        "price": "$4.99",
+        "unit": "startpaket · ingen förnyelse",
+        "features": [
+          "Krediter utan utgångsdatum från 150 till 5 000 per paket",
+          "Gäller i alla Affinity Studios AI-verktyg",
+          "Säker engångsbetalning utan löpande debitering"
+        ],
+        "cta": "Visa kreditpaket"
+      }
+    }
+  },
+  "mobile_starter_pricing_modal": {
+    "choose_title": "Fortsätt skapa",
+    "choose_description": "Välj hur du vill betala",
+    "plan_selector_label": "Betalningsplan",
+    "monthly_option": "Månadsvis",
+    "one_time_option": "Engångsköp",
+    "monthly_plan_name": "Månadsvis",
+    "monthly_usage": "{credits} krediter",
+    "one_time_plan_name": "Engångsköp",
+    "one_time_usage": "{credits} krediter",
+    "best_value": "Bäst värde",
+    "per_month": "/ månad",
+    "once": "engångsbelopp",
+    "credits": "{credits} krediter",
+    "cancel_anytime": "Avsluta när du vill",
+    "never_expires": "Löper aldrig ut",
+    "continue_monthly": "Fortsätt med månadsvis",
+    "continue_one_time": "Fortsätt med engångsköp",
+    "view_more_plans": "Visa alla planer",
+    "back": "Tillbaka",
+    "payment_title": "Slutför din betalning",
+    "payment_description": "Välj en säker betalningsmetod",
+    "selected_plan": "Vald plan",
+    "processing": "Bearbetar…",
+    "pay_by_card": "Betala med kort",
+    "checkout_failed": "Betalningen kunde inte startas. Försök igen.",
+    "secure_subscription": "Säker betalning · Avsluta när du vill",
+    "secure_one_time": "Säker engångsbetalning",
+    "purchase_type": "Köptyp",
+    "subscription_option": "Prenumeration",
+    "billing_period": "Betalningsperiod",
+    "billing_monthly": "Månadsvis",
+    "billing_yearly": "Årsvis",
+    "per_year": "/ år",
+    "charged_monthly": "{amount} debiteras månadsvis",
+    "charged_yearly": "{amount} debiteras årsvis",
+    "charged_once": "{amount} debiteras en gång",
+    "credits_label": "Tillgängliga krediter",
+    "other_payment_methods": "Andra betalningsmetoder",
+    "included_title": "Detta ingår"
+  },
+  "affinityNav": {
+    "primaryNavLabel": "Huvudnavigering",
+    "studioTools": "Studioverktyg",
+    "pricing": "Priser",
+    "about": "Om oss",
+    "contact": "Kontakt",
+    "openStudio": "Öppna studion",
+    "openStudioWorkbench": "Öppna studioarbetsytan",
+    "openMenu": "Öppna meny",
+    "closeMenu": "Stäng meny",
+    "tools": {
+      "bgLabel": "Ta bort bakgrund AI",
+      "bgDesc": "Frilägg porträtt och produktbilder till transparent PNG",
+      "objLabel": "Ta bort objekt AI",
+      "objDesc": "Radera elledningar, stök, sladdar och störande märken",
+      "upLabel": "AI Bilduppskalare 4K",
+      "upDesc": "Förbättra bildkvalitet 2×–4× för webb och tryck",
+      "enhLabel": "AI Fotoförbättrare",
+      "enhDesc": "Promptstyrd förbättring av ljus, vitbalans och färgton"
+    }
+  },
+  "affinityFooter": {
+    "tagline": "Oberoende webbaserad AI fotoredigering online för promptretusch, pixelgradering, ren bakgrundsfriläggning, objektborttagning och 4K-superupplösning.",
+    "independence": "Oberoende webbtjänst: AffinityStudio (affinitystudio.org) är inte anslutet till, godkänt av eller sponsrat av Serif (Europe) Ltd. eller Canva Pty Ltd.",
+    "colTools": "Studioverktyg",
+    "colPlatform": "Plattform",
+    "colLegal": "Juridik & trygghet",
+    "aiPhotoEditor": "AI Fotoredigering Online",
+    "pricingCreditPacks": "Priser & kreditpaket",
+    "aboutAffinityStudio": "Om AffinityStudio",
+    "contactSupport": "Kontakta support",
+    "cookieSettings": "Cookieinställningar",
+    "copyright": "© 2026 AffinityStudio (www.affinitystudio.org). Alla rättigheter förbehållna.",
+    "supportLine": "AI Fotoredigering Online · Support: support@affinitystudio.org"
+  },
+  "toolShell": {
+    "home": "Hem",
+    "brand": "Affinity Studio",
+    "stepWorkflow": "Arbetsflöde steg för steg",
+    "studioCraftNote": "Tips från mörkrummet",
+    "honestScope": "Ärliga gränser & omfång",
+    "faqTitle": "Vanliga frågor",
+    "continueTitle": "Fortsätt inne i Affinity Studio",
+    "continueSubtitle": "Växla sömlöst mellan våra webbaserade AI-fotoverktyg utan att lämna din session.",
+    "openFullWorkbench": "Öppna hela arbetsytan",
+    "starsAria": "5 av 5 stjärnor",
+    "toolNames": {
+      "ai-background-remover": "Ta bort bakgrund AI",
+      "ai-object-remover": "Ta bort objekt AI",
+      "ai-photo-upscaler": "AI Bilduppskalare 4K",
+      "ai-photo-enhancer": "AI Fotoförbättrare"
+    }
+  },
+  "pixelLab": {
+    "badge": "Pixelmörkrum · 0 krediter",
+    "reset": "Återställ",
+    "histogram": "Live RGB-histogram",
+    "presets": {
+      "neutralRaw": "Neutral råbild",
+      "obsidianEditorial": "Obsidian redaktionell",
+      "warmDaylight": "Varmt dagsljus",
+      "monochromeFilm": "Svartvit film",
+      "coolArchitectural": "Sval arkitektur",
+      "softPortrait": "Mjukt porträtt"
+    },
+    "sliders": {
+      "exposure": "Exponering",
+      "contrast": "Kontrast",
+      "highlights": "Högdagrar",
+      "shadows": "Skuggor",
+      "clarity": "Klarhet",
+      "saturation": "Färgmättnad",
+      "warmth": "Färgtemperatur",
+      "tint": "Färgton",
+      "vignette": "Vinjett",
+      "grain": "Filmkorn"
+    },
+    "transformCrop": "Rotera & beskära",
+    "originalRatio": "Original",
+    "quality": "Kvalitet",
+    "uploadPhoto": "Ladda upp foto",
+    "exportLabel": "Exportera {format}",
+    "sendToAi": "Fortsätt med AI-promptretusch",
+    "sampleFrames": "Exempelbilder:",
+    "samples": {
+      "portrait": "Studioporträtt",
+      "product": "Espressoprodukt",
+      "architecture": "Betongarkitektur"
+    },
+    "splitCurtain": "Delningsridå",
+    "viewingOriginal": "Visar original",
+    "holdOriginal": "Håll för original",
+    "originalBadge": "Original",
+    "gradedBadge": "Graderad",
+    "footerNote": "Icke-destruktivt mörkrum i webbläsaren med livehistogram, delningsridå, beskärning och export i flera format — helt utan molnuppladdning."
+  }
+}

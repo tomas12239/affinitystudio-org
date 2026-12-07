@@ -5,13 +5,19 @@ import { AppContextProvider } from "@/contexts/app";
 import {
   Plus_Jakarta_Sans as FontSans,
   Fraunces as FontSerif,
+  Noto_Sans_Arabic as FontArabic,
 } from "next/font/google";
 import { Metadata } from "next";
 import { NextAuthSessionProvider } from "@/auth/session";
 import { NextIntlClientProvider } from "next-intl";
 import { ThemeProvider } from "@/providers/theme";
 import { cn } from "@/lib/utils";
-import { locales, localeNames } from "@/i18n/locale";
+import {
+  isRtlLocale,
+  locales,
+  localeNames,
+  normalizeLocale,
+} from "@/i18n/locale";
 import Script from "next/script";
 import { BASE_URL, SITE_EMAIL, SITE_NAME } from "@/lib/seo";
 import ClientLayout from "@/components/layout/client-layout";
@@ -29,6 +35,13 @@ const fontSerif = FontSerif({
   weight: ["600", "700"],
   style: ["normal", "italic"],
   variable: "--font-serif",
+  display: "swap",
+});
+
+const fontArabic = FontArabic({
+  subsets: ["arabic"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-arabic",
   display: "swap",
 });
 
@@ -182,10 +195,13 @@ export default async function RootLayout({
     availableLanguage: locales.map((lang) => localeNames[lang] || lang),
   };
 
+  const safeLocale = normalizeLocale(locale);
+  const dir = isRtlLocale(safeLocale) ? "rtl" : "ltr";
+
   return (
     <html
-      lang={locale}
-      dir="ltr"
+      lang={safeLocale}
+      dir={dir}
       className="dark"
       data-site-surface="dark"
       data-site-theme="affinity-obsidian"
@@ -219,6 +235,7 @@ export default async function RootLayout({
           "min-h-screen bg-[#050505] font-sans text-[#f5f2eb] antialiased selection:bg-[#a7f175] selection:text-[#0b0d0a]",
           fontSans.variable,
           fontSerif.variable,
+          fontArabic.variable,
         )}
       >
         <NextIntlClientProvider messages={messages}>

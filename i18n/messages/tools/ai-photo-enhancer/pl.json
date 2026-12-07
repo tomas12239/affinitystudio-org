@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "Ulepszanie Zdjęć AI Online — Światło, Kolor i Retusz | AffinityStudio",
+    "description": "Ulepszanie zdjęć online z AI: korekta balansu bieli, rozjaśnianie cieni na portretach i studyjne oświetlenie promptem prosto w przeglądarce AffinityStudio."
+  },
+  "hero": {
+    "badge": "Ciemnia Światła i Koloru AI",
+    "h1": "Affinity Studio — Ulepszanie Zdjęć AI Online",
+    "subtitle": "Rozjaśniaj niedoświetlone cienie na portretach, usuwaj żółte zafarby ze sztucznego oświetlenia i zamieniaj płaskie pochmurne kadry w wyraziste zdjęcia studyjne w przeglądarce."
+  },
+  "beforeAfter": {
+    "eyebrow": "Realne efekty korekty światła i barw",
+    "title": "Zobacz efekty ulepszania zdjęć AI przed i po w Affinity Studio",
+    "subtitle": "Przesuń suwak na każdej parze zdjęć, aby ocenić naturalne doświetlenie portretu, korektę balansu bieli oraz wieczorną kolorystykę architektury.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Doświetlanie portretów",
+        "beforeLabel": "Ciemny surowy kadr",
+        "afterLabel": "Ulepszone w studiu",
+        "title": "Rozjaśnianie cieni w ciemnym portrecie miękkim światłem z okna",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Rozjaśnia płaskie pochmurne cienie ciepłym kierunkowym światłem z okna studyjnego, zachowując rysy twarzy, spojrzenie i fakturę kaszmiru."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "Korekta balansu bieli",
+        "beforeLabel": "Żółty zafarb żarówek",
+        "afterLabel": "Światło dzienne",
+        "title": "Korekta balansu bieli z kawiarnianego światła na czysty dzień",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Usuwa ciężki żółto-bursztynowy zafarb sztucznego oświetlenia, przywracając czystą biel ceramiki i apetyczną złocistą barwę wypieków."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Klimat i kontrast",
+        "beforeLabel": "Pochmurna mgiełka",
+        "afterLabel": "Złoty zmierzch",
+        "title": "Od pochmurnej willi nad morzem do wyrazistego zmierzchu",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Usuwa wyblakłą szarą mgiełkę, pogłębiając cienie, rozświetlając ciepłe wnętrza za szybą i podkreślając rysunek architektonicznego betonu."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Dla kogo jest to narzędzie",
+    "title": "Kto korzysta z ulepszania zdjęć AI online w Affinity Studio",
+    "subtitle": "Stworzone dla twórców i zespołów potrzebujących realistycznego ratowania światła i czystej korekty barw — nigdy krzykliwych filtrów auto-HDR.",
+    "personas": [
+      {
+        "badge": "Portrety",
+        "title": "Fotografowie eventowi i portretowi",
+        "description": "Fotografowie ratujący ciemne sale, pochmurne portrety przy oknie i mieszane oświetlenie z pełnym poszanowaniem naturalnego odcienia skóry oraz mimiki.",
+        "outcome": "Wyrównuje kierunkowe światło główne bez utraty tożsamości twarzy"
+      },
+      {
+        "badge": "Gastronomia",
+        "title": "Restauracje, kawiarnie i marki kulinarne",
+        "description": "Styliści jedzenia i działy marketingu usuwający ostry żółty zafarb żarówek lub zielone świetlówki ze zdjęć do menu i mediów społecznościowych.",
+        "outcome": "Przywraca apetyczny dzienny balans bieli jednym poleceniem"
+      },
+      {
+        "badge": "Architektura",
+        "title": "Biura nieruchomości i pracownie architektoniczne",
+        "description": "Specjaliści zamieniający ponure ujęcia budynków w pochmurny dzień w wyraziste kadry o zmierzchu z ciepłym światłem w oknach.",
+        "outcome": "Zmienia szarą pogodę w ujęcia jak z magazynu architektonicznego"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Twórcy marek i zespoły contentowe",
+        "description": "Założyciele marek robiący telefonem portrety zza kulis i zdjęcia stołu w pracowni, którzy potrzebują spójnej kolorystyki całej kampanii.",
+        "outcome": "Dopasowuje szybkie zdjęcia z telefonu do jakości edytorskiej"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Jak poprawić światło i kolory na zdjęciu w trzech krokach",
+    "items": [
+      {
+        "number": "01",
+        "title": "Wgraj zdjęcie do ulepszenia",
+        "description": "Upuść niedoświetlony portret, ciemne zdjęcie ze sklepu lub zamglony plener do edytora promptowego Affinity Studio powyżej."
+      },
+      {
+        "number": "02",
+        "title": "Wybierz gotowy preset lub wpisz własne polecenie",
+        "description": "Opisz kierunek światła, balans bieli, głębię ostrości lub charakter powierzchni — precyzyjne wskazówki najwierniej chronią obiekt."
+      },
+      {
+        "number": "03",
+        "title": "Wygeneruj, porównaj i pobierz gotowe zdjęcie",
+        "description": "Porównaj ulepszone zdjęcie obok oryginału w pełnej jakości i pobierz gotowy plik w wysokiej rozdzielczości."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Dlaczego Affinity Studio",
+    "title": "Dlaczego warto ulepszać zdjęcia online w Affinity Studio",
+    "intro": "Zwykłe przyciski auto-poprawy bezmyślnie podbijają nasycenie i kontrast na całym obrazie, przepalając niebo i zamieniając skórę w pomarańcz. Affinity Studio rozumie oświetlenie sceny kontekstowo.",
+    "items": [
+      {
+        "title": "Celowane doświetlanie zamiast sztucznego HDR",
+        "description": "Osobno rozjaśnia zacienione obiekty i usuwa zamglenie, nie niszcząc głębokich czerni ani nie przepalając jasnych okien."
+      },
+      {
+        "title": "Prawdziwa korekta balansu bieli",
+        "description": "Usuwa mętny żółty lub zielonkawy zafarb z wnętrz, zachowując naturalne ciepłe refleksy na jedzeniu, drewnie i skórze."
+      },
+      {
+        "title": "Kierowanie obróbką w naturalnym języku",
+        "description": "Poproś o miękkie światło boczne z okna, ciepły blask w oknach o zmierzchu albo czysty kontrast studyjny zamiast kręcenia dwudziestoma krzywymi."
+      },
+      {
+        "title": "Wiele modeli AI i ręczny Pixel Lab pod ręką",
+        "description": "Przełączaj modele obrazu AI albo przeskocz do lokalnych suwaków Pixel Lab, gdy chcesz samemu ustawić ekspozycję i kadr."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Ulepszanie zdjęć AI promptem a zwykłe gotowe filtry",
+    "leftTitle": "Ulepszanie zdjęć AI AffinityStudio",
+    "leftPoints": [
+      "Niezależnie koryguje pierwszy plan oraz tło sceny",
+      "Rozumie konkretne polecenia jak „zmiękcz odblask z okna” czy „usuń żółty zafarb”",
+      "Zachowuje naturalne cienie i głębię obiektywu",
+      "Daje wybór kilku modeli AI w jednej pracowni"
+    ],
+    "rightTitle": "Zwykłe automatyczne filtry jednym kliknięciem",
+    "rightPoints": [
+      "Nakładają identyczną krzywą na cały kadr, przepalając niebo lub przesycając twarze",
+      "Nie naprawią kierunkowego blasku, słabego światła w pokoju ani nierównych cieni",
+      "Sprawiają, że wszystkie zdjęcia wyglądają sztucznie i przeostrzone",
+      "Brak semantycznej kontroli nad kierunkiem oświetlenia"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opinie użytkowników",
+    "title": "Co twórcy mówią o ulepszaniu zdjęć AI w Affinity Studio",
+    "subtitle": "Prawdziwe relacje fotografów portretowych, działów gastronomii i pracowni architektonicznych.",
+    "items": [
+      {
+        "quote": "Sesja nadmorskiej willi w pochmurny dzień wyszła prosto z aparatu zupełnie płasko. Jedno przejście na złoty zmierzch zapaliło światło w szybach i oszczędziło nam ponowny lot na miejsce.",
+        "author": "Claire Henderson",
+        "role": "Dyrektorka marketingu architektonicznego",
+        "workflow": "Korekta z pochmurnego dnia na zmierzch"
+      },
+      {
+        "quote": "Żarówki w kawiarni zawsze nadawały naszej ceramice brzydki żółty odcień. Neutralizacja balansu bieli przy zachowaniu złocistego rogalika zajęła niecałą minutę.",
+        "author": "Mateo Alvarez",
+        "role": "Dyrektor kreatywny, Roast & Crumb",
+        "workflow": "Balans bieli w fotografii kulinarnej"
+      },
+      {
+        "quote": "Gdy dopiszesz w prompcie, aby zachować rysy twarzy bez zmian i tylko podnieść boczne światło z okna, portret wygląda jak ze studyjnej lampy błyskowej.",
+        "author": "Priya Nair",
+        "role": "Fotografka biznesowa i portretowa",
+        "workflow": "Naturalne doświetlanie portretów"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Wskazówka promptowa do realistycznego retuszu zdjęć",
+    "body": "Zawsze wskaż w prompcie, co ma pozostać bez zmian — na przykład: „Zachowaj identyczne rysy twarzy, pozę i sweter; rozjaśnij ciemne cienie ciepłym kierunkowym światłem z okna i ustaw czysty neutralny balans bieli”."
+  },
+  "limits": {
+    "title": "Uczciwe ograniczenia, o których warto pamiętać",
+    "points": [
+      "Ulepszanie AI w chmurze zużywa kredyty konta za każde wywołanie; jeśli potrzebujesz tylko ręcznych suwaków jasności, kontrastu czy kadrowania, skorzystaj z darmowego Pixel Lab na stronie głównej.",
+      "W przypadku zdjęć dokumentalnych i reporterskich wymagających ścisłej niezmienności obrazu ogranicz się do podstawowej ręcznej korekty ekspozycji."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Czym ulepszanie zdjęć AI różni się od Pixel Lab?",
+      "answer": "Pixel Lab działa lokalnie na Twoim urządzeniu jako zestaw błyskawicznych suwaków (ekspozycja, kontrast, temperatura, nasycenie, kadrowanie). Narzędzie do ulepszania zdjęć AI korzysta z modeli generatywnych do przebudowy światła, usuwania zafarbów i odzyskiwania detali na podstawie opisu."
+    },
+    {
+      "question": "Czy mogę wybrać, który model AI przetworzy moje zdjęcie?",
+      "answer": "Tak. Przełącznik modeli na pasku narzędzi pracowni pozwala wybierać spośród obsługiwanych modeli edycji obrazów."
+    },
+    {
+      "question": "Czy ulepszanie zdjęć działa zarówno na portretach, jak i zdjęciach produktowych?",
+      "answer": "Tak. Możesz przesłać portrety studyjne, zdjęcia produktów, wnętrza architektoniczne lub fotografie z podróży w formacie JPG, PNG albo WebP."
+    },
+    {
+      "question": "Jak sprawić, żeby AI nie zmieniło rysów twarzy podczas poprawy światła?",
+      "answer": "Napisz wyraźnie w prompcie, aby zachować strukturę twarzy, wyraz oczu oraz ubranie bez zmian, korygując jedynie oświetlenie, ekspozycję, balans bieli lub czystość tła."
+    }
+  ]
+}

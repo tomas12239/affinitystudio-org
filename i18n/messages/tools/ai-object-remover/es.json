@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Eliminar Objetos y Marcas de Agua de Fotos IA | AffinityStudio",
+    "description": "Elimina cables, turistas, personas, manchas y objetos molestos de una foto con IA online. Borrador inteligente en tu navegador que conserva la textura y la luz real."
+  },
+  "hero": {
+    "badge": "Relleno contextual IA",
+    "h1": "Eliminar Objetos de una Foto IA con Affinity Studio",
+    "subtitle": "Pasa el pincel sobre cables eléctricos, turistas de fondo, conos de tráfico, cargadores o desorden en interiores y reconstruye cielo, piedra, vetas de madera y sombras de forma natural."
+  },
+  "beforeAfter": {
+    "eyebrow": "Resultados reales de borrado",
+    "title": "Antes y después al eliminar objetos de una foto con IA en Affinity Studio",
+    "subtitle": "Desliza el control en cada foto para comprobar cómo el relleno contextual borra distracciones conservando la arquitectura, las sombras y las vetas de la madera.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Cables y postes",
+        "beforeLabel": "Con cables",
+        "afterLabel": "Borrado limpio",
+        "title": "Borrar cables eléctricos y postes del cielo",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Elimina cables negros enredados y postes sobre un cielo costero al atardecer dejando intactos todos los tejados de terracota y ventanas."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Personas y conos",
+        "beforeLabel": "Con distracciones",
+        "afterLabel": "Borrado limpio",
+        "title": "Borrar personas de fotos y conos de seguridad",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Quita transeúntes y conos naranjas de un patio soleado de piedra caliza manteniendo intactos los arcos de luz arquitectónica."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Interiores y mesas",
+        "beforeLabel": "Mesa con cables",
+        "afterLabel": "Borrado limpio",
+        "title": "Eliminar cables USB, cargadores y vasos desechables",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Despeja cables enredados, transformadores y vasos sobre una mesa de roble escandinavo reconstruyendo las vetas continuas de la madera."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Quién usa esta herramienta",
+    "title": "Quién usa Affinity Studio para eliminar objetos de fotos IA",
+    "subtitle": "Creado para fotógrafos, equipos inmobiliarios y creadores que quieren fotos limpias sin los borrones repetitivos del tampón de clonar.",
+    "personas": [
+      {
+        "badge": "Inmobiliaria",
+        "title": "Fotógrafos inmobiliarios y home staging",
+        "description": "Equipos de anuncios que limpian fotos inmobiliarias e interiores borrando cables de TV, papeleras, paneles de alarma y carteles temporales antes de publicar.",
+        "outcome": "Entrega estancias impecables sin repetir la sesión"
+      },
+      {
+        "badge": "Viajes y editorial",
+        "title": "Fotógrafos de viajes y arquitectura",
+        "description": "Fotógrafos en exteriores que borran cables aéreos, conos de obra y turistas que cruzan plazas y monumentos icónicos.",
+        "outcome": "Recupera líneas arquitectónicas puras y horizontes despejados"
+      },
+      {
+        "badge": "Comercial",
+        "title": "Estilistas de producto e interiorismo",
+        "description": "Equipos de fotografía lifestyle que borran patas de trípode, cinta adhesiva, marcas de café y envoltorios en tomas de catálogo.",
+        "outcome": "Reconstruye madera, mármol y lino con continuidad realista"
+      },
+      {
+        "badge": "Creadores",
+        "title": "Creadores de redes sociales y fotógrafos",
+        "description": "Usuarios que limpian motas de polvo, sellos de fecha o personas coladas en el fondo de fotografías propias.",
+        "outcome": "Convierte tomas casi perfectas en imágenes principales limpias"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Cómo eliminar objetos no deseados de una foto en tres pasos",
+    "items": [
+      {
+        "number": "01",
+        "title": "Carga tu foto en el lienzo de limpieza",
+        "description": "Arrastra cualquier imagen JPG, PNG o WebP a la herramienta superior y ajusta el grosor del pincel al tamaño del elemento."
+      },
+      {
+        "number": "02",
+        "title": "Pinta ligeramente por fuera del contorno",
+        "description": "Incluye la sombra proyectada y un pequeño margen alrededor del objeto para que la IA funda las superficies cercanas sin cortes."
+      },
+      {
+        "number": "03",
+        "title": "Ejecuta el relleno contextual y descarga",
+        "description": "Revisa la zona reconstruida con zoom, da una segunda pasada rápida en cruces complejos si hace falta y descarga tu PNG limpio."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Por qué elegir Affinity Studio",
+    "title": "Por qué elegir Affinity Studio para borrar objetos con IA",
+    "intro": "El tampón de clonar tradicional deja patrones repetidos muy evidentes en cielos, suelos de piedra o mesas de madera. Affinity Studio sintetiza píxeles nuevos coherentes con la perspectiva en tu navegador.",
+    "items": [
+      {
+        "title": "Cero patrones repetidos de clonación",
+        "description": "Reconstruye degradados de cielo, baldosas de piedra y vetas de madera orgánicas sin parches copiados."
+      },
+      {
+        "title": "Respeta la dirección de las sombras y la geometría",
+        "description": "Interpreta la luz ambiental para mantener fieles los arcos, reflejos de ventanas y aristas de muebles."
+      },
+      {
+        "title": "Conserva el 100% de nitidez fuera del trazo",
+        "description": "Solo se reconstruye la máscara pintada; tu sujeto principal, rostros y texturas finas permanecen intactos."
+      },
+      {
+        "title": "Limpieza rápida en varias pasadas sin instalar software",
+        "description": "Elimina cables diagonales finos o conos grandes en segundos desde cualquier navegador, sin programas pesados."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Borrado contextual IA frente al tampón de clonar manual",
+    "leftTitle": "Eliminar objetos IA AffinityStudio",
+    "leftPoints": [
+      "Genera textura irrepetible en muros, vegetación y cielos",
+      "Iguala automáticamente los degradados de brillo locales",
+      "Una sola pasada de pincel para cables, carteles y personas",
+      "Funciona directo en el navegador sin instalación"
+    ],
+    "rightTitle": "Tampón de clonar manual",
+    "rightPoints": [
+      "Suele dejar repeticiones visibles en cielos y hormigón",
+      "Obliga a muestrear varios puntos y ajustar dureza manualmente",
+      "Mucho más lento con sombras superpuestas y cables diagonales",
+      "Útil sobre todo para duplicar patrones geométricos exactos"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opiniones de usuarios",
+    "title": "Qué dicen los creadores sobre nuestra herramienta para eliminar objetos IA",
+    "subtitle": "Cómo fotógrafos inmobiliarios, de viajes y estilistas limpian sus fotos sin rastros de clonación.",
+    "items": [
+      {
+        "quote": "Cada calle histórica del sur de Europa tiene cables cruzando el atardecer. Una sola pasada borró el poste y los cables sin emborronar los tejados.",
+        "author": "Marco Bellini",
+        "role": "Fotógrafo de arquitectura y viajes",
+        "workflow": "Borrado de cables en exteriores"
+      },
+      {
+        "quote": "Fotografiamos treinta pisos amueblados al mes. Limpiar cables de televisión, regletas y etiquetas desde el navegador redujo a la mitad nuestra posproducción.",
+        "author": "Rachel Kim",
+        "role": "Editora jefa, Brightspace Listings",
+        "workflow": "Limpieza de interiores inmobiliarios"
+      },
+      {
+        "quote": "Un turista se cruzó justo bajo el arco soleado del patio en el momento exacto de la luz. Affinity Studio borró tanto a la persona como los conos naranjas sin dejar rastro.",
+        "author": "Tomasz Nowak",
+        "role": "Localizador editorial",
+        "workflow": "Borrado de turistas en patios"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Respeta los derechos de autor y licencias",
+    "body": "Elimina textos, fechas o marcas únicamente en fotografías propias o que tengas autorización expresa para editar. AffinityStudio prohíbe usar herramientas de limpieza para retirar marcas de agua de bancos de imágenes sin licencia."
+  },
+  "limits": {
+    "title": "Límites reales que conviene conocer",
+    "points": [
+      "Borrar un objeto enorme que tapa más del 40% de un rostro complejo o rótulos detallados suele requerir una edición guiada por prompt en el Editor de fotos IA principal.",
+      "Pinta siempre sobre la sombra que proyecta el objeto además del propio objeto para evitar sombras huérfanas."
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Por qué conviene pintar un poco por fuera del objeto que quiero eliminar?",
+      "answer": "Incluir un margen fino elimina halos de color y sombras proyectadas, dando al modelo contextual píxeles limpios alrededor para reconstruir la zona."
+    },
+    {
+      "question": "¿Puedo eliminar varios objetos molestos de la misma foto?",
+      "answer": "Sí. Puedes marcar varios elementos pequeños de una vez o realizar pasadas consecutivas para zonas superpuestas como cables cruzando un tejado."
+    },
+    {
+      "question": "¿Eliminar un objeto reduce la nitidez del resto de la foto?",
+      "answer": "No. Todos los píxeles fuera de la zona pintada permanecen sin modificar, conservando la nitidez original de tu fotografía."
+    },
+    {
+      "question": "¿Y si quiero sustituir un objeto por otro nuevo en lugar de borrarlo?",
+      "answer": "Usa el Editor de fotos IA online principal en la portada de Affinity Studio y describe el objeto de reemplazo con un prompt en lenguaje natural."
+    }
+  ]
+}

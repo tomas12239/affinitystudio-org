@@ -1,0 +1,33 @@
+{
+  "lastUpdated": "3 december 2026",
+  "atAGlanceLabel": "Kort överblick",
+  "relatedTitle": "Relaterade trygghets- och juridiska policyer",
+  "supportEmail": "support@affinitystudio.org",
+  "links": [
+    {
+      "href": "/privacy-policy/",
+      "label": "Integritetspolicy"
+    },
+    {
+      "href": "/terms-of-service/",
+      "label": "Användarvillkor"
+    },
+    {
+      "href": "/refund-policy/",
+      "label": "Återbetalningspolicy"
+    },
+    {
+      "href": "/cookie-policy/",
+      "label": "Cookiepolicy"
+    },
+    {
+      "href": "/contact/",
+      "label": "Kontakta support"
+    }
+  ],
+  "lastUpdatedLabel": "Senast uppdaterad:",
+  "needClarification": "Behöver du ett förtydligande? Skriv direkt till vårt supportteam.",
+  "breadcrumbHome": "Hem",
+  "breadcrumbBrand": "Affinity Studio",
+  "visualSummarySuffix": "Visuell sammanfattning från AffinityStudio"
+}

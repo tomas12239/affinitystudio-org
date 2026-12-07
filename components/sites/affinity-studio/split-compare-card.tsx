@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import { ArrowRight, MoveHorizontal } from "lucide-react";
+import { localizePath } from "@/i18n/locale";
 
 export type BeforeAfterItem = {
   id: string;
@@ -18,15 +20,21 @@ export type BeforeAfterItem = {
 };
 
 export default function SplitCompareCard({ item }: { item: BeforeAfterItem }) {
+  const locale = useLocale();
+  const t = useTranslations("affinityHome");
   const [split, setSplit] = useState(50);
 
   return (
     <article className="flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-[#161513] transition hover:border-[#a7f175]/35">
-      <div className="relative aspect-[16/10] w-full select-none overflow-hidden bg-[#0a0a09]">
+      {/* Keep interactive wipe math strictly LTR even on RTL pages */}
+      <div
+        dir="ltr"
+        className="relative aspect-[16/10] w-full select-none overflow-hidden bg-[#0a0a09]"
+      >
         {/* After (full) */}
         <img
           src={item.afterImage}
-          alt={`${item.title} after editing`}
+          alt={`${item.title} ${item.afterLabel || t("afterLabel")}`}
           width={1280}
           height={720}
           className="absolute inset-0 h-full w-full object-cover"
@@ -39,7 +47,7 @@ export default function SplitCompareCard({ item }: { item: BeforeAfterItem }) {
         >
           <img
             src={item.beforeImage}
-            alt={`${item.title} before editing`}
+            alt={`${item.title} ${item.beforeLabel || t("beforeLabel")}`}
             width={1280}
             height={720}
             className="h-full w-full object-cover"
@@ -59,10 +67,10 @@ export default function SplitCompareCard({ item }: { item: BeforeAfterItem }) {
 
         {/* Labels */}
         <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-black/75 px-2.5 py-0.5 text-[11px] font-semibold text-[#e5e0d8] backdrop-blur-xs">
-          {item.beforeLabel || "Before"}
+          {item.beforeLabel || t("beforeLabel")}
         </span>
         <span className="pointer-events-none absolute right-3 top-3 rounded-full bg-[#a7f175] px-2.5 py-0.5 text-[11px] font-bold text-[#0a0d08]">
-          {item.afterLabel || "After"}
+          {item.afterLabel || t("afterLabel")}
         </span>
 
         {/* Accessible range slider overlay */}
@@ -72,7 +80,7 @@ export default function SplitCompareCard({ item }: { item: BeforeAfterItem }) {
           max={95}
           value={split}
           onChange={(e) => setSplit(Number(e.target.value))}
-          aria-label={`Compare before and after for ${item.title}`}
+          aria-label={`${item.title} (${item.beforeLabel || t("beforeLabel")} / ${item.afterLabel || t("afterLabel")})`}
           className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0"
         />
       </div>
@@ -94,11 +102,14 @@ export default function SplitCompareCard({ item }: { item: BeforeAfterItem }) {
         {item.href && (
           <div className="mt-4 pt-2">
             <Link
-              href={item.href}
+              href={localizePath(locale, item.href)}
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#a7f175] transition hover:text-[#cef9ad]"
             >
-              <span>{item.ctaLabel || "Open tool"}</span>
-              <ArrowRight className="size-4" aria-hidden="true" />
+              <span>{item.ctaLabel || t("openTool")}</span>
+              <ArrowRight
+                className="size-4 rtl:rotate-180"
+                aria-hidden="true"
+              />
             </Link>
           </div>
         )}

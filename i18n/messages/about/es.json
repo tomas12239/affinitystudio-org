@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Acerca de Affinity Studio — Editor de Fotos IA Online",
+    "description": "Descubre cómo AffinityStudio construye un editor de fotos IA online rápido e independiente: nuestra arquitectura, límites de privacidad y aviso de no afiliación."
+  },
+  "hero": {
+    "badge": "Acerca de AffinityStudio",
+    "h1": "Un cuarto oscuro web independiente creado para trabajo fotográfico real",
+    "subtitle": "AffinityStudio (affinitystudio.org) reúne retoque IA por prompt, gradación de píxeles en local, quitar fondo en PNG transparente y mejora de calidad 4K en una sola pestaña."
+  },
+  "glance": [
+    {
+      "label": "Plataforma",
+      "value": "Aplicación web 100% en navegador (sin instalar software)"
+    },
+    {
+      "label": "Arquitectura",
+      "value": "Lienzo HTML5 local + IA multimodelo en la nube"
+    },
+    {
+      "label": "Independencia",
+      "value": "Sin afiliación con Serif (Europe) Ltd. ni Canva Pty Ltd."
+    },
+    {
+      "label": "Soporte",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué creamos AffinityStudio",
+      "paragraphs": [
+        "La mayoría de tareas cotidianas de producción fotográfica —quitar el fondo de una foto de producto, rescatar un retrato oscuro, ampliar un recorte para un banner o ajustar el contraste antes de publicar— no justifican abrir una suite de escritorio de varios gigabytes.",
+        "AffinityStudio apuesta por flujos web directos y cuidados. Cada pantalla emplea una interfaz oscura neutra estilo cuarto oscuro para que percibas colores y tonos con fidelidad mientras todas las herramientas están a un clic."
+      ]
+    },
+    {
+      "heading": "Qué se ejecuta en local y qué corre en la nube",
+      "paragraphs": [
+        "Los ajustes de Pixel Lab (exposición, contraste, saturación, calidez, viñeta, nitidez y recorte) se procesan directamente en el lienzo de tu navegador con respuesta inmediata y sin consumir créditos de cuenta.",
+        "El retoque generativo complejo, la reiluminación guiada por prompt y la superresolución 4K se ejecutan en modelos de imagen en la nube sobre HTTPS cifrado, con estricto aislamiento por cuenta y contabilidad clara de créditos."
+      ]
+    },
+    {
+      "heading": "Servicio independiente y aviso de marcas",
+      "paragraphs": [
+        "AffinityStudio (https://www.affinitystudio.org) es un editor de fotos IA online operado de forma independiente. No estamos afiliados, respaldados, autorizados ni patrocinados por Serif (Europe) Ltd. ni por Canva Pty Ltd., y no alojamos, distribuimos ni modificamos software de escritorio de Affinity.",
+        "Cualquier referencia a suites creativas de escritorio en nuestras tablas comparativas es estrictamente descriptiva para ayudar a cada creador a elegir entre edición RGB en navegador o flujos CMYK de imprenta."
+      ]
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Inicio",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Acerca de",
+    "heroImageAlt": "Arquitectura independiente del cuarto oscuro web de Affinity Studio",
+    "atAGlance": "En resumen",
+    "ctaTitle": "¿Listo para probar la mesa de trabajo en tu navegador?",
+    "ctaSubtitle": "Abre Pixel Lab o lanza un retoque por prompt sin instalar nada.",
+    "ctaButton": "Abrir Affinity Studio"
+  }
+}

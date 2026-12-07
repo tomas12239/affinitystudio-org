@@ -1,0 +1,194 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "KI Hintergrund entfernen & Bild freistellen online — AffinityStudio",
+    "description": "Porträts, feine Haare und Produktfotos mit KI online freistellen. AffinityStudio entfernt Hintergründe direkt im Browser als transparentes PNG ohne Download."
+  },
+  "hero": {
+    "badge": "Alpha-Matting-Studio",
+    "h1": "Affinity Studio — KI Hintergrund entfernen & Bild freistellen",
+    "subtitle": "Stellen Sie Porträts, lockiges Haar, Glasware und Produktfotos in einem Durchgang sauber frei und exportieren Sie transparente PNG-Dateien direkt im Browser."
+  },
+  "beforeAfter": {
+    "eyebrow": "Echte Freistell-Ergebnisse",
+    "title": "Vorher & Nachher: Bilder freistellen mit Affinity Studio KI",
+    "subtitle": "Ziehen Sie den Regler bei jedem Beispiel, um die präzise Alpha-Transparenz an Schuhen, lockigem Porträthaar und reflektierendem Glas zu prüfen.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "E-Commerce & Schuhe",
+        "beforeLabel": "Werkstatt-Szene",
+        "afterLabel": "Transparentes PNG",
+        "title": "Unruhige Werkbank zum klaren Produkt-Freisteller",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Entfernt Werkzeuge, Regale und Ziegelwand sauber entlang von Strick-Mesh und Gummisohlen, sodass der Sneaker direkt auf jedes Shop-Banner passt."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Haare & Porträt-Matting",
+        "beforeLabel": "Straßencafé",
+        "afterLabel": "Transparentes PNG",
+        "title": "Lockiges Haar sauber vor unruhigem Bokeh freistellen",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Erhält feine Locken im Gegenlicht und Wollrevers-Kanten, während belebte Straßenhintergründe rückstandslos verschwinden."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Glas & Kosmetik",
+        "beforeLabel": "Schminktisch",
+        "afterLabel": "Transparentes PNG",
+        "title": "Facettierten Parfümflakon präzise freistellen",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "Trennt klare Glaskanten und gebürstete Messingkappen in Sekunden von Spiegeln, Handtüchern und Kosmetiktiegeln."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Für wen dieses Tool gedacht ist",
+    "title": "Wer mit Affinity Studio Hintergründe per KI entfernt",
+    "subtitle": "Entwickelt für Teams und Kreative, die täglich saubere Produkt- und Porträt-Freisteller brauchen – ohne 15 Minuten manuelles Pfad-Nachzeichnen pro Bild.",
+    "personas": [
+      {
+        "badge": "E-Commerce",
+        "title": "Shopify-, Amazon- & Etsy-Händler",
+        "description": "Shop-Betreiber und Katalog-Teams, die neue Artikel direkt am Tisch fotografieren und sofort marktplatzkonforme Produkt-Freisteller benötigen.",
+        "outcome": "Erstellt einheitliche weiße oder gebrandete Produktgalerien in Minuten"
+      },
+      {
+        "badge": "Fotografie",
+        "title": "Business- & Porträtfotografen",
+        "description": "Studio- und On-Location-Fotografen, die Mitarbeiterporträts aus verschiedenen Büros auf einen einheitlichen Hintergrundton bringen.",
+        "outcome": "Bewahrt feine Haarsträhnen ohne ausgefranste weiße Ränder"
+      },
+      {
+        "badge": "Design",
+        "title": "Marken- & Social-Media-Designer",
+        "description": "Kreative für YouTube-Thumbnails, Werbebanner, Lookbooks und Pitch-Decks, die sofort transparente PNG-Motive brauchen.",
+        "outcome": "Fügt saubere Alpha-Assets direkt in Figma oder Präsentationen ein"
+      },
+      {
+        "badge": "Resale & Handel",
+        "title": "Sneaker-, Mode- & Vintage-Verkäufer",
+        "description": "Unabhängige Händler, die Schuhe, Taschen und Sammlerstücke zu Hause fotografieren – ohne festes Fotostudio mit Hohlkehle.",
+        "outcome": "Verwandelt schnelle Raumfotos in saubere Katalogbilder"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Bildhintergrund in drei Schritten per KI entfernen",
+    "items": [
+      {
+        "number": "01",
+        "title": "JPG-, PNG- oder WebP-Foto hochladen",
+        "description": "Ziehen Sie ein Produktfoto, Porträt oder Motiv in den Arbeitsbereich oben. Klarer Lichtkontrast an den Konturen sorgt für die präziseste Alpha-Maske."
+      },
+      {
+        "number": "02",
+        "title": "Haare, Glas und Produktkanten prüfen",
+        "description": "Unsere Browser-Matting-Pipeline trennt Vordergrundmotive von komplexen Innenräumen oder Studios und behält natürliche Kantenweichheit bei."
+      },
+      {
+        "number": "03",
+        "title": "Transparentes PNG laden oder Szene tauschen",
+        "description": "Speichern Sie ein echtes Alpha-PNG für Onlineshops und Layouts oder wechseln Sie ins Affinity Studio, um per Prompt einen neuen Studio-Hintergrund zu gestalten."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Warum Affinity Studio wählen",
+    "title": "Warum Affinity Studio zum Online-Freistellen überzeugt",
+    "intro": "Einfache Ein-Klick-Tools schneiden feine Haare ab oder hinterlassen gezackte weiße Säume um dunkle Kleidung. Affinity Studio verbindet präzises Alpha-Matting mit einem sofortigen Browser-Workflow.",
+    "items": [
+      {
+        "title": "Echte Alpha-Übergänge bei Haaren und Stoffen",
+        "description": "Weiche Kantenverläufe erhalten Locken, Pelzkragen und gewebte Textilien statt harter Treppenkanten."
+      },
+      {
+        "title": "Transparente Exporte ohne Wasserzeichen",
+        "description": "Laden Sie saubere PNG-Freisteller direkt für Onlineshops, bezahlte Anzeigen und Kundenpräsentationen herunter."
+      },
+      {
+        "title": "Direkter Übergang zur KI-Szenengestaltung",
+        "description": "Arbeiten Sie im selben Browser-Tab weiter, wenn Sie freigestellte Sneaker oder Flakons auf Stein, Leinen oder ins Studiolicht setzen möchten."
+      },
+      {
+        "title": "Ohne Desktop-Plugins oder GPU-Installation",
+        "description": "Läuft flüssig in Chrome, Safari, Firefox und Edge auf jedem Laptop – ohne mehrgigabytegroße Desktop-Programme zu installieren."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Automatisches KI-Freistellen im Browser vs. manuelles Pfad-Maskieren",
+    "leftTitle": "AffinityStudio Browser-Freisteller",
+    "leftPoints": [
+      "Erzeugt in Sekunden ein transparentes PNG mit sauberem Alpha-Kanal",
+      "Meistert feine Haarsträhnen und weiche Stoffübergänge zuverlässig",
+      "Kein Software-Download und keine lokale Grafikkarten-Einrichtung nötig",
+      "Sofortiger Wechsel zum KI-Hintergrundaustausch im selben Studio"
+    ],
+    "rightTitle": "Manuelles Pfad-Freistellen am Desktop",
+    "rightPoints": [
+      "Erfordert 5–20 Minuten präzises Nachzeichnen mit dem Zeichenstift pro Bild",
+      "Unverzichtbar, wenn exakte Vektor-Beschneidungspfade für den Offsetdruck vorgeschrieben sind",
+      "Benötigt lokale Kreativ-Lizenz und leistungsfähige Workstation",
+      "Sinnvoll vor allem für spezialisierte Verpackungsdruck-Aufträge"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Nutzerstimmen",
+    "title": "Das sagen Kreative zum KI Hintergrund-Entferner",
+    "subtitle": "Echte Erfahrungen von E-Commerce-Teams, Porträt-Retuscheuren und Markendesignern im täglichen Browser-Workflow.",
+    "items": [
+      {
+        "quote": "Wir haben vierzig neue Schuhmodelle direkt auf der Werkbank fotografiert und hatten vor dem Mittagessen alle transparenten PNGs für Shopify fertig. Die Sohlenkanten blieben gestochen scharf.",
+        "author": "Hannah Lindqvist",
+        "role": "Gründerin, Nordic Sole Studio",
+        "workflow": "E-Commerce Schuh-Freisteller"
+      },
+      {
+        "quote": "Bei lockigem Haar versagen die meisten Online-Freisteller. Affinity Studio hat die Gegenlicht-Locken erhalten, sodass ich unser Remote-Team einheitlich vor Anthrazit setzen konnte.",
+        "author": "Devon Brooks",
+        "role": "Markenfotograf",
+        "workflow": "Einheitliche Team-Porträts"
+      },
+      {
+        "quote": "Auf Reisen erstelle ich Kampagnen-Decks auf einem Chromebook. Glasflakons sauber ohne Desktop-Suite freizustellen hat mir beim Launch-Briefing zwei Stunden gespart.",
+        "author": "Camila Ortega",
+        "role": "Senior Visual Designer",
+        "workflow": "Kampagnen-Präsentationen"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Praxistipp für transparentes Glas und Reflexionen",
+    "body": "Klarglas und dünner Rauch lassen die Hintergrundfarbe durch das Material scheinen. Fotografieren Sie stark reflektierendes Glas am besten vor neutralem Grau, stellen Sie hier die Silhouette frei und verfeinern Sie Lichtreflexe anschließend im KI Foto-Verbesserer."
+  },
+  "limits": {
+    "title": "Ehrliche Grenzen im Überblick",
+    "points": [
+      "Der Export erfolgt als transparentes RGB-PNG; Vektor-SVG-Pfade und CMYK-TIFF-Beschneidungspfade werden nicht ausgegeben.",
+      "Sehr kleine Bilder (< 300 px Breite) mit starker Bewegungsunschärfe können weiche Ränder zeigen – für knackige Kanten vorab hochskalieren."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Bleibt die Transparenz beim KI Hintergrund-Entferner von Affinity Studio erhalten?",
+      "answer": "Ja. Entfernte Bereiche werden mit echtem Alpha-Transparenzkanal im PNG-Format gespeichert, sodass Sie das Motiv auf jeder beliebigen Farbe oder Layoutfläche platzieren können."
+    },
+    {
+      "question": "Kann ich den entfernten Hintergrund durch eine eigene Studioszene ersetzen?",
+      "answer": "Ja. Wechseln Sie auf der Startseite in die KI-Bildbearbeitung, laden Sie Ihr Motiv hoch und beschreiben Sie genau die gewünschte Oberfläche und Studio-Ausleuchtung."
+    },
+    {
+      "question": "Wird bei transparenten Freistellern ein Wasserzeichen eingefügt?",
+      "answer": "Nein. Standard-Exporte aus dem Browser-Freisteller enthalten kein Branding-Wasserzeichen."
+    },
+    {
+      "question": "Welche Bildgrößen liefern die saubersten Freistell-Kanten?",
+      "answer": "Fotos zwischen 800 px und 4000 px an der längsten Seite im JPG-, PNG- oder WebP-Format erzielen die präzisesten Haar- und Produktkonturen."
+    }
+  ]
+}

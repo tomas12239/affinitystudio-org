@@ -1,0 +1,33 @@
+{
+  "lastUpdated": "3 Aralık 2026",
+  "atAGlanceLabel": "Bir Bakışta",
+  "relatedTitle": "İlgili Güven ve Yasal Politikalar",
+  "supportEmail": "support@affinitystudio.org",
+  "links": [
+    {
+      "href": "/privacy-policy/",
+      "label": "Gizlilik Politikası"
+    },
+    {
+      "href": "/terms-of-service/",
+      "label": "Kullanım Koşulları"
+    },
+    {
+      "href": "/refund-policy/",
+      "label": "İade Politikası"
+    },
+    {
+      "href": "/cookie-policy/",
+      "label": "Çerez Politikası"
+    },
+    {
+      "href": "/contact/",
+      "label": "Destek İletişim"
+    }
+  ],
+  "lastUpdatedLabel": "Son Güncelleme:",
+  "needClarification": "Açıklamaya mı ihtiyacınız var? Destek ekibimize doğrudan yazın.",
+  "breadcrumbHome": "Ana Sayfa",
+  "breadcrumbBrand": "Affinity Studio",
+  "visualSummarySuffix": "AffinityStudio görsel özeti"
+}

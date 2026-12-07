@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Affinity Studio 料金プラン — 無料スタート＆Proプラン",
+    "description": "Affinity Studioの無料ブラウザ写真編集ツール、月額・年額Proプラン、買い切りクレジットパックを比較。透明な料金体系でいつでも解約できます。"
+  },
+  "hero": {
+    "badge": "透明で分かりやすい料金体系",
+    "h1": "Affinity Studio オンラインAI写真編集のシンプルな料金プラン",
+    "subtitle": "まずは無料のブラウザPixel Labと初回クレジットでお試しください。編集点数が増えてきたタイミングで、月額・年額プランや有効期限なしの買い切りクレジットパックへ柔軟にアップグレードできます。"
+  },
+  "guarantees": [
+    {
+      "title": "事前に分かる明確なクレジット消費",
+      "description": "クラウドAI編集を実行する前に必要なクレジット数が毎回表示されるため、意図しない追加課金は一切発生しません。"
+    },
+    {
+      "title": "いつでもワンクリックで解約可能",
+      "description": "定期プランの変更や自動更新の停止は、アカウント内の「契約管理（My Subscription）」画面からいつでも手続きできます。"
+    },
+    {
+      "title": "透かしなし・商用利用OK",
+      "description": "有料プランおよびローカル書き出しの画像はロゴや透かしなしで保存でき、ECサイト・広告・クライアント案件にも安心して利用できます。"
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "ホーム",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "料金プラン",
+    "ledgerAriaLabel": "スタジオクレジット履歴の概要",
+    "ledgerImageAlt": "Affinity Studioの透明なクレジット管理と年額料金プランの概要",
+    "guaranteesAriaLabel": "料金・利用に関する安心保証"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "고객 지원 및 결제 문의 — Affinity Studio",
+    "description": "계정 로그인, 결제·환불 요청, 기술 오류 신고 및 개인정보 문의는 support@affinitystudio.org 로 AffinityStudio 지원팀에 연락해 주세요."
+  },
+  "hero": {
+    "badge": "전담 담당자 직접 응대",
+    "h1": "Affinity Studio 고객 지원 문의",
+    "subtitle": "계정, 크레딧, 결제 영수증 또는 사진 편집 결과에 궁금한 점이 있으신가요? 지원팀에 이메일을 보내주시면 영업일 기준 1일 이내에 답변해 드립니다."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "월요일–금요일, 09:00–18:00 UTC (영업일 기준 보통 24시간 이내 답변).",
+  "channels": [
+    {
+      "title": "결제, 크레딧 및 환불 요청",
+      "tag": "결제 우선 지원",
+      "description": "결제 영수증 발급, 구독 갱신 확인, 환불 자격 검토가 필요하시면 로그인한 계정 이메일, 주문 번호, 결제 일자를 함께 적어 보내주세요. 크레딧 원장을 즉시 확인해 드립니다.",
+      "actionHint": "제목 예시: 결제 / 주문번호 #<번호>"
+    },
+    {
+      "title": "기술 오류 및 생성 실패 신고",
+      "tag": "엔지니어링 지원",
+      "description": "이미지 업로드가 멈추거나 누끼 경계가 어색하게 처리되었거나 브라우저 오류가 발생했다면 사용 중인 브라우저(Chrome, Safari, Firefox, Edge), 대략적인 발생 시각(UTC), 이용하신 도구 URL을 함께 알려주세요.",
+      "actionHint": "제목 예시: 기술 문의 — <도구 이름>"
+    },
+    {
+      "title": "개인정보, 데이터 삭제 및 저작권 신고",
+      "tag": "신뢰 및 컴플라이언스",
+      "description": "계정 삭제, GDPR·CCPA에 따른 개인정보 열람·내보내기 요청 또는 호스팅 콘텐츠 관련 저작권/DMCA 신고는 대상 계정이나 파일을 명확히 기재해 support@affinitystudio.org 로 보내주시기 바랍니다.",
+      "actionHint": "제목 예시: 개인정보 요청 또는 법적 고지"
+    }
+  ],
+  "checklistTitle": "한 번의 회신으로 빠르게 해결하기 위한 필수 기재 항목",
+  "checklistItems": [
+    "AffinityStudio 로그인에 사용한 정확한 Google 계정 이메일 주소",
+    "문제가 발생한 페이지 또는 도구 이름(AI 사진 편집, 배경 제거, 개체 지우기, 4K 업스케일링, 요금제 등)",
+    "결제 문의 시: 결제 날짜, 플랜 또는 크레딧 팩 이름, ‘내 주문 내역’의 주문 ID",
+    "화면 표시·업로드 오류 시: 이미지 형식(JPG/PNG/WebP), 대략적인 파일 용량, 사용 기기(PC 또는 모바일)"
+  ],
+  "ui": {
+    "breadcrumbHome": "홈",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "문의하기",
+    "heroImageAlt": "Affinity Studio 전담 지원 채널 및 응답 기준 안내",
+    "channelsTitle": "문의 유형별 접수 안내",
+    "quickLinksTitle": "주요 정책 및 결제 바로가기",
+    "quickLinksBody": "7일 환불 자격 기준, 개인정보 삭제 절차 또는 구독 요금제 구성이 궁금하시면 문의 전에 아래 정책 페이지를 먼저 확인해 보세요.",
+    "pricingLink": "요금제 및 크레딧",
+    "refundLink": "환불 정책",
+    "privacyLink": "개인정보처리방침",
+    "termsLink": "이용약관"
+  }
+}

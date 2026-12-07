@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "AI Fotoforbedring Online — Forbedre Billedkvalitet, Lys & Farver | AffinityStudio",
+    "description": "Forbedre billedkvalitet, løft mørke skygger og korriger hvidbalance med AffinityStudio AI fotoforbedring online. Promptstyret billedredigering i browseren."
+  },
+  "hero": {
+    "badge": "Prompt- & tonemørkekammer",
+    "h1": "Affinity Studio — AI Fotoforbedring Online",
+    "subtitle": "Løft mørke undereksponerede skygger, fjern gult farvestik fra indendørs lamper, og forvandl disede overskyede fotos til skarpt redaktionelt lys direkte i browseren."
+  },
+  "beforeAfter": {
+    "eyebrow": "Ægte lys- og farveresultater",
+    "title": "Se ægte før- og efterresultater med Affinity Studio AI fotoforbedring",
+    "subtitle": "Træk skyderen på hvert par for at se naturlig portrætlyssætning, korrekt dagslyshvidbalance og stemningsfuld skumringsgradering af arkitektur.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Portrætlyssætning",
+        "beforeLabel": "Mørkt råfoto",
+        "afterLabel": "Studieforbedret",
+        "title": "Fra undereksponeret loftportræt til varmt hovedlys",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Løfter flade skygger fra en gråvejrsdag med varmt retningsbestemt vindueslys, mens ansigtstræk, øjne og kashmirstruktur forbliver autentiske."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "Hvidbalancekorrektion",
+        "beforeLabel": "Gult lampestik",
+        "afterLabel": "Dagslysgradering",
+        "title": "Fra grumset cafélampe til skarpt redaktionelt dagslys",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Fjerner kraftigt gulligt indendørs farvestik, så hvid keramik fremstår ren og sprøde gyldne croissanter træder frem med naturlig dybde."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Stemning & kontrast",
+        "beforeLabel": "Flad gråvejrsdis",
+        "afterLabel": "Skumringsforbedret",
+        "title": "Fra diset kystvilla til skarp gylden skumring",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Renser udvasket kystdis til dybe mørke skygger, varmt glødende vindueslys og knivskarpe arkitektoniske betonlinjer."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Hvem bruger dette værktøj",
+    "title": "Hvem bruger Affinity Studio AI fotoforbedring",
+    "subtitle": "Skabt til fotografer og teams, der vil forbedre billedkvalitet med realistisk lysgendannelse og ren farvegradering — aldrig overdrevne auto-HDR-filtre.",
+    "personas": [
+      {
+        "badge": "Portrætter",
+        "title": "Event- og redaktionelle portrætfotografer",
+        "description": "Fotografer der redder dunkle lokaler, gråvejrsportrætter ved vinduet og blandingslys, samtidig med at hudtoner og udtryk forbliver ægte.",
+        "outcome": "Afbalancerer hovedlys uden at miste ansigtets naturlige karakter"
+      },
+      {
+        "badge": "Gastronomi & café",
+        "title": "Restauranter, caféer og madbrands",
+        "description": "Madstylister og marketingteams, der retter hårdt gult glødelampelys eller grønt lysstofrør på menukort og opslag på sociale medier.",
+        "outcome": "Genskaber indbydende dagslyshvidbalance med én enkelt prompt"
+      },
+      {
+        "badge": "Arkitektur",
+        "title": "Ejendomsmæglere og tegnestuer",
+        "description": "Boligmarkedsførere der forvandler grå og flade facadefotos til indbydende skumringsbilleder i gylden time med varmt interiørlys.",
+        "outcome": "Gør kedelige gråvejrsdage til skumringsbilleder i magasinkvalitet"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Iværksættere og indholdsteams",
+        "description": "Grundlæggere der skyder portrætter og glimt fra værkstedet på telefonen og hurtigt vil opnå et sammenhængende visuelt udtryk.",
+        "outcome": "Løfter almindelige mobilfotos til poleret redaktionel standard"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Sådan forbedrer du lys og farver i dine billeder i tre trin",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload dit referencefoto",
+        "description": "Træk et undereksponeret portræt, et dunkelt produktfoto eller et diset udendørsbillede ind i Affinity Studios prompteditor ovenfor."
+      },
+      {
+        "number": "02",
+        "title": "Vælg en forudindstilling eller skriv præcis vejledning",
+        "description": "Beskriv ønsket lys, hvidbalance, dybdeskarphed eller overflade — hold instruktionen konkret for at bevare motivets troskab."
+      },
+      {
+        "number": "03",
+        "title": "Generér, sammenlign og download det rene resultat",
+        "description": "Sammenlign det forbedrede billede side om side med originalen, og hent den færdige højopløselige fil."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Derfor vælger brugere Affinity Studio",
+    "title": "Derfor skal du vælge Affinity Studio til AI fotoforbedring online",
+    "intro": "Almindelige autoforbedringsknapper skruer blindt op for farvemætning og kontrast, så himlen brænder ud og hud bliver orange. Affinity Studio forstår scenens lys semantisk.",
+    "items": [
+      {
+        "title": "Målrettet lyssætning — ikke kunstig HDR",
+        "description": "Løfter skyggede motiver og fjerner dis uafhængigt uden at ødelægge dybe skygger eller brænde lyse vinduer ud."
+      },
+      {
+        "title": "Korrekt neutral hvidbalance",
+        "description": "Fjerner grumset gult eller grønt lampestik og bevarer samtidig den naturlige varme i mad, træ og hudtoner."
+      },
+      {
+        "title": "Kreativ styring i almindeligt sprog",
+        "description": "Bed om blødt vindueskantlys, varm skumringsglød eller skarp studiekontrast uden at kæmpe med tyve forskellige kurver."
+      },
+      {
+        "title": "Fleksibel værktøjslinje med flere modeller",
+        "description": "Skift mellem forskellige AI-billedmodeller, eller gå ind i lokale Pixel Lab, når du vil finstyre eksponering og beskæring manuelt."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Promptstyret AI fotoforbedring vs. ét-klik-filtre",
+    "leftTitle": "AffinityStudio AI Fotoforbedring",
+    "leftPoints": [
+      "Justerer forgrundsmotiv og baggrund uafhængigt af hinanden",
+      "Forstår målrettede ønsker som 'dæmp vinduesgenskin' eller 'fjern gult farvestik'",
+      "Bevarer naturlige skygger og optisk dybdeskarphed",
+      "Understøtter flere AI-billedmodeller i samme arbejdsfelt"
+    ],
+    "rightTitle": "Generiske ét-klik-autofilter",
+    "rightPoints": [
+      "Lægger en ensartet global kurve, der brænder himlen ud og overmætter hud",
+      "Kan ikke rette retningsbestemt genskin, dårligt rumbelysning eller ujævne skygger",
+      "Får ofte alle billeder til at se ens og overskærpede ud",
+      "Ingen semantisk kontrol over lysets retning"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Brugeranmeldelser",
+    "title": "Hvad skabere siger om vores AI fotoforbedring",
+    "subtitle": "Ærlig feedback fra portrætfotografer, restauratører og arkitektstudier.",
+    "items": [
+      {
+        "quote": "Vores overskyede billeder af kystvillaen så helt livløse ud direkte fra kameraet. En enkelt skumringsforbedring tændte lyset bag vinduerne og sparede en ny flyrejse.",
+        "author": "Claire Henderson",
+        "role": "Marketingdirektør inden for arkitektur",
+        "workflow": "Gråvejr til skumringsstemning"
+      },
+      {
+        "quote": "Cafélamperne fik altid vores hvide keramik til at se gullig ud. At korrigere hvidbalancen og samtidig holde croissanten sprød og gylden tog under et minut.",
+        "author": "Mateo Alvarez",
+        "role": "Kreativ chef, Roast & Crumb",
+        "workflow": "Hvidbalance til gastronomi"
+      },
+      {
+        "quote": "Når man beder om at holde ansigtstrækkene urørte og kun løfter det retningsbestemte vindueslys, ligner portrættet noget skudt med en ægte studieflash.",
+        "author": "Priya Nair",
+        "role": "Erhvervs- og portrætfotograf",
+        "workflow": "Naturlig portrætlyssætning"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Prompt-tip til realistisk fotoretouchering",
+    "body": "Forankr altid din prompt i det, der ikke må ændres — for eksempel: 'Bevar personens ansigt, kropsholdning og sweater identisk; løft mørke skygger med varmt retningsbestemt vindueslys og ren neutral hvidbalance.'"
+  },
+  "limits": {
+    "title": "Ærlige grænser at have in mente",
+    "points": [
+      "Cloud-baseret AI fotoforbedring bruger kontokreditter pr. kørsel; brug gratis Pixel Lab på forsiden, når du blot har brug for manuelle skydere til lysstyrke, kontrast eller beskæring.",
+      "Til dokumentariske eller journalistiske billeder med strenge krav om urørt oprindelse bør du holde dig til basale manuelle eksponeringsjusteringer."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Hvad er forskellen på AI Fotoforbedring og Pixel Lab?",
+      "answer": "Pixel Lab kører lokalt på din enhed med øjeblikkelige manuelle skydere (eksponering, kontrast, varme, farvemætning og beskæring). AI Fotoforbedring bruger generative billedmodeller til at lyssætte scener om, rette farvestik og genskabe detaljer ud fra tekstbeskrivelser."
+    },
+    {
+      "question": "Kan jeg selv vælge, hvilken AI-model der behandler mit billede?",
+      "answer": "Ja. Modelvælgeren i arbejdsfeltet lader dig skifte mellem de understøttede billedredigeringsmodeller direkte i værktøjslinjen."
+    },
+    {
+      "question": "Virker fotoforbedringen til både portrætter og produktbilleder?",
+      "answer": "Ja. Du kan uploade studieportrætter, produktfotos, arkitektur og rejsebilleder i JPG, PNG eller WebP."
+    },
+    {
+      "question": "Hvordan undgår jeg, at en persons ansigtstræk ændrer sig under forbedringen?",
+      "answer": "Skriv tydeligt i prompten, at ansigtsstruktur, udtryk og tøj skal bevares uændret, mens kun lys, eksponering, farvebalance eller baggrund forbedres."
+    }
+  ]
+}

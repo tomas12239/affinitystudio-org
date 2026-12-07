@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Objecten en Watermerken Verwijderen uit Foto AI — AffinityStudio",
+    "description": "Verwijder kabels, voorbijgangers, vlekken en rommel uit foto's met AffinityStudio objecten verwijderen uit foto AI online. Contextbewuste retouche zonder kloonstempel."
+  },
+  "hero": {
+    "badge": "Contextbewuste AI-inpainting",
+    "h1": "Affinity Studio — Objecten Verwijderen uit Foto AI",
+    "subtitle": "Strijk met het penseel over stroomkabels, toeristen, verkeerskegels, opladers of studiorommel en herstel lucht, steen, houtnerf en schaduwen volledig naadloos."
+  },
+  "beforeAfter": {
+    "eyebrow": "Echte opschoonresultaten",
+    "title": "Bekijk echte Voor & Na-resultaten van Affinity Studio Objecten Verwijderen AI",
+    "subtitle": "Sleep de schuif over elk beeld om te zien hoe contextbewuste inpainting storende elementen weghaalt met behoud van architectuur, schaduwen en houtstructuur.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Kabels & Masten",
+        "beforeLabel": "Met kabels",
+        "afterLabel": "Schoon gewist",
+        "title": "Bovengrondse stroomkabels en lichtmasten weghalen",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Verwijdert verwarde zwarte stroomdraden en palen tegen een gouden kustlucht terwijl elk terracotta dak en raam ongemoeid blijft."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Voorbijgangers & Pionnen",
+        "beforeLabel": "Met afleiding",
+        "afterLabel": "Schoon gewist",
+        "title": "Toeristen en oranje verkeerskegels verwijderen",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Wist voorbijgangers en felle veiligheidskegels uit een zonovergoten kalkstenen binnenplaats met behoud van alle lichtbogen."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Interieur & Tafel",
+        "beforeLabel": "Rommelig bureau",
+        "afterLabel": "Schoon gewist",
+        "title": "USB-kabels, opladers en bekers van tafel verwijderen",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Ruimt losse kabels, adapters en wegwerpbekers op van een Scandinavische eikenhouten tafel en reconstrueert een doorlopende houtnerf."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Wie deze tool gebruikt",
+    "title": "Wie gebruikt Affinity Studio om objecten uit foto's te verwijderen met AI",
+    "subtitle": "Ontworpen voor fotografen, vastgoedteams en contentmakers die storende rommel willen weghalen zonder vlekkerige kloonstempelsporen.",
+    "personas": [
+      {
+        "badge": "Vastgoed",
+        "title": "Woningfotografen & stylisten",
+        "description": "Vastgoedfotografen die woningfotografie opschonen zonder kloonstempel: losse snoeren, prullenbakken, alarmpanelen en tijdelijke bordjes verdwijnen direct.",
+        "outcome": "Levert smetteloze interieurfoto's zonder opnieuw te fotograferen"
+      },
+      {
+        "badge": "Reis & Redactie",
+        "title": "Reis- & architectuurfotografen",
+        "description": "Locatiefotografen die stroomkabels, pionnen en verdwaalde voorbijgangers weghalen uit historische straatbeelden en binnenplaatsen.",
+        "outcome": "Herstelt strakke architectuurlijnen en rustige horizonten"
+      },
+      {
+        "badge": "Commercieel",
+        "title": "Product- & interieurstylisten",
+        "description": "Lifestyle- en tafelteams die statiefpoten, tape, koffiekringen en verpakkingsrommel wegwerken uit afgewerkte lookbookbeelden.",
+        "outcome": "Herstelt doorlopende hout-, marmer- en linnenstructuren"
+      },
+      {
+        "badge": "Makers",
+        "title": "Socialmedia- & dagelijkse makers",
+        "description": "Fotografen en merkverhalenvertellers die pluisjes, stofvlekjes, datumstempels of onbedoelde voorbijgangers uit eigen fotoarchieven halen.",
+        "outcome": "Maakt van bijna-perfecte momentopnamen strakke hoofdfoto's"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Objecten verwijderen uit een foto in drie duidelijke stappen",
+    "items": [
+      {
+        "number": "01",
+        "title": "Laad je foto in het opschooncanvas",
+        "description": "Sleep een JPG-, PNG- of WebP-foto in de tool hierboven en stem de penseelgrootte af op het voorwerp dat je wilt weghalen."
+      },
+      {
+        "number": "02",
+        "title": "Kleur net iets buiten de rand van het object",
+        "description": "Neem ook slagschaduwen en een smalle rand rondom het storende element mee, zodat de AI-inpainting naadloos aansluit op het omliggende vlak."
+      },
+      {
+        "number": "03",
+        "title": "Voer contextbewuste opvulling uit en exporteer",
+        "description": "Controleer het herstelde gebied op volledige grootte, doe zo nodig een snelle tweede slag op kruisende randen en download je schone PNG."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Waarom Affinity Studio",
+    "title": "Waarom kiezen voor Affinity Studio voor objecten verwijderen AI",
+    "intro": "Ouderwetse kloonstempels herhalen zichtbare patronen over luchten, stenen vloeren en houten tafels. Affinity Studio genereert direct in je browser nieuwe pixels die kloppen met het perspectief.",
+    "items": [
+      {
+        "title": "Geen herhalende kloonstempelvlekken",
+        "description": "Herstelt natuurlijke luchtverlopen, kalksteentegels en tafelbladen zonder opvallende gekopieerde herhalingen."
+      },
+      {
+        "title": "Respecteert schaduwrichting en geometrie",
+        "description": "Berekent de richting van het omgevingslicht zodat bogen, raamschaduwen en tafelranden kloppend blijven."
+      },
+      {
+        "title": "Onaangeraakte pixels blijven 100% scherp",
+        "description": "Alleen het gemarkeerde vlak wordt vernieuwd; je hoofdonderwerp, gezichten en fijne details buiten het penseel blijven onaangetast."
+      },
+      {
+        "title": "Snel opschonen in meerdere stappen in elke browser",
+        "description": "Werk dunne diagonale stroomdraden en grote voorwerpen op de voorgrond binnen seconden weg zonder zware desktopsoftware."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Contextbewuste AI-verwijdering vs. handmatige kloonstempel",
+    "leftTitle": "AffinityStudio Objecten Verwijderen",
+    "leftPoints": [
+      "Genereert niet-herhalende textuur op muren, gebladerte en lucht",
+      "Past lokale lichtverlopen automatisch aan",
+      "Eén penseelstreek voor kabels, bordjes en achtergrondrommel",
+      "Werkt direct in de browser zonder installatie"
+    ],
+    "rightTitle": "Handmatige kloonstempel",
+    "rightPoints": [
+      "Laat vaak duidelijke herhalende stempelpatronen achter op lucht of beton",
+      "Vereist telkens nieuwe bronpunten kiezen en randhardheid bijstellen",
+      "Traag bij overlappende schaduwen en diagonale lijnen",
+      "Vooral geschikt voor het kopiëren van vaste geometrische patronen"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Gebruikersreviews",
+    "title": "Wat makers zeggen over onze AI Objecten Verwijderaar",
+    "subtitle": "Hoe vastgoedfotografen, reisfotografen en stylisten foto's opschonen zonder kloonstempelsporen.",
+    "items": [
+      {
+        "quote": "Elke historische straat in Zuid-Europa zit vol stroomdraden dwars door de zonsondergang. Eén penseelstreek veegde paal en kabels weg zonder de daken onscherp te maken.",
+        "author": "Marco Bellini",
+        "role": "Architectuur- & reisfotograaf",
+        "workflow": "Stroomkabels uit straatbeeld verwijderen"
+      },
+      {
+        "quote": "Wij fotograferen dertig gemeubileerde appartementen per maand. Losse tv-kabels, stekkerdozen en kaartjes direct in de browser weghalen halveerde onze nabewerkingstijd.",
+        "author": "Rachel Kim",
+        "role": "Lead Editor, Brightspace Listings",
+        "workflow": "Woningfotografie opschonen"
+      },
+      {
+        "quote": "Precies toen de schaduw goed viel, liep er een toerist de zonnige binnenplaats op. Affinity Studio verwijderde zowel de voorbijganger als de oranje pionnen volkomen schoon.",
+        "author": "Tomasz Nowak",
+        "role": "Redactioneel locatiescout",
+        "workflow": "Voorbijgangers uit locatiefoto's halen"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Respecteer auteursrechten en licenties",
+    "body": "Verwijder teksten, datumstempels of markeringen uitsluitend van foto's die van jou zijn of waarvoor je uitdrukkelijke toestemming hebt. AffinityStudio verbiedt het verwijderen van auteursrechtelijke watermerken van ongelicentieerde stockfoto's."
+  },
+  "limits": {
+    "title": "Eerlijke grenzen om rekening mee te houden",
+    "points": [
+      "Een enorm object verwijderen dat meer dan 40% van een gezicht of gedetailleerde belettering bedekt vraagt soms om een gerichte prompt in de hoofd-AI Foto Editor.",
+      "Strijk altijd zowel het object zelf als de bijbehorende slagschaduw weg zodat er geen losse schaduw achterblijft."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Waarom moet ik iets buiten de rand van het object schilderen?",
+      "answer": "Door een smalle marge rond het storende voorwerp mee te nemen verwijder je kleurrandjes en slagschaduwen, zodat het AI-model schone omliggende pixels als basis gebruikt."
+    },
+    {
+      "question": "Kan ik meerdere storende objecten uit dezelfde foto verwijderen?",
+      "answer": "Ja. Markeer meerdere kleine voorwerpen tegelijk of werk in opeenvolgende rondes bij overlappende elementen zoals kabels voor een dak."
+    },
+    {
+      "question": "Wordt mijn foto minder scherp als ik een object verwijder?",
+      "answer": "Nee. Pixels buiten het gemarkeerde gebied blijven volledig ongewijzigd, zodat de rest van je foto zijn oorspronkelijke scherpte behoudt."
+    },
+    {
+      "question": "Wat als ik een object wil vervangen door iets nieuws in plaats van weghalen?",
+      "answer": "Gebruik de hoofd-AI Foto Editor van Affinity Studio op de homepage en beschrijf in een korte prompt wat er op die plek moet komen."
+    }
+  ]
+}

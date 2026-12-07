@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "Yapay Zeka Fotoğraf İyileştirme — Işık ve Renk Düzenleme | AffinityStudio",
+    "description": "AffinityStudio yapay zeka fotoğraf iyileştirme aracıyla karanlık portre aydınlatma, beyaz dengesi düzeltme ve komutla doğal ışık rötuşunu tarayıcınızda yapın."
+  },
+  "hero": {
+    "badge": "Komut ve Ton Karanlık Odası",
+    "h1": "Affinity Studio — Yapay Zeka Fotoğraf İyileştirme",
+    "subtitle": "Karanlık kalmış portre gölgelerini aydınlatın, sarı iç mekan renk sapmalarını nötrleştirin ve puslu kapalı hava karelerini doğrudan tarayıcınızda editoryal ışığa kavuşturun."
+  },
+  "beforeAfter": {
+    "eyebrow": "Gerçek Işık ve Renk Sonuçları",
+    "title": "Affinity Studio Fotoğraf İyileştirme Öncesi ve Sonrası Sonuçlarını Görün",
+    "subtitle": "Doğal portre ana ışık kurtarma, gerçek gün ışığı beyaz dengesi düzeltme ve dramatik alacakaranlık mimari tonlamasını görmek için sürgüyü kaydırın.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Portre Aydınlatma",
+        "beforeLabel": "Karanlık Ham Kare",
+        "afterLabel": "Stüdyo İyileştirmeli",
+        "title": "Karanlık Loft Portresinden Sıcak Pencere Işığına",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Yüz kimliğini, gözleri ve kaşmir dokusunu aynen korurken bulutlu günün solgun gölgelerini sıcak yönlü stüdyo pencere ışığıyla canlandırır."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "Beyaz Dengesi Düzeltme",
+        "beforeLabel": "Sarı Ampul Tonu",
+        "afterLabel": "Gün Işığı Tonu",
+        "title": "Sarı İç Mekan Kafe Işığından Editoryal Gün Işığına",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Ağır sarı-kehribar iç mekan renk sapmasını temizleyerek beyaz seramikleri tertemiz, çıtır altın renkli kruvasanları ise doğal derinlikle öne çıkarır."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Atmosfer ve Kontrast",
+        "beforeLabel": "Düz Kapalı Hava Pusu",
+        "afterLabel": "Alacakaranlık Tonu",
+        "title": "Puslu Sahil Villasından Keskin Altın Alacakaranlığa",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Solgun gri sahil pusunu temizleyerek derin obsidyen gölgeler, parlayan sıcak iç mekan ışıkları ve keskin beton mimari çizgiler oluşturur."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Bu Aracı Kimler Kullanıyor",
+    "title": "Affinity Studio Yapay Zeka Fotoğraf İyileştirme Aracını Kimler Kullanıyor",
+    "subtitle": "Abartılı otomatik HDR filtreleri yerine gerçekçi ışık kurtarma ve temiz renk düzenlemesi arayan yaratıcılar ve ekipler için tasarlandı.",
+    "personas": [
+      {
+        "badge": "Portre",
+        "title": "Etkinlik ve Editoryal Portre Fotoğrafçıları",
+        "description": "Gerçek cilt tonunu ve ifadeyi koruyarak karanlık salon çekimlerini, bulutlu pencere portrelerini ve karışık ışıklı kareleri kurtaran fotoğrafçılar.",
+        "outcome": "Yüz sadakatini bozmadan yönlü ana ışığı dengeler"
+      },
+      {
+        "badge": "Gastronomi ve Kafe",
+        "title": "Restoranlar, Kafeler ve Yemek Markaları",
+        "description": "Menü ve sosyal medya görsellerindeki sert sarı tungsten veya yeşil floresan salon ışığını düzelten yemek stilistleri ve pazarlama ekipleri.",
+        "outcome": "Tek komutla iştah açıcı doğal gün ışığı beyaz dengesi sağlar"
+      },
+      {
+        "badge": "Mimari",
+        "title": "Emlak ve Mimari Fotoğraf Stüdyoları",
+        "description": "Kapalı havada çekilen sönük dış cephe fotoğraflarını pencerelerden sıcak ışık sızan altın saat alacakaranlık karelerine dönüştüren gayrimenkul ekipleri.",
+        "outcome": "Bulutlu gün çekimlerini dergi kalitesinde ilan görsellerine çevirir"
+      },
+      {
+        "badge": "Pazarlama",
+        "title": "Butik Marka Kurucuları ve İçerik Ekipleri",
+        "description": "Telefonla çektiği sahne arkası portreleri ve atölye masa karelerini tutarlı kampanya renk diline oturtmak isteyen marka sahipleri.",
+        "outcome": "Ham telefon çekimlerini editoryal marka standartlarına taşır"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Üç adımda fotoğraf ışığı ve renkleri nasıl iyileştirilir",
+    "items": [
+      {
+        "number": "01",
+        "title": "Referans fotoğrafınızı yükleyin",
+        "description": "Karanlık kalmış portreyi, sarı ışıklı iç mekan ürün fotoğrafını veya puslu dış çekimi yukarıdaki Affinity Studio komut düzenleyicisine bırakın."
+      },
+      {
+        "number": "02",
+        "title": "Hazır bir komut seçin veya net tarif yazın",
+        "description": "İstediğiniz ışık yönünü, beyaz dengesini, alan derinliğini veya yüzey görünümünü anlatın — özneye sadık kalmak için tarifinizi net tutun."
+      },
+      {
+        "number": "03",
+        "title": "Oluşturun, karşılaştırın ve temiz çıktıyı indirin",
+        "description": "İyileştirilen fotoğrafı kaynak kareyle yan yana kıyaslayın ve yüksek çözünürlüklü son halini indirin."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Neden Affinity Studio",
+    "title": "Yapay Zeka Fotoğraf İyileştirme İçin Neden Affinity Studio",
+    "intro": "Sıradan otomatik iyileştirme düğmeleri tüm kareden doygunluk ve kontrastı körlemesine arttırarak gökyüzünü patlatır ve cildi turuncuya boyar. Affinity Studio sahne ışığını anlamsal olarak kavrar.",
+    "items": [
+      {
+        "title": "Yapay HDR değil, hedefe yönelik ışık kurtarma",
+        "description": "Derin siyahları ezmeden ve pencere parlaklıklarını patlatmadan gölgede kalan özneleri aydınlatıp pusu bağımsız olarak temizler."
+      },
+      {
+        "title": "Gerçek nötr beyaz dengesi düzeltme",
+        "description": "Yemek, ahşap ve ciltteki doğal sıcak parıltıları korurken çamurlu sarı tungsten veya floresan iç mekan tonunu ortadan kaldırır."
+      },
+      {
+        "title": "Doğal dille yaratıcı ışık yönlendirmesi",
+        "description": "Yirmi ayrı eğriyle uğraşmak yerine yumuşak pencere yan ışığı, sıcak alacakaranlık iç mekan parıltısı veya temiz stüdyo kontrastı isteyin."
+      },
+      {
+        "title": "Esnek çok modelli stüdyo araç çubuğu",
+        "description": "Yapay zeka görüntü modelleri arasında geçiş yapın veya manuel pozlama ve kırpma istediğinizde anında yerel Pixel Lab sürgülerine inin."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Komut destekli yapay zeka iyileştirme ve tek tık hazır filtreler",
+    "leftTitle": "AffinityStudio Fotoğraf İyileştirme AI",
+    "leftPoints": [
+      "Ön plandaki özne ile arka planı birbirinden bağımsız dengeler",
+      "'Pencere parlamasını yumuşat' veya 'sarı tonu nötrleştir' gibi net komutları anlar",
+      "Doğal gölgeleri ve lens alan derinliğini korur",
+      "Tek çalışma alanında birden fazla yapay zeka modelini destekler"
+    ],
+    "rightTitle": "Sıradan Tek Tık Otomatik Filtreler",
+    "rightPoints": [
+      "Tüm kareye aynı eğriyi basarak gökyüzünü patlatır veya cildi aşırı doyurur",
+      "Yönlü parlamayı, kötü oda ışığını veya dengesiz gölgeleri düzeltemez",
+      "Genellikle her fotoğrafı birbirine benzeyen aşırı keskin bir görünüme sokar",
+      "Işık yönü üzerinde anlamsal kontrol sunmaz"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Kullanıcı Yorumları",
+    "title": "Üreticiler Fotoğraf İyileştirme Aracımız Hakkında Ne Diyor",
+    "subtitle": "Portre fotoğrafçıları, gastronomi pazarlamacıları ve mimari stüdyolardan gerçek kullanıcı deneyimleri.",
+    "items": [
+      {
+        "quote": "Kapalı havada çektiğimiz sahil villası kameradan tamamen cansız çıktı. Tek bir alacakaranlık iyileştirmesi iç mekan camlarını aydınlattı ve yeniden uçuş maliyetinden kurtardı.",
+        "author": "Claire Henderson",
+        "role": "Mimari Pazarlama Direktörü",
+        "workflow": "Kapalı Havadan Alacakaranlığa Tonlama"
+      },
+      {
+        "quote": "Kafe ampulleri seramiklerimizi hep solgun sarı gösteriyordu. Kruvasanın altın rengini koruyup beyaz dengesini düzeltmek bir dakikadan az sürdü.",
+        "author": "Mateo Alvarez",
+        "role": "Kreatif Lider, Roast & Crumb",
+        "workflow": "Gastronomi Beyaz Dengesi Düzeltme"
+      },
+      {
+        "quote": "Komutta yüz hatlarının dokunulmadan kalmasını ve yalnızca yönlü pencere ışığının yükseltilmesini belirttiğinizde portre gerçek stüdyo flaşıyla çekilmiş gibi dönüyor.",
+        "author": "Priya Nair",
+        "role": "Kurumsal ve Kurucu Portre Fotoğrafçısı",
+        "workflow": "Doğal Portre Aydınlatma"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Gerçekçi fotoğraf rötuşu için komut ipucu",
+    "body": "Komutunuzda neyin değişmeden kalacağını açıkça sabitleyin — örneğin: 'Öznenin yüzünü, duruşunu ve kazağını aynen koru; karanlık gölgeleri sıcak yönlü pencere ışığıyla aydınlat ve temiz nötr beyaz dengesi uygula.'"
+  },
+  "limits": {
+    "title": "Akılda tutulması gereken dürüst sınırlar",
+    "points": [
+      "Bulut yapay zeka iyileştirme her işlemde hesap kredisi kullanır; yalnızca manuel parlaklık, kontrast veya kırpma sürgüleri gerektiğinde ana sayfadaki ücretsiz Pixel Lab'i kullanın.",
+      "Kesinlikle değiştirilmemiş kanıt gerektiren belgesel veya habercilik fotoğraflarında yalnızca temel manuel pozlama ayarlarıyla yetinin."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Yapay Zeka Fotoğraf İyileştirme ile Pixel Lab arasındaki fark nedir?",
+      "answer": "Pixel Lab, anlık manuel sürgüler (pozlama, kontrast, sıcaklık, doygunluk, kırpma) için cihazınızda yerel olarak çalışır. Yapay Zeka Fotoğraf İyileştirme ise doğal dil komutlarıyla sahneyi yeniden aydınlatmak, renk sapmalarını düzeltmek ve detay kurtarmak için üretken görüntü modellerini kullanır."
+    },
+    {
+      "question": "Fotoğrafımı hangi yapay zeka modelinin işleyeceğini seçebilir miyim?",
+      "answer": "Evet. Çalışma alanındaki model seçici, desteklenen görsel düzenleme modelleri arasında doğrudan araç çubuğundan seçim yapmanızı sağlar."
+    },
+    {
+      "question": "Fotoğraf iyileştirme hem portrelerde hem ürün çekimlerinde çalışır mı?",
+      "answer": "Evet. JPG, PNG veya WebP formatında stüdyo portreleri, masa üstü ürün çekimleri, mimari iç mekanlar ya da seyahat fotoğrafları yükleyebilirsiniz."
+    },
+    {
+      "question": "İyileştirme sırasında bir kişinin yüz kimliğinin değişmesini nasıl önlerim?",
+      "answer": "Komutunuzda yüz yapısını, ifadeyi ve kıyafetleri aynen korumasını; yalnızca ışık, pozlama, beyaz dengesi veya arka plan temizliğini düzenlemesini açıkça belirtin."
+    }
+  ]
+}

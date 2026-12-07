@@ -1,0 +1,33 @@
+{
+  "lastUpdated": "2026年12月3日",
+  "atAGlanceLabel": "要点まとめ",
+  "relatedTitle": "関連する法務・信頼性ポリシー",
+  "supportEmail": "support@affinitystudio.org",
+  "links": [
+    {
+      "href": "/privacy-policy/",
+      "label": "プライバシーポリシー"
+    },
+    {
+      "href": "/terms-of-service/",
+      "label": "利用規約"
+    },
+    {
+      "href": "/refund-policy/",
+      "label": "返金ポリシー"
+    },
+    {
+      "href": "/cookie-policy/",
+      "label": "Cookieポリシー"
+    },
+    {
+      "href": "/contact/",
+      "label": "サポートへのお問い合わせ"
+    }
+  ],
+  "lastUpdatedLabel": "最終更新日：",
+  "needClarification": "ご不明な点がございましたら、サポートチームまで直接お問い合わせください。",
+  "breadcrumbHome": "ホーム",
+  "breadcrumbBrand": "Affinity Studio",
+  "visualSummarySuffix": "AffinityStudio ポリシー概要図"
+}

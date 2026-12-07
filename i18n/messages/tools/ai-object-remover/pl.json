@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Usuwanie Obiektów i Znaków Wodnych ze Zdjęć AI — AffinityStudio",
+    "description": "Usuwanie obiektów ze zdjęcia AI online: usuwaj przewody, turystów, kable, niedoskonałości i bałagan na zdjęciach nieruchomości z naturalną fakturą tła."
+  },
+  "hero": {
+    "badge": "Kontekstowe wypełnianie AI",
+    "h1": "Affinity Studio — Usuwanie Obiektów ze Zdjęcia AI",
+    "subtitle": "Zamaluj pędzlem przewody elektryczne, turystów w tle, pachołki, kable do ładowarek lub studyjny bałagan i czysto odtwórz niebo, kamień, słoje drewna oraz cienie."
+  },
+  "beforeAfter": {
+    "eyebrow": "Realne efekty wymazywania",
+    "title": "Zobacz efekty usuwania obiektów ze zdjęcia AI przed i po w Affinity Studio",
+    "subtitle": "Przesuń suwak na każdym ujęciu, aby sprawdzić, jak kontekstowe wypełnianie usuwa przeszkadzające elementy przy zachowaniu architektury, cieni i faktury drewna.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Przewody i słupy",
+        "beforeLabel": "Z przewodami",
+        "afterLabel": "Czysto usunięte",
+        "title": "Usuwanie przewodów energetycznych i słupa z kadru",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Usuwa plątaninę czarnych kabli napowietrznych i słupy na tle zachodzącego nadmorskiego nieba, nie naruszając ani jednej dachówki ani okna."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Tłum i pachołki",
+        "beforeLabel": "Z rozpraszaczami",
+        "afterLabel": "Czysto usunięte",
+        "title": "Usuwanie turystów i pomarańczowych pachołków z dziedzińca",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Wymazuje przypadkowych przechodniów i jaskrawe pachołki ze słonecznego wapiennego dziedzińca, zachowując ciągłość architektonicznych łuków światła."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Wnętrza i blaty",
+        "beforeLabel": "Zagracone biurko",
+        "afterLabel": "Czysto usunięte",
+        "title": "Usuwanie kabli USB, ładowarki i kubka ze stołu",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Czyści splątane czarne przewody, zasilacze i jednorazowe kubki ze skandynawskiego dębowego blatu, odtwarzając ciągłe usłojenie drewna."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Dla kogo jest to narzędzie",
+    "title": "Kto korzysta z usuwania obiektów ze zdjęcia AI w Affinity Studio",
+    "subtitle": "Stworzone dla fotografów, agentów nieruchomości i twórców treści, którzy chcą pozbyć się zbędnych elementów bez śladów rozmazanego stempla klonowania.",
+    "personas": [
+      {
+        "badge": "Nieruchomości",
+        "title": "Fotografowie wnętrz i biura nieruchomości",
+        "description": "Specjaliści od czyszczenia zdjęć nieruchomości i wnętrz usuwający kable na podłodze, kosze na śmieci, panele alarmowe i tymczasowe tabliczki przed publikacją oferty.",
+        "outcome": "Nieskazitelne wnętrza bez ponownego wyjazdu na sesję"
+      },
+      {
+        "badge": "Podróże i Architektura",
+        "title": "Fotografowie podróżniczy i architektury",
+        "description": "Twórcy pracujący w plenerze, którzy usuwają przewody napowietrzne, pachołki drogowe i przypadkowych przechodniów ze znanych ulic i zabytkowych dziedzińców.",
+        "outcome": "Przywraca czyste linie architektury i niezakłócony horyzont"
+      },
+      {
+        "badge": "Reklama",
+        "title": "Styliści produktowi i wnętrz",
+        "description": "Zespoły lifestyle’owe wymazujące nogi statywu, ślady taśmy, plamki po kawie oraz zbędne opakowania z gotowych ujęć lookbookowych.",
+        "outcome": "Odbudowuje jednolitą fakturę drewna, marmuru i lnu"
+      },
+      {
+        "badge": "Twórcy",
+        "title": "Twórcy social media i fotografowie amatorzy",
+        "description": "Autorzy oczyszczający własne archiwa z pyłków, datowników z aparatu albo przypadkowych osób wchodzących w kadr.",
+        "outcome": "Zmienia niemal idealne ujęcia w czyste zdjęcia główne"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Jak czysto usunąć niechciane obiekty ze zdjęcia w trzech krokach",
+    "items": [
+      {
+        "number": "01",
+        "title": "Wgraj zdjęcie na płótno czyszczenia",
+        "description": "Upuść dowolny plik JPG, PNG lub WebP do narzędzia powyżej. Dopasuj rozmiar pędzla dokładnie do wielkości usuwanego elementu."
+      },
+      {
+        "number": "02",
+        "title": "Zamaluj obszar z lekkim zapasem poza konturem",
+        "description": "Zaznacz również rzucany cień oraz wąską obwódkę wokół zbędnego obiektu, aby silnik wypełniania płynnie połączył sąsiednie tekstury."
+      },
+      {
+        "number": "03",
+        "title": "Uruchom kontekstowe wypełnianie i pobierz plik",
+        "description": "Sprawdź zrekonstruowane miejsce w pełnym powiększeniu, w razie potrzeby wykonaj szybkie drugie przejście na nakładających się krawędziach i pobierz czysty PNG."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Dlaczego Affinity Studio",
+    "title": "Dlaczego warto usuwać obiekty ze zdjęcia w Affinity Studio",
+    "intro": "Tradycyjny stempel klonowania powiela wyraźne powtarzalne plamy na niebie, kamiennych płytkach i drewnianych blatach. Affinity Studio generuje nowe, zgodne z perspektywą piksele tła prosto w przeglądarce.",
+    "items": [
+      {
+        "title": "Zero powtarzalnych śladów po stemplu",
+        "description": "Odtwarza naturalne gradienty nieba, wapienne płyty i usłojenie drewna bez widocznych skopiowanych łatek."
+      },
+      {
+        "title": "Zachowuje kierunek światła i geometrię",
+        "description": "Rozpoznaje kąt padania światła otoczenia, dzięki czemu łuki architektoniczne, cienie okien i krawędzie stołu zachowują właściwą konstrukcję."
+      },
+      {
+        "title": "100% oryginalnej ostrości poza zaznaczeniem",
+        "description": "Przebudowywany jest wyłącznie zamalowany fragment; główny obiekt, twarze i drobne detale poza śladem pędzla pozostają nietknięte."
+      },
+      {
+        "title": "Szybkie czyszczenie wieloetapowe w każdej przeglądarce",
+        "description": "Usuwaj cienkie ukośne przewody i duże przeszkody na pierwszym planie w kilka sekund bez uruchamiania ciężkich programów graficznych."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Kontekstowe usuwanie obiektów AI a ręczny stempel klonowania",
+    "leftTitle": "Usuwanie obiektów AffinityStudio",
+    "leftPoints": [
+      "Tworzy niepowtarzalną fakturę na murach, roślinności i niebie",
+      "Automatycznie dopasowuje lokalne przejścia jasności",
+      "Jedno pociągnięcie pędzlem dla kabli, znaków i bałaganu w tle",
+      "Działa prosto w przeglądarce bez żadnej konfiguracji"
+    ],
+    "rightTitle": "Ręczny stempel klonowania",
+    "rightPoints": [
+      "Często zostawia widoczne powtarzające się wzorki na niebie lub betonie",
+      "Wymaga ciągłego pobierania próbek z wielu miejsc i korekty twardości",
+      "Znacznie wolniejszy przy krzyżujących się cieniach i ukośnych liniach",
+      "Przydatny głównie do powielania regularnych wzorów geometrycznych"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opinie użytkowników",
+    "title": "Co twórcy mówią o naszym narzędziu do usuwania obiektów AI",
+    "subtitle": "Jak fotografowie nieruchomości, podróżnicy i styliści czyszczą kadry bez śladów po stemplu.",
+    "items": [
+      {
+        "quote": "Każda zabytkowa uliczka na południu Europy ma napowietrzne kable psujące zachód słońca. Jedno przejście pędzlem wymazało słup i przewody bez rozmywania dachów.",
+        "author": "Marco Bellini",
+        "role": "Fotograf architektury i podróży",
+        "workflow": "Usuwanie przewodów z uliczek"
+      },
+      {
+        "quote": "Fotografujemy trzydzieści urządzonych mieszkań miesięcznie. Czyszczenie kabli od telewizora, ładowarek i metek prosto w przeglądarce skróciło nam kolejkę postprodukcji o połowę.",
+        "author": "Rachel Kim",
+        "role": "Główna edytorka, Brightspace Listings",
+        "workflow": "Czyszczenie zdjęć nieruchomości"
+      },
+      {
+        "quote": "Turysta wszedł prosto pod słoneczny łuk dziedzińca w momencie, gdy idealnie ułożył się cień. Affinity Studio czysto usunęło i osobę, i pomarańczowe pachołki.",
+        "author": "Tomasz Nowak",
+        "role": "Location scout edytorski",
+        "workflow": "Usuwanie osób i pachołków z tła"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Szanuj prawa autorskie i licencje",
+    "body": "Usuwaj nakładki, znaczniki daty czy znaki wyłącznie ze zdjęć, do których masz prawa autorskie lub wyraźną zgodę właściciela. AffinityStudio zabrania usuwania znaków wodnych z nielicencjonowanych zdjęć stockowych."
+  },
+  "limits": {
+    "title": "Uczciwe ograniczenia, o których warto pamiętać",
+    "points": [
+      "Usunięcie bardzo dużego obiektu zasłaniającego > 40% złożonej twarzy lub drobnych napisów może wymagać edycji promptem w głównym Edytorze zdjęć AI.",
+      "Zawsze zamalowuj również cień rzucany przez usuwany przedmiot, aby na podłodze lub ścianie nie pozostał samotny cień."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Dlaczego warto malować pędzlem minimalnie szerzej niż sam obiekt?",
+      "answer": "Dodanie wąskiego marginesu wokół usuwanego elementu usuwa poświatę barwną krawędzi i rzucane cienie, dając modelowi AI czyste sąsiednie piksele do odtworzenia tła."
+    },
+    {
+      "question": "Czy mogę usunąć kilka zbędnych obiektów z jednego zdjęcia?",
+      "answer": "Tak. Możesz zamalować kilka mniejszych elementów w jednym przebiegu albo wykonać kolejne przejścia dla krzyżujących się obiektów, np. przewodów na tle dachu."
+    },
+    {
+      "question": "Czy usuwanie obiektów obniża ostrość reszty zdjęcia?",
+      "answer": "Nie. Piksele poza zaznaczoną maską nie są w ogóle zmieniane, więc reszta fotografii zachowuje 100% oryginalnych szczegółów."
+    },
+    {
+      "question": "Co zrobić, gdy chcę zamienić obiekt na inny zamiast go wymazywać?",
+      "answer": "Skorzystaj z głównego Edytora zdjęć AI Affinity Studio na stronie startowej i opisz naturalnym językiem nowy element, który ma się pojawić w tym miejscu."
+    }
+  ]
+}

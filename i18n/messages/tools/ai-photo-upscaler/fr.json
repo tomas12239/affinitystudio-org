@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "Améliorer la qualité d'une photo 4K IA — Agrandir sans perte | AffinityStudio",
+    "description": "Améliorez la qualité d'une photo en 4K par IA et agrandissez une image 2× à 4× sans perte de qualité avec AffinityStudio, directement dans votre navigateur et sans téléchargement."
+  },
+  "hero": {
+    "badge": "Moteur Super-Résolution 4K",
+    "h1": "Affinity Studio — Améliorer la qualité d'une photo 4K IA",
+    "subtitle": "Agrandissez une image sans perte de qualité à partir de miniatures compressées, de portraits recadrés ou de macros produits jusqu'en 4K net tout en préservant arêtes, typographie et texture authentique."
+  },
+  "beforeAfter": {
+    "eyebrow": "Résultats réels en super-résolution",
+    "title": "Voir de vrais résultats Avant / Après pour améliorer la qualité d'une photo 4K IA",
+    "subtitle": "Déplacez chaque curseur pour comparer des sources basse définition compressées avec la restitution 4K sur l'acier horloger, les portraits et la céramique artisanale.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "Macro Commerciale 4×",
+        "beforeLabel": "Source basse déf.",
+        "afterLabel": "Agrandissement 4K",
+        "title": "Restauration d'un cadran chronographe et acier brossé",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Reconstitue les chiffres gravés au rasoir, les chanfreins en titane brossé et les surpiqûres du cuir depuis un recadrage pixélisé de 200 px."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Netteté Portrait",
+        "beforeLabel": "Recadrage mou",
+        "afterLabel": "Agrandissement 4K",
+        "title": "Éclats d'iris, cils et lainage chevrons",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Précise le regard, les cils et le tissage de la laine sans transformer la peau en surface cireuse artificielle."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Texture & Print",
+        "beforeLabel": "JPEG compressé",
+        "afterLabel": "Agrandissement 4K",
+        "title": "Mouchetis d'émail grès et trame de lin brut",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "Supprime le bruit de compression JPEG et restitue le grain fin de la céramique et les fibres du lin pour un zoom boutique haute densité."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Pour qui est cet outil",
+    "title": "Qui utilise Affinity Studio pour améliorer la qualité d'une photo 4K",
+    "subtitle": "Pensé pour les équipes qui reçoivent des images trop petites, compressées ou fortement recadrées et doivent publier des visuels nets haute densité dans des délais courts.",
+    "personas": [
+      {
+        "badge": "Merchandising",
+        "title": "Responsables e-commerce & marketplaces",
+        "description": "Équipes opérationnelles qui agrandissent des miniatures produits en 4K sans flou pour dépasser les 2000 px exigés par le zoom Amazon et Shopify.",
+        "outcome": "Fini les fiches rejetées pour manque de netteté sur anciens catalogues"
+      },
+      {
+        "badge": "Print & Édition",
+        "title": "Maquettistes print et studios éditoriaux",
+        "description": "Graphistes préparant doubles pages magazine, affiches et packagings à partir de recadrages serrés ou de concepts générés en 1K.",
+        "outcome": "Un micro-contraste prêt à imprimer sans halos blancs d'accentuation"
+      },
+      {
+        "badge": "Workflows IA",
+        "title": "Directeurs artistiques IA & concepteurs",
+        "description": "Designers qui passent des visuels produits 1K générés par IA en bannières web 4K tout en conservant typographie et matière crédibles.",
+        "outcome": "Transforme des pistes 1K en bannières Retina grand format"
+      },
+      {
+        "badge": "Archives",
+        "title": "Photographes et archivistes familiaux",
+        "description": "Photographes sauvant un recadrage téléobjectif lointain et familles restaurant des photos compressées par messagerie ou numérisées avant tirage.",
+        "outcome": "Retrouve des contours lisibles tout en gardant un grain naturel"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Comment agrandir une image en 4K en trois étapes",
+    "items": [
+      {
+        "number": "01",
+        "title": "Importez votre image petite, recadrée ou compressée",
+        "description": "Déposez votre fichier JPG, PNG ou WebP dans l'outil ci-dessus. Particulièrement efficace sur les visuels de 400 px à 1200 px destinés aux écrans haute densité."
+      },
+      {
+        "number": "02",
+        "title": "Lancez la récupération de détails en super-résolution",
+        "description": "Le moteur élimine les blocs de compression JPEG et reconstruit un micro-contraste net sur les tissus, optiques, métaux et traits du visage."
+      },
+      {
+        "number": "03",
+        "title": "Contrôlez la netteté à 100 % et téléchargez",
+        "description": "Vérifiez la précision sur les détails fins puis téléchargez votre fichier haute résolution prêt pour vos boutiques, bannières ou tirages."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Pourquoi choisir Affinity Studio",
+    "title": "Pourquoi choisir Affinity Studio pour améliorer la qualité d'une photo 4K IA",
+    "intro": "Un simple redimensionnement bicubique ne fait qu'étirer des pixels flous, tandis que les applis trop agressives lissent la peau en plastique et créent des halos. Affinity Studio restaure une vraie matière photographique.",
+    "items": [
+      {
+        "title": "Débruitage JPEG avant l'agrandissement",
+        "description": "Nettoie d'abord les blocs liés aux messageries et compressions web afin de ne jamais amplifier ces défauts dans votre export 4K."
+      },
+      {
+        "title": "Peau et matières textiles authentiques",
+        "description": "Conserve pores naturels, tissage chevrons et grain minéral de la céramique sans lissage excessif."
+      },
+      {
+        "title": "Agrandissement 2× à 4× sans téléchargement",
+        "description": "Profitez de la super-résolution GPU cloud depuis un portable ou une tablette, sans carte graphique locale ni logiciel à installer."
+      },
+      {
+        "title": "Enchaînement fluide avec détourage et retouche",
+        "description": "Agrandissez vos petites photos produits d'abord, puis passez immédiatement au détourage ou à Améliorer une photo IA dans le même studio."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Super-résolution IA vs redimensionnement bicubique classique",
+    "leftTitle": "Upscaler 4K IA AffinityStudio",
+    "leftPoints": [
+      "Supprime les artefacts JPEG avant de reconstruire des contours nets",
+      "Préserve trame textile, cheveux et reflets métalliques naturels",
+      "S'exécute directement dans votre navigateur avec aperçu immédiat",
+      "Idéal pour un agrandissement 2× à 4× sur photos et rendus"
+    ],
+    "rightTitle": "Agrandissement bicubique standard",
+    "rightPoints": [
+      "Étire le flou existant et grossit les défauts de compression",
+      "Crée des diagonales en escalier et des textes baveux",
+      "Exige des passes manuelles d'accentuation qui ajoutent des halos blancs",
+      "Adapté uniquement aux petits ajustements inférieurs à 15 %"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Avis utilisateurs",
+    "title": "Ce que les créateurs pensent de notre outil 4K IA",
+    "subtitle": "Retours de responsables merchandising, horlogers et directeurs artistiques agrandissant de vrais fichiers de production.",
+    "items": [
+      {
+        "quote": "Notre fournisseur horloger ne nous avait envoyé que des vignettes de 600 px. Affinity Studio a restitué les chiffres du cadran et le brossage de la lunette assez nettement pour le zoom boutique.",
+        "author": "Oliver Grant",
+        "role": "Responsable merchandising digital",
+        "workflow": "Catalogue horlogerie 4K"
+      },
+      {
+        "quote": "La plupart des upscalers IA donnent aux mailles et à la peau un aspect 3D brillant. Ici, le manteau en laine chevrons et les éclats dans les yeux sont restés vraiment photographiques.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Retoucheuse éditoriale",
+        "workflow": "Récupération recadrage portrait"
+      },
+      {
+        "quote": "Je m'en sers chaque semaine pour passer mes concepts studio 1K en bannières web 4K nettes. Zéro ventilateur GPU en local et des exports PNG impeccables à chaque fois.",
+        "author": "Kenji Takahashi",
+        "role": "Designer produit indépendant",
+        "workflow": "Bannières web Retina"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Précaution sur les photos fortement floutées par le mouvement",
+    "body": "L'agrandissement 4K IA excelle sur les images petites mais nettes ou compressées en JPEG. Si une photo souffre d'un fort flou de bougé ou d'une mise au point totalement ratée, associez l'upscaler à une passe douce de restauration dans Améliorer une photo IA."
+  },
+  "limits": {
+    "title": "Limites concrètes à garder en tête",
+    "points": [
+      "La super-résolution ne peut pas inventer fidèlement un texte microscopique illisible (comme une plaque d'immatriculation lointaine ou un lettrage de 4 px).",
+      "Les fichiers exportés sont livrés en sRGB PNG/WebP standard pour le web et l'impression RVB."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Jusqu'à quel facteur Affinity Studio peut-il agrandir ma photo ?",
+      "answer": "Selon votre définition de départ, vous pouvez agrandir proprement une image de 2× à 4× jusqu'à des dimensions d'affichage 4K haute résolution."
+    },
+    {
+      "question": "L'amélioration 4K IA risque-t-elle de lisser la peau de façon artificielle ?",
+      "answer": "Notre pipeline cible le nettoyage de compression et la clarté des contours plutôt que le lissage beauté excessif, afin de préserver le grain et la texture naturelle de la peau."
+    },
+    {
+      "question": "Faut-il supprimer l'arrière-plan avant ou après l'agrandissement 4K ?",
+      "answer": "Pour une image très petite (< 600 px), agrandissez-la d'abord afin que l'outil de détourage dispose de contours plus précis à découper."
+    },
+    {
+      "question": "Puis-je améliorer la qualité d'anciennes photos de famille numérisées ?",
+      "answer": "Oui. Scannez à la plus haute résolution optique native disponible, puis passez la photo dans l'upscaler 4K ou Améliorer une photo IA pour atténuer le voile et le grain de compression."
+    }
+  ]
+}

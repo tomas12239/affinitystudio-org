@@ -1,5 +1,6 @@
 import LegalPageShell from "@/components/sites/affinity-studio/legal-page-shell";
-import copy from "@/i18n/messages/legal/privacy/en.json";
+import { loadLegalDocCopy } from "@/lib/i18n-loaders";
+import { normalizeLocale } from "@/i18n/locale";
 import { buildPageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -8,8 +9,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadLegalDocCopy("privacy", safeLocale);
   return buildPageMetadata({
-    locale,
+    locale: safeLocale,
     pathname: "/privacy-policy",
     title: copy.meta.title,
     description: copy.meta.description,
@@ -18,9 +21,17 @@ export async function generateMetadata({
   });
 }
 
-export default function PrivacyPolicyPage() {
+export default async function PrivacyPolicyPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadLegalDocCopy("privacy", safeLocale);
   return (
     <LegalPageShell
+      locale={safeLocale}
       pathname="/privacy-policy"
       copy={copy}
       heroImage="/images/affinity-studio/og/privacy-policy.jpg"

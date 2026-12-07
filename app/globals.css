@@ -4,6 +4,14 @@
 @tailwind components;
 @tailwind utilities;
 
+html[dir="rtl"] body {
+  font-family: var(--font-arabic), var(--font-sans), sans-serif;
+}
+
+html[dir="rtl"] .font-serif {
+  font-family: var(--font-arabic), var(--font-serif), serif;
+}
+
 .brand-upgrade-shell {
   --brand-upgrade-notice-height: 3.25rem;
 }

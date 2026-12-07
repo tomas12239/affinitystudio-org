@@ -1,5 +1,6 @@
 import LegalPageShell from "@/components/sites/affinity-studio/legal-page-shell";
-import copy from "@/i18n/messages/legal/terms/en.json";
+import { loadLegalDocCopy } from "@/lib/i18n-loaders";
+import { normalizeLocale } from "@/i18n/locale";
 import { buildPageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -8,8 +9,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadLegalDocCopy("terms", safeLocale);
   return buildPageMetadata({
-    locale,
+    locale: safeLocale,
     pathname: "/terms-of-service",
     title: copy.meta.title,
     description: copy.meta.description,
@@ -18,9 +21,17 @@ export async function generateMetadata({
   });
 }
 
-export default function TermsOfServicePage() {
+export default async function TermsOfServicePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadLegalDocCopy("terms", safeLocale);
   return (
     <LegalPageShell
+      locale={safeLocale}
       pathname="/terms-of-service"
       copy={copy}
       heroImage="/images/affinity-studio/og/terms-of-service.jpg"

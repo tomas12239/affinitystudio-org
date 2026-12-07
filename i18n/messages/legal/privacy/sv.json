@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Integritetspolicy — AffinityStudio AI Fotoredigering",
+    "description": "Så samlar in, behandlar, skyddar och raderar AffinityStudio kontouppgifter, uppladdade bilder och betalningsdata enligt GDPR och CCPA."
+  },
+  "h1": "Integritetspolicy",
+  "intro": "Denna integritetspolicy förklarar hur AffinityStudio (https://www.affinitystudio.org) hanterar kontouppgifter, uppladdade fotografier, betalningsmetadata och webbläsarinställningar när du använder vår oberoende AI-fotoredigerare.",
+  "glance": [
+    {
+      "label": "Ingen lösenordslagring",
+      "value": "Inloggning sker med Google OAuth; AffinityStudio ser eller lagrar aldrig ditt Google-lösenord."
+    },
+    {
+      "label": "Dina bildrättigheter",
+      "value": "Uppladdade foton behandlas enbart för att leverera de redigeringar du begär."
+    },
+    {
+      "label": "Betalningssäkerhet",
+      "value": "Kort- och faktureringsuppgifter hanteras av vår betalningspartner; vi lagrar aldrig råa kortnummer."
+    },
+    {
+      "label": "Rätt till radering",
+      "value": "Begär fullständig radering av konto och historik när som helst via support@affinitystudio.org."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Uppgifter vi samlar in",
+      "paragraphs": [
+        "Kontouppgifter: När du loggar in med Google OAuth tar vi emot din e-postadress, ditt visningsnamn, din profilbilds-URL samt en unik leverantörsidentifierare för att skapa ditt konto, hålla ordning på krediter och återställa din redigeringshistorik.",
+        "Uppladdade bilder och prompter: När du använder molnbaserad AI-redigering, uppskalning eller retusch överförs ditt foto och din textprompt krypterat via HTTPS för att generera önskat resultat. Lokala justeringar i Pixel Lab körs direkt i din webbläsare utan att laddas upp till molnets AI-leverantörer om du inte uttryckligen skickar bilden till ett AI-verktyg.",
+        "Fakturerings- och orderuppgifter: När du köper en prenumeration eller ett kreditpaket hanterar vår betalningsleverantör hela kort- eller plånbokstransaktionen. AffinityStudio sparar endast transaktionsreferenser, plan-ID, betalningsstatus och kredittransaktioner.",
+        "Teknisk diagnostik: Standardiserade serverloggar (IP-adress, landskod, webbläsarens användaragent, tidsstämplar och feldiagnostik) används för att förhindra missbruk, tillämpa hastighetsgränser och felsöka avbrutna genereringar."
+      ]
+    },
+    {
+      "heading": "2. Hur vi använder uppgifterna",
+      "paragraphs": [
+        "Vi använder insamlade data uteslutande för att autentisera din session, utföra begärda AI-bildredigeringar, hantera ditt bildbibliotek under Mina bilder, kreditera och stämma av köp, förebygga automatiserat missbruk eller otillåtet innehåll samt besvara supportärenden via support@affinitystudio.org.",
+        "Vi säljer aldrig dina personuppgifter eller uppladdade fotografier till datamäklare eller externa annonsnätverk."
+      ]
+    },
+    {
+      "heading": "3. Infrastrukturella leverantörer och underbiträden",
+      "paragraphs": [
+        "AffinityStudio använder granskad molninfrastruktur för stabil drift: Cloudflare Workers och objektlagring för snabba svar och leverans av genererade bilder, Supabase PostgreSQL för konton och kreditregister, Google Identity Services för OAuth-inloggning, Anyway för betalningshantering samt AI-inferens-API:er enbart för att framställa dina begärda bildredigeringar.",
+        "Varje leverantör behandlar endast den minsta datamängd som krävs för sin specifika uppgift under krypterad överföring."
+      ]
+    },
+    {
+      "heading": "4. Lagringstid och radering",
+      "paragraphs": [
+        "Kontodata och orderkvitton sparas så länge ditt konto är aktivt eller så länge det krävs för bokföring och bedrägeriskydd. Du kan ta bort genererade bilder eller begära permanent radering av ditt konto när som helst genom att mejla support@affinitystudio.org från din registrerade e-postadress; verifierade raderingsbegäranden slutförs inom 30 dagar."
+      ]
+    },
+    {
+      "heading": "5. GDPR, CCPA och internationella rättigheter",
+      "paragraphs": [
+        "Beroende på var du bor (inklusive EES, Storbritannien och Kalifornien) har du rätt att få tillgång till de personuppgifter vi lagrar om dig, rätta felaktiga profiluppgifter, begära radering, begränsa icke-nödvändiga analyscookies via vår sida för cookieinställningar samt lämna klagomål till en tillsynsmyndighet.",
+        "För besökare inom EES hålls icke-nödvändiga analysskript avstängda tills du ger ett uttryckligt samtycke via cookiebannern eller /cookie-settings/."
+      ]
+    },
+    {
+      "heading": "6. Kontakt och uppdateringar",
+      "paragraphs": [
+        "Vi kan uppdatera denna integritetspolicy i takt med att plattformen utvecklas; giltighetsdatumet visas alltid överst på sidan. Skicka frågor om integritet eller dataskydd till support@affinitystudio.org."
+      ]
+    }
+  ]
+}

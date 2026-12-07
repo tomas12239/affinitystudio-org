@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Check, ChevronRight, Clock, Mail } from "lucide-react";
-import copy from "@/i18n/messages/contact/en.json";
-import { BASE_URL, buildPageMetadata } from "@/lib/seo";
+import { buildCanonical, buildPageMetadata } from "@/lib/seo";
+import { loadContactCopy } from "@/lib/i18n-loaders";
+import { localizePath, normalizeLocale } from "@/i18n/locale";
 
 export async function generateMetadata({
   params,
@@ -9,8 +10,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadContactCopy(safeLocale);
   return buildPageMetadata({
-    locale,
+    locale: safeLocale,
     pathname: "/contact",
     title: copy.meta.title,
     description: copy.meta.description,
@@ -19,18 +22,33 @@ export async function generateMetadata({
   });
 }
 
-export default function ContactPage() {
-  const baseUrl = BASE_URL.replace(/\/+$/, "");
+export default async function ContactPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const copy = await loadContactCopy(safeLocale);
+  const ui = copy.ui || {};
+  const homeUrl = buildCanonical(safeLocale, "");
+  const pageUrl = buildCanonical(safeLocale, "/contact");
+
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: `${baseUrl}/` },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: ui.breadcrumbHome || "Home",
+        item: homeUrl,
+      },
       {
         "@type": "ListItem",
         position: 2,
-        name: "Contact",
-        item: `${baseUrl}/contact/`,
+        name: ui.breadcrumbCurrent || "Contact",
+        item: pageUrl,
       },
     ],
   };
@@ -47,11 +65,19 @@ export default function ContactPage() {
           aria-label="Breadcrumb"
           className="mb-6 flex items-center gap-1.5 text-xs text-[#9e9990]"
         >
-          <Link href="/" className="hover:text-white transition">
+          <Link
+            href={localizePath(safeLocale, "/")}
+            className="transition hover:text-white"
+          >
             <span>Affinity Studio</span>
           </Link>
-          <ChevronRight className="size-3.5" aria-hidden="true" />
-          <span className="text-[#a7f175] font-medium">Contact</span>
+          <ChevronRight
+            className="size-3.5 rtl:rotate-180"
+            aria-hidden="true"
+          />
+          <span className="font-medium text-[#a7f175]">
+            {ui.breadcrumbCurrent || "Contact"}
+          </span>
         </nav>
 
         <header className="rounded-3xl border border-white/10 bg-[#141312] p-7 sm:p-10">
@@ -85,7 +111,10 @@ export default function ContactPage() {
         <figure className="mt-8 overflow-hidden rounded-3xl border border-white/10 bg-[#121110]">
           <img
             src="/images/affinity-studio/og/contact-support.jpg"
-            alt="Affinity Studio direct support channels and response SLA"
+            alt={
+              ui.heroImageAlt ||
+              "Affinity Studio direct support channels and response SLA"
+            }
             width={1200}
             height={630}
             className="h-auto w-full object-cover"
@@ -93,9 +122,9 @@ export default function ContactPage() {
         </figure>
 
         {/* Triage Channels */}
-        <section aria-label="Support Channels" className="mt-10">
+        <section aria-label={ui.channelsTitle || "Support Channels"} className="mt-10">
           <h2 className="font-serif text-2xl font-bold text-white sm:text-3xl">
-            <span>How we route support requests</span>
+            <span>{ui.channelsTitle || "How we route support requests"}</span>
           </h2>
           <div className="mt-5 grid grid-cols-1 gap-5 md:grid-cols-3">
             {copy.channels.map((ch) => (
@@ -143,39 +172,38 @@ export default function ContactPage() {
         {/* Quick Self-Help Links */}
         <section className="mt-10 rounded-2xl border border-white/10 bg-[#141312] p-6">
           <h2 className="font-serif text-xl font-bold text-white">
-            <span>Quick policy & billing references</span>
+            <span>{ui.quickLinksTitle || "Quick policy & billing references"}</span>
           </h2>
           <p className="mt-1.5 text-sm leading-6 text-[#aba69d]">
             <span>
-              Looking for our 7-day refund eligibility window, privacy deletion
-              terms, or subscription pricing tiers? Review the relevant policy
-              directly before writing.
+              {ui.quickLinksBody ||
+                "Looking for our 7-day refund eligibility window, privacy deletion terms, or subscription pricing tiers? Review the relevant policy directly before writing."}
             </span>
           </p>
           <div className="mt-4 flex flex-wrap gap-2.5">
             <Link
-              href="/pricing/"
+              href={localizePath(safeLocale, "/pricing/")}
               className="rounded-xl border border-white/10 bg-[#0b0a09] px-3.5 py-2 text-xs font-semibold text-[#e5e0d8] hover:border-[#a7f175]/50 hover:text-white"
             >
-              <span>Pricing & Credits</span>
+              <span>{ui.pricingLink || "Pricing & Credits"}</span>
             </Link>
             <Link
-              href="/refund-policy/"
+              href={localizePath(safeLocale, "/refund-policy/")}
               className="rounded-xl border border-white/10 bg-[#0b0a09] px-3.5 py-2 text-xs font-semibold text-[#e5e0d8] hover:border-[#a7f175]/50 hover:text-white"
             >
-              <span>Refund Policy</span>
+              <span>{ui.refundLink || "Refund Policy"}</span>
             </Link>
             <Link
-              href="/privacy-policy/"
+              href={localizePath(safeLocale, "/privacy-policy/")}
               className="rounded-xl border border-white/10 bg-[#0b0a09] px-3.5 py-2 text-xs font-semibold text-[#e5e0d8] hover:border-[#a7f175]/50 hover:text-white"
             >
-              <span>Privacy Policy</span>
+              <span>{ui.privacyLink || "Privacy Policy"}</span>
             </Link>
             <Link
-              href="/terms-of-service/"
+              href={localizePath(safeLocale, "/terms-of-service/")}
               className="rounded-xl border border-white/10 bg-[#0b0a09] px-3.5 py-2 text-xs font-semibold text-[#e5e0d8] hover:border-[#a7f175]/50 hover:text-white"
             >
-              <span>Terms of Service</span>
+              <span>{ui.termsLink || "Terms of Service"}</span>
             </Link>
           </div>
         </section>

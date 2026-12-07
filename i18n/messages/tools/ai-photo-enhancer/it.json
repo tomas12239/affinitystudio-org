@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "Migliorare Qualità Foto IA Online — Luce e Colori | AffinityStudio",
+    "description": "Bilancia le luci, recupera le ombre e affina i colori con AffinityStudio per migliorare qualità foto IA online. Fotoritocco IA guidato da prompt direttamente nel browser."
+  },
+  "hero": {
+    "badge": "Camera Oscura Luce & Colore",
+    "h1": "Affinity Studio — Migliorare Qualità Foto IA Online",
+    "subtitle": "Recupera ombre sottoesposte, elimina dominanti cromatiche giallastre da interni e trasforma scatti grigi e piatti in luce editoriale nitida direttamente nel browser."
+  },
+  "beforeAfter": {
+    "eyebrow": "Risultati reali di luce e colore",
+    "title": "Guarda i risultati Prima e Dopo per migliorare la qualità delle foto con Affinity Studio",
+    "subtitle": "Scorri il divisore su ogni coppia per valutare il recupero luce nei ritratti, il bilanciamento del bianco a luce diurna e il color grading crepuscolare in architettura.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Recupero Luce Ritratti",
+        "beforeLabel": "Scatto buio",
+        "afterLabel": "Ritocco Studio",
+        "title": "Ritratto sottoesposto in loft con luce chiave calda",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Apre le ombre spente da cielo nuvoloso con una calda luce direzionale da finestra preservando identità del volto, sguardo e trama del cashmere."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "Bilanciamento Bianco",
+        "beforeLabel": "Dominante gialla",
+        "afterLabel": "Luce diurna",
+        "title": "Da dominante tungsteno da bar a luce editoriale naturale",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Neutralizza la pesante luce gialla interna così le ceramiche tornano bianco puro e i croissant dorati risaltano con profondità naturale."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Atmosfera e Contrasto",
+        "beforeLabel": "Foschia piatta",
+        "afterLabel": "Crepuscolo IA",
+        "title": "Villa costiera velata trasformata in crepuscolo dorato",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Elimina la foschia grigia costiera creando ombre profonde, bagliore caldo dagli interni e profili in cemento nitidi."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Chi usa questo strumento",
+    "title": "Chi usa Affinity Studio per migliorare foto online con l'IA",
+    "subtitle": "Pensato per creator e team che cercano recupero luce realistico e color grading equilibrato — mai filtri HDR finti e ipersaturi.",
+    "personas": [
+      {
+        "badge": "Ritratti",
+        "title": "Fotografi di eventi e ritratti editoriali",
+        "description": "Fotografi che salvano location poco illuminate, ritratti con cielo coperto e luci miste conservando incarnati ed espressioni autentiche.",
+        "outcome": "Equilibra la luce chiave senza alterare la fisionomia"
+      },
+      {
+        "badge": "Food & Ospitalità",
+        "title": "Ristoranti, caffetterie e brand food",
+        "description": "Food stylist e marketer che correggono luci al tungsteno troppo gialle o neon verdastri in sala per menu e contenuti social.",
+        "outcome": "Ripristina un bilanciamento del bianco invitante con un solo prompt"
+      },
+      {
+        "badge": "Architettura",
+        "title": "Studi di architettura e immobiliare",
+        "description": "Agenzie che convertono esterni scattati con cielo coperto in immagini crepuscolari calde con interni illuminati.",
+        "outcome": "Trasforma giornate grigie in scatti da rivista di design"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Founder e team di comunicazione",
+        "description": "Imprenditori che scattano dietro le quinte e ritratti da smartphone e desiderano una resa cromatica coerente per le campagne.",
+        "outcome": "Allinea scatti rapidi allo standard editoriale del brand"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Come migliorare luce e colori di una foto in tre passaggi",
+    "items": [
+      {
+        "number": "01",
+        "title": "Carica la tua fotografia di partenza",
+        "description": "Inserisci un ritratto sottoesposto, una foto prodotto in interni o uno scatto velato nell'editor prompt di Affinity Studio qui sopra."
+      },
+      {
+        "number": "02",
+        "title": "Scegli un preset o scrivi istruzioni mirate",
+        "description": "Indica l'illuminazione, il bilanciamento del bianco, la profondità di campo o la resa materica desiderata restando specifico per preservare il soggetto."
+      },
+      {
+        "number": "03",
+        "title": "Genera, confronta ed esporta il risultato",
+        "description": "Confronta fianco a fianco la foto migliorata con lo scatto originale e scarica il file finito ad alta risoluzione."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Perché scegliere Affinity Studio",
+    "title": "Perché scegliere Affinity Studio per migliorare la qualità delle foto con l'IA",
+    "intro": "I comuni pulsanti di miglioramento automatico spingono saturazione e contrasto alla cieca, bruciando i cieli e rendendo la pelle arancione. Affinity Studio comprende la luce della scena in modo semantico.",
+    "items": [
+      {
+        "title": "Ri-illuminazione mirata, non finto HDR",
+        "description": "Apre i soggetti in ombra e rimuove la foschia in modo selettivo senza schiacciare i neri né bruciare le alte luci."
+      },
+      {
+        "title": "Bilanciamento del bianco davvero neutro",
+        "description": "Elimina dominanti giallastre o verdastre da interni lasciando caldi e naturali legno, piatti e incarnati."
+      },
+      {
+        "title": "Direzione creativa in linguaggio naturale",
+        "description": "Chiedi una morbida luce radente da finestra, un crepuscolo caldo o un contrasto editoriale pulito invece di combattere con venti curve."
+      },
+      {
+        "title": "Barra strumenti multi-modello flessibile",
+        "description": "Cambia modello IA oppure passa ai cursori locali di Pixel Lab ogni volta che vuoi regolare esposizione e ritaglio a mano."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Miglioramento IA guidato da prompt vs filtri automatici con un clic",
+    "leftTitle": "Migliora Foto IA AffinityStudio",
+    "leftPoints": [
+      "Regola separatamente soggetto in primo piano e sfondo",
+      "Comprende richieste precise come 'riduci riflesso vetro' o 'neutralizza luce gialla'",
+      "Mantiene ombre naturali e profondità ottica dell'obiettivo",
+      "Supporta più modelli IA all'interno dello stesso spazio di lavoro"
+    ],
+    "rightTitle": "Filtri automatici generici",
+    "rightPoints": [
+      "Applicano curve globali rigide che bruciano cieli o saturano troppo la pelle",
+      "Non correggono riflessi direzionali, luci miste o ombre irregolari",
+      "Rendono ogni foto uguale e spesso eccessivamente contrastata",
+      "Nessun controllo semantico sulla direzione della luce"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Recensioni utenti",
+    "title": "Cosa dicono i creator del nostro strumento Migliora Foto IA",
+    "subtitle": "Opinioni reali di fotografi ritrattisti, team hospitality e studi di architettura.",
+    "items": [
+      {
+        "quote": "Lo shooting della villa sul mare con cielo coperto sembrava spento appena uscito dalla fotocamera. Un passaggio crepuscolare ha acceso le vetrate interne evitandoci un secondo viaggio.",
+        "author": "Claire Henderson",
+        "role": "Direttrice Marketing Architettura",
+        "workflow": "Passaggio da cielo coperto a crepuscolo"
+      },
+      {
+        "quote": "Le lampade al tungsteno del locale ingiallivano sempre le nostre ceramiche. Neutralizzare la dominante mantenendo dorato il croissant ha richiesto meno di un minuto.",
+        "author": "Mateo Alvarez",
+        "role": "Creative Lead, Roast & Crumb",
+        "workflow": "Bilanciamento bianco hospitality"
+      },
+      {
+        "quote": "Quando specifichi di lasciare intatti i lineamenti e alzare solo la luce direzionale dalla finestra, il ritratto torna nitido come scattato con un vero flash da studio.",
+        "author": "Priya Nair",
+        "role": "Fotografa corporate e founder",
+        "workflow": "Recupero luce naturale su ritratti"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Consiglio sui prompt per un fotoritocco IA realistico",
+    "body": "Ancora il prompt indicando prima ciò che deve restare identico — per esempio: 'Mantieni invariati volto, posa e maglione del soggetto; schiarisci le ombre con una calda luce direzionale da finestra e bilanciamento del bianco neutro.'"
+  },
+  "limits": {
+    "title": "Limiti chiari da tenere presenti",
+    "points": [
+      "Il miglioramento IA cloud utilizza crediti per ogni elaborazione; usa Pixel Lab gratuito in homepage quando ti bastano i cursori manuali di luminosità, contrasto o ritaglio.",
+      "Per fotografia documentaria o giornalistica che impone fedeltà integrale allo scatto originale, limitati alle regolazioni manuali di esposizione."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Che differenza c'è tra Migliora Foto IA e Pixel Lab?",
+      "answer": "Pixel Lab gira in locale sul tuo dispositivo con cursori manuali immediati (esposizione, contrasto, temperatura, saturazione, ritaglio). Migliora Foto IA usa modelli generativi per ri-illuminare scene, correggere dominanti e recuperare dettagli tramite prompt."
+    },
+    {
+      "question": "Posso scegliere quale modello IA elabora la mia foto?",
+      "answer": "Sì. Il selettore nella barra dello spazio di lavoro ti permette di passare facilmente tra i modelli di fotoritocco IA supportati."
+    },
+    {
+      "question": "Funziona sia sui ritratti sia sulle foto di prodotto?",
+      "answer": "Sì. Puoi caricare ritratti in studio, still-life di prodotti, interni architettonici o foto di viaggio in formato JPG, PNG o WebP."
+    },
+    {
+      "question": "Come evito che l'IA modifichi i lineamenti del viso durante il miglioramento?",
+      "answer": "Indica esplicitamente nel prompt di preservare fisionomia, espressione e abbigliamento intervenendo soltanto su luce, esposizione, bilanciamento del bianco o pulizia dello sfondo."
+    }
+  ]
+}

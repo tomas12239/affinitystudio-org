@@ -21,15 +21,17 @@ import { signIn } from "@/lib/draft-sign-in";
 import { startGoogleOAuthSignIn } from "@/lib/google-oauth-signin";
 import { useAvailableAuthProviders } from "@/hooks/useAvailableAuthProviders";
 import { NEW_USER_TRIAL_CREDITS } from "@/lib/new-user-trial";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
 import { SiGithub, SiGoogle } from "react-icons/si";
+import { localizePath } from "@/i18n/locale";
 
 const SIGN_IN_WINDOW_SECONDS = 10 * 60;
 const SHOWCASE_SLIDE_DURATION_MS = 4500;
 
 export default function SignModal() {
   const t = useTranslations();
+  const locale = useLocale();
   const { showSignModal, setShowSignModal } = useAppContext();
   const [secondsLeft, setSecondsLeft] = React.useState(
     SIGN_IN_WINDOW_SECONDS
@@ -174,7 +176,7 @@ export default function SignModal() {
               })}
             </span>{" "}
             <Link
-              href="/terms-of-service"
+              href={localizePath(locale, "/terms-of-service/")}
               className="font-medium text-[#e4dfd7] underline decoration-white/25 underline-offset-4 transition hover:text-[#a7f175]"
             >
               <span>
@@ -185,7 +187,7 @@ export default function SignModal() {
             </Link>{" "}
             <span>{t("sign_modal.and", { defaultMessage: "and" })}</span>{" "}
             <Link
-              href="/privacy-policy"
+              href={localizePath(locale, "/privacy-policy/")}
               className="font-medium text-[#e4dfd7] underline decoration-white/25 underline-offset-4 transition hover:text-[#a7f175]"
             >
               <span>
@@ -357,7 +359,11 @@ function AuthButtons({ className }: React.ComponentProps<"div">) {
               source: "sign_modal",
               provider: "google",
             });
-            const signInAttempt = startGoogleOAuthSignIn("/");
+            const currentReturnUrl =
+              typeof window !== "undefined"
+                ? `${window.location.pathname}${window.location.search}` || "/"
+                : "/";
+            const signInAttempt = startGoogleOAuthSignIn(currentReturnUrl);
             if (!signInAttempt) return;
             setSigningProvider("google");
             void signInAttempt.catch(() => setSigningProvider(null));

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Polityka zwrotów — Kredyty i plany AffinityStudio",
+    "description": "Przejrzyste 7-dniowe okno zwrotów, zasady dla niewykorzystanych pakietów kredytów, warunki anulowania subskrypcji oraz 4-etapowy proces zwrotu w AffinityStudio."
+  },
+  "h1": "Polityka zwrotów",
+  "intro": "Chcemy, aby rozliczenia w AffinityStudio (https://www.affinitystudio.org) były uczciwe i przewidywalne. Niniejsza Polityka zwrotów wyjaśnia, kiedy subskrypcje i jednorazowe pakiety kredytów kwalifikują się do zwrotu oraz jak złożyć wniosek.",
+  "glance": [
+    {
+      "label": "Okno kwalifikacji",
+      "value": "7 dni od zakupu dla niewykorzystanych subskrypcji lub pakietów kredytów."
+    },
+    {
+      "label": "Podwójne obciążenie / błąd",
+      "value": "100% zwrotu niezwłocznie po weryfikacji, niezależnie od wykorzystania."
+    },
+    {
+      "label": "Anulowanie subskrypcji",
+      "value": "Anuluj w dowolnym momencie w zakładce Moja subskrypcja, aby zatrzymać odnowienia."
+    },
+    {
+      "label": "Czas zwrotu środków",
+      "value": "Zatwierdzone zwroty wracają na pierwotną metodę płatności w 5–10 dni roboczych."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Standardowa 7-dniowa kwalifikacja do zwrotu",
+      "paragraphs": [
+        "Pierwsze subskrypcje oraz jednorazowe pakiety kredytów kwalifikują się do pełnego zwrotu w ciągu 7 dni kalendarzowych od daty zakupu, o ile wykorzystano mniej niż 10% przyznanej puli kredytów.",
+        "Ponieważ obliczenia GPU w chmurze generują natychmiastowy koszt po zużyciu kredytów, intensywnie wykorzystane plany lub w pełni zużyte pakiety kredytów co do zasady nie podlegają zwrotowi, chyba że wynikają z potwierdzonej awarii platformy lub błędu rozliczeniowego."
+      ]
+    },
+    {
+      "heading": "2. Automatyczna ochrona przy błędach technicznych i płatniczych",
+      "paragraphs": [
+        "Zawsze przysługuje Ci pełna korekta lub zwrot środków, jeśli zostałeś przypadkowo obciążony podwójnie, pobrano opłatę po potwierdzonym anulowaniu subskrypcji lub zapłaciłeś za kredyty, które nie zostały dopisane z powodu błędu webhooka lub systemu."
+      ]
+    },
+    {
+      "heading": "3. Anulowanie subskrypcji",
+      "paragraphs": [
+        "Anulowanie subskrypcji miesięcznej lub rocznej natychmiast wstrzymuje przyszłe opłaty cykliczne, przy jednoczesnym zachowaniu dostępu do pozostałych opłaconych kredytów aż do końca bieżącego okresu rozliczeniowego. Samo anulowanie nie powoduje wstecznego zwrotu za zakończone wcześniejsze okresy."
+      ]
+    },
+    {
+      "heading": "4. Czteroetapowy proces wnioskowania o zwrot",
+      "paragraphs": [
+        "Krok 1: Wyślij wiadomość na adres support@affinitystudio.org z adresu e-mail konta powiązanego z zakupem, wpisując w temacie „Refund Request” lub „Wniosek o zwrot”.",
+        "Krok 2: Podaj numer zamówienia (widoczny w zakładce Moje zamówienia), datę zakupu oraz krótki powód zgłoszenia.",
+        "Krok 3: Nasz dział rozliczeń zweryfikuje rejestr kredytów i potwierdzenie płatności w ciągu 1–2 dni roboczych oraz prześle potwierdzenie decyzji e-mailem.",
+        "Krok 4: Po akceptacji zlecamy zwrot przez naszego operatora płatności na pierwotną metodę płatności; księgowanie trwa zazwyczaj 5–10 dni roboczych w zależności od banku lub wystawcy karty."
+      ]
+    }
+  ]
+}

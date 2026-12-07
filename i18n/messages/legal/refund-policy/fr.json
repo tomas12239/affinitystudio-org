@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Politique de remboursement — Crédits & Forfaits AffinityStudio",
+    "description": "Délai d'éligibilité au remboursement de 7 jours, conditions sur les packs de crédits non utilisés, résiliation d'abonnement et procédure en 4 étapes chez AffinityStudio."
+  },
+  "h1": "Politique de remboursement",
+  "intro": "Nous souhaitons que la facturation sur AffinityStudio (https://www.affinitystudio.org) reste équitable et prévisible. Cette Politique de remboursement précise dans quels cas les abonnements et packs de crédits ouvrent droit à un remboursement et comment en faire la demande.",
+  "glance": [
+    {
+      "label": "Délai d'éligibilité",
+      "value": "7 jours après l'achat pour les abonnements ou packs de crédits non utilisés."
+    },
+    {
+      "label": "Doublons / erreurs de facturation",
+      "value": "Remboursés à 100 % rapidement après vérification, quel que soit l'usage."
+    },
+    {
+      "label": "Résiliation d'abonnement",
+      "value": "Résiliez à tout moment dans Mon abonnement pour stopper tout renouvellement futur."
+    },
+    {
+      "label": "Délai de traitement",
+      "value": "Les remboursements validés reviennent sur votre moyen de paiement d'origine sous 5 à 10 jours ouvrés."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Droit au remboursement standard sous 7 jours",
+      "paragraphs": [
+        "Les premiers abonnements et les packs de crédits à l'unité sont éligibles à un remboursement intégral dans les 7 jours calendaires suivant l'achat si moins de 10 % des crédits attribués ont été consommés.",
+        "L'inférence GPU cloud entraînant des coûts de calcul immédiats dès l'utilisation des crédits, les forfaits largement consommés ou packs épuisés ne sont en principe pas remboursables, sauf panne avérée de la plateforme ou anomalie de facturation."
+      ]
+    },
+    {
+      "heading": "2. Prise en charge automatique des erreurs techniques ou de facturation",
+      "paragraphs": [
+        "Vous bénéficiez systématiquement d'une régularisation ou d'un remboursement complet en cas de double facturation accidentelle, de prélèvement après une résiliation confirmée ou de paiement dont les crédits n'ont pas été livrés suite à une erreur système."
+      ]
+    },
+    {
+      "heading": "3. Résiliation des abonnements",
+      "paragraphs": [
+        "La résiliation d'un abonnement mensuel ou annuel arrête immédiatement tous les prélèvements futurs tout en vous permettant de continuer à utiliser vos crédits payés jusqu'au terme de la période en cours. Une résiliation seule ne déclenche pas de remboursement rétroactif des périodes déjà écoulées."
+      ]
+    },
+    {
+      "heading": "4. Procédure de demande de remboursement en 4 étapes",
+      "paragraphs": [
+        "Étape 1 : écrivez à support@affinitystudio.org depuis l'adresse e-mail du compte associée à votre achat avec pour objet « Demande de remboursement ».",
+        "Étape 2 : précisez votre numéro de commande (visible dans Mes commandes), la date d'achat et un bref motif expliquant votre demande.",
+        "Étape 3 : notre équipe facturation vérifie votre journal de crédits et votre reçu sous 1 à 2 jours ouvrés et confirme la validation par e-mail.",
+        "Étape 4 : une fois approuvé, nous émettons le remboursement via notre prestataire de paiement vers votre moyen de paiement initial ; les fonds apparaissent généralement sous 5 à 10 jours ouvrés selon votre banque."
+      ]
+    }
+  ]
+}

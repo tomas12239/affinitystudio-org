@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Nutzungsbedingungen — AffinityStudio KI-Bildbearbeitung",
+    "description": "Lesen Sie die AffinityStudio Nutzungsbedingungen zu Unabhängigkeitshinweis, Eigentumsrechten an Bildern, zulässiger Nutzung, Credits und Haftungsgrenzen."
+  },
+  "h1": "Nutzungsbedingungen",
+  "intro": "Mit dem Zugriff auf oder der Nutzung von AffinityStudio (https://www.affinitystudio.org) stimmen Sie diesen Nutzungsbedingungen zu. Bitte prüfen Sie unseren Unabhängigkeitshinweis, die Inhaltsregeln und Abrechnungsbedingungen sorgfältig.",
+  "glance": [
+    {
+      "label": "Unabhängiges Studio",
+      "value": "AffinityStudio ist unabhängig und steht in keiner Verbindung zu Serif (Europe) Ltd. oder Canva Pty Ltd."
+    },
+    {
+      "label": "Eigentum an Inhalten",
+      "value": "Sie behalten die Rechte an Ihren hochgeladenen Originalen und bearbeiteten Ergebnissen."
+    },
+    {
+      "label": "Zulässige Nutzung",
+      "value": "Keine rechtswidrigen Bilder, kein Missbrauch fremder Abbildungen und kein Entfernen fremder Stock-Wasserzeichen."
+    },
+    {
+      "label": "Abrechnungssupport",
+      "value": "Abos jederzeit kündbar; Hilfe erhalten Sie unter support@affinitystudio.org."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Hinweis zur Unabhängigkeit des Dienstes",
+      "paragraphs": [
+        "AffinityStudio (affinitystudio.org) ist eine eigenständig betriebene webbasierte KI-Bildbearbeitungsplattform. AffinityStudio ist nicht verbunden mit, unterstützt von, gesponsert von oder offiziell verknüpft mit Serif (Europe) Ltd. oder Canva Pty Ltd. und stellt keinerlei Desktop-Softwareprodukte von Affinity bereit."
+      ]
+    },
+    {
+      "heading": "2. Nutzungsberechtigung & Kontoverantwortung",
+      "paragraphs": [
+        "Sie müssen mindestens 13 Jahre alt sein (oder das in Ihrem Land geltende Mindestalter für digitale Einwilligungen erreicht haben), um AffinityStudio zu nutzen. Sie sind verantwortlich für den Schutz Ihres verknüpften Google-Kontos sowie für alle über Ihr Konto ausgelösten Bearbeitungen und Credit-Abbuchungen."
+      ]
+    },
+    {
+      "heading": "3. Eigentum an Uploads & Ergebnissen",
+      "paragraphs": [
+        "Sie behalten sämtliche bestehenden Urheber- und Eigentumsrechte an Ihren hochgeladenen Fotos. Vorbehaltlich der Einhaltung dieser Bedingungen und geltenden Rechts überträgt AffinityStudio Ihnen alle etwaigen Rechte an den aus Ihren Prompts und Uploads generierten Ergebnissen, einschließlich kommerzieller Nutzung in kostenpflichtigen Tarifen und bei lokalen Exporten.",
+        "Sie räumen AffinityStudio lediglich eine zeitlich begrenzte, rein technische Lizenz zum Speichern, Verarbeiten und Übertragen Ihrer Bilder und Prompts ein, um Ihre Bearbeitungsaufträge auszuführen und die Kontosicherheit zu gewährleisten."
+      ]
+    },
+    {
+      "heading": "4. Verbotene Nutzung & Sicherheitsregeln",
+      "paragraphs": [
+        "Sie verpflichten sich, keine illegalen Inhalte, nicht einvernehmlichen intimen Abbildungen, Inhalte zur Ausbeutung Minderjähriger, betrügerische Identitätstäuschungen, Schadsoftware oder urheber- bzw. markenrechtsverletzende Bilder hochzuladen oder zu erzeugen.",
+        "Untersagt ist zudem das Entfernen fremder Urheberrechts-Wasserzeichen aus unlizenzierten Stockmedien, das Umgehen von API-Ratenlimits sowie automatisierte Massenregistrierungen zum Missbrauch von Start-Credits."
+      ]
+    },
+    {
+      "heading": "5. Credits, Abonnements & Verfügbarkeit",
+      "paragraphs": [
+        "Cloud-KI-Tools verbrauchen Credits gemäß der in der Studio-Oberfläche ausgewiesenen Rate. Fehlgeschlagene Serveraufträge ziehen keine Credits ab bzw. werden nach Prüfung wieder gutgeschrieben. Trotz hoher angestrebter Verfügbarkeit können KI-Inferenzmodelle und Drittanbieter gelegentlich Wartungen oder Latenzen aufweisen; der Dienst wird „wie besehen“ und „nach Verfügbarkeit“ bereitgestellt."
+      ]
+    },
+    {
+      "heading": "6. Haftungsbegrenzung & Kontakt",
+      "paragraphs": [
+        "Soweit gesetzlich zulässig, ist die gesamte kumulierte Haftung von AffinityStudio aus oder im Zusammenhang mit dem Dienst auf die Gesamtsumme der Entgelte begrenzt, die Sie in den zwölf (12) Monaten vor dem Anspruch an AffinityStudio gezahlt haben. Fragen zu diesen Bedingungen richten Sie bitte an support@affinitystudio.org."
+      ]
+    }
+  ]
+}

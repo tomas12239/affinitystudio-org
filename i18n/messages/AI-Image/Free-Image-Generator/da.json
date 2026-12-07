@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "Gratis AI Billedgenerator & Editor — Uden Login | AffinityStudio",
+    "description": "Generér og redigér AI-billeder online helt gratis. Ingen oprettelse, intet login, ingen betaling. Prøv prompter, vælg billedformat og download direkte.",
+    "keywords": "gratis AI billedgenerator, ubegrænset AI billedgenerator, AI billedgenerator uden login, tekst til billede gratis, AI billedredigering online"
+  },
+  "nav": {
+    "title": "Gratis AI Billedgenerator",
+    "short_title": "Gratis AI-billede",
+    "standard_title": "AI-billede"
+  },
+  "generator": {
+    "badge": "Gratis AI-billede",
+    "hero_title": "Gratis AI Billedgenerator & Editor — Uden Login",
+    "description": "Lav gratis AI-billeder med det samme — uden oprettelse eller betaling.",
+    "panel_title": "Tekst til billede",
+    "panel_description": "Prompt-til-billede med hurtige reservemodeller.",
+    "model_label": "Model",
+    "model_placeholder": "Vælg en model",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Beskriv det billede, du vil oprette...",
+    "aspect_ratio_label": "Billedformat",
+    "aspect_ratios": {
+      "1_1": "Kvadratisk (1:1)",
+      "9_16": "Højformat (9:16)",
+      "16_9": "Bredformat (16:9)"
+    },
+    "fixed_ratio_note": "Denne model bruger sin egen faste billedstørrelse.",
+    "generate_button": "Generér billede",
+    "generating_button": "Genererer...",
+    "success": "Billedet blev genereret!",
+    "result_title": "Dit genererede billede",
+    "model_used": "Genereret med {model}",
+    "result_loading_title": "Genererer billede...",
+    "result_loading": "Gratismodellen kan kræve en kort opstart eller ventetid i travle perioder.",
+    "hf": {
+      "guest_status": "Gæste-GPU · 2 min/dag",
+      "guest_summary": "Forbind Hugging Face for mere daglig GPU-tid og højere køprioritet.",
+      "failure_connect_prompt": "Forbind Hugging Face for at fortsætte med din egen GPU-kvote.",
+      "connected_as": "HF forbundet · @{username}",
+      "connected_summary": "Din Hugging Face GPU-kvote og køprioritet er aktiv.",
+      "connect_button": "Forbind HF",
+      "connected_button": "HF forbundet",
+      "connecting": "Forbinder...",
+      "disconnect": "Afbryd",
+      "loading_connected": "Bruger din Hugging Face GPU-kvote",
+      "loading_guest": "Bruger gæsteadgang til Hugging Face GPU",
+      "connected_success": "Hugging Face blev forbundet.",
+      "disconnected_success": "Hugging Face blev afbrudt.",
+      "connection_failed": "Kunne ikke forbinde Hugging Face. Prøv igen.",
+      "popup_blocked": "Tillad pop op-vinduer for at forbinde din Hugging Face-konto.",
+      "not_configured": "Hugging Face-forbindelsen er ikke konfigureret endnu."
+    },
+    "download": "Download",
+    "new_image": "Nyt billede",
+    "errors": {
+      "prompt_required": "Indtast en prompt.",
+      "prompt_too_long": "Gør din prompt kortere.",
+      "generation_failed": "Kunne ikke generere billedet. Skift model og prøv igen.",
+      "quota": "Gratiskapaciteten er opbrugt lige nu. Prøv igen senere.",
+      "busy": "Modellerne er optagede. Skift model eller prøv senere.",
+      "nsfw": "Tilpas din prompt og prøv igen.",
+      "timeout": "Modellen starter op. Prøv igen om lidt eller skift model.",
+      "network": "Forbindelsen blev afbrudt. Tjek dit netværk og prøv igen.",
+      "model_unavailable": "Denne model er ændret. Vælg en anden model.",
+      "image_parse": "Kunne ikke læse billedet. Upload igen eller skift model.",
+      "download_failed": "Download mislykkedes. Prøv igen.",
+      "image_required": "Upload et billede til redigering.",
+      "image_type": "Brug PNG, JPG eller WebP.",
+      "image_too_large": "Billedet skal være under 8 MB.",
+      "hf_connection_expired": "Din Hugging Face-forbindelse er udløbet. Forbind HF igen og prøv på ny.",
+      "hf_quota_exhausted": "Din Hugging Face GPU-kvote er opbrugt lige nu. Vent på nulstilling eller fortsæt som gæst.",
+      "daily_limit_exceeded": "Dagens 10 gratis genereringer er brugt. Opgradér for at fortsætte."
+    },
+    "tabs": {
+      "text_to_image": "Tekst til billede",
+      "ai_image_editor": "AI Billedredigering"
+    },
+    "editor_panel_description": "Upload et billede og fortæl AI, hvad der skal ændres.",
+    "editor_image_label": "Referencebillede",
+    "editor_image_upload_text": "Klik for at uploade et billede til redigering",
+    "editor_prompt_placeholder": "Beskriv redigeringen, stilen eller ændringen du ønsker...",
+    "editor_hint": "Brug redigeringsfanen til hurtige promptjusteringer, stiltests og små ændringer uden login.",
+    "editor_button": "Generér billede",
+    "image_formats": "PNG, JPG eller WEBP, op til 8 MB"
+  },
+  "how_it_works": {
+    "title": "Sådan bruger du den gratis AI billedgenerator",
+    "description": "Skriv en prompt, vælg størrelse og generér et AI-billede på få sekunder.",
+    "steps": {
+      "prompt": {
+        "title": "Skriv din prompt",
+        "description": "Fortæl AI, hvad du vil se. Angiv motiv, stil, stemning og de detaljer der betyder noget."
+      },
+      "generate": {
+        "title": "Vælg format og generér",
+        "description": "Vælg kvadratisk, højformat eller bredformat. Klik på generér, så skaber gratismodellen dit billede."
+      },
+      "download": {
+        "title": "Download resultatet",
+        "description": "Tjek resultatet, download dit billede, eller tilpas prompten for at prøve en ny variation."
+      }
+    }
+  },
+  "features": {
+    "title": "Derfor skal du bruge denne gratis AI billedgenerator",
+    "description": "Lav AI-billeder fra tekst på sekunder — intet login, ingen betaling, ingen barrierer.",
+    "features": {
+      "no_account": {
+        "title": "Intet login påkrævet",
+        "description": "Begynd at skabe med det samme. Ingen e-mail, ingen adgangskode og intet betalingskort."
+      },
+      "multi_model": {
+        "title": "Flere modeller i reserve",
+        "description": "Hvis én gratis rute er optaget, skifter generatoren automatisk til en anden, så du kan fortsætte."
+      },
+      "fast_previews": {
+        "title": "Hurtige billedudkast",
+        "description": "Afprøv forskellige motiver, stilarter og farver på et øjeblik, indtil resultatet rammer plet."
+      },
+      "aspect_ratios": {
+        "title": "Praktiske billedformater",
+        "description": "Generér kvadratiske, højformats- eller bredformatsbilleder alt efter hvor du skal bruge dem."
+      }
+    }
+  },
+  "cta": {
+    "title": "Vil du have et mere stabilt kreativt arbejdsfelt?",
+    "description": "Få gemt historik, premium-modeller og en endnu mere ensartet billedredigering i hele AffinityStudio.",
+    "button": "Åbn AffinityStudio"
+  },
+  "faq": {
+    "title": "Ofte stillede spørgsmål om gratis AI billedgenerator",
+    "description": "Hurtige svar om brugen af den gratis AI billedgenerator uden login.",
+    "cta_title": "Klar til at generere et billede?",
+    "cta_description": "Skriv en prompt, vælg størrelse og lav et billede gratis.",
+    "cta_button": "Generér billede",
+    "questions": [
+      {
+        "question": "Er denne AI billedgenerator virkelig gratis?",
+        "answer": "Ja — helt gratis. Åbn blot siden, skriv en prompt og gå i gang. Intet login og ingen fast daglig grænse."
+      },
+      {
+        "question": "Skal jeg oprette en konto?",
+        "answer": "Slet ikke. Indtast bare en prompt og generér med det samme — ingen e-mail, adgangskode eller konto påkrævet."
+      },
+      {
+        "question": "Kan jeg redigere et eksisterende billede?",
+        "answer": "Ja, naturligvis. Skift til fanen AI Billedredigering, upload en PNG-, JPG- eller WEBP-fil, og beskriv hvad AI skal ændre."
+      },
+      {
+        "question": "Hvorfor fejlede min billedgenerering?",
+        "answer": "Gratismodeller kan være ekstra belastede i spidsbelastningstider. Din prompt kan også være blevet bremset af sikkerhedsfiltre — omformulér den og prøv igen."
+      },
+      {
+        "question": "Hvad skal jeg skrive i prompten?",
+        "answer": "Beskriv det billede du har i tankerne. Tag motiv, stil, lys, farver og konkrete detaljer med for det bedste resultat."
+      }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-enhancer",
+  "meta": {
+    "title": "Mejorar Fotos Online con IA — Iluminación y Color | AffinityStudio",
+    "description": "Mejora fotos online con IA equilibrando la iluminación, rescatando sombras oscuras y corrigiendo el balance de blancos en AffinityStudio. Retoque por prompt en tu navegador."
+  },
+  "hero": {
+    "badge": "Cuarto oscuro de luz y color",
+    "h1": "Mejorar Fotos Online con IA en Affinity Studio",
+    "subtitle": "Levanta sombras en retratos oscuros, corrige el balance de blancos en interiores amarillentos y convierte días grises en escenas con luz editorial directamente desde tu navegador."
+  },
+  "beforeAfter": {
+    "eyebrow": "Resultados reales de luz y color",
+    "title": "Antes y después al mejorar fotos online con IA en Affinity Studio",
+    "subtitle": "Desliza el divisor en cada imagen para comprobar la recuperación natural de luz en retratos, la corrección del balance de blancos y el acabado crepuscular en arquitectura.",
+    "items": [
+      {
+        "id": "enh-portrait",
+        "toolTag": "Iluminación de retrato",
+        "beforeLabel": "Toma oscura",
+        "afterLabel": "Luz de estudio",
+        "title": "Retrato oscuro en loft a luz cálida direccional",
+        "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+        "caption": "Levanta las sombras planas de un día nublado con luz cálida de ventana respetando la identidad facial, la mirada y la textura del cachemir."
+      },
+      {
+        "id": "enh-product",
+        "toolTag": "Balance de blancos",
+        "beforeLabel": "Luz tungsteno",
+        "afterLabel": "Luz diurna",
+        "title": "Dominante amarilla de cafetería a luz editorial neutra",
+        "beforeImage": "/images/affinity-studio/ba/enh-product-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-product-after.webp",
+        "caption": "Neutraliza la luz amarilla de interior para que la cerámica blanca se vea pura y la bollería dorada destaque con profundidad natural."
+      },
+      {
+        "id": "enh-architecture",
+        "toolTag": "Atmósfera y contraste",
+        "beforeLabel": "Bruma nublada",
+        "afterLabel": "Atardecer mejorado",
+        "title": "Villa costera con bruma a crepúsculo dorado nítido",
+        "beforeImage": "/images/affinity-studio/ba/enh-architecture-before.webp",
+        "afterImage": "/images/affinity-studio/ba/enh-architecture-after.webp",
+        "caption": "Transforma un cielo gris lavado en sombras profundas, cálidos reflejos interiores y aristas limpias de arquitectura en hormigón."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Quién usa esta herramienta",
+    "title": "Quién usa Affinity Studio para mejorar fotos online con IA",
+    "subtitle": "Diseñado para creadores y equipos que buscan recuperación realista de luz y color limpio, nunca filtros HDR estridentes.",
+    "personas": [
+      {
+        "badge": "Retratos",
+        "title": "Fotógrafos de eventos y retratos editoriales",
+        "description": "Profesionales que rescatan salones con poca luz, retratos junto a ventanas nubladas e iluminación mixta conservando tonos de piel reales.",
+        "outcome": "Equilibra la luz principal sin alterar los rasgos faciales"
+      },
+      {
+        "badge": "Gastronomía",
+        "title": "Restaurantes, cafeterías y marcas de mesa",
+        "description": "Estilistas culinarios y equipos de hostelería que corrigen la luz amarilla de tungsteno o verde fluorescente en cartas y redes sociales.",
+        "outcome": "Devuelve un balance de blancos apetecible en un solo prompt"
+      },
+      {
+        "badge": "Arquitectura",
+        "title": "Estudios de arquitectura e inmobiliaria",
+        "description": "Equipos inmobiliarios que convierten fachadas tomadas en días nublados en imágenes crepusculares con cálida luz interior.",
+        "outcome": "Convierte días grises en anuncios con estética de revista"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Fundadores de marca y equipos de contenido",
+        "description": "Emprendedores que fotografían producto y retratos de equipo con el móvil y necesitan una paleta editorial uniforme rápidamente.",
+        "outcome": "Iguala fotos cotidianas al nivel visual de una campaña"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Cómo mejorar la iluminación y el color de una foto en tres pasos",
+    "items": [
+      {
+        "number": "01",
+        "title": "Sube tu fotografía de referencia",
+        "description": "Arrastra un retrato oscuro, una foto interior de producto o un paisaje nublado al editor por prompt de Affinity Studio."
+      },
+      {
+        "number": "02",
+        "title": "Elige un ajuste rápido o escribe tu indicación",
+        "description": "Describe la iluminación, el balance de blancos, la profundidad o el acabado que deseas; sé específico para preservar la fidelidad del sujeto."
+      },
+      {
+        "number": "03",
+        "title": "Genera, compara y exporta en alta resolución",
+        "description": "Revisa la foto mejorada lado a lado con el original y descarga el archivo final limpio sin marca de agua."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Por qué elegir Affinity Studio",
+    "title": "Por qué elegir Affinity Studio para mejorar fotos online con IA",
+    "intro": "Los botones automáticos básicos suben saturación y contraste a ciegas, quemando cielos y volviendo naranja la piel. Affinity Studio interpreta la luz de la escena de forma semántica.",
+    "items": [
+      {
+        "title": "Reiluminación selectiva, sin falso HDR",
+        "description": "Aclara sujetos en sombra y despeja bruma de forma independiente sin empastar negros ni quemar ventanas."
+      },
+      {
+        "title": "Balance de blancos neutro real",
+        "description": "Elimina dominantes amarillas o verdosas de interiores respetando los reflejos cálidos naturales en comida, madera y piel."
+      },
+      {
+        "title": "Dirección creativa en lenguaje natural",
+        "description": "Pide luz suave de ventana, brillo interior al atardecer o contraste limpio de estudio sin pelearte con veinte curvas."
+      },
+      {
+        "title": "Barra de herramientas multimodelo y Pixel Lab",
+        "description": "Alterna entre modelos IA o pasa a los controles locales de Pixel Lab cuando quieras ajustar exposición y recorte manualmente."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Mejora IA guiada por prompt frente a filtros automáticos de un clic",
+    "leftTitle": "Mejorar fotos IA AffinityStudio",
+    "leftPoints": [
+      "Ajusta sujeto en primer plano y fondo de manera independiente",
+      "Comprende órdenes concretas como 'suaviza el reflejo' o 'neutraliza la luz amarilla'",
+      "Respeta las sombras naturales y la profundidad óptica",
+      "Reúne varios modelos de imagen IA en una sola mesa de trabajo"
+    ],
+    "rightTitle": "Filtros automáticos genéricos",
+    "rightPoints": [
+      "Aplican curvas globales que queman cielos o saturan la piel en exceso",
+      "No corrigen deslumbramientos direccionales ni iluminación desigual",
+      "Dejan todas las fotos con el mismo acabado artificial y sobre-enfocado",
+      "Sin control semántico sobre la dirección de la luz"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opiniones de usuarios",
+    "title": "Qué dicen los creadores sobre Mejorar fotos online IA",
+    "subtitle": "Opiniones reales de fotógrafos de retrato, marketing gastronómico y estudios de arquitectura.",
+    "items": [
+      {
+        "quote": "Nuestra sesión en la villa costera con cielo nublado salió sin vida. Una pasada crepuscular encendió los ventanales y nos ahorró pagar otro vuelo para repetirla.",
+        "author": "Claire Henderson",
+        "role": "Directora de marketing arquitectónico",
+        "workflow": "De nublado a atardecer"
+      },
+      {
+        "quote": "Las bombillas cálidas de la cafetería siempre dejaban la cerámica amarilla. Neutralizar el balance de blancos manteniendo el cruasán dorado llevó menos de un minuto.",
+        "author": "Mateo Alvarez",
+        "role": "Director creativo, Roast & Crumb",
+        "workflow": "Balance de blancos en hostelería"
+      },
+      {
+        "quote": "Si indicas mantener intactos los rasgos y levantar solo la luz lateral de ventana, el retrato vuelve con calidad de flash de estudio real.",
+        "author": "Priya Nair",
+        "role": "Fotógrafa corporativa y de fundadores",
+        "workflow": "Reiluminación natural de retratos"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Consejo de prompt para un retoque fotográfico realista",
+    "body": "Indica primero qué debe mantenerse intacto; por ejemplo: 'Mantén idénticos el rostro, la postura y el jersey del sujeto; levanta las sombras oscuras con luz cálida de ventana y balance de blancos neutro'."
+  },
+  "limits": {
+    "title": "Límites reales que conviene conocer",
+    "points": [
+      "La mejora IA en la nube consume créditos por generación; usa el Pixel Lab gratuito en la página principal si solo necesitas controles manuales de brillo, contraste o recorte.",
+      "Para fotografía documental o periodística que exija procedencia estrictamente inalterada, utiliza únicamente ajustes manuales básicos de exposición."
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿En qué se diferencia Mejorar fotos online IA de Pixel Lab?",
+      "answer": "Pixel Lab se ejecuta en local en tu dispositivo con controles manuales instantáneos (exposición, contraste, calidez, saturación y recorte). Mejorar fotos IA emplea modelos generativos para reiluminar escenas, corregir dominantes y recuperar detalle mediante prompts."
+    },
+    {
+      "question": "¿Puedo elegir qué modelo IA procesa mi fotografía?",
+      "answer": "Sí. El selector de modelos de la mesa de trabajo permite cambiar entre los distintos motores de edición compatibles directamente desde la barra."
+    },
+    {
+      "question": "¿Sirve tanto para retratos como para fotografía de producto?",
+      "answer": "Sí. Puedes subir retratos de estudio, productos sobre mesa, interiores arquitectónicos o fotos de viaje en formato JPG, PNG o WebP."
+    },
+    {
+      "question": "¿Cómo evito que la IA altere los rasgos faciales de una persona?",
+      "answer": "Indica con claridad en tu prompt que se conserve la estructura facial, la expresión y la ropa, modificando únicamente la luz, la exposición, el color o la limpieza del fondo."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Cookiepolicy — AffinityStudio Integritetsinställningar",
+    "description": "Läs om de nödvändiga inloggnings-, inställnings- och valfria analyscookies som används av AffinityStudio samt hur du styr ditt samtycke."
+  },
+  "h1": "Cookiepolicy",
+  "intro": "Denna cookiepolicy förklarar hur AffinityStudio (https://www.affinitystudio.org) använder cookies och lokal webbläsarlagring för att skydda inloggningssessioner, komma ihåg inställningar i arbetsytan och respektera regionala samtyckesval.",
+  "glance": [
+    {
+      "label": "Nödvändiga cookies",
+      "value": "Krävs för Google OAuth-inloggning, CSRF-skydd och säker betalning."
+    },
+    {
+      "label": "Inställningslagring",
+      "value": "Kommer ihåg valt studioläge, cookiesamtycke och påbörjade utkast."
+    },
+    {
+      "label": "Valfri analys",
+      "value": "Avstängd för besökare i EES och Storbritannien tills du aktivt ger samtycke."
+    },
+    {
+      "label": "Din kontroll",
+      "value": "Ändra dina val när som helst på /cookie-settings/ eller i webbläsarens inställningar."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Strikt nödvändiga cookies",
+      "paragraphs": [
+        "Nödvändiga cookies driver grundläggande säkerhets- och kontofunktioner — inklusive krypterade NextAuth-sessionstoken, CSRF-skydd, kontinuitet i kassan och skydd mot missbruk av gratiskrediter. Eftersom redigeraren inte kan autentisera sessioner eller stoppa förfalskade förfrågningar utan dessa hålls de alltid aktiva vid inloggning och betalda funktioner."
+      ]
+    },
+    {
+      "heading": "2. Lagring av inställningar i arbetsytan",
+      "paragraphs": [
+        "Vi använder lätta webbläsarcookies och localStorage-poster för att komma ihåg ditt val av cookiesamtycke, bevara påbörjade promptutkast under inloggningsomdirigeringar och hålla gränssnittsinställningar konsekventa mellan sidladdningar."
+      ]
+    },
+    {
+      "heading": "3. Valfria analyscookies",
+      "paragraphs": [
+        "När du ger ditt samtycke hjälper aggregerad statistik oss att upptäcka vilka redigeringsverktyg som laddar långsamt eller ger fel. Besökare från EES och Storbritannien laddar aldrig valfria analysskript utan uttryckligt godkännande."
+      ]
+    },
+    {
+      "heading": "4. Hantera dina cookieinställningar",
+      "paragraphs": [
+        "Du kan ändra eller återkalla ditt samtycke till valfria cookies när som helst på sidan för cookieinställningar (/cookie-settings/) eller rensa cookies direkt i webbläsarens integritetsinställningar. Vid frågor om integritet, skriv till support@affinitystudio.org."
+      ]
+    }
+  ]
+}

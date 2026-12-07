@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ChevronRight, Mail } from "lucide-react";
-import { BASE_URL, SITE_EMAIL } from "@/lib/seo";
-import legalShared from "@/i18n/messages/legal/en.json";
+import { SITE_EMAIL, buildCanonical } from "@/lib/seo";
+import { localizePath, normalizeLocale } from "@/i18n/locale";
+import { loadLegalShared } from "@/lib/i18n-loaders";
 
 export type LegalPageCopy = {
   meta: { title: string; description: string };
@@ -11,24 +12,32 @@ export type LegalPageCopy = {
   sections: { heading: string; paragraphs: string[] }[];
 };
 
-export default function LegalPageShell({
+export default async function LegalPageShell({
+  locale = "en",
   pathname,
   copy,
   heroImage,
 }: {
+  locale?: string;
   pathname: string;
   copy: LegalPageCopy;
   heroImage?: string;
 }) {
-  const baseUrl = BASE_URL.replace(/\/+$/, "");
-  const cleanPath = pathname.replace(/^\/+|\/+$/g, "");
-  const pageUrl = `${baseUrl}/${cleanPath}/`;
+  const safeLocale = normalizeLocale(locale);
+  const legalShared = await loadLegalShared(safeLocale);
+  const homeUrl = buildCanonical(safeLocale, "");
+  const pageUrl = buildCanonical(safeLocale, pathname);
 
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: `${baseUrl}/` },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: legalShared.breadcrumbHome || "Home",
+        item: homeUrl,
+      },
       { "@type": "ListItem", position: 2, name: copy.h1, item: pageUrl },
     ],
   };
@@ -45,16 +54,25 @@ export default function LegalPageShell({
           aria-label="Breadcrumb"
           className="mb-6 flex items-center gap-1.5 text-xs text-[#9e9990]"
         >
-          <Link href="/" className="hover:text-white transition">
-            <span>Affinity Studio</span>
+          <Link
+            href={localizePath(safeLocale, "/")}
+            className="transition hover:text-white"
+          >
+            <span>{legalShared.breadcrumbBrand || "Affinity Studio"}</span>
           </Link>
-          <ChevronRight className="size-3.5" aria-hidden="true" />
-          <span className="text-[#a7f175] font-medium">{copy.h1}</span>
+          <ChevronRight
+            className="size-3.5 rtl:rotate-180"
+            aria-hidden="true"
+          />
+          <span className="font-medium text-[#a7f175]">{copy.h1}</span>
         </nav>
 
         <header className="border-b border-white/10 pb-8">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#a7f175]">
-            <span>Last Updated: {legalShared.lastUpdated}</span>
+            <span>
+              {legalShared.lastUpdatedLabel || "Last Updated:"}{" "}
+              {legalShared.lastUpdated}
+            </span>
           </p>
           <h1 className="mt-3 font-serif text-4xl font-bold tracking-[-0.025em] text-white sm:text-5xl">
             <span>{copy.h1}</span>
@@ -68,7 +86,7 @@ export default function LegalPageShell({
           <figure className="mt-8 overflow-hidden rounded-3xl border border-white/10 bg-[#121110]">
             <img
               src={heroImage}
-              alt={`${copy.h1} — AffinityStudio visual summary`}
+              alt={`${copy.h1} — ${legalShared.visualSummarySuffix || "AffinityStudio visual summary"}`}
               width={1200}
               height={630}
               className="h-auto w-full object-cover"
@@ -77,7 +95,7 @@ export default function LegalPageShell({
         )}
 
         {/* At a Glance Cards */}
-        <section aria-label="At a Glance" className="mt-8">
+        <section aria-label={legalShared.atAGlanceLabel} className="mt-8">
           <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-[#a7f175]">
             <span>{legalShared.atAGlanceLabel}</span>
           </h2>
@@ -127,7 +145,10 @@ export default function LegalPageShell({
                 <span>{legalShared.relatedTitle}</span>
               </h2>
               <p className="mt-1 text-sm text-[#aba69d]">
-                <span>Need clarification? Write directly to our support team.</span>
+                <span>
+                  {legalShared.needClarification ||
+                    "Need clarification? Write directly to our support team."}
+                </span>
               </p>
             </div>
             <a
@@ -144,7 +165,7 @@ export default function LegalPageShell({
             {legalShared.links.map((l) => (
               <Link
                 key={l.href}
-                href={l.href}
+                href={localizePath(safeLocale, l.href)}
                 className="rounded-xl border border-white/10 bg-[#0b0a09] px-3.5 py-2 text-xs font-semibold text-[#d6d1c8] transition hover:border-[#a7f175]/50 hover:text-white"
               >
                 <span>{l.label}</span>

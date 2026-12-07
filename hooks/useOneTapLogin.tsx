@@ -84,15 +84,10 @@ export default function useOneTapLogin(options: OneTapOptions = {}) {
           itp_support: true,
           use_fedcm_for_prompt: true,
         });
-        gsi.prompt((notification: any) => {
-          if (notification?.isDismissedMoment?.()) {
-            const reason = notification?.getDismissedReason?.();
-            if (reason === "cancel_called" || reason === "credential_returned") {
-              return;
-            }
-            setDismissCookie();
-          }
-        });
+        // FedCM-compliant invocation: omit deprecated PromptMomentNotification
+        // status methods (isDisplayed/isNotDisplayed/isDismissedMoment) so GSI
+        // does not emit FedCM migration warnings and lets the browser manage cooldown.
+        gsi.prompt();
       } catch (err) {
         console.warn("[OneTap] initialize/prompt skipped:", err);
       }

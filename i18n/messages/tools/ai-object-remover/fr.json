@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Effacer un objet d'une photo IA en ligne — AffinityStudio",
+    "description": "Effacez câbles électriques, passants, imperfections et éléments indésirables d'une photo par IA avec AffinityStudio. Retouche contextuelle sans téléchargement au grain naturel."
+  },
+  "hero": {
+    "badge": "Reconstruction contextuelle IA",
+    "h1": "Affinity Studio — Effacer un objet d'une photo par IA",
+    "subtitle": "Passez le pinceau sur les câbles électriques, touristes en arrière-plan, cônes de chantier, chargeurs ou encombrements et reconstruisez proprement ciel, pierre, veinage du bois et ombres."
+  },
+  "beforeAfter": {
+    "eyebrow": "Résultats d'effacement réels",
+    "title": "Voir de vrais résultats Avant / Après pour effacer un objet d'une photo IA",
+    "subtitle": "Faites glisser le séparateur sur chaque image pour constater comment la reconstruction contextuelle supprime les éléments indésirables tout en préservant architecture, ombres et texture du bois.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Câbles & Poteaux",
+        "beforeLabel": "Avec câbles",
+        "afterLabel": "Effacé proprement",
+        "title": "Effacer câbles électriques et poteaux aériens",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Supprime les fils électriques emmêlés et les poteaux devant un ciel côtier doré tout en laissant intacts les toits en terre cuite et chaque fenêtre."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Passants & Cônes",
+        "beforeLabel": "Avec distractions",
+        "afterLabel": "Effacé proprement",
+        "title": "Effacer passants et cônes de chantier en arrière-plan",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Efface les promeneurs et les cônes orange vif d'une cour en pierre calcaire ensoleillée sans casser les courbes d'ombre naturelles de l'architecture."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Intérieur & Table",
+        "beforeLabel": "Bureau encombré",
+        "afterLabel": "Effacé proprement",
+        "title": "Suppression de câbles USB, chargeur et gobelet",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Nettoie câbles noirs, blocs d'alimentation et gobelets jetables d'une table en chêne scandinave tout en recréant un fil du bois continu."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Pour qui est cet outil",
+    "title": "Qui utilise Affinity Studio pour effacer un objet d'une photo",
+    "subtitle": "Conçu pour les photographes, équipes immobilières et créateurs qui veulent supprimer un élément photo gênant sans laisser de traces de tampon de duplication.",
+    "personas": [
+      {
+        "badge": "Immobilier",
+        "title": "Photographes immobiliers & home stagers",
+        "description": "Professionnels qui nettoient leurs photos immobilières et intérieurs en effaçant fils au sol, poubelles, boîtiers d'alarme et panneaux temporaires avant publication.",
+        "outcome": "Des intérieurs impeccables sans retourner sur place pour reshooter"
+      },
+      {
+        "badge": "Voyage & Éditorial",
+        "title": "Photographes de voyage et d'architecture",
+        "description": "Photographes terrain qui effacent câbles électriques, cônes de sécurité et passants isolés sur des façades historiques et cours emblématiques.",
+        "outcome": "Retrouvez des lignes architecturales pures et des horizons dégagés"
+      },
+      {
+        "badge": "Commercial",
+        "title": "Stylistes produit et décoration intérieure",
+        "description": "Équipes packshot et lifestyle qui gomment pieds de trépied, marques de ruban adhésif, traces de tasse et emballages parasites sur leurs visuels lookbook.",
+        "outcome": "Reconstitue le veinage continu du bois, du marbre et du lin"
+      },
+      {
+        "badge": "Créateurs",
+        "title": "Créateurs social media et particuliers",
+        "description": "Photographes et conteurs visuels qui retirent poussières, peluches, dates incrustées ou intrus accidentels sur leurs propres archives photo.",
+        "outcome": "Transforme un cliché presque parfait en image phare irréprochable"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Comment supprimer un élément indésirable d'une photo en trois étapes",
+    "items": [
+      {
+        "number": "01",
+        "title": "Chargez votre photo dans l'outil de nettoyage",
+        "description": "Glissez un fichier JPG, PNG ou WebP dans l'espace interactif ci-dessus, puis ajustez le rayon du pinceau à la taille exacte de l'élément à effacer."
+      },
+      {
+        "number": "02",
+        "title": "Débordez légèrement autour de l'objet",
+        "description": "Recouvrez aussi l'ombre portée et une fine marge autour de l'élément afin que le moteur contextuel raccorde parfaitement les surfaces voisines."
+      },
+      {
+        "number": "03",
+        "title": "Lancez la reconstruction contextuelle et exportez",
+        "description": "Contrôlez la zone reconstruite à zoom réel, effectuez un second passage rapide sur les chevauchements si besoin, puis téléchargez votre PNG net."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Pourquoi choisir Affinity Studio",
+    "title": "Pourquoi choisir Affinity Studio pour effacer un objet d'une photo IA",
+    "intro": "Le tampon de duplication classique répète des motifs visibles dans le ciel, sur les dalles en pierre ou le bois. Affinity Studio synthétise de nouveaux pixels cohérents en perspective directement dans votre navigateur.",
+    "items": [
+      {
+        "title": "Zéro motif répété façon tampon de clonage",
+        "description": "Reconstruit les dégradés de ciel, les dalles en pierre calcaire et le veinage du bois sans taches copiées-collées visibles."
+      },
+      {
+        "title": "Respect de la géométrie et du sens des ombres",
+        "description": "Déduit l'orientation de la lumière ambiante pour préserver arches architecturales, ombres de fenêtres et arêtes de mobilier."
+      },
+      {
+        "title": "Netteté préservée à 100 % hors sélection",
+        "description": "Seule la zone peinte est reconstruite ; votre sujet principal, les visages et les textures fines autour restent intacts."
+      },
+      {
+        "title": "Nettoyage multi-passages rapide sans téléchargement",
+        "description": "Traitez des fils diagonaux fins comme des cônes au premier plan en quelques secondes sans lancer de logiciel lourd."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Gomme contextuelle IA vs tampon de duplication manuel",
+    "leftTitle": "Gomme d'objets AffinityStudio",
+    "leftPoints": [
+      "Génère une texture non répétitive sur murs, feuillages et ciels",
+      "S'adapte automatiquement aux variations locales de luminosité",
+      "Un seul passage au pinceau pour fils, panneaux et encombrement",
+      "Fonctionne directement dans le navigateur sans installation"
+    ],
+    "rightTitle": "Tampon de duplication manuel",
+    "rightPoints": [
+      "Laisse souvent des répétitions visibles sur un ciel ou du béton",
+      "Oblige à échantillonner plusieurs sources et régler la dureté",
+      "Beaucoup plus lent sur les ombres croisées et lignes diagonales",
+      "Surtout utile pour dupliquer un motif géométrique strict"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Avis utilisateurs",
+    "title": "Ce que les créateurs pensent de notre gomme d'objets IA",
+    "subtitle": "Comment photographes immobiliers, reporters voyage et stylistes nettoient leurs clichés sans défauts de clonage.",
+    "items": [
+      {
+        "quote": "Chaque rue historique du sud de l'Europe a des câbles aériens qui gâchent le ciel au coucher du soleil. Un seul passage au pinceau a supprimé poteau et fils sans flouter les toits.",
+        "author": "Marco Bellini",
+        "role": "Photographe d'architecture et de voyage",
+        "workflow": "Suppression câbles de rue"
+      },
+      {
+        "quote": "Nous photographions trente appartements meublés par mois. Effacer cordons TV, multiprises et étiquettes directement dans le navigateur a divisé par deux notre temps de post-production.",
+        "author": "Rachel Kim",
+        "role": "Cheffe retouche, Brightspace Listings",
+        "workflow": "Nettoyage photo immobilière"
+      },
+      {
+        "quote": "Un touriste est entré sous l'arche ensoleillée juste au moment où la lumière était parfaite. Affinity Studio a effacé aussi bien le passant que les cônes orange sans trace.",
+        "author": "Tomasz Nowak",
+        "role": "Repéreur éditorial",
+        "workflow": "Nettoyage de foule en extérieur"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Respect du droit d'auteur et des licences",
+    "body": "Supprimez uniquement des éléments, horodatages ou mentions présents sur des photographies qui vous appartiennent ou que vous avez l'autorisation explicite de modifier. AffinityStudio interdit l'usage de ses outils pour retirer des filigranes protégés sur des banques d'images sans licence."
+  },
+  "limits": {
+    "title": "Limites concrètes à garder en tête",
+    "points": [
+      "Retirer un élément massif couvrant plus de 40 % d'un visage ou d'un texte complexe peut nécessiter une retouche guidée par prompt dans l'Éditeur Photo IA principal.",
+      "Pensez toujours à brosser l'ombre projetée par l'objet en même temps que l'objet lui-même pour éviter toute ombre orpheline."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Pourquoi faut-il peindre légèrement au-delà des bords de l'objet à effacer ?",
+      "answer": "Inclure une fine marge autour de l'élément retire les franges de couleur et les ombres portées, offrant au modèle IA des pixels voisins propres à échantillonner."
+    },
+    {
+      "question": "Puis-je effacer plusieurs éléments indésirables sur une même photo ?",
+      "answer": "Oui. Vous pouvez brosser plusieurs petits éléments en un seul passage ou enchaîner deux passages pour les zones complexes comme des fils traversant une toiture."
+    },
+    {
+      "question": "Effacer un objet réduit-il la netteté du reste de ma photo ?",
+      "answer": "Non. Tous les pixels situés hors de votre masque peint restent rigoureusement intacts à leur définition d'origine."
+    },
+    {
+      "question": "Comment remplacer un objet par un autre au lieu de simplement le supprimer ?",
+      "answer": "Ouvrez l'Éditeur Photo IA principal Affinity Studio sur la page d'accueil et décrivez en langage naturel l'élément de remplacement souhaité."
+    }
+  ]
+}

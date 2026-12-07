@@ -1,0 +1,194 @@
+{
+  "slug": "ai-object-remover",
+  "meta": {
+    "title": "Ta Bort Objekt och Störningar från Bild med AI — AffinityStudio",
+    "description": "Ta bort elledningar, turister, sladdar och störande objekt från bild med AI online i AffinityStudio. Sammanhangsmedveten retusch i webbläsaren med naturligt korn."
+  },
+  "hero": {
+    "badge": "Sammanhangsmedveten AI-inpainting",
+    "h1": "Affinity Studio — Ta Bort Objekt från Bild med AI",
+    "subtitle": "Måla över elledningar, förbipasserande turister, trafikkoner, laddkablar eller stök och låt AI återskapa himmel, sten, träådring och naturliga skuggor sömlöst."
+  },
+  "beforeAfter": {
+    "eyebrow": "Verkliga borttagningsresultat",
+    "title": "Se verkliga före- och efterresultat när du tar bort objekt med Affinity Studio",
+    "subtitle": "Dra reglaget över varje exempel för att se hur sammanhangsmedveten AI tar bort störande föremål samtidigt som arkitektur, skuggor och trästruktur bevaras.",
+    "items": [
+      {
+        "id": "obj-wires",
+        "toolTag": "Elledningar & stolpar",
+        "beforeLabel": "Med kablar",
+        "afterLabel": "Rent borttaget",
+        "title": "Ta bort luftledningar och elstolpar ur stadsbilder",
+        "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+        "caption": "Rensar bort trassliga svarta elkablar och stolpar mot en gyllene kusthimmel samtidigt som varje tegeltak och fönster lämnas helt orört."
+      },
+      {
+        "id": "obj-tourists",
+        "toolTag": "Folkmassor & koner",
+        "beforeLabel": "Med störningar",
+        "afterLabel": "Rent borttaget",
+        "title": "Ta bort turister och orange trafikkoner från innergård",
+        "beforeImage": "/images/affinity-studio/ba/obj-tourists-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-tourists-after.webp",
+        "caption": "Raderar förbipasserande och skrikiga orange koner från en solbelyst kalkstensgård samtidigt som arkitekturens ljusbågar behålls naturliga."
+      },
+      {
+        "id": "obj-cables",
+        "toolTag": "Interiör & bordsskiva",
+        "beforeLabel": "Stökigt skrivbord",
+        "afterLabel": "Rent borttaget",
+        "title": "Ta bort USB-kablar, laddare och kaffemuggar",
+        "beforeImage": "/images/affinity-studio/ba/obj-cables-before.webp",
+        "afterImage": "/images/affinity-studio/ba/obj-cables-after.webp",
+        "caption": "Städar bort trassliga svarta sladdar, nätadaptrar och engångsmuggar från ett skandinaviskt ekbord och återskapar obruten träådring."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Vem som använder verktyget",
+    "title": "Vem som använder Affinity Studio för att ta bort objekt från bild med AI",
+    "subtitle": "Utformat för fotografer, mäklarteam och kreatörer som vill rensa bort störande detaljer utan utsmetade klonstämpelmärken.",
+    "personas": [
+      {
+        "badge": "Bostad & mäkleri",
+        "title": "Bostadsfotografer och homestylister",
+        "description": "Fotografer som snabbt vill städa bostadsfoton och interiörer genom att ta bort golvsladdar, papperskorgar, larmpaneler och tillfälliga skyltar före publicering.",
+        "outcome": "Levererar fläckfria interiörbilder utan att behöva fotografera om på plats"
+      },
+      {
+        "badge": "Resa & redaktionellt",
+        "title": "Rese- och arkitekturfotografer",
+        "description": "Fotografer på plats som tar bort elledningar, trafikkoner och turister från ikoniska gatumiljöer och historiska torg.",
+        "outcome": "Återställer rena arkitektoniska linjer och fria horisonter"
+      },
+      {
+        "badge": "Kommersiellt",
+        "title": "Produkt- och inredningsstylister",
+        "description": "Livsstils- och studioteam som raderar stativben, tejprester, kafferingar och förpackningsskräp från färdiga kampanjbilder.",
+        "outcome": "Återskapar sammanhängande trä-, marmor- och linneytor"
+      },
+      {
+        "badge": "Kreatörer",
+        "title": "Innehållsskapare och vardagsfotografer",
+        "description": "Fotografer och kreatörer som rensar dammprickar, datumstämplar eller oavsiktliga personer i bakgrunden ur egna bildarkiv.",
+        "outcome": "Förvandlar nästan perfekta ögonblicksbilder till rena huvudbilder"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Så tar du bort oönskade objekt rent i tre steg",
+    "items": [
+      {
+        "number": "01",
+        "title": "Ladda in ditt foto i redigeringsytan",
+        "description": "Släpp en JPG-, PNG- eller WebP-bild i verktyget ovan. Anpassa penselstorleken så att den matchar det störande föremålet."
+      },
+      {
+        "number": "02",
+        "title": "Måla aningen utanför objektets kontur",
+        "description": "Täck även slagskuggan och en tunn marginal runt föremålet så att AI-motorn kan väva in omkringliggande ytor utan synliga skarvar."
+      },
+      {
+        "number": "03",
+        "title": "Kör sammanhangsmedveten fyllning och spara",
+        "description": "Granska det återuppbyggda området i full inzoomning, gör vid behov ett snabbt extra drag på överlappande kanter och ladda ner din rena PNG."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Därför väljer användare Affinity Studio",
+    "title": "Därför ska du välja Affinity Studio för att ta bort objekt från bild",
+    "intro": "Traditionella klonstämplar upprepar synliga mönster över himmel, stengolv och träbord. Affinity Studio genererar nya, perspektivriktiga bakgrundspixlar direkt i webbläsaren.",
+    "items": [
+      {
+        "title": "Inga upprepade klonstämpelskarvar",
+        "description": "Återskapar organiska himmelstoningar, kalkstensplattor och träådring helt utan synliga kopierade fläckar."
+      },
+      {
+        "title": "Följer ljusriktning och geometri",
+        "description": "Läser av rummets och utomhusljusets riktning så att valv, fönsterskuggor och bordskanter förblir trovärdiga."
+      },
+      {
+        "title": "Bevarar orörda pixlar i 100 % skärpa",
+        "description": "Endast det markerade området byggs om; huvudmotivet, ansikten och fina detaljer utanför penseldraget förblir helt opåverkade."
+      },
+      {
+        "title": "Snabb flerstegsstädning i valfri webbläsare",
+        "description": "Ta bort både tunna diagonala elledningar och breda trafikkoner på sekunder utan att öppna tunga retuschprogram."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Sammanhangsmedveten AI-borttagning jämfört med manuell klonstämpel",
+    "leftTitle": "AffinityStudio Objektborttagare",
+    "leftPoints": [
+      "Skapar unik, icke-repeterande textur över väggar, lövverk och himmel",
+      "Matchar lokala ljusskiftningar och färgtoningar automatiskt",
+      "Ett penseldrag räcker för kablar, skyltar och stök i bakgrunden",
+      "Fungerar direkt i webbläsaren utan installation"
+    ],
+    "rightTitle": "Manuell klonstämpel",
+    "rightPoints": [
+      "Lämnar ofta tydligt upprepade stämpelmönster på himmel och betong",
+      "Kräver upprepad källmarkering och manuell justering av penselhårdhet",
+      "Tidskrävande vid överlappande skuggor och diagonala linjer",
+      "Passar främst vid exakt duplicering av geometriska mönster"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Användaromdömen",
+    "title": "Vad kreatörer säger om vår AI-objektborttagare",
+    "subtitle": "Hur bostadsfotografer, resefotografer och stylister städar bilder utan synliga retuschspår.",
+    "items": [
+      {
+        "quote": "Varje historisk gata i Sydeuropa har luftledningar som skär rakt över kvällshimlen. Ett enda penseldrag tog bort både stolpe och kablar utan att göra hustaken oskarpa.",
+        "author": "Marco Bellini",
+        "role": "Arkitektur- och resefotograf",
+        "workflow": "Ta bort elledningar i stadsbilder"
+      },
+      {
+        "quote": "Vi fotar trettio möblerade lägenheter i månaden. Att rensa bort tv-sladdar, laddklossar och prislappar direkt i webbläsaren halverade vår efterbearbetningstid.",
+        "author": "Rachel Kim",
+        "role": "Bildredigeringsansvarig, Brightspace Listings",
+        "workflow": "Städa bostadsfoton och interiörer"
+      },
+      {
+        "quote": "En turist klev rakt in i den solbelysta valvbågen precis när ljuset satt perfekt. Affinity Studio tog bort både personen och de orange konerna helt sömlöst.",
+        "author": "Tomasz Nowak",
+        "role": "Redaktionell platsscout",
+        "workflow": "Rensa bort turister på innergård"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Respektera upphovsrätt och bildlicenser",
+    "body": "Ta endast bort överlägg, datumstämplar eller märkningar från fotografier du själv äger eller har uttryckligt tillstånd att redigera. AffinityStudio förbjuder att rensningsverktyg används för att ta bort tredje parts upphovsrättsmärkning från olicensierade bildbanksfoton."
+  },
+  "limits": {
+    "title": "Ärliga begränsningar att känna till",
+    "points": [
+      "Att ta bort ett mycket stort objekt som täcker över 40 % av ett detaljerat ansikte eller fin text kan kräva en promptstyrd redigering i huvudverktyget AI Fotoredigering.",
+      "Måla alltid över både själva objektet och dess slagskugga så att ingen kvarlämnad skugga avslöjar retuschen."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Varför bör jag måla aningen utanför objektet jag vill ta bort?",
+      "answer": "En tunn marginal runt det störande föremålet fångar upp kantskuggor och färgstänk, vilket ger AI-modellen rena omgivande pixlar att bygga utifrån."
+    },
+    {
+      "question": "Kan jag ta bort flera störande föremål i samma bild?",
+      "answer": "Ja. Markera flera mindre föremål i samma omgång eller arbeta stegvis vid överlappande detaljer som elledningar framför takåsar."
+    },
+    {
+      "question": "Försämrar objektborttagningen skärpan i resten av fotot?",
+      "answer": "Nej. Pixlar utanför din målade mask förblir helt orörda, så resten av bilden behåller sin ursprungliga detaljskärpa."
+    },
+    {
+      "question": "Vad gör jag om jag vill ersätta ett objekt med något nytt i stället för att ta bort det?",
+      "answer": "Öppna Affinity Studio AI-fotoredigeraren på startsidan och beskriv med vanlig text vad du vill sätta in i stället."
+    }
+  ]
+}

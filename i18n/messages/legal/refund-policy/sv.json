@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Återbetalningspolicy — AffinityStudio Krediter & Planer",
+    "description": "Tydlig 7-dagars återbetalningsrätt, regler för oanvända kreditpaket, uppsägning av prenumerationer och vår 4-stegsprocess för återbetalning hos AffinityStudio."
+  },
+  "h1": "Återbetalningspolicy",
+  "intro": "Faktureringen på AffinityStudio (https://www.affinitystudio.org) ska kännas rättvis och förutsägbar. Denna återbetalningspolicy förklarar när prenumerationer och engångspaket med krediter berättigar till återbetalning och hur du skickar in en begäran.",
+  "glance": [
+    {
+      "label": "Återbetalningsfönster",
+      "value": "7 dagar från köpdatum för oanvända prenumerationer eller kreditpaket."
+    },
+    {
+      "label": "Dubbeldragning / debiteringsfel",
+      "value": "100 % återbetalning skyndsamt efter verifiering, oavsett användning."
+    },
+    {
+      "label": "Uppsägning av prenumeration",
+      "value": "Avsluta när som helst under Min prenumeration för att stoppa framtida förnyelser."
+    },
+    {
+      "label": "Utbetalningstid",
+      "value": "Godkända återbetalningar återförs till ditt ursprungliga betalningssätt inom 5–10 arbetsdagar."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Standardrätt till återbetalning inom 7 dagar",
+      "paragraphs": [
+        "Förstagångsprenumerationer och engångspaket med krediter berättigar till full återbetalning inom 7 kalenderdagar från köpet om mindre än 10 % av de tilldelade krediterna har förbrukats.",
+        "Eftersom molnbaserad GPU-beräkning innebär direkta kostnader när krediter väl används är kraftigt använda planer eller helt förbrukade kreditpaket normalt inte återbetalningsbara, såvida inte ett bekräftat driftstopp eller debiteringsfel har orsakat problemet."
+      ]
+    },
+    {
+      "heading": "2. Automatiskt skydd vid tekniska fel eller feldebitering",
+      "paragraphs": [
+        "Du har alltid rätt till full korrigering eller återbetalning om du av misstag debiterats dubbelt, debiterats efter en bekräftad uppsägning eller betalat för krediter som aldrig levererades på grund av ett webhook- eller systemfel."
+      ]
+    },
+    {
+      "heading": "3. Uppsägning av prenumerationer",
+      "paragraphs": [
+        "När du avslutar en månads- eller årsprenumeration stoppas alla framtida återkommande dragningar omedelbart, samtidigt som du behåller tillgången till dina kvarvarande betalda krediter till slutet av innevarande betalningsperiod. Uppsägning i sig ger ingen retroaktiv återbetalning för redan avslutade perioder."
+      ]
+    },
+    {
+      "heading": "4. Begär återbetalning i fyra steg",
+      "paragraphs": [
+        "Steg 1: Mejla support@affinitystudio.org från den e-postadress som är kopplad till ditt köp med ämnesraden ”Refund Request”.",
+        "Steg 2: Ange ditt ordernummer (finns under Mina beställningar), inköpsdatum och en kort förklaring till din begäran.",
+        "Steg 3: Vårt faktureringsteam granskar ditt kreditregister och kvitto inom 1–2 arbetsdagar och bekräftar beslutet via e-post.",
+        "Steg 4: När återbetalningen godkänts skickar vi tillbaka beloppet via vår betalningsleverantör till ditt ursprungliga betalningssätt, vilket normalt syns på kontot inom 5–10 arbetsdagar beroende på bank eller kortutgivare."
+      ]
+    }
+  ]
+}

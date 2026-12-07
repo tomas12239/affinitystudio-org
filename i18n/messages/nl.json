@@ -1,0 +1,1607 @@
+{
+  "checkoutReturn": {
+    "eyebrow": "EEN KLEIN CADEAUTJE VOOR JOU",
+    "title": "Speciale aanbieding, speciaal voor jou!",
+    "description": "Kopieer de onderstaande kortingscode en vul deze in bij het afrekenen. Geldig op maand-, jaarabonnementen en eenmalige creditpakketten.",
+    "badge": "10% KORTING",
+    "couponLabel": "JOUW KORTINGSCODE",
+    "copyButton": "Kortingscode kopiëren",
+    "copied": "Kortingscode gekopieerd",
+    "copyFailed": "Kopiëren mislukt. Selecteer en kopieer de code hierboven.",
+    "continue": "Korting toepassen en afrekenen",
+    "checkoutHint": "10% korting op je eerste betaling. Vul de code in bij het afrekenen.",
+    "dismiss": "Misschien later",
+    "error": "We konden de betaalpagina niet opnieuw openen. Probeer het opnieuw."
+  },
+  "my_invites": {
+    "invite_code": "Jouw uitnodigingscode",
+    "copy_invite_link": "Uitnodigingslink kopiëren",
+    "invite_tip": "Deel je uitnodigingslink met vrienden of collega's.",
+    "invite_balance": "Beloningstegoed",
+    "total_invite_count": "Aantal uitnodigingen",
+    "total_paid_count": "Betaalde verwijzingen",
+    "total_award_amount": "Totale beloningen",
+    "update_invite_code": "Uitnodigingscode wijzigen",
+    "update_invite_code_tip": "Kies een persoonlijke code voor je uitnodigingslink.",
+    "update_invite_button": "Code opslaan"
+  },
+  "feedback": {
+    "title": "Feedback versturen",
+    "description": "Deel je ervaring met AffinityStudio.",
+    "placeholder": "Deel je suggestie of beschrijf een probleem...",
+    "rating_tip": "Hoe beoordeel je jouw ervaring?",
+    "contact_tip": "Contact opnemen",
+    "loading": "Versturen...",
+    "submit": "Feedback versturen"
+  },
+  "share_creation": {
+    "button_label": "Delen",
+    "default_message": "Gemaakt met AI — wat vind je ervan? ✨",
+    "dialog_title": "Deel je creatie",
+    "dialog_description": "Stuur je resultaat naar een vriend of nodig anderen uit om zelf foto's te bewerken.",
+    "close": "Sluiten",
+    "reward_eyebrow": "Eenmalige beloning",
+    "reward_title": "Ontvang 1 gratis afbeelding",
+    "reward_description": "Deel je creatie om deze vrij te spelen",
+    "reward_after_sharing": "Na het delen",
+    "reward_badge": "1 gratis afbeelding",
+    "preparing_link": "Link voorbereiden",
+    "ready_to_share": "Klaar om te delen",
+    "creation_preview": "Voorbeeld van creatie",
+    "media_image": "Afbeelding",
+    "media_video": "Video",
+    "message_label": "Bericht",
+    "message_aria": "Deelbericht",
+    "share_via": "Delen via",
+    "share_on_x": "Delen op X",
+    "share_on_facebook": "Delen op Facebook",
+    "share_on_whatsapp": "Delen via WhatsApp",
+    "share_on_telegram": "Delen via Telegram",
+    "copy_share_link": "Deellink kopiëren",
+    "copy_link": "Link kopiëren",
+    "copied": "Gekopieerd",
+    "share_link_copied": "Deellink gekopieerd.",
+    "more_sharing_options": "Meer deelopties",
+    "prompt_hidden": "Prompt verborgen",
+    "download_complete": "Download voltooid",
+    "nudge_title": "Deel één keer. Krijg 1 gratis afbeelding.",
+    "nudge_description": "Deel deze creatie om je gratis afbeelding vrij te spelen.",
+    "nudge_mobile_title": "1 gratis afbeelding",
+    "nudge_mobile_description": "Deel deze creatie voor één extra gratis afbeelding.",
+    "nudge_primary": "Delen en gratis ontvangen",
+    "nudge_mobile_primary": "Delen en claimen",
+    "not_now": "Niet nu",
+    "close_share_suggestion": "Deelsuggestie sluiten",
+    "prepare_failed": "We konden de deellink niet voorbereiden. Probeer het opnieuw.",
+    "sharing_unavailable": "Delen is tijdelijk niet beschikbaar. Probeer het later opnieuw."
+  },
+  "metadata": {
+    "title": "Affinity Studio — AI Foto Editor Online & Online Fotobewerking met AI",
+    "description": "Affinity Studio is een onafhankelijke AI foto editor online voor online fotobewerking met AI, Pixel Lab kleurcorrectie, achtergrond verwijderen, objecten weghalen en 4K vergroten.",
+    "keywords": "Affinity Studio, AI foto editor online, online fotobewerking met AI, achtergrond verwijderen AI, vrijstaand maken, objecten verwijderen uit foto AI, foto vergroten 4K AI, fotokwaliteit verbeteren online"
+  },
+  "auth_error": {
+    "title": "Inloggen niet voltooid",
+    "description": "Google kon deze inlogpoging niet afronden. Probeer het opnieuw; je account en credits zijn veilig.",
+    "retry_google": "Opnieuw proberen met Google",
+    "retrying": "Google openen...",
+    "back_home": "Terug naar home",
+    "error_code": "Foutcode: {code}",
+    "hint": "Blijft dit gebeuren? Sluit extra Google-inlogtabbladen en begin opnieuw vanaf deze pagina."
+  },
+  "user": {
+    "sign_in": "Inloggen",
+    "sign_out": "Uitloggen",
+    "credits": "Credits",
+    "api_keys": "API-sleutels",
+    "my_orders": "Mijn bestellingen",
+    "user_center": "Mijn account",
+    "admin_system": "Beheerpaneel"
+  },
+  "header": {
+    "brand": "AffinityStudio",
+    "tools": "Studio-tools",
+    "studio": "Werkruimte",
+    "pricing": "Prijzen",
+    "about": "Over ons",
+    "contact": "Contact",
+    "startCta": "Start met bewerken",
+    "signIn": "Inloggen",
+    "credits_remaining": "{count} credits",
+    "credits": "Credits",
+    "get_more_credits_title": "Claim 30 gratis AI-credits",
+    "get_more_credits_desc": "Log in en ontvang startcredits voor prompt-retouchering en 4K-exports."
+  },
+  "sign_modal": {
+    "sign_in_title": "Inloggen",
+    "sign_in_description": "Log in op je account",
+    "bonus_banner": "Log nu in en ontvang gratis credits!",
+    "sign_up_title": "Account aanmaken",
+    "sign_up_description": "Maak een account aan",
+    "email_title": "E-mailadres",
+    "email_placeholder": "Vul je e-mailadres in",
+    "password_title": "Wachtwoord",
+    "password_placeholder": "Vul je wachtwoord in",
+    "forgot_password": "Wachtwoord vergeten?",
+    "or": "Of",
+    "continue": "Doorgaan",
+    "no_account": "Nog geen account?",
+    "email_sign_in": "Inloggen met e-mail",
+    "google_sign_in": "Inloggen met Google",
+    "github_sign_in": "Inloggen met GitHub",
+    "signing_in": "Bezig met inloggen...",
+    "eyebrow": "Bewerk zonder grenzen",
+    "welcome_title": "Welkom bij AffinityStudio",
+    "countdown_prefix": "Log in binnen",
+    "countdown_suffix": "en ontgrendel:",
+    "benefit_free_credits": "150 gratis credits zodra je inlogt",
+    "benefit_video_models": "Bewerk portretten en productfoto's met de AI Foto Editor",
+    "benefit_image_models": "Download afbeeldingen zonder watermerk in topkwaliteit",
+    "benefit_library": "Bewaar en beheer al je creaties in je eigen bibliotheek",
+    "one_account": "Eén account. Elk creatief model.",
+    "showcase_region_label": "Uitgelichte creaties van AI-modellen",
+    "showcase_select_model": "Bekijk voorbeeld van {model}",
+    "showcase_badge": "AI Foto Lab",
+    "showcase_title": "Bewerk zonder grenzen",
+    "showcase_description": "Retoucheer, vergroot naar 4K en exporteer haarscherpe foto's zonder watermerk in één browserwerkruimte.",
+    "close_title": "Sluiten",
+    "cancel_title": "Annuleren",
+    "features_title": "Waarom kiezen voor ons?",
+    "feature_ai_tools": "AI-fotobewerking en beeldgeneratie",
+    "feature_quality": "HD-export tot 4K-resolutie",
+    "feature_speed": "Snelle verwerking op ondersteunde modellen",
+    "feature_secure": "Veilig inloggen, geen creditcard nodig",
+    "feature_download": "Direct downloaden",
+    "feature_updates": "Regelmatig nieuwe AI-modellen",
+    "disclaimer": "Door verder te gaan ga je akkoord met onze",
+    "terms": "Gebruiksvoorwaarden",
+    "and": "en ons",
+    "privacy": "Privacybeleid",
+    "showcase_studio_badge": "AffinityStudio Online",
+    "showcase_studio_title": "Verfijn elk detail",
+    "showcase_studio_description": "Zet ruwe foto's en prompts binnen enkele seconden om in strakke studiobeelden.",
+    "showcase_color_badge": "Pixel Donkere Kamer",
+    "showcase_color_title": "Laat elk beeld spreken",
+    "showcase_color_description": "Pas vloeiende tooncurves, schaduwherstel en slimme retouche direct in je browser toe."
+  },
+  "hero": {
+    "kicker": "Onafhankelijke Browser-Doka · Geen Desktopsoftware Nodig",
+    "title": "Affinity Studio — AI Foto Editor Online",
+    "titleLead": "Affinity Studio",
+    "titleAccent": "AI foto editor online",
+    "subtitle": "Verbeter belichting met prompts, stuur kleuren bij op een live pixelcanvas, verwijder achtergronden of storende objecten en exporteer haarscherpe 4K-foto's direct vanuit je browser.",
+    "primaryCta": "Open Studio-werkruimte",
+    "secondaryCta": "Bekijk prijzen",
+    "badges": [
+      "Geen installatie nodig",
+      "Prompt- & Pixel-doka",
+      "Vrijstaand maken & Gum",
+      "Niet-destructieve 4K-export"
+    ]
+  },
+  "upload": {
+    "reference_limit": "Je kunt maximaal {count} afbeeldingen uploaden",
+    "model_qwen_image": "Qwen Image",
+    "model_seedream_5_flash": "Seedream 5.0 Flash",
+    "model_qwen_image_desc": "Basismodel voor beeldgeneratie en bewerken van één foto",
+    "model_seedream_5_flash_desc": "Voordelige generatie en bewerking op basis van referentiefoto's",
+    "qwen_single_reference": "Qwen Image ondersteunt één referentieafbeelding. Verwijder extra foto's voordat je dit model kiest.",
+    "file_read_error": "De afbeelding kon niet worden gelezen. Probeer deze opnieuw te uploaden.",
+    "title": "Foto's bewerken en genereren met AffinityStudio",
+    "description": "Typ een bewerkingsprompt of upload een foto, kies een studiomodel en exporteer beelden in volledige resolutie direct in je browser.",
+    "change": "Klik om prompt aan te passen",
+    "prompt": "Beschrijf de fotobewerking of afbeelding die je wilt maken",
+    "formats": "Export: JPG, PNG, WEBP tot 4K-resolutie",
+    "style_label": "Stijl",
+    "style_placeholder": "Kies een stijl...",
+    "elements_label": "Extra instructies (optioneel)",
+    "elements_placeholder": "bijv. filmische belichting, strakke studioachtergrond, specifieke kleuren...",
+    "generating": "AffinityStudio verwerkt je afbeelding...",
+    "generate_button": "Afbeelding genereren",
+    "result_title": "Jouw bewerkte afbeelding",
+    "ai_complete": "AffinityStudio gereed",
+    "download": "Afbeelding downloaden",
+    "placeholder_title": "AffinityStudio Voorbeeld",
+    "placeholder_text": "Typ een prompt of upload een foto om te starten",
+    "sample_title": "Voorbeeldresultaat",
+    "sample_desc": "Je bewerkte afbeelding verschijnt hier",
+    "sample_tip": "Klik op de afbeelding voor volledig formaat • Veeg of gebruik de pijlen voor meer",
+    "error_selection": "Vul eerst een prompt in en kies een stijl",
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Beschrijf wat je wilt maken of aanpassen... bijv. 'Rustig berglandschap bij zonsondergang, warm licht, 4K'",
+    "smart_expansion": "Slimme uitbreiding",
+    "number_of_images_label": "Aantal afbeeldingen",
+    "seed_label": "Seed",
+    "seed_placeholder": "-1",
+    "image_style_label": "Beeldstijl",
+    "image_style_placeholder": "Kies een stijl...",
+    "additional_details_label": "Extra details (optioneel)",
+    "additional_details_placeholder": "bijv. belichting, sfeer, compositie of kleurenpalet...",
+    "generate_with_studio": "Afbeelding genereren",
+    "generate_with_ai_editor": "Afbeelding genereren",
+    "generating_text": "Bezig met genereren...",
+    "credits_per_gen": "{count} credits",
+    "tab_edit": "AI Foto Editor",
+    "tab_t2i": "Tekst naar Beeld",
+    "t2i_coming": "Tekst naar Beeld staat klaar. Beschrijf elke gewenste scène en AffinityStudio brengt die tot leven.",
+    "generated_image_title": "Gegenereerde afbeelding",
+    "enter_prompt_error": "Vul een prompt in",
+    "upload_image_required": "Upload eerst een afbeelding",
+    "login_required": "Log in om te starten met genereren",
+    "progress_start": "AI analyseert je opdracht...",
+    "progress_15s": "Nog ongeveer 15 seconden...",
+    "progress_40s": "Nog ongeveer 40 seconden...",
+    "progress_creating": "AI maakt je beeld...",
+    "progress_almost": "Bijna klaar, een moment geduld...",
+    "preview_processing_title": "AI maakt je beeld...",
+    "preview_processing_desc": "Een moment geduld terwijl je afbeelding wordt verwerkt...",
+    "preview_processing_tip": "Snelle verwerking actief",
+    "single_image_duration_fixed": "Studio Fast-video's op basis van één afbeelding zijn vast ingesteld op 8 seconden.",
+    "single_image_fast_only": "Beeld-naar-video met één afbeelding ondersteunt alleen Studio Fast. Kies Fast of upload een eindframe.",
+    "upload_image_label": "Afbeelding uploaden",
+    "upload_image_click_text": "Klik om te uploaden of sleep een foto hierheen",
+    "upload_image_formats": "Ondersteunt JPG, PNG, WEBP, max. 10 MB",
+    "upload_image_alt": "Voorbeeld van geüploade afbeelding",
+    "remove_image": "Afbeelding verwijderen",
+    "image_uploaded": "Geüpload: {filename}",
+    "aspect_ratio_label": "Beeldverhouding",
+    "aspect_ratio": {
+      "9_16": "9:16",
+      "16_9": "16:9",
+      "1_1": "1:1",
+      "3_4": "3:4",
+      "4_3": "4:3",
+      "3_2": "3:2",
+      "2_3": "2:3",
+      "5_4": "5:4",
+      "4_5": "4:5",
+      "21_9": "21:9",
+      "auto": "Auto"
+    },
+    "download_success": "Succesvol gedownload!",
+    "download_failed": "Download mislukt",
+    "stock_image_match_success": "Een passende gelicentieerde foto staat klaar.",
+    "reference_images": "Referentieafbeeldingen",
+    "max_images": "Je kunt maximaal 10 afbeeldingen uploaden",
+    "add_image_progress": "Afbeelding toevoegen {count}/{max}",
+    "generation_success": "Succesvol gegenereerd!",
+    "generation_failed": "Genereren mislukt",
+    "generation_failed_retry": "Genereren mislukt, probeer het opnieuw",
+    "file_type_error": "Kies een geldig afbeeldingsbestand",
+    "file_size_error": "De afbeelding mag maximaal 10 MB zijn",
+    "upload_success": "Succesvol geüpload!",
+    "unknown_filename": "Onbekend",
+    "api_errors": {
+      "missing_prompt": "Vul een prompt in.",
+      "prompt_required": "Een prompt is verplicht om te genereren",
+      "image_required": "Voor deze modus moet je een afbeelding uploaden",
+      "invalid_data_url": "Ongeldig formaat voor afbeeldingsgegevens",
+      "fetch_image_failed": "Ophalen van de afbeelding is mislukt",
+      "no_image_generated": "Er is geen afbeelding gegenereerd",
+      "invalid_response": "Ongeldige antwoordstructuur",
+      "no_image_found": "Geen afbeelding aangetroffen in het antwoord",
+      "no_image_data": "Geen afbeeldingsgegevens in het antwoord",
+      "upload_failed": "Uploaden van de afbeelding is mislukt",
+      "authentication_required": "Log in om een video te genereren.",
+      "insufficient_credits": "Onvoldoende credits",
+      "daily_limit_exceeded": "Daglimiet bereikt",
+      "generation_failed": "Genereren van de afbeelding is mislukt",
+      "api_key_missing": "API-sleutel is niet ingesteld",
+      "unexpected_output_format": "Onverwacht uitvoerformaat van het AI-model",
+      "replicate_api_error": "Replicate API-fout",
+      "prompt_too_long_for_image_model": "Deze prompt is te lang. Kort deze iets in en probeer opnieuw.",
+      "prompt_too_long_for_video_model": "Deze prompt is te lang voor het gekozen videomodel. Kort hem in en richt je op één duidelijke scène.",
+      "prompt_too_complex_for_video_model": "Deze prompt is te complex voor het gekozen videomodel. Richt je op één heldere scène.",
+      "prompt_public_figure_not_supported": "Prompts met publieke personen worden niet ondersteund door dit videomodel.",
+      "prompt_copyrighted_brand_not_supported": "Auteursrechtelijk beschermde personages of merken worden niet ondersteund door dit videomodel.",
+      "prompt_adult_content_not_supported": "Expliciete inhoud of inhoud voor volwassenen wordt niet ondersteund.",
+      "prompt_sexualized_minor_not_supported": "Geseksualiseerde inhoud met minderjarigen of jong ogende personen wordt niet ondersteund.",
+      "prompt_hateful_content_not_supported": "Haatdragende of vernederende inhoud wordt niet ondersteund.",
+      "prompt_sensitive_document_not_supported": "Verzoeken om identiteitsbewijzen, paspoorten, rijbewijzen of andere officiële documenten te wijzigen worden niet ondersteund.",
+      "first_last_frames_require_two_images": "De start-/eindframe-modus vereist 2 geldige afbeeldingen. Upload beide beelden en probeer opnieuw.",
+      "generation_provider_temporarily_failed_refunded": "De videoservice is tijdelijk niet bereikbaar. Je credits zijn teruggestort.",
+      "generation_provider_failed_refunded": "Videogeneratie mislukt. Je credits zijn teruggestort.",
+      "generation_provider_invalid_response_refunded": "De videoservice gaf een ongeldig resultaat terug. Je credits zijn teruggestort.",
+      "generation_processing_failed_refunded": "Videoverwerking mislukt. Je credits zijn teruggestort.",
+      "generation_failed_refunded": "Videogeneratie mislukt. Je credits zijn teruggestort.",
+      "credit_rules_query_failed": "De videokosten konden niet worden berekend. Probeer het opnieuw.",
+      "video_concurrency_limit": "Je hebt acht video's in verwerking uit de afgelopen 15 minuten. Wacht tot er een klaar is of probeer het zo opnieuw.",
+      "video_concurrency_limit_action": "Bekijk mijn video's",
+      "unsupported_audio_format": "Dit audioformaat wordt niet ondersteund door het gekozen Studio AI-model. Upload een ondersteund bestand en probeer opnieuw.",
+      "trial_video_in_progress": "Je gratis proefvideo wordt nog verwerkt. Wacht tot deze klaar is voordat je een nieuwe start.",
+      "trial_video_limit_reached": "Je gratis videoproef is voltooid. Je kunt je resterende credits wel gebruiken voor afbeeldingen.",
+      "prompt_nsfw_not_supported": "Dit verzoek bevat mogelijk naaktheid of seksueel expliciete inhoud. Formuleer het opnieuw als een veilige afbeelding.",
+      "edit_image_required": "Upload minstens één afbeelding voordat je de bewerkingsmodus gebruikt.",
+      "too_many_images": "Je hebt te veel afbeeldingen geüpload. Verwijder er een paar en probeer opnieuw."
+    },
+    "paywall_title": "Onvoldoende credits. Upgrade om door te gaan — met jaarabonnementen bespaar je 50%.",
+    "paywall_redirecting": "Doorsturen naar prijzen...",
+    "model_version_label": "Modelversie",
+    "model_nano_banana_2": "Nano Banana 2",
+    "model_nano_banana_2_desc": "Scherpere details en veelzijdige beeldgeneratie",
+    "model_nano_banana_pro": "Nano Banana Pro",
+    "model_nano_banana_pro_desc": "Topkwaliteit voor strakke, direct inzetbare productiebeelden",
+    "model_nano_banana": "Nano Banana",
+    "model_nano_banana_desc": "Snelle, betrouwbare beeldgeneratie en fotobewerking",
+    "model_gpt_image_2": "GPT Image 2",
+    "model_gpt_image_2_desc": "Heldere typografie en nauwkeurige beeldcreatie",
+    "model_credits": "{count} credits",
+    "model_estimated_time": "≈ {count}s",
+    "model_tag_new": "Nieuw",
+    "model_tag_pro": "Pro",
+    "model_tag_fast": "Snel",
+    "model_tag_hot": "TOP",
+    "output_count_label": "Aantal resultaten",
+    "output_count_option": "{count} afbeelding(en)",
+    "output_count_cost": "Kosten: {credits} credits",
+    "batch_results": "Batchresultaten",
+    "batch_progress": "{completed} van {total} voltooid",
+    "batch_download": "Alles downloaden",
+    "batch_download_item": "Afbeelding downloaden",
+    "batch_download_complete": "{count} afbeelding(en) gedownload.",
+    "batch_download_failed": "Sommige afbeeldingen konden niet worden gedownload. Probeer het opnieuw.",
+    "batch_regenerate": "Opnieuw genereren",
+    "batch_retry_failed": "Opnieuw proberen",
+    "batch_finished": "Batchverwerking afgerond.",
+    "batch_item_generating": "Genereren…",
+    "batch_item_failed": "Mislukt",
+    "batch_status_unavailable": "Verbinding onderbroken. Controleer het resultaat opnieuw.",
+    "batch_fast_mode": "Snelle modus",
+    "batch_view_image": "Volledig formaat bekijken",
+    "batch_image_actions_hint": "Download of genereer deze afbeelding opnieuw. Binnenkort volgen meer acties.",
+    "batch_more_actions_soon": "Meer beeldacties binnenkort beschikbaar",
+    "progress_analyzing": "AI analyseert je opdracht...",
+    "generating_magic": "Je afbeelding wordt gemaakt...",
+    "progress_complete": "Generatie voltooid!",
+    "generation_timeout": "Time-out bij genereren, probeer het opnieuw",
+    "skip_queue_hint": "Upgrade om de wachtrij over te slaan en sneller te verwerken",
+    "skip_queue_cta": "Nu upgraden",
+    "failure_preview": {
+      "title": "Genereren mislukt",
+      "refund_note": "De credits voor deze poging zijn automatisch teruggestort.",
+      "retry_button": "Opnieuw proberen",
+      "messages": {
+        "generation_timeout_refunded": "De verwerking verliep na automatische herpogingen. Probeer het opnieuw.",
+        "generation_policy_refunded": "De prompt of afbeelding voldoet mogelijk niet aan de richtlijnen. Pas deze aan en probeer opnieuw.",
+        "generation_image_format_refunded": "De afbeelding kon niet worden verwerkt. Probeer het opnieuw.",
+        "generation_failed_refunded": "Er ging iets mis tijdens het genereren. Probeer het opnieuw."
+      }
+    },
+    "prompt_optimizer_button": "AI-optimalisatie",
+    "prompt_optimizer_title": "Geoptimaliseerde prompt bekijken",
+    "prompt_optimizer_expand": "Uitgebreid voor de gekozen video-instellingen",
+    "prompt_optimizer_condense": "Ingekort voor de gekozen videoduur",
+    "prompt_optimizer_polish": "Verfijnd voor de gekozen video-instellingen",
+    "prompt_optimizer_original": "Origineel",
+    "prompt_optimizer_recommended": "Aanbevolen",
+    "prompt_optimizer_characters": "tekens",
+    "prompt_optimizer_changes": "Wat er is aangepast",
+    "prompt_optimizer_warnings": "Let op",
+    "prompt_optimizer_keep_original": "Origineel behouden",
+    "prompt_optimizer_use": "Geoptimaliseerde prompt gebruiken",
+    "prompt_optimizer_applied": "Geoptimaliseerde prompt toegepast",
+    "prompt_optimizer_failed": "Deze prompt kon niet worden geoptimaliseerd. Probeer het opnieuw.",
+    "prompt_optimizer_timeout": "Time-out bij prompt-optimalisatie. Probeer het opnieuw.",
+    "prompt_optimizer_hint_expand": "Voeg beweging en cameradetails toe voor voorspelbaardere resultaten.",
+    "prompt_optimizer_hint_multiscene": "Meerdere scènes gedetecteerd. AI-optimalisatie past ze aan de gekozen duur aan.",
+    "prompt_optimizer_hint_condense": "Deze prompt is mogelijk te uitgebreid voor de gekozen duur. AI-optimalisatie kan hem inkorten.",
+    "prompt_preflight_title": "Deze prompt optimaliseren?",
+    "prompt_preflight_description": "Deze prompt bevat mogelijk meer details dan de gekozen videoduur betrouwbaar kan tonen. Je kunt hem eerst optimaliseren of direct genereren zoals geschreven.",
+    "prompt_preflight_generate_original": "Origineel genereren"
+  },
+  "pricing": {
+    "title": "Affinity Studio Abonnementen & Credits",
+    "description": "Gebruik Pixel Lab gratis lokaal in je browser, of voeg cloud-AI-credits toe voor prompt-retouchering, vrijstaand maken en 4K-upscaling.",
+    "marketing_banner": {
+      "title_line_1": "Bespaar 50% op jaarabonnementen van",
+      "title_line_2": "Affinity Studio AI foto editor",
+      "models": "Prompt-retouchering, Pixel Lab, achtergrond verwijderen, objecten weghalen & 4K upscaler",
+      "description": "alles in één browsertabblad."
+    },
+    "value_banner": {
+      "title": "Affinity Studio jaarabonnementen vanaf {price}/maand",
+      "description": "Halveer je maandkosten met een jaarlijkse creditbundel die altijd klaarstaat voor nieuwe shoots"
+    },
+    "models_included": {
+      "title": "Inbegrepen bij betaalde Affinity Studio-accounts",
+      "image_upscaler": "4K Super-Resolution Engine",
+      "watermark_remover": "Contextbewuste Objectgum",
+      "background_remover": "Alfa-achtergrond Verwijderaar",
+      "studio_fast": "Snel Prompt-retoucheermodel",
+      "studio_pro": "Hoogwaardig Studiomodel"
+    },
+    "countdown": {
+      "title": "Tijdelijke actie eindigt over:",
+      "subtitle": "Mis onze grootste korting niet!",
+      "hours": "uur",
+      "minutes": "min",
+      "seconds": "sec",
+      "limited_offer": "Tijdelijke actie",
+      "black_friday_special": "Nog maar {count} plekken vrij",
+      "save_50_annual": "Bespaar 50% op jaarabonnementen"
+    },
+    "annual_badge": {
+      "title": "Bespaar 50% met jaarlijkse facturatie",
+      "save_tag": "50% korting"
+    },
+    "yearly_credits": "{count} credits/jaar",
+    "credits": "credits",
+    "credits_included": "Credits inbegrepen",
+    "monthly_suffix": "/maand",
+    "yearly_suffix": "/jaar",
+    "per_month": "/maand",
+    "save_percent": "Bespaar {percent}%",
+    "discount_label": "Betaal {payPercent}% · Bespaar {savePercent}%",
+    "checkout_reassurance": "Versleuteld afrekenen · Altijd opzegbaar · Duidelijk creditoverzicht per bewerking",
+    "output_estimate": {
+      "label": "Geschat studiovolume",
+      "images": "Circa {count} cloud-AI-bewerkingen",
+      "image_note": "Een standaard bewerking kost 10 credits per keer"
+    },
+    "comparison": {
+      "credits_month": "{count} credits per maand",
+      "credits_year": "{count} credits per jaar",
+      "credits_once": "{count} onbeperkt houdbare credits",
+      "image_generations": "Ca. {count} studiobewerkingen",
+      "save_vs_monthly": "Bespaar {amount} bij jaarlijkse betaling",
+      "no_recurring": "Eenmalig opwaarderen · geen verlenging",
+      "core_features": "Studio-functies",
+      "image_models": "Inbegrepen doka-engines",
+      "full_access": "Inbegrepen",
+      "most_popular": "Aanbevolen studiopakket"
+    },
+    "enterprise_unlimited": {
+      "top_badge": "Studio Pro Suite",
+      "eyebrow": "Doka voor hoog volume",
+      "title": "Affinity Studio Productiesuite",
+      "enterprise_only": "Alleen Enterprise",
+      "subtitle": "Verwerk grote aantallen vrijstaande uitsneden, 4K-vergrotingen en prompt-retouches moeiteloos.",
+      "unlimited": "Onbeperkt",
+      "background_remover": "Achtergrond Verwijderen Alfa",
+      "image_upscaler": "4K Foto Upscaler",
+      "one_image": "1 afbeelding per generatie",
+      "fair_use": "Fair-usebeleid van toepassing",
+      "studio_fast": "Prompt-retoucheerengine",
+      "studio_pro": "Redactioneel Studiomodel"
+    },
+    "billing": {
+      "monthly": "Maandabonnement · zet automatische verlenging stop wanneer je wilt.",
+      "yearly": "{amount} eenmaal per jaar vooraf betaald · credits blijven 12 maanden bruikbaar.",
+      "one_time": "Eenmalige betaling · je credittegoed blijft onbeperkt op je account staan."
+    },
+    "cost_per_100_credits_label": "Per 100 credits",
+    "credit_pack": {
+      "credits": "{count} credits",
+      "never_expires": "Verloopt nooit"
+    },
+    "cancel_anytime": "Altijd opzegbaar",
+    "one_time_description": "Waardeer alleen credits op wanneer klantopdrachten pieken — je tegoed blijft onbeperkt geldig.",
+    "manage_subscription_prefix": "Wissel van pakket of stop verlenging op elk moment via",
+    "manage_subscription_link": "Mijn abonnement",
+    "header": {
+      "benefits": {
+        "start_free": "Startcredits inbegrepen",
+        "cancel_anytime": "Automatische creditretour bij fouten",
+        "secure_payment": "Versleuteld betalen met kaart"
+      }
+    },
+    "plan_countdown": {
+      "label": "Tijdelijke aanbieding"
+    },
+    "countdown_bar": {
+      "limited_offer": "Tijdelijke actie",
+      "spots_left": "Nog maar {count} plekken vrij",
+      "annual_off": "50% korting op jaarbasis"
+    },
+    "groups": [
+      {
+        "name": "yearly",
+        "title": "Jaarlijks",
+        "description": "Betaal 50%",
+        "label": "50% korting"
+      },
+      {
+        "name": "monthly",
+        "title": "Maandelijks",
+        "description": "Flexibel per maand"
+      },
+      {
+        "name": "one-time",
+        "title": "Eenmalig",
+        "description": "Losse aankoop"
+      }
+    ],
+    "paywall_notice": "Voeg AffinityStudio-credits toe om door te gaan met cloud-fotobewerking en 4K-exports.",
+    "save_50": "50% korting",
+    "plans": [
+      {
+        "title": "Basic",
+        "description": "Voor zelfstandige makers die wekelijks foto's bewerken",
+        "price": "$14.90",
+        "original_price": "",
+        "unit": "/maand",
+        "group": "monthly",
+        "features_title": "Inbegrepen bij Basic Maandelijks",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Standaard cloud-GPU-wachtrij",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Kies Basic",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Afgestemd op actieve fotografen en webshopeigenaren",
+        "price": "$39.90",
+        "original_price": "",
+        "unit": "/maand",
+        "group": "monthly",
+        "label": "Meest gekozen",
+        "features_title": "Inbegrepen bij Pro Maandelijks",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Prioriteit op cloud-GPU's voor snellere bewerkingen",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Kies Pro",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Gebouwd voor grote catalogusteams en creatieve bureaus",
+        "price": "$79.90",
+        "original_price": "",
+        "unit": "/maand",
+        "group": "monthly",
+        "features_title": "Inbegrepen bij Enterprise Maandelijks",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Snelste top-tier studio-GPU-rij",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Kies Enterprise",
+        "tip": ""
+      },
+      {
+        "title": "Basic",
+        "description": "Jaarlicentie voor halve prijs voor dagelijkse fotobewerking",
+        "price": "$7.45",
+        "original_price": "$14.90",
+        "unit": "/maand",
+        "group": "yearly",
+        "features_title": "Inbegrepen bij Basic Jaarlijks",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Standaard cloud-GPU-wachtrij",
+          "Direct toegang tot je volledige jaarbundel voor 12 maanden",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Start Basic Jaarlijks",
+        "tip": ""
+      },
+      {
+        "title": "Professional",
+        "description": "Scherpste prijs per bewerking voor fotografen en ontwerpers",
+        "price": "$19.95",
+        "original_price": "$39.90",
+        "unit": "/maand",
+        "group": "yearly",
+        "label": "Beste keuze",
+        "features_title": "Inbegrepen bij Pro Jaarlijks",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Prioriteit op cloud-GPU's voor snellere bewerkingen",
+          "Direct toegang tot je volledige jaarbundel voor 12 maanden",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Start Pro Jaarlijks",
+        "tip": ""
+      },
+      {
+        "title": "Enterprise",
+        "description": "Maximale jaarcapaciteit voor studio's en productieteams",
+        "price": "$39.95",
+        "original_price": "$79.90",
+        "unit": "/maand",
+        "group": "yearly",
+        "features_title": "Inbegrepen bij Enterprise Jaarlijks",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Snelste top-tier studio-GPU-rij",
+          "Direct toegang tot je volledige jaarbundel voor 12 maanden",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Start Enterprise Jaarlijks",
+        "tip": ""
+      },
+      {
+        "title": "Starterpakket",
+        "description": "Flexibele eenmalige bundel voor incidentele fotoshoots",
+        "price": "$20.00",
+        "group": "one-time",
+        "features_title": "Inbegrepen bij het Starterpakket",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Standaard cloud-GPU-wachtrij",
+          "Onbeperkt houdbaar saldo zonder automatische verlenging",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Kies Starterpakket",
+        "tip": ""
+      },
+      {
+        "title": "Groeipakket",
+        "description": "Populaire creditreserve voor terugkerende productlanceringen",
+        "price": "$50.00",
+        "group": "one-time",
+        "label": "Beste keuze",
+        "features_title": "Inbegrepen bij het Groeipakket",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Prioriteit op cloud-GPU's voor snellere bewerkingen",
+          "Onbeperkt houdbaar saldo zonder automatische verlenging",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Kies Groeipakket",
+        "tip": ""
+      },
+      {
+        "title": "Professional Pakket",
+        "description": "Ruime creditbundel voor grote retoucheerbatches",
+        "price": "$100.00",
+        "group": "one-time",
+        "features_title": "Inbegrepen bij het Professional Pakket",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Prioriteit op cloud-GPU's voor snellere bewerkingen",
+          "Onbeperkt houdbaar saldo zonder automatische verlenging",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Kies Pro Pakket",
+        "tip": ""
+      },
+      {
+        "title": "Business Pakket",
+        "description": "Grote bundel voor bureaus zonder maandelijks abonnement",
+        "price": "$200.00",
+        "group": "one-time",
+        "features_title": "Inbegrepen bij het Business Pakket",
+        "features": [
+          "Strakke PNG-, JPG- en WebP-exports zonder watermerk",
+          "Rustige browser-doka zonder afleiding",
+          "Volledige commerciële gebruiksrechten op exports",
+          "Native 4K-downloads zonder kwaliteitsverlies",
+          "Snelste top-tier studio-GPU-rij",
+          "Onbeperkt houdbaar saldo zonder automatische verlenging",
+          "Automatische terugbetaling van credits bij een storing"
+        ],
+        "button_title": "Kies Business Pakket",
+        "tip": ""
+      }
+    ],
+    "paywall_title": "Geen cloud-credits meer — kies een jaarabonnement en bespaar 50%.",
+    "payment": {},
+    "plans_badge": "Affinity Studio Pakketten",
+    "opening_checkout": "Betaalpagina openen…",
+    "continue_to_checkout": "Verder naar afrekenen",
+    "checkout_activating": "Kaartbetalingen worden geactiveerd voor AffinityStudio. Je gratis AI-startcredits staan direct klaar voor gebruik."
+  },
+  "faq": {
+    "title": "Veelgestelde vragen over Affinity Studio AI Foto Editor",
+    "subtitle": "Heldere antwoorden over onafhankelijkheid, bestandsprivacy, resolutielimieten en credits.",
+    "items": [
+      {
+        "question": "Is Affinity Studio verbonden aan Serif of de desktopapp Affinity van Canva?",
+        "answer": "Nee. Affinity Studio (affinitystudio.org) is een onafhankelijke AI foto editor online die losstaat van Serif (Europe) Ltd. en Canva Pty Ltd. Wij hosten en distribueren geen desktopinstallaties van Affinity."
+      },
+      {
+        "question": "Kan ik Affinity Studio online gebruiken zonder software te downloaden?",
+        "answer": "Ja. Elke tool — online fotobewerking met AI via prompts, lokale Pixel Lab kleurcorrectie, achtergrond verwijderen AI, objecten weghalen en foto's vergroten naar 4K — draait rechtstreeks in moderne desktop- en mobiele browsers."
+      },
+      {
+        "question": "Welke onderdelen van de AI foto editor kan ik gratis proberen?",
+        "answer": "Pixel Lab in de browser (belichting, contrast, kleurtemperatuur, verzadiging, uitsnijden en PNG-export) werkt lokaal zonder credits te verbruiken, en nieuwe ingelogde accounts ontvangen startcredits om cloud-AI-bewerking en 4K-upscaling te testen."
+      },
+      {
+        "question": "Welke bestandsformaten en bestandsgroottes worden ondersteund?",
+        "answer": "Affinity Studio accepteert standaard RGB-foto's in JPG, PNG en WebP tot 10 MB per upload. Resultaten worden strak geëxporteerd als PNG of WebP in hoge resolutie, zonder opgedrongen watermerk bij lokale of betaalde exports."
+      },
+      {
+        "question": "Blijf ik eigenaar van foto's die ik in Affinity Studio bewerk?",
+        "answer": "Ja. Je behoudt alle rechten op de originele foto's die je uploadt naar Affinity Studio en op de bewerkte resultaten die je exporteert, binnen de geldende wetgeving en onze Gebruiksvoorwaarden."
+      },
+      {
+        "question": "Wat zijn de eerlijke beperkingen van online AI-fotobewerking in de browser?",
+        "answer": "Affinity Studio is gebouwd voor RGB-fotografie, webshopbeelden, portretten en snelle creatieve iteratie. Het ondersteunt geen CMYK-drukwerkscheiding, meerpagina-boekopmaak of native meerlaagse .af-/.psd-bestanden."
+      },
+      {
+        "question": "Hoe werken abonnementen, creditpakketten en opzeggen?",
+        "answer": "Je kiest tussen flexibele maand- of jaarabonnementen of eenmalige creditpakketten zonder automatische verlenging. Abonnementen zeg je op elk moment op in je accountdashboard, en in aanmerking komende terugbetalingen verlopen volgens ons Terugbetalingsbeleid."
+      },
+      {
+        "question": "Hoe bereik ik support als een bewerking mislukt of credits niet kloppen?",
+        "answer": "Mail naar support@affinitystudio.org met het e-mailadres van je Affinity Studio-account en het geschatte tijdstip. Mislukte servertaken brengen geen credits in rekening en ons team reageert binnen één werkdag."
+      }
+    ]
+  },
+  "home_pricing_preview": {
+    "label": "Prijzen",
+    "title": "Duidelijke, transparante prijzen",
+    "description": "Begin met gratis credits en kies pas een pakket wanneer je vaker foto's met AI bewerkt.",
+    "view_pricing": "Bekijk prijzen"
+  },
+  "footer": {
+    "features": "Functies",
+    "pricing": "Prijzen",
+    "faq": "FAQ",
+    "about": "Over ons",
+    "refund_policy": "Terugbetalingsbeleid",
+    "brand_description": "AffinityStudio is een onafhankelijke AI foto editor online voor prompt-fotobewerking, achtergronden vrijstaand maken, objecten verwijderen en 4K-upscaling.",
+    "copyright": "© 2026 AffinityStudio (affinitystudio.org). Alle rechten voorbehouden.",
+    "product": "Tools",
+    "background_remover": "Achtergrond Verwijderen AI",
+    "object_remover": "Objecten Verwijderen AI",
+    "photo_upscaler": "AI Foto Upscaler 4K",
+    "photo_enhancer": "AI Foto Verbeteren",
+    "legal": "Juridisch",
+    "privacy_policy": "Privacybeleid",
+    "terms_of_service": "Gebruiksvoorwaarden",
+    "cookie_policy": "Cookiebeleid"
+  },
+  "my_credits": {
+    "title": "Mijn credits",
+    "left_tip": "Resterende credits: {left_credits}",
+    "no_credits": "Geen credittransacties gevonden",
+    "recharge": "Opwaarderen",
+    "table": {
+      "trans_no": "Transactienr.",
+      "trans_type": "Type",
+      "credits": "Credits",
+      "updated_at": "Bijgewerkt op"
+    }
+  },
+  "my_orders": {
+    "title": "Mijn bestellingen",
+    "description": "Bekijk je bestelgeschiedenis",
+    "no_orders": "Geen bestellingen gevonden",
+    "table": {
+      "order_no": "Bestelnr.",
+      "email": "E-mail",
+      "product_name": "Product",
+      "amount": "Bedrag",
+      "paid_at": "Betaald op"
+    }
+  },
+  "my_images": {
+    "title": "Mijn gegenereerde foto's & video's",
+    "no_images": "Nog geen afbeeldingen gegenereerd",
+    "download": "Downloaden",
+    "downloading": "Downloaden...",
+    "copy": "Kopiëren",
+    "generation_date": "Gemaakt op",
+    "theme": "Stijl",
+    "elements": "Bewerkingsdetails",
+    "credits_used": "Gebruikte credits",
+    "status": "Status"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Er ging iets mis",
+    "try_again": "Opnieuw proberen",
+    "success": "Gelukt!",
+    "cancel": "Annuleren",
+    "confirm": "Bevestigen",
+    "save": "Opslaan",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "view": "Bekijken",
+    "download": "Downloaden",
+    "upload": "Uploaden",
+    "search": "Zoeken",
+    "filter": "Filteren",
+    "sort": "Sorteren",
+    "next": "Volgende",
+    "previous": "Vorige",
+    "close": "Sluiten"
+  },
+  "cookie": {
+    "common": {
+      "cancel": "Annuleren"
+    },
+    "banner": {
+      "title": "🍪 Cookiemelding",
+      "description": "Wij gebruiken cookies om je ervaring te verbeteren en websitebezoek te analyseren. Je kunt je voorkeuren altijd aanpassen.",
+      "privacy_link": "Privacybeleid",
+      "accept_all": "Alles accepteren",
+      "reject_all": "Optionele weigeren",
+      "settings": "Cookies beheren",
+      "saved": "✓ Voorkeuren opgeslagen"
+    },
+    "settings": {
+      "title": "Cookie-instellingen",
+      "description": "Beheer je cookievoorkeuren. Je kunt deze op elk moment wijzigen.",
+      "necessary": {
+        "title": "Noodzakelijke cookies",
+        "description": "Deze cookies zijn onmisbaar voor de werking van de website en kunnen niet worden uitgeschakeld.",
+        "always_enabled": "Altijd actief",
+        "purposes": [
+          "Gebruikersauthenticatie en sessiebeheer",
+          "Beveiliging en bescherming van de website",
+          "Basisfuncties en paginanavigatie",
+          "Onthouden van je instellingen"
+        ]
+      },
+      "analytics": {
+        "title": "Analytische cookies",
+        "description": "Helpen ons begrijpen hoe de site wordt gebruikt zodat we de tools kunnen verbeteren.",
+        "services": [
+          "Google Analytics 4: geanonimiseerde verkeers- en prestatiemeting"
+        ],
+        "data_collected": "Verzamelde gegevens: paginaweergaven, sessieduur, klikkaarten, apparaatinformatie (geanonimiseerd)"
+      },
+      "marketing": {
+        "title": "Marketingcookies",
+        "description": "Gebruikt om relevante advertenties en marketinginhoud te tonen.",
+        "purposes": [
+          "Google Ads en socialmedia-advertenties",
+          "Retargeting en gepersonaliseerde aanbevelingen",
+          "Meting van advertentie-effectiviteit",
+          "Integratie met sociale media"
+        ],
+        "retention": "Bewaartermijn: maximaal 365 dagen. Je kunt je toestemming op elk moment intrekken."
+      },
+      "save_settings": "Instellingen opslaan",
+      "reset_all": "Alle cookies resetten",
+      "info": {
+        "title": "Meer informatie",
+        "points": [
+          "Je cookievoorkeuren worden 365 dagen bewaard",
+          "Je kunt deze instellingen altijd aanpassen of cookies wissen via je browser",
+          "Het uitschakelen van bepaalde cookies kan invloed hebben op de werking van de site",
+          "Bekijk voor vragen ons {privacyLink} of neem contact op met support"
+        ]
+      }
+    }
+  },
+  "pricing_faq": {
+    "title": "Vragen over facturatie & credits",
+    "subtitle": "Directe antwoorden over AffinityStudio-pakketten, creditverbruik en opzeggen.",
+    "questions": [
+      {
+        "question": "Hoe worden AffinityStudio cloud-credits berekend?",
+        "answer": "Lokale Pixel Lab-aanpassingen draaien kosteloos in je browser. Cloud-AI-fotobewerking via prompts en 4K-upscaling verbruiken een vast aantal credits dat altijd direct naast de startknop wordt getoond."
+      },
+      {
+        "question": "Wat gebeurt er als een AI-fotobewerking vastloopt door een fout?",
+        "answer": "Als onze cloud-pipeline geen afgewerkte foto kan leveren, worden de gereserveerde credits automatisch teruggeboekt op je AffinityStudio-saldo."
+      },
+      {
+        "question": "Kan ik mijn abonnement later wijzigen of opzeggen?",
+        "answer": "Ja. Open Mijn abonnement in je accountdashboard om automatische verlenging op elk moment te stoppen. Je resterende credits blijven bruikbaar tot het einde van de lopende periode."
+      },
+      {
+        "question": "Welke betaalmethoden worden ondersteund bij het afrekenen?",
+        "answer": "Wij accepteren gangbare betaalpassen en creditcards via een versleutelde HTTPS-checkout. Kaartnummers worden uitsluitend door onze betaalpartner verwerkt en nooit op servers van AffinityStudio opgeslagen."
+      },
+      {
+        "question": "Verlopen eenmalige creditpakketten na verloop van tijd?",
+        "answer": "Nee. Credits uit Starter-, Groei-, Professional- of Business-pakketten blijven onbeperkt op je account staan zonder terugkerende kosten."
+      }
+    ]
+  },
+  "seo_breadcrumbs": {
+    "aria_label": "Kruimelpad",
+    "home": "Home",
+    "category": "AI-tools"
+  },
+  "checkout_exit_offer": {
+    "close": "Sluiten",
+    "title": "Je bespaart {amount} op deze bestelling",
+    "expires": "tot je aanbieding verloopt",
+    "discount": "Jouw besparing",
+    "limited_offer": "Tijdelijke aanbieding",
+    "leaving_expires": "Vervalt wanneer je deze pagina sluit",
+    "continue_checkout": "Verder met afrekenen",
+    "decline": "Nee bedankt, ik zie af van de korting",
+    "expired": "Aanbieding verlopen",
+    "checkout_failed": "We konden de betaalpagina niet opnieuw openen. Probeer het opnieuw."
+  },
+  "browser_tools": {
+    "upscale_tab": "Foto Vergroten",
+    "background_tab": "Achtergrond Weg",
+    "watermark_tab": "Objecten Weg",
+    "upscale_title": "AI Foto Upscaler",
+    "background_title": "Achtergrond Verwijderen",
+    "watermark_title": "Objecten & Watermerken Verwijderen",
+    "upscale_description": "Vergroot afbeeldingen 2× of 4× in je browser, inclusief batchverwerking.",
+    "background_description": "Maak foto's transparant vrijstaand met een AI-model dat in je browser draait.",
+    "watermark_description": "Strijk over een watermerk of object en laat het AI-model dat vlak in je browser herstellen.",
+    "free_badge": "Gratis browsertool",
+    "privacy_note": "Je afbeelding blijft op dit apparaat. Geen account of credits nodig.",
+    "upload_label": "Klik of sleep een afbeelding",
+    "upload_hint": "PNG, JPG of WebP · tot 12 MB",
+    "file_type_error": "Kies een PNG-, JPG- of WebP-afbeelding.",
+    "file_size_error": "De afbeelding mag maximaal {size} MB groot zijn.",
+    "image_too_large": "De resolutie van deze afbeelding is te groot voor deze browsertool.",
+    "upscale_hint": "2× AI-vergroting. Ondersteunt foto's tot 4 megapixel.",
+    "brush_hint": "Kleur alleen het watermerk of object op de originele foto in.",
+    "brush_size": "Penseelgrootte",
+    "clear_selection": "Selectie wissen",
+    "select_watermark": "Markeer eerst het gebied dat je wilt verwijderen.",
+    "process_button": "Afbeelding verwerken",
+    "loading_model": "Lokaal model laden…",
+    "processing": "Verwerken op je apparaat…",
+    "zero_credits": "0 credits · geen account nodig",
+    "original": "Origineel",
+    "result": "Resultaat",
+    "preview_empty": "Upload een afbeelding voor een voorbeeld",
+    "result_empty": "Voeg afbeeldingen toe om hier je resultaten te zien.",
+    "download": "PNG downloaden",
+    "complete": "Afbeelding klaar om te downloaden",
+    "processing_failed": "Verwerken mislukt. Probeer een kleinere afbeelding of een andere browser.",
+    "image_open_failed": "We konden deze afbeelding niet openen. Selecteer het bestand opnieuw of sla het eerst op als JPG of PNG.",
+    "memory_failed": "Deze afbeelding vraagt te veel geheugen. Probeer 2× vergroting of sluit andere apps en probeer opnieuw.",
+    "batch_limit": "Je kunt maximaal {max} afbeeldingen tegelijk toevoegen.",
+    "batch_file": "Bestand",
+    "batch_status": "Status",
+    "batch_action": "Acties",
+    "batch_partial": "{completed} van {total} afbeeldingen voltooid. Probeer de mislukte foto's opnieuw.",
+    "retry_failed": "Mislukte opnieuw proberen",
+    "clear_all": "Alles wissen",
+    "drop_title": "Sleep afbeeldingen hierheen of blader",
+    "drop_hint": "PNG, JPG of WebP · tot {size} MB per stuk · max. {max} per batch",
+    "add_images": "Afbeeldingen toevoegen",
+    "selected_count": "{count, plural, one {1 afbeelding geselecteerd} other {# afbeeldingen geselecteerd}}",
+    "max_batch": "Max. {max}",
+    "edit_mask": "Selectie aanpassen",
+    "mark_watermark": "Gebied markeren",
+    "remove_image": "Afbeelding verwijderen",
+    "status_ready": "Klaar",
+    "status_queued": "In wachtrij",
+    "status_processing": "Bezig",
+    "status_completed": "Voltooid",
+    "status_failed": "Mislukt",
+    "resolution": "Resolutie",
+    "processing_mode": "Verwerkingsmodus",
+    "local_zero": "Lokaal · 0 credits",
+    "output_format": "Uitvoerformaat",
+    "upscale_private": "{scale}× browservergroting · maximaal {megapixels} MP invoer op dit apparaat.",
+    "background_fill": "Achtergrond bij download",
+    "transparent": "Transparant",
+    "white": "Wit",
+    "black": "Zwart",
+    "background_model_hint": "Het model draait in je browser. Apparaten met minder werkgeheugen gebruiken een compacter model.",
+    "process_batch": "Afbeeldingen verwerken",
+    "results_title": "Resultaten",
+    "results_description": "Verwerkte afbeeldingen verschijnen hier. Download ze afzonderlijk of allemaal tegelijk.",
+    "download_all": "Alles downloaden",
+    "completed_summary": "{completed} van {total} voltooid",
+    "refine_cutout": "Randen verfijnen",
+    "retry": "Opnieuw",
+    "close": "Sluiten",
+    "undo_mask": "Ongedaan maken",
+    "clear_mask": "Wissen",
+    "save_mask": "Selectie opslaan",
+    "refine_description": "Gum ongewenste randen weg of herstel ontbrekende delen met het penseel.",
+    "erase": "Wissen",
+    "restore": "Herstellen",
+    "apply": "Wijzigingen toepassen",
+    "upscale_auto_fit": "Grote foto's krijgen automatisch een passend uitvoerformaat voor dit apparaat. Je origineel blijft ongewijzigd.",
+    "upscale_fit_notice": "Uitvoer aangepast naar {width} × {height} (ongeveer {scale}× het origineel).",
+    "upscale_reduced_notice": "Deze uitvoer is kleiner dan het origineel. Gebruik een computer voor een groter resultaat."
+  },
+  "mediaRecovery": {
+    "failed": "Afbeelding is tijdelijk niet beschikbaar.",
+    "reload": "Afbeelding opnieuw laden",
+    "videoFailed": "Video is tijdelijk niet beschikbaar.",
+    "reloadVideo": "Video opnieuw laden"
+  },
+  "submissionRecovery": {
+    "pending": "Je vorige aanvraag is nog niet bevestigd. Controleer deze voordat je opnieuw genereert.",
+    "check": "Vorige aanvraag controleren",
+    "checking": "Controleren…",
+    "stop": "Stoppen met controleren",
+    "stopWarning": "De oorspronkelijke opdracht kan nog worden afgerond en credits verbruiken. Stoppen met controleren? Een nieuwe aanvraag kan opnieuw kosten in rekening brengen.",
+    "rejected": "De oorspronkelijke aanvraag is geweigerd. Je kunt het opnieuw proberen."
+  },
+  "affinityHome": {
+    "modesSection": {
+      "eyebrow": "Alles-in-één Browser-Doka",
+      "title": "Vier Affinity Studio-bewerkingsmodi zonder van app te wisselen",
+      "subtitle": "Houd je bronfoto in één browsersessie terwijl je schakelt tussen online fotobewerking met AI via prompts, Pixel Lab kleurcorrectie, vrijstaand maken en 4K-vergroting.",
+      "modes": [
+        {
+          "id": "prompt",
+          "label": "AI Prompt Studio",
+          "accent": "lime",
+          "headline": "Promptgestuurde AI foto editor voor licht, achtergronden en details",
+          "description": "Upload een JPG-, PNG- of WebP-foto en beschrijf in gewone taal precies wat je wilt aanpassen. Behoud gezichtskenmerken, huidtextuur en realistische schaduwen terwijl je hard licht of een rommelige ruimte verbetert.",
+          "bullets": [
+            "Lokale en volledige AI-fotobewerking op basis van natuurlijke taal",
+            "Natuurlijke portretbelichting en strakke studioachtergronden",
+            "Snelle voor/na-vergelijking voordat je downloadt"
+          ],
+          "image": "/images/affinity-studio/studio-portrait.webp",
+          "imageAlt": "Studioportret geretoucheerd in Affinity Studio AI foto editor online",
+          "ctaLabel": "Open AI Foto Verbeteren",
+          "ctaHref": "/ai-photo-enhancer/"
+        },
+        {
+          "id": "pixel",
+          "label": "Pixel Lab",
+          "accent": "cyan",
+          "headline": "Lokale kleurcorrectie met realtime belichting, contrast en uitsnijden",
+          "description": "Stel helderheid, contrast, verzadiging, kleurtemperatuur, vignet, scherpte en beeldverhouding direct bij op een HTML5-canvas in je browser. Geen uploadwachttijd voor snelle kleurcorrectie en haarscherpe PNG-downloads.",
+          "bullets": [
+            "Directe schuifregelaars voor belichting, witbalans en microcontrast",
+            "Niet-destructief resetten met live vergelijkingsschuif",
+            "Met één klik doorzetten naar de prompt-wachtrij van de AI foto editor"
+          ],
+          "image": "/images/affinity-studio/studio-editorial-workspace.webp",
+          "imageAlt": "Kleurcorrectiemonitor in Affinity Studio Pixel Lab in de browser",
+          "ctaLabel": "Open Pixel Lab hierboven",
+          "ctaHref": "/#studio"
+        },
+        {
+          "id": "cutout",
+          "label": "Vrijstaand & Gum",
+          "accent": "violet",
+          "headline": "Achtergrond verwijderen AI met schone randen en objecten weghalen",
+          "description": "Maak productfoto's, portretten en studio-assets transparant vrijstaand naar PNG, of gum losse kabels, borden en rommel weg met behoud van echte fotokorrel.",
+          "bullets": [
+            "Nauwkeurig vrijstaand maken van fijn haar en strakke productranden",
+            "Penseelgestuurd objecten en vlekjes verwijderen uit foto's",
+            "Transparante PNG-export direct klaar voor webshops en presentaties"
+          ],
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Geborstelde aluminium espressomolen en keramieken kopje vrijstaand op travertijnsteen",
+          "ctaLabel": "Probeer Achtergrond Verwijderen",
+          "ctaHref": "/ai-background-remover/"
+        },
+        {
+          "id": "upscale",
+          "label": "4K Vergroten",
+          "accent": "amber",
+          "headline": "Foto vergroten 4K AI met haarscherpe randen zonder plastic gloed",
+          "description": "Vergroot gecomprimeerde webafbeeldingen, krappe portretuitsneden en productmacro's 2× of 4× terwijl je echte microtextuur in textiel, metaal, glas en tekst herstelt.",
+          "bullets": [
+            "2× en 4× vergroting voor webbanners, webshops en drukwerk",
+            "Verwijdert JPEG-blokjes met beheerste randverscherping",
+            "Behoudt authentieke fotografische filmkorrel"
+          ],
+          "image": "/images/affinity-studio/studio-macro.webp",
+          "imageAlt": "Macrodetail van cameralens verscherpt met Affinity Studio AI Foto Upscaler 4K",
+          "ctaLabel": "Probeer 4K Upscaler",
+          "ctaHref": "/ai-photo-upscaler/"
+        }
+      ]
+    },
+    "bentoSection": {
+      "eyebrow": "Waarom Affinity Studio",
+      "title": "Waarom kiezen voor Affinity Studio als AI Foto Editor Online",
+      "subtitle": "Gebouwd rond echte knelpunten in de dagelijkse fotoproductie in plaats van schreeuwerige filters: zuivere alfakanalen, geloofwaardig licht en voorspelbare creditkosten.",
+      "cards": [
+        {
+          "tone": "dark",
+          "tag": "01 · AI-retouche",
+          "title": "Beheerste AI-fotobewerking die echte textuur respecteert",
+          "body": "Beschrijf gerichte aanpassingen in Affinity Studio — harde raamschaduwen verzachten, gele gloeilampzweem corrigeren of kreukels uit een achtergrond halen — zonder echte portretten om te toveren tot gladde plastic illustraties.",
+          "image": "/images/affinity-studio/studio-fashion-retouch.webp",
+          "imageAlt": "Redactioneel modeportret met behouden huidtextuur en strakke randbelichting",
+          "href": "/ai-photo-enhancer/",
+          "linkLabel": "Bekijk AI Foto Verbeteren"
+        },
+        {
+          "tone": "cream",
+          "tag": "02 · Vrijstaand maken",
+          "title": "Productfoto's vrijstaand maken voor webshops en pitchdecks",
+          "body": "Gebruik Affinity Studio om mat metaal, keramiek en glaswerk in één klik los te maken van een drukke ruimte. Download schone transparante PNG's of plaats je product direct op een strakke studiopodium.",
+          "image": "/images/affinity-studio/studio-product-cutout.webp",
+          "imageAlt": "Commerciële productfotografie op travertijn na achtergrond verwijderen met AI",
+          "href": "/ai-background-remover/",
+          "linkLabel": "Open Achtergrond Verwijderen"
+        },
+        {
+          "tone": "cream",
+          "tag": "03 · Opschonen",
+          "title": "Objecten verwijderen uit architectuur- en reisfoto's met kloppend perspectief",
+          "body": "Strijk stroomkabels, vluchtwegbordjes, voorbijgangers of stofjes weg in Affinity Studio. Contextbewuste inpainting herstelt betonlijnen, zonlicht en subtiele schaduwen naadloos.",
+          "image": "/images/affinity-studio/studio-architecture.webp",
+          "imageAlt": "Minimalistische betonnen architectuurstudie opgeschoond van storende objecten",
+          "href": "/ai-object-remover/",
+          "linkLabel": "Open Objecten Verwijderen"
+        },
+        {
+          "tone": "dark",
+          "tag": "04 · 4K-herstel",
+          "title": "Haarscherp 4K-detailherstel voor donkere foto's en krappe uitsneden",
+          "body": "Breng krappe redactionele uitsneden en korrelige schemerfoto's op drukscherpe kwaliteit. Affinity Studio combineert helderheid en diepe schaduwen zonder witte verscherpingsranden.",
+          "image": "/images/affinity-studio/studio-street-grade.webp",
+          "imageAlt": "Schemerportret ontdaan van ruis en kleurgecorrigeerd in Affinity Studio",
+          "href": "/ai-photo-upscaler/",
+          "linkLabel": "Open 4K Upscaler"
+        }
+      ]
+    },
+    "whoUsesSection": {
+      "eyebrow": "Voor wie is Affinity Studio",
+      "title": "Wie gebruikt Affinity Studio voor online fotobewerking met AI",
+      "subtitle": "Gemaakt voor teams en zelfstandige makers die dagelijks commerciële beelden opleveren zonder zware desktoppakketten.",
+      "personas": [
+        {
+          "badge": "Webshops",
+          "title": "Webshopeigenaren & catalogusteams",
+          "description": "Shopify-, bol.com-, Amazon- en Etsy-verkopers die nieuwe voorraad direct vrijstaand maken, rommel weghalen en leveranciersfoto's vergroten naar zoomklare 4K.",
+          "outcome": "Strakke productpagina's live binnen enkele minuten",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Open Achtergrond Verwijderen"
+        },
+        {
+          "badge": "Fotografie",
+          "title": "Portret- & commerciële fotografen",
+          "description": "Zelfstandige fotografen die onderbelichte gezichten ophalen, stroomdraden verwijderen en op elke laptop direct kleurcorrecties doen in Pixel Lab.",
+          "outcome": "Red lastig licht zonder zware desktopsuites",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Open Foto Verbeteren"
+        },
+        {
+          "badge": "Design & Social",
+          "title": "Merkontwerpers & contentmakers",
+          "description": "Ontwerpers van advertenties, thumbnails en lookbooks die een snelle AI foto editor online gebruiken voor transparante PNG's en strakke campagnebeelden.",
+          "outcome": "Watermerkvrije PNG's direct klaar voor Figma & slides",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Open 4K Upscaler"
+        },
+        {
+          "badge": "Vastgoed & Merken",
+          "title": "Vastgoedfotografen & oprichters",
+          "description": "Makelaars, hospitality- en startupteams die losse kabels, pionnen en grauwe luchten wegwerken om locatiebeelden direct publicatieklaar te maken.",
+          "outcome": "Publiceer strakke woning- en merkfoto's sneller",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Open Objecten Verwijderen"
+        }
+      ]
+    },
+    "manifestoSection": {
+      "quote": "Software mag nooit tussen jou en het beeld in staan. Wij bouwen directe browsertools voor de digitale donkere kamer met respect voor detail, korrel en het oog van de fotograaf.",
+      "attribution": "Affinity Studio Ontwerpprincipe",
+      "role": "Onafhankelijke AI Foto Editor Online · affinitystudio.org",
+      "specs": [
+        {
+          "label": "Ondersteunde invoer",
+          "value": "JPG · PNG · WebP",
+          "detail": "Direct slepen en uploaden tot 10 MB per bronfoto"
+        },
+        {
+          "label": "Werkomgeving",
+          "value": "100% Browser",
+          "detail": "Werkt in Chrome, Safari, Firefox en Edge op macOS, Windows of Chromebook"
+        },
+        {
+          "label": "Transparante kosten",
+          "value": "Gratis start + Credits",
+          "detail": "Gratis browser-pixeltools plus duidelijke credits en altijd opzegbare pakketten"
+        }
+      ]
+    },
+    "beforeAfterSection": {
+      "eyebrow": "Voor & Na",
+      "title": "Bekijk echte Voor & Na-resultaten van Affinity Studio AI Foto Editor",
+      "subtitle": "Sleep elke schuifregelaar om echt transparant vrijstaand maken, het verwijderen van stroomkabels, 4K-macrovergroting en portretbelichting zelf te beoordelen.",
+      "items": [
+        {
+          "id": "bg-sneaker",
+          "title": "Van drukke werkbank naar vrijstaande productfoto",
+          "toolTag": "Achtergrond Verwijderen AI",
+          "beforeLabel": "Originele scène",
+          "afterLabel": "Transparante PNG",
+          "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+          "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+          "caption": "Affinity Studio maakt schoenen haarscherp vrijstaand vanaf een volle werkbank tot een transparante PNG die op elke webshopbanner past.",
+          "href": "/ai-background-remover/",
+          "ctaLabel": "Probeer Achtergrond Verwijderen"
+        },
+        {
+          "id": "obj-wires",
+          "title": "Stroomkabels en lichtmasten uit kuststraat verwijderen",
+          "toolTag": "Objecten Verwijderen AI",
+          "beforeLabel": "Met kabels",
+          "afterLabel": "Schoon gewist",
+          "beforeImage": "/images/affinity-studio/ba/obj-wires-before.webp",
+          "afterImage": "/images/affinity-studio/ba/obj-wires-after.webp",
+          "caption": "Contextbewuste inpainting verwijdert kluwens stroomdraden en palen met volledig behoud van zonsondergang en terracotta daken.",
+          "href": "/ai-object-remover/",
+          "ctaLabel": "Probeer Objecten Verwijderen"
+        },
+        {
+          "id": "up-watch",
+          "title": "4× vergroting van chronograafwijzerplaat en staal",
+          "toolTag": "AI Foto Upscaler 4K",
+          "beforeLabel": "Lage resolutie",
+          "afterLabel": "4K vergroot",
+          "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+          "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+          "caption": "Affinity Studio herstelt vlijmscherpe gegraveerde cijfers, geborsteld metaal en lederstiksels vanuit een sterk gecomprimeerde uitsnede.",
+          "href": "/ai-photo-upscaler/",
+          "ctaLabel": "Probeer 4K Upscaler"
+        },
+        {
+          "id": "enh-portrait",
+          "title": "Onderbelicht loftportret naar warm studiolicht",
+          "toolTag": "AI Foto Verbeteren",
+          "beforeLabel": "Donkere raw-foto",
+          "afterLabel": "Studio verbeterd",
+          "beforeImage": "/images/affinity-studio/ba/enh-portrait-before.webp",
+          "afterImage": "/images/affinity-studio/ba/enh-portrait-after.webp",
+          "caption": "Affinity Studio haalt vlakke bewolkte schaduwen op met warm gericht studiolicht terwijl gezichtskenmerken en kasjmiertextuur echt blijven.",
+          "href": "/ai-photo-enhancer/",
+          "ctaLabel": "Probeer Foto Verbeteren"
+        }
+      ]
+    },
+    "reviewsSection": {
+      "eyebrow": "Gebruikerservaringen",
+      "title": "Wat makers zeggen over Affinity Studio",
+      "subtitle": "Directe ervaringen van webshopeigenaren, fotografen en ontwerpers die onze browser-doka dagelijks inzetten.",
+      "items": [
+        {
+          "quote": "Achtergronden vrijstaand maken, kabels weghalen, 4K-upscaling en Pixel Lab in één browsertabblad vervingen direct drie losse abonnementen voor ons kleine webshopteam.",
+          "author": "Elena Vance",
+          "role": "Mede-oprichter, Atelier Vance Goods",
+          "workflow": "Volledige catalogusworkflow"
+        },
+        {
+          "quote": "Ik testte de AI foto editor op donkere klantportretten van een regenachtige middag. Het raamlicht werd natuurlijk opgehaald zonder dat de huid er kunstmatig uitzag.",
+          "author": "Marcus Reid",
+          "role": "Commercieel portretfotograaf",
+          "workflow": "Portretbelichting & opschonen"
+        },
+        {
+          "quote": "Geen desktopinstallatie maakt echt verschil op een reislaptop. Ik verwijderde losse kabels, vergrootte een uitsnede naar 4K en exporteerde strakke PNG's in vijf minuten.",
+          "author": "Kenji Watanabe",
+          "role": "Product Marketing Designer",
+          "workflow": "Campagne- en lanceringbeelden"
+        }
+      ]
+    },
+    "workflowSection": {
+      "eyebrow": "Zo werkt het",
+      "title": "In drie directe stappen van ruwe upload naar afgewerkte export",
+      "subtitle": "Geen gigabytes downloaden, geen GPU-stuurprogramma's en geen overvolle lagenmenu's om strakke foto's op te leveren.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Sleep een foto in beeld of kies een studiomodus",
+          "description": "Open de Affinity Studio-werkruimte hierboven en upload een JPG-, PNG- of WebP-bestand — of begin met een prompt om een nieuw studioconcept op te zetten."
+        },
+        {
+          "number": "02",
+          "title": "Stuur AI-retouche aan of werk met het penseel",
+          "description": "Typ heldere instructies in de Affinity Studio AI foto editor, regel belichting en uitsnede in Pixel Lab of markeer objecten en achtergronden voor een strakke isolatie."
+        },
+        {
+          "number": "03",
+          "title": "Vergelijk op ware grootte en exporteer scherp",
+          "description": "Inspecteer fijne randen op 100% binnen Affinity Studio, wissel zo nodig van model en download watermerkvrije PNG- of WebP-bestanden klaar voor publicatie."
+        }
+      ],
+      "comparisonTitle": "Eerlijke vergelijking: Affinity Studio online vs. desktopsuites",
+      "comparisonSubtitle": "Kies de juiste tool voor je klus. Hier bespaart onze online AI foto editor kostbare tijd en hier blijven desktopprogramma's nog altijd sterker.",
+      "comparisonColumns": [
+        "Werkbehoefte",
+        "Affinity Studio (Web)",
+        "Desktop creatieve suites",
+        "Simpele mobiele filters"
+      ],
+      "comparisonRows": [
+        [
+          "Installatie & apparaatkeuze",
+          "Direct tabblad op macOS, Windows, Linux & Chromebook",
+          "Installatie van meerdere GB's + lokale GPU aangeraden",
+          "App-installatie met beperkt telefoonscherm"
+        ],
+        [
+          "Prompt AI-retouche & opschonen",
+          "Ingebouwde promptbewerking, vrijstaand maken & 4K-upscale",
+          "Vaak extra betaalde plug-ins of cloud-abonnement nodig",
+          "Alleen standaardfilters; weinig structurele controle"
+        ],
+        [
+          "Complex CMYK-drukwerk / meerpagina-DTP",
+          "Ideaal voor RGB-web, webshops & digitale fotografie",
+          "Specifiek gebouwd voor CMYK-prepress & boeken",
+          "Niet ondersteund"
+        ],
+        [
+          "Prijsstructuur",
+          "Gratis browser-pixeltools + transparante creditpakketten",
+          "Doorlopend suite-abonnement of volledige licentie",
+          "Gratis versies vol advertenties en watermerken"
+        ]
+      ]
+    },
+    "faqSection": {
+      "eyebrow": "Vragen & eerlijke grenzen",
+      "title": "Veelgestelde vragen over Affinity Studio AI Foto Editor",
+      "subtitle": "Heldere antwoorden over onafhankelijkheid, bestandsprivacy, resolutielimieten en credits.",
+      "items": [
+        {
+          "question": "Is Affinity Studio verbonden aan Serif of de desktopapp Affinity van Canva?",
+          "answer": "Nee. Affinity Studio (affinitystudio.org) is een onafhankelijke AI foto editor online die losstaat van Serif (Europe) Ltd. en Canva Pty Ltd. Wij hosten en distribueren geen desktopinstallaties van Affinity."
+        },
+        {
+          "question": "Kan ik Affinity Studio online gebruiken zonder software te downloaden?",
+          "answer": "Ja. Elke tool — online fotobewerking met AI via prompts, lokale Pixel Lab kleurcorrectie, achtergrond verwijderen AI, objecten weghalen en foto's vergroten naar 4K — draait rechtstreeks in moderne desktop- en mobiele browsers."
+        },
+        {
+          "question": "Welke onderdelen van de AI foto editor kan ik gratis proberen?",
+          "answer": "Pixel Lab in de browser (belichting, contrast, kleurtemperatuur, verzadiging, uitsnijden en PNG-export) werkt lokaal zonder credits te verbruiken, en nieuwe ingelogde accounts ontvangen startcredits om cloud-AI-bewerking en 4K-upscaling te testen."
+        },
+        {
+          "question": "Welke bestandsformaten en bestandsgroottes worden ondersteund?",
+          "answer": "Affinity Studio accepteert standaard RGB-foto's in JPG, PNG en WebP tot 10 MB per upload. Resultaten worden strak geëxporteerd als PNG of WebP in hoge resolutie, zonder opgedrongen watermerk bij lokale of betaalde exports."
+        },
+        {
+          "question": "Blijf ik eigenaar van foto's die ik in Affinity Studio bewerk?",
+          "answer": "Ja. Je behoudt alle rechten op de originele foto's die je uploadt naar Affinity Studio en op de bewerkte resultaten die je exporteert, binnen de geldende wetgeving en onze Gebruiksvoorwaarden."
+        },
+        {
+          "question": "Wat zijn de eerlijke beperkingen van online AI-fotobewerking in de browser?",
+          "answer": "Affinity Studio is gebouwd voor RGB-fotografie, webshopbeelden, portretten en snelle creatieve iteratie. Het ondersteunt geen CMYK-drukwerkscheiding, meerpagina-boekopmaak of native meerlaagse .af-/.psd-bestanden."
+        },
+        {
+          "question": "Hoe werken abonnementen, creditpakketten en opzeggen?",
+          "answer": "Je kiest tussen flexibele maand- of jaarabonnementen of eenmalige creditpakketten zonder automatische verlenging. Abonnementen zeg je op elk moment op in je accountdashboard, en in aanmerking komende terugbetalingen verlopen volgens ons Terugbetalingsbeleid."
+        },
+        {
+          "question": "Hoe bereik ik support als een bewerking mislukt of credits niet kloppen?",
+          "answer": "Mail naar support@affinitystudio.org met het e-mailadres van je Affinity Studio-account en het geschatte tijdstip. Mislukte servertaken brengen geen credits in rekening en ons team reageert binnen één werkdag."
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "Onafhankelijke AI foto editor online voor prompt-fotobewerking, Pixel Lab kleurcorrectie, achtergronden vrijstaand maken, objecten weghalen en 4K-upscaling.",
+      "disclaimer": "Onafhankelijke webstudio: AffinityStudio (affinitystudio.org) is niet gelieerd aan, onderschreven door of gesponsord door Serif (Europe) Ltd. of Canva Pty Ltd.",
+      "email": "support@affinitystudio.org",
+      "copyright": "© 2026 AffinityStudio (affinitystudio.org). Alle rechten voorbehouden."
+    },
+    "h1Accent": "AI Foto Editor",
+    "studioTabs": {
+      "image": "AI Foto Editor",
+      "canvas": "Pixel Lab",
+      "background": "Achtergrond Weg",
+      "watermark": "Objecten Weg",
+      "upscale": "4K Vergroten",
+      "freeImage": "Gratis AI Studio"
+    },
+    "quickPromptsLabel": "Studiovoorinstellingen:",
+    "quickPrompts": [
+      {
+        "label": "Studio randlicht",
+        "prompt": "Breng schaduwen in balans met strak gericht studio-randlicht terwijl natuurlijke huidtextuur, kledingdetails en echte camerakorrel behouden blijven"
+      },
+      {
+        "label": "Travertijn productplateau",
+        "prompt": "Plaats het product op een strak warm travertijnstenen oppervlak voor een rustige neutrale studiowand met zachte realistische contactschaduwen"
+      },
+      {
+        "label": "Kabels & rommel weg",
+        "prompt": "Verwijder losse kabels, bordjes en achtergrondrommel onzichtbaar met behoud van het architectonisch perspectief en natuurlijke daglichtschaduwen"
+      },
+      {
+        "label": "Neutrale witbalans",
+        "prompt": "Neutraliseer harde gele binnenverlichting, herstel helder schaduwdetail en verfijn het microcontrast natuurlijk zonder kunstmatige HDR-randen"
+      }
+    ],
+    "beforeLabel": "Voor",
+    "afterLabel": "Na",
+    "openTool": "Open tool",
+    "starsAria": "5 van de 5 sterren",
+    "pricingPreview": {
+      "eyebrow": "Transparante Studiopakketten",
+      "title": "Start gratis in Affinity Studio, schaal credits op wanneer nodig",
+      "subtitle": "Draai Pixel Lab kosteloos lokaal in je browser, of kies een maandabonnement of onbeperkt houdbaar creditpakket voor cloud-AI-fotobewerking en 4K-upscaling.",
+      "starter": {
+        "badge": "Gratis Browser-Doka",
+        "title": "Startertoegang",
+        "price": "$0",
+        "unit": "/ lokale tools",
+        "features": [
+          "Onbeperkte lokale Pixel Lab-kleurcorrectie & PNG-exports",
+          "Gratis startcredits bij inloggen met Google",
+          "Geen desktopinstallatie nodig"
+        ],
+        "cta": "Open Gratis Pixel Lab"
+      },
+      "pro": {
+        "badge": "Meest gekozen · 50% jaarkorting",
+        "title": "Studio Pro",
+        "price": "$9.95",
+        "unit": "/ mnd bij jaarlijkse betaling",
+        "features": [
+          "12.000 jaarlijkse credits voor AI-fotobewerking & retouche",
+          "Prioriteit voor vrijstaand maken, objectgum & 4K-vergroten",
+          "Commerciële exports zonder watermerk · altijd opzegbaar"
+        ],
+        "cta": "Vergelijk alle pakketten"
+      },
+      "packs": {
+        "badge": "Losse creditbundels",
+        "title": "Eenmalige creditpakketten",
+        "price": "$4.99",
+        "unit": "instappakket · geen verlenging",
+        "features": [
+          "Onbeperkt houdbare credits van 150 tot 5.000 per bundel",
+          "Te gebruiken in elke Affinity Studio AI-tool",
+          "Eenmalig veilig afrekenen zonder abonnement"
+        ],
+        "cta": "Bekijk creditpakketten"
+      }
+    }
+  },
+  "mobile_starter_pricing_modal": {
+    "choose_title": "Blijf creëren",
+    "choose_description": "Kies hoe je wilt betalen",
+    "plan_selector_label": "Betaalplan",
+    "monthly_option": "Maandelijks",
+    "one_time_option": "Eenmalig",
+    "monthly_plan_name": "Maandelijks",
+    "monthly_usage": "{credits} credits",
+    "one_time_plan_name": "Eenmalig",
+    "one_time_usage": "{credits} credits",
+    "best_value": "Beste keuze",
+    "per_month": "/ maand",
+    "once": "eenmalig",
+    "credits": "{credits} credits",
+    "cancel_anytime": "Altijd opzegbaar",
+    "never_expires": "Verloopt nooit",
+    "continue_monthly": "Doorgaan met Maandelijks",
+    "continue_one_time": "Doorgaan met Eenmalig",
+    "view_more_plans": "Alle pakketten bekijken",
+    "back": "Terug",
+    "payment_title": "Rond je betaling af",
+    "payment_description": "Kies een veilige betaalmethode",
+    "selected_plan": "Gekozen pakket",
+    "processing": "Verwerken…",
+    "pay_by_card": "Betalen met kaart",
+    "checkout_failed": "De betaling kon niet worden gestart. Probeer het opnieuw.",
+    "secure_subscription": "Veilig betalen · Altijd opzegbaar",
+    "secure_one_time": "Veilige eenmalige betaling",
+    "purchase_type": "Type aankoop",
+    "subscription_option": "Abonnement",
+    "billing_period": "Factuurperiode",
+    "billing_monthly": "Maandelijks",
+    "billing_yearly": "Jaarlijks",
+    "per_year": "/ jaar",
+    "charged_monthly": "{amount} maandelijks afgeschreven",
+    "charged_yearly": "{amount} jaarlijks afgeschreven",
+    "charged_once": "{amount} eenmalig afgeschreven",
+    "credits_label": "Beschikbare credits",
+    "other_payment_methods": "Andere betaalmethoden",
+    "included_title": "Wat is inbegrepen"
+  },
+  "affinityNav": {
+    "primaryNavLabel": "Hoofdnavigatie",
+    "studioTools": "Studio-tools",
+    "pricing": "Prijzen",
+    "about": "Over ons",
+    "contact": "Contact",
+    "openStudio": "Open Studio",
+    "openStudioWorkbench": "Open Studio-werkruimte",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "tools": {
+      "bgLabel": "Achtergrond Verwijderen AI",
+      "bgDesc": "Transparante PNG's vrijstaand maken voor portretten & webshops",
+      "objLabel": "Objecten Verwijderen AI",
+      "objDesc": "Kabels, rommel, voorbijgangers & vlekjes weghalen",
+      "upLabel": "AI Foto Upscaler 4K",
+      "upDesc": "2×–4× foto vergroten zonder kwaliteitsverlies",
+      "enhLabel": "AI Foto Verbeteren",
+      "enhDesc": "Belichting, witbalans & kleurherstel via prompt"
+    }
+  },
+  "affinityFooter": {
+    "tagline": "Onafhankelijke AI foto editor online voor prompt-fotobewerking, Pixel Lab kleurcorrectie, vrijstaand maken, objecten weghalen en 4K-upscaling.",
+    "independence": "Onafhankelijke webdienst: AffinityStudio (affinitystudio.org) is niet gelieerd aan, onderschreven door of gesponsord door Serif (Europe) Ltd. of Canva Pty Ltd.",
+    "colTools": "Studio-tools",
+    "colPlatform": "Platform",
+    "colLegal": "Juridisch & Vertrouwen",
+    "aiPhotoEditor": "AI Foto Editor",
+    "pricingCreditPacks": "Prijzen & Creditpakketten",
+    "aboutAffinityStudio": "Over AffinityStudio",
+    "contactSupport": "Contact & Support",
+    "cookieSettings": "Cookie-instellingen",
+    "copyright": "© 2026 AffinityStudio (www.affinitystudio.org). Alle rechten voorbehouden.",
+    "supportLine": "AI Foto Editor Online · Support: support@affinitystudio.org"
+  },
+  "toolShell": {
+    "home": "Home",
+    "brand": "Affinity Studio",
+    "stepWorkflow": "Stapsgewijze werkwijze",
+    "studioCraftNote": "Tip uit de digitale doka",
+    "honestScope": "Eerlijke grenzen & bereik",
+    "faqTitle": "Veelgestelde vragen",
+    "continueTitle": "Ga verder in Affinity Studio",
+    "continueSubtitle": "Schakel naadloos tussen onze online AI-fototools binnen dezelfde browsersessie.",
+    "openFullWorkbench": "Open volledige werkruimte",
+    "starsAria": "5 van de 5 sterren",
+    "toolNames": {
+      "ai-background-remover": "Achtergrond Verwijderen AI",
+      "ai-object-remover": "Objecten Verwijderen AI",
+      "ai-photo-upscaler": "AI Foto Upscaler 4K",
+      "ai-photo-enhancer": "AI Foto Verbeteren"
+    }
+  },
+  "pixelLab": {
+    "badge": "Pixel Donkere Kamer · 0 credits",
+    "reset": "Herstellen",
+    "histogram": "Live RGB-histogram",
+    "presets": {
+      "neutralRaw": "Neutraal Raw",
+      "obsidianEditorial": "Obsidiaan Redactioneel",
+      "warmDaylight": "Warm Daglicht",
+      "monochromeFilm": "Zwart-wit Film",
+      "coolArchitectural": "Koel Architectuur",
+      "softPortrait": "Zacht Portret"
+    },
+    "sliders": {
+      "exposure": "Belichting",
+      "contrast": "Contrast",
+      "highlights": "Hooglichten",
+      "shadows": "Schaduwen",
+      "clarity": "Helderheid",
+      "saturation": "Verzadiging",
+      "warmth": "Kleurtemp.",
+      "tint": "Tint",
+      "vignette": "Vignet",
+      "grain": "Filmkorrel"
+    },
+    "transformCrop": "Draaien & Uitsnijden",
+    "originalRatio": "Origineel",
+    "quality": "Kwaliteit",
+    "uploadPhoto": "Foto uploaden",
+    "exportLabel": "Exporteer {format}",
+    "sendToAi": "Verder met AI Prompt-retouche",
+    "sampleFrames": "Voorbeeldfoto's:",
+    "samples": {
+      "portrait": "Studioportret",
+      "product": "Espresso-product",
+      "architecture": "Betonnen boog"
+    },
+    "splitCurtain": "Vergelijkingsgordijn",
+    "viewingOriginal": "Origineel zichtbaar",
+    "holdOriginal": "Houd vast: Origineel",
+    "originalBadge": "Origineel",
+    "gradedBadge": "Bewerkt",
+    "footerNote": "Niet-destructieve browser-doka met live histogram, vergelijkingsschuif, uitsnijden & export in elk formaat — zonder cloudupload."
+  }
+}

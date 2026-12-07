@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Datenschutzerklärung — AffinityStudio KI-Bildbearbeitung",
+    "description": "Wie AffinityStudio Kontodaten, hochgeladene Fotos und Abrechnungsdaten nach DSGVO- und CCPA-Grundsätzen verarbeitet, schützt und löscht."
+  },
+  "h1": "Datenschutzerklärung",
+  "intro": "Diese Datenschutzerklärung erläutert, wie AffinityStudio (https://www.affinitystudio.org) Kontoinformationen, hochgeladene Fotos, Zahlungsmetadaten und Browser-Einstellungen verarbeitet, wenn Sie unseren unabhängigen KI-Fotoeditor nutzen.",
+  "glance": [
+    {
+      "label": "Keine Passwortspeicherung",
+      "value": "Die Anmeldung erfolgt über Google OAuth; AffinityStudio sieht oder speichert niemals Ihr Google-Passwort."
+    },
+    {
+      "label": "Ihre Bildrechte",
+      "value": "Hochgeladene Fotos werden ausschließlich zur Ausführung der von Ihnen angeforderten Bearbeitungen verarbeitet."
+    },
+    {
+      "label": "Zahlungssicherheit",
+      "value": "Karten- und Abrechnungsdaten verarbeitet unser Zahlungspartner; wir speichern keine vollständigen Kartennummern."
+    },
+    {
+      "label": "Löschrechte",
+      "value": "Fordern Sie jederzeit die vollständige Löschung Ihres Kontos und Verlaufs über support@affinitystudio.org an."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Welche Daten wir erheben",
+      "paragraphs": [
+        "Kontodaten: Bei der Anmeldung per Google OAuth erhalten wir Ihre E-Mail-Adresse, Ihren Anzeigenamen, Ihre Profilbild-URL sowie eine eindeutige Anbieter-ID, um Ihr Konto anzulegen, Credits zu verwalten und Ihren Bearbeitungsverlauf wiederherzustellen.",
+        "Hochgeladene Medien und Prompts: Wenn Sie Cloud-KI-Bearbeitung, 4K-Upscaling oder Retusche nutzen, übertragen wir Ihr hochgeladenes Foto und Ihren Text-Prompt verschlüsselt per HTTPS zur Berechnung des gewünschten Ergebnisses. Lokale Anpassungen im Pixel Lab laufen direkt in Ihrem Browser, ohne Bilder an Cloud-KI-Anbieter hochzuladen, sofern Sie sie nicht ausdrücklich an ein KI-Tool senden.",
+        "Abrechnungs- und Bestelldaten: Beim Kauf eines Abonnements oder Credit-Pakets verarbeitet unser Zahlungsdienstleister die vollständigen Zahlungsdaten. AffinityStudio speichert lediglich Transaktionsreferenzen, Tarifkennungen, Zahlungsstatus und Credit-Buchungen.",
+        "Technische Diagnosedaten: Standard-Serverprotokolle (IP-Adresse, Länderkennung, Browser-User-Agent, Zeitstempel und Fehlerdiagnosen) schützen vor Missbrauch, sichern Ratenbegrenzungen ab und helfen bei der Behebung fehlgeschlagener Aufträge."
+      ]
+    },
+    {
+      "heading": "2. Wie wir Ihre Daten verwenden",
+      "paragraphs": [
+        "Wir verwenden erhobene Daten ausschließlich zur Sitzungsauthentifizierung, Ausführung Ihrer KI-Fotobearbeitungen, Bereitstellung Ihrer Bibliothek „Meine Bilder“, Gutschrift und Abstimmung von Käufen, Missbrauchs- und Sicherheitsprüfung sowie zur Beantwortung von Anfragen an support@affinitystudio.org.",
+        "Wir verkaufen weder Ihre personenbezogenen Daten noch Ihre hochgeladenen Fotografien an Datenhändler oder Werbenetzwerke."
+      ]
+    },
+    {
+      "heading": "3. Drittanbieter-Infrastruktur & Auftragsverarbeiter",
+      "paragraphs": [
+        "Für einen zuverlässigen Betrieb nutzt AffinityStudio geprüfte Cloud-Infrastruktur: Cloudflare Workers und Objektspeicher für Edge-Auslieferung und Bild-Hosting, Supabase PostgreSQL für Konto- und Credit-Bücher, Google Identity Services für OAuth-Anmeldung, Anyway für die Zahlungsabwicklung sowie KI-Inferenz-APIs ausschließlich zur Erstellung Ihrer angeforderten Bearbeitungen.",
+        "Jeder Anbieter erhält unter verschlüsselter Übertragung nur die minimal notwendigen Daten für seine jeweilige technische Aufgabe."
+      ]
+    },
+    {
+      "heading": "4. Speicherdauer & Löschung",
+      "paragraphs": [
+        "Kontodatensätze und Bestellbelege bleiben aktiv, solange Ihr Konto besteht oder gesetzliche Buchhaltungs- und Betrugspräventionspflichten gelten. Sie können generierte Bilder entfernen oder jederzeit per E-Mail von Ihrer registrierten Adresse an support@affinitystudio.org die dauerhafte Kontolöschung verlangen; verifizierte Löschanträge werden innerhalb von 30 Tagen abgeschlossen."
+      ]
+    },
+    {
+      "heading": "5. DSGVO, CCPA & internationale Datenschutzrechte",
+      "paragraphs": [
+        "Je nach Wohnsitz (einschließlich EWR, Vereinigtes Königreich und Kalifornien) haben Sie das Recht auf Auskunft über gespeicherte Daten, Berichtigung unrichtiger Angaben, Löschung, Einschränkung optionaler Analyse-Cookies über unsere Seite „Cookie-Einstellungen“ sowie Beschwerde bei einer Aufsichtsbehörde.",
+        "Für Besucher aus dem Europäischen Wirtschaftsraum bleiben optionale Analyse-Skripte deaktiviert, solange Sie nicht ausdrücklich über das Cookie-Banner oder /cookie-settings/ einwilligen."
+      ]
+    },
+    {
+      "heading": "6. Kontakt & Aktualisierungen dieser Richtlinie",
+      "paragraphs": [
+        "Wir können diese Datenschutzerklärung bei Weiterentwicklung der Plattform aktualisieren; das jeweils gültige Datum steht oben auf dieser Seite. Richten Sie Datenschutzanfragen jederzeit an support@affinitystudio.org."
+      ]
+    }
+  ]
+}

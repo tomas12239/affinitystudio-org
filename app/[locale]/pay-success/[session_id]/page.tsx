@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Stripe from "stripe";
 import { redirect } from "next/navigation";
+import { normalizeLocale } from "@/i18n/locale";
 import { reconcileAnywayOrderOnReturn } from "@/lib/payment/anyway-fulfillment";
 import { findOrderByOrderNo } from "@/models/order";
 import { handleOrderSession } from "@/services/order";
@@ -15,16 +16,25 @@ export const metadata: Metadata = {
 export default async function PaySuccessPage({
   params,
 }: {
-  params: Promise<{ session_id: string }>;
+  params: Promise<{ locale: string; session_id: string }>;
 }) {
-  const { session_id } = await params;
+  const { locale, session_id } = await params;
+  const safeLocale = normalizeLocale(locale);
+  const localePrefix = safeLocale === "en" ? "" : `/${safeLocale}`;
   const rawId = decodeURIComponent((session_id || "").trim());
   const baseUrl = (
     process.env.NEXT_PUBLIC_BASE_URL || "https://www.affinitystudio.org"
   )
     .trim()
     .replace(/\/$/, "");
-  const failPath = process.env.NEXT_PUBLIC_PAY_FAIL_URL || "/pricing/";
+  const defaultSuccessBase =
+    safeLocale === "en"
+      ? process.env.NEXT_PUBLIC_PAY_SUCCESS_URL || "/"
+      : `${baseUrl}${localePrefix}/`;
+  const failPath =
+    safeLocale === "en"
+      ? process.env.NEXT_PUBLIC_PAY_FAIL_URL || "/pricing/"
+      : `${baseUrl}${localePrefix}/pricing/`;
 
   let targetUrl = failPath;
 
@@ -37,10 +47,7 @@ export default async function PaySuccessPage({
         // and atomically fulfill if Anyway confirms status === "PAID" before the async webhook lands.
         const order = await reconcileAnywayOrderOnReturn(existingOrder);
 
-        const successUrl = new URL(
-          process.env.NEXT_PUBLIC_PAY_SUCCESS_URL || "/",
-          baseUrl,
-        );
+        const successUrl = new URL(defaultSuccessBase, baseUrl);
         successUrl.searchParams.set("payment_success", "true");
         successUrl.searchParams.set("order_no", order.order_no);
         if (typeof order.amount === "number" && Number.isFinite(order.amount)) {

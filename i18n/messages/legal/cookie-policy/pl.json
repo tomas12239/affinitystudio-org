@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Polityka cookies — Ustawienia prywatności AffinityStudio",
+    "description": "Dowiedz się, jakie niezbędne pliki cookies uwierzytelniania, preferencji oraz opcjonalnej analityki wykorzystuje AffinityStudio i jak zarządzać zgodami."
+  },
+  "h1": "Polityka cookies",
+  "intro": "Niniejsza Polityka cookies wyjaśnia, w jaki sposób AffinityStudio (https://www.affinitystudio.org) używa plików cookies oraz lokalnej pamięci przeglądarki do zabezpieczania sesji logowania, zapamiętywania ustawień pracowni i respektowania regionalnych wyborów zgody.",
+  "glance": [
+    {
+      "label": "Niezbędne cookies",
+      "value": "Wymagane do logowania Google OAuth, ochrony CSRF i bezpiecznej płatności."
+    },
+    {
+      "label": "Pamięć preferencji",
+      "value": "Zapamiętuje wybrany tryb studia, decyzję o zgodzie oraz robocze szkice promptów."
+    },
+    {
+      "label": "Opcjonalna analityka",
+      "value": "Wyłączona dla odwiedzających z EOG i Wielkiej Brytanii do czasu wyraźnej zgody."
+    },
+    {
+      "label": "Twoja kontrola",
+      "value": "Zmieniaj ustawienia w każdej chwili pod adresem /cookie-settings/ lub w przeglądarce."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Ściśle niezbędne pliki cookies",
+      "paragraphs": [
+        "Niezbędne pliki cookies obsługują podstawowe bezpieczeństwo i funkcje konta — w tym zaszyfrowane tokeny sesji NextAuth, pliki weryfikacyjne CSRF, ciągłość procesu płatności oraz ochronę przed nadużyciami darmowych limitów. Ponieważ bez nich edytor nie może uwierzytelnić sesji ani chronić przed atakami CSRF, pozostają one aktywne podczas logowania i korzystania z płatnych funkcji."
+      ]
+    },
+    {
+      "heading": "2. Przechowywanie preferencji pracowni",
+      "paragraphs": [
+        "Korzystamy z lekkich plików cookies oraz wpisów localStorage, aby zapamiętać Twój wybór zgody na cookies, zachować niedokończone prompty podczas przekierowania logowania oraz utrzymać spójność ustawień interfejsu między przeładowaniami strony."
+      ]
+    },
+    {
+      "heading": "3. Opcjonalne analityczne pliki cookies",
+      "paragraphs": [
+        "Gdy są skonfigurowane i objęte Twoją zgodą, zagregowane statystyki pomagają nam wykrywać, które narzędzia edycji ładują się wolniej lub napotykają błędy. Odwiedzającym z Europejskiego Obszaru Gospodarczego oraz Wielkiej Brytanii nigdy nie ładujemy opcjonalnych skryptów analitycznych bez uprzedniej wyraźnej zgody."
+      ]
+    },
+    {
+      "heading": "4. Zarządzanie preferencjami cookies",
+      "paragraphs": [
+        "Możesz w dowolnym momencie zmienić lub wycofać zgodę na opcjonalne pliki cookies na naszej stronie Ustawienia cookies (/cookie-settings/) albo wyczyścić cookies w ustawieniach prywatności swojej przeglądarki. Pytania dotyczące prywatności przesyłaj na adres support@affinitystudio.org."
+      ]
+    }
+  ]
+}

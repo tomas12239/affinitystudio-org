@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Kontakt z pomocą Affinity Studio i wsparciem rozliczeń",
+    "description": "Skontaktuj się z pomocą AffinityStudio pod adresem support@affinitystudio.org w sprawach konta, płatności, zwrotów, błędów technicznych i prywatności."
+  },
+  "hero": {
+    "badge": "Bezpośrednie wsparcie zespołu",
+    "h1": "Kontakt z pomocą Affinity Studio",
+    "subtitle": "Masz pytanie o konto, kredyty, potwierdzenie płatności lub konkretną edycję zdjęcia? Napisz bezpośrednio do naszego zespołu — odpowiadamy w ciągu jednego dnia roboczego."
+  },
+  "email": "support@affinitystudio.org",
+  "hours": "Poniedziałek – Piątek, 09:00 – 18:00 UTC (standardowy czas odpowiedzi do 24 godzin w dni robocze).",
+  "channels": [
+    {
+      "title": "Rozliczenia, kredyty i wnioski o zwrot",
+      "tag": "Priorytet płatności",
+      "description": "Potrzebujesz potwierdzenia płatności, pomocy z odnowieniem subskrypcji lub weryfikacji zwrotu? Podaj adres e-mail swojego konta, numer zamówienia oraz datę zakupu, abyśmy mogli od razu sprawdzić rejestr kredytów.",
+      "actionHint": "Wskazówka do tematu: Płatności / Zamówienie #<numer>"
+    },
+    {
+      "title": "Problemy techniczne i nieudane generowanie",
+      "tag": "Dział techniczny",
+      "description": "Jeśli przesyłanie zdjęcia utknęło, wycinanie tła pominęło krawędź albo przeglądarka zgłosiła błąd, napisz jaką przeglądarkę używasz (Chrome, Safari, Firefox, Edge), przybliżoną godzinę UTC oraz adres URL narzędzia.",
+      "actionHint": "Wskazówka do tematu: Problem techniczny — <nazwa narzędzia>"
+    },
+    {
+      "title": "Prywatność, usunięcie danych i prawa autorskie",
+      "tag": "Zgodność i bezpieczeństwo",
+      "description": "Aby zlecić usunięcie konta, eksport danych osobowych zgodnie z RODO (GDPR) lub CCPA albo zgłosić naruszenie praw autorskich / DMCA, napisz na support@affinitystudio.org, dokładnie wskazując konto lub materiał.",
+      "actionHint": "Wskazówka do tematu: Wniosek o prywatność lub Zgłoszenie prawne"
+    }
+  ],
+  "checklistTitle": "Co warto zawrzeć w wiadomości, abyśmy rozwiązali sprawę w jednej odpowiedzi",
+  "checklistItems": [
+    "Dokładny adres e-mail konta Google użyty do logowania w AffinityStudio.",
+    "Nazwę strony lub narzędzia, z którego korzystałeś (Edytor zdjęć AI, Usuwanie tła, Usuwanie obiektów, Powiększanie 4K lub Cennik).",
+    "W sprawach rozliczeń: datę zakupu, nazwę planu lub pakietu kredytów oraz numer zamówienia z zakładki Moje zamówienia.",
+    "W razie błędów wizualnych lub przesyłania: format pliku (JPG/PNG/WebP), przybliżony rozmiar oraz informację, czy pracujesz na komputerze czy na telefonie."
+  ],
+  "ui": {
+    "breadcrumbHome": "Strona główna",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Kontakt",
+    "heroImageAlt": "Kanały bezpośredniego wsparcia i czas odpowiedzi zespołu Affinity Studio",
+    "channelsTitle": "Jak kierujemy zgłoszenia do odpowiedniego zespołu",
+    "quickLinksTitle": "Szybki dostęp do regulaminów i rozliczeń",
+    "quickLinksBody": "Szukasz informacji o 7-dniowym oknie zwrotów, zasadach usuwania danych albo szczegółach planów? Sprawdź wybrany dokument bezpośrednio przed wysłaniem wiadomości.",
+    "pricingLink": "Cennik i kredyty",
+    "refundLink": "Polityka zwrotów",
+    "privacyLink": "Polityka prywatności",
+    "termsLink": "Regulamin"
+  }
+}

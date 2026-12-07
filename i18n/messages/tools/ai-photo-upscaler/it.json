@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "Aumentare Risoluzione Immagine 4K IA — Upscaler Foto | AffinityStudio",
+    "description": "Ingrandisci foto sfocate o piccole 2x e 4x senza perdita di nitidezza con AffinityStudio per aumentare risoluzione immagine 4K IA online. Dettagli pronti per web e stampa."
+  },
+  "hero": {
+    "badge": "Motore Super-Resolution 4K",
+    "h1": "Affinity Studio — Aumentare Risoluzione Immagine 4K IA",
+    "subtitle": "Ingrandisci miniature compresse, ritagli di ritratti e macro di prodotto fino a una nitidezza 4K preservando bordi definiti, caratteri leggibili e grana fotografica autentica."
+  },
+  "beforeAfter": {
+    "eyebrow": "Risultati reali Super-Resolution",
+    "title": "Guarda i risultati reali Prima e Dopo dell'Upscaler Foto 4K Affinity Studio",
+    "subtitle": "Trascina il divisore per confrontare file compressi a bassa risoluzione con il recupero dettagli 4K su orologeria in acciaio, ritratti e ceramiche materiche.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "Macro Commerciale 4x",
+        "beforeLabel": "Input bassa ris.",
+        "afterLabel": "Upscale 4K",
+        "title": "Recupero quadrante cronografo e acciaio spazzolato",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Ricostruisce numeri incisi sul quadrante, smussi in titanio spazzolato e cuciture in pelle da un ritaglio sgranato di soli 200 px."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Nitidezza Ritratti",
+        "beforeLabel": "Ritaglio morbido",
+        "afterLabel": "Upscale 4K",
+        "title": "Riflessi negli occhi, ciglia e lana a spina di pesce",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Restituisce definizione a iride, singole ciglia e trama del cappotto in lana senza trasformare la pelle in una superficie cerosa artificiale."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Texture e Stampa",
+        "beforeLabel": "JPEG compresso",
+        "afterLabel": "Upscale 4K",
+        "title": "Puntinatura dello smalto ceramico e trama di lino grezzo",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "Elimina il rumore da compressione JPEG e recupera smalto puntinato e fili di lino perfetti per lo zoom ad alta densità sugli e-commerce."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Chi usa questo strumento",
+    "title": "Chi usa Affinity Studio per aumentare la risoluzione delle foto in 4K",
+    "subtitle": "Pensato per chi riceve immagini piccole, compresse o molto ritagliate e deve consegnare file nitidi ad alta definizione con scadenze strette.",
+    "personas": [
+      {
+        "badge": "Merchandising",
+        "title": "Manager e-commerce e marketplace",
+        "description": "Team catalogo che portano le piccole anteprime dei fornitori oltre i 2000 px per superare i requisiti di zoom su Amazon e Shopify.",
+        "outcome": "Elimina i rifiuti per immagini sfocate sui cataloghi esistenti"
+      },
+      {
+        "badge": "Stampa ed Editoria",
+        "title": "Grafici editoriali e studi di stampa",
+        "description": "Impaginatori che preparano pagine di riviste, locandine e mockup di packaging a partire da ritagli stretti o bozze 1K.",
+        "outcome": "Offre micro-contrasto pronto alla stampa senza aloni bianchi di sharpening"
+      },
+      {
+        "badge": "Flussi IA",
+        "title": "Art director e creator di concept IA",
+        "description": "Designer che portano scene prodotto e hero visual generati a 1K fino a banner web 4K mantenendo scritte e grana credibili.",
+        "outcome": "Trasforma bozze 1K rapide in banner Retina nitidi"
+      },
+      {
+        "badge": "Archivio",
+        "title": "Fotografi e archivi di famiglia",
+        "description": "Fotografi che salvano ritagli spinti con teleobiettivo e famiglie che migliorano vecchie foto scansionate o inviate via chat prima di incorniciarle.",
+        "outcome": "Recupera bordi leggibili conservando la grana naturale"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Come aumentare la risoluzione di una foto in tre passaggi",
+    "items": [
+      {
+        "number": "01",
+        "title": "Carica un'immagine piccola, ritagliata o compressa",
+        "description": "Trascina il tuo file JPG, PNG o WebP nell'upscaler qui sopra. Rende al meglio su immagini tra 400 px e 1200 px destinate a schermi Retina."
+      },
+      {
+        "number": "02",
+        "title": "Avvia il recupero dettagli Super-Resolution",
+        "description": "L'upscaler IA elimina i blocchi di compressione JPEG e ricostruisce micro-contrasto nitido su tessuti, ottiche, metalli e tratti del viso."
+      },
+      {
+        "number": "03",
+        "title": "Controlla i bordi 1:1 e scarica in 4K",
+        "description": "Verifica la nitidezza sui dettagli più sottili e scarica un file pulito ad alta risoluzione pronto per e-commerce, banner o stampa."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Perché scegliere Affinity Studio",
+    "title": "Perché scegliere Affinity Studio per ingrandire foto in 4K senza artefatti",
+    "intro": "Il ridimensionamento bicubico standard si limita a stirare pixel sfocati, mentre le app troppo aggressive creano pelle di plastica e aloni netti. Affinity Studio ricostruisce texture fotografiche credibili.",
+    "items": [
+      {
+        "title": "Ripulisce la compressione JPEG prima di ingrandire",
+        "description": "Rimuove per prima cosa gli artefatti tipici delle chat così la sgranatura non viene mai amplificata nell'esportazione 4K."
+      },
+      {
+        "title": "Autenticità equilibrata su pelle e tessuti",
+        "description": "Mantiene pori naturali, trama spigata della lana e granulosità della ceramica senza piallare i dettagli."
+      },
+      {
+        "title": "Ingrandimento 2x e 4x in qualsiasi browser",
+        "description": "Sfrutta la super-risoluzione su GPU cloud direttamente da portatile o tablet senza VRAM locale né programmi da installare."
+      },
+      {
+        "title": "Integrato con scontorno e fotoritocco",
+        "description": "Aumenta prima la risoluzione degli scatti prodotto piccoli, poi passa subito a Rimuovi Sfondo IA o Migliora Foto IA nello stesso studio."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Super-Resolution IA vs ridimensionamento bicubico standard",
+    "leftTitle": "Upscaler IA AffinityStudio",
+    "leftPoints": [
+      "Elimina i blocchi JPEG prima di ricostruire contorni definiti",
+      "Preserva trame dei tessuti, capelli e riflessi metallici",
+      "Funziona direttamente nel browser con anteprima istantanea",
+      "Ideale per ingrandimenti 2x–4x di fotografie e render"
+    ],
+    "rightTitle": "Ingrandimento bicubico classico",
+    "rightPoints": [
+      "Amplifica la morbidezza esistente e ingigantisce gli artefatti compressi",
+      "Produce diagonali seghettate e scritte dai bordi sfocati",
+      "Richiede maschere di contrasto manuali che introducono aloni bianchi",
+      "Utile solo per piccoli ritocchi di scala inferiori al 15%"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Recensioni utenti",
+    "title": "Cosa dicono i creator del nostro Upscaler Foto 4K IA",
+    "subtitle": "Esperienze di responsabili catalogo, rivenditori di orologeria e art director alle prese con immagini reali.",
+    "items": [
+      {
+        "quote": "Il nostro fornitore di orologi ci inviava solo miniature da 600 px. Affinity Studio ha recuperato numeri del quadrante e satinatura della lunetta a sufficienza per lo zoom desktop.",
+        "author": "Oliver Grant",
+        "role": "Responsabile Digital Merchandising",
+        "workflow": "Catalogo orologi di lusso 4K"
+      },
+      {
+        "quote": "Quasi tutti gli upscaler IA trasformano maglieria e pelle in CGI lucida. Qui il cappotto a spina di pesce e i riflessi negli occhi sono rimasti davvero fotografici.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Ritoccatrice editoriale",
+        "workflow": "Recupero ritagli stretti di ritratto"
+      },
+      {
+        "quote": "Lo uso ogni settimana per portare concept hero da 1K a banner 4K nitidi per le landing page. Zero ventole della GPU accese e PNG impeccabili ogni volta.",
+        "author": "Kenji Takahashi",
+        "role": "Product Designer indipendente",
+        "workflow": "Banner hero Retina per il web"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Attenzione alle foto con forte mosso da movimento",
+    "body": "L'upscaling IA eccelle su immagini nitide ma piccole e su file compressi in JPEG. Se uno scatto presenta un forte micromosso o volti del tutto fuori fuoco, abbina l'ingrandimento a un leggero recupero guidato da prompt in Migliora Foto IA."
+  },
+  "limits": {
+    "title": "Limiti chiari da tenere presenti",
+    "points": [
+      "La super-risoluzione non può ricreare con esattezza testi microscopici illeggibili (come targhe lontane o cartelli di 4 px).",
+      "I file esportati vengono consegnati in standard sRGB PNG/WebP, adatti a flussi digitali e stampa RGB."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Quanto posso ingrandire una foto con Affinity Studio?",
+      "answer": "In base alla risoluzione di partenza puoi aumentare le dimensioni in modo pulito di 2x o 4x fino a formati ad alta definizione 4K."
+    },
+    {
+      "question": "L'aumento risoluzione IA rende la pelle troppo liscia o finta?",
+      "answer": "La nostra pipeline punta a ripulire la compressione e migliorare la nitidezza dei contorni anziché applicare filtri leviganti invasivi, mantenendo grana e dettagli naturali."
+    },
+    {
+      "question": "Conviene rimuovere lo sfondo prima o dopo aver aumentato la risoluzione?",
+      "answer": "Per immagini molto piccole (< 600 px) conviene eseguire prima l'upscale 4K, così lo strumento di scontorno lavora su bordi molto più nitidi."
+    },
+    {
+      "question": "Posso aumentare la risoluzione di vecchie foto di famiglia scansionate?",
+      "answer": "Sì. Scansiona alla massima risoluzione ottica DPI disponibile, poi usa l'upscaler o Migliora Foto IA per attenuare grana morbida e foschia da compressione."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Terugbetalingsbeleid — AffinityStudio Credits & Pakketten",
+    "description": "Duidelijke 7-daagse terugbetalingstermijn, regels voor ongebruikte creditpakketten, opzegging van abonnementen en ons 4-stappenplan voor terugbetaling bij AffinityStudio."
+  },
+  "h1": "Terugbetalingsbeleid",
+  "intro": "Wij vinden dat facturatie op AffinityStudio (https://www.affinitystudio.org) eerlijk en voorspelbaar moet zijn. In dit Terugbetalingsbeleid lees je wanneer abonnementen en eenmalige creditpakketten in aanmerking komen voor terugbetaling en hoe je een verzoek indient.",
+  "glance": [
+    {
+      "label": "Bedenktermijn",
+      "value": "7 dagen vanaf aankoop voor ongebruikte abonnementen of creditpakketten."
+    },
+    {
+      "label": "Dubbele afschrijving / fouten",
+      "value": "100% terugbetaald direct na verificatie, ongeacht het gebruik."
+    },
+    {
+      "label": "Abonnement opzeggen",
+      "value": "Zeg op elk moment op via Mijn abonnement om alle toekomstige verlengingen te stoppen."
+    },
+    {
+      "label": "Verwerkingstijd",
+      "value": "Goedgekeurde terugbetalingen staan binnen 5–10 werkdagen terug op je oorspronkelijke betaalmethode."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Standaard 7-daagse terugbetalingsregeling",
+      "paragraphs": [
+        "Eerste abonnementen en eenmalige creditpakketten komen binnen 7 kalenderdagen na aankoop in aanmerking voor een volledige terugbetaling wanneer minder dan 10% van de toegekende credits is verbruikt.",
+        "Omdat cloud-GPU-verwerking directe rekenkosten veroorzaakt zodra credits worden ingezet, komen intensief gebruikte abonnementen of volledig verbruikte pakketten doorgaans niet voor terugbetaling in aanmerking, tenzij er sprake was van een bevestigde storing of facturatiefout."
+      ]
+    },
+    {
+      "heading": "2. Automatische dekking bij technische of facturatiefouten",
+      "paragraphs": [
+        "Je hebt altijd recht op volledige correctie of terugbetaling wanneer er per ongeluk dubbel is afgeschreven, na een bevestigde opzegging toch is gefactureerd of credits door een webhook- of systeemfout nooit zijn bijgeschreven."
+      ]
+    },
+    {
+      "heading": "3. Opzegging van abonnementen",
+      "paragraphs": [
+        "Het opzeggen van een maand- of jaarabonnement stopt direct alle toekomstige incasso's terwijl je jouw resterende betaalde credits tot het einde van de lopende periode gewoon kunt blijven gebruiken. Opzeggen alleen leidt niet tot terugbetaling met terugwerkende kracht van eerdere afgesloten periodes."
+      ]
+    },
+    {
+      "heading": "4. Terugbetaling aanvragen in vier stappen",
+      "paragraphs": [
+        "Stap 1: Mail naar support@affinitystudio.org vanaf het e-mailadres dat aan je aankoop is gekoppeld met als onderwerp 'Terugbetalingsverzoek'.",
+        "Stap 2: Vermeld je bestelnummer (zichtbaar onder Mijn bestellingen), de aankoopdatum en een korte toelichting op de reden van je verzoek.",
+        "Stap 3: Ons facturatieteam controleert je creditregister en betaalbewijs binnen 1–2 werkdagen en bevestigt de goedkeuring per e-mail.",
+        "Stap 4: Na goedkeuring zetten wij de terugbetaling via onze betaalprovider door naar je oorspronkelijke betaalmethode; afhankelijk van je bank of kaartuitgever staat het bedrag doorgaans binnen 5–10 werkdagen op je rekening."
+      ]
+    }
+  ]
+}

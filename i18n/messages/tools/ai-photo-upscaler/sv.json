@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "AI Bilduppskalare 4K — Förbättra Bildkvalitet Online | AffinityStudio",
+    "description": "Skala upp bild med AI 2× till 4× utan suddiga kanter. Förbättra bildkvalitet i 4K med AffinityStudio AI bilduppskalare online för webb, e-handel och tryck."
+  },
+  "hero": {
+    "badge": "Motor för superupplösning",
+    "h1": "Affinity Studio — AI Bilduppskalare 4K",
+    "subtitle": "Skala upp komprimerade webbminiatyrer, hårt beskurna porträtt och produktdetaljer till skarp 4K-upplösning med bibehållna kanter, typografi och naturlig fotostruktur."
+  },
+  "beforeAfter": {
+    "eyebrow": "Verkliga resultat med superupplösning",
+    "title": "Se verkliga före- och efterresultat med Affinity Studio AI bilduppskalare 4K",
+    "subtitle": "Dra varje delningsreglage för att jämföra kraftigt komprimerade lågupplösta bilder mot knivskarp 4K-återställning på urtavlor, porträtt och keramik.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "4× produktmakro",
+        "beforeLabel": "Lågupplöst original",
+        "afterLabel": "Uppskalad till 4K",
+        "title": "Återställning av kronograftavla och borstat stål",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Återskapar knivskarpa graverade siffror, borstade titanfaser och lädersömmar från en pixlig beskärning på 200 px."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Porträttskärpa",
+        "beforeLabel": "Mjuk beskärning",
+        "afterLabel": "Uppskalad till 4K",
+        "title": "Ögonreflexer, ögonfransar och fiskbensmönstrad ull",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Förstärker skärpan i ögon, enskilda fransar och vävt ulltyg utan att släta ut huden till en konstgjord vaxyta."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Textur & tryckförberedelse",
+        "beforeLabel": "Komprimerad JPEG",
+        "afterLabel": "Uppskalad till 4K",
+        "title": "Stengodsglasyr och oblekt linneväv i detalj",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "Tar bort komprimeringsbrus från JPEG och återställer finprickig keramikglasyr samt tygtrådar för skarp butikszoom på retinaskärmar."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Vem som använder verktyget",
+    "title": "Vem som använder Affinity Studio AI bilduppskalare 4K",
+    "subtitle": "Skapat för team som får in små, hårt komprimerade eller beskurna bilder och måste publicera skarpa högupplösta bilder under snäva deadlines.",
+    "personas": [
+      {
+        "badge": "E-handel",
+        "title": "E-handels- och marknadsplatsansvariga",
+        "description": "Katalogteam som skalar upp små leverantörsminiatyrer till zoombara produktbilder över 2000 px som klarar kvalitetskraven hos Amazon och Shopify.",
+        "outcome": "Slipper suddiga produktbilder som nekas i e-handelszoom"
+      },
+      {
+        "badge": "Tryck & redaktion",
+        "title": "Tryckformgivare och redaktionella studior",
+        "description": "Layouter som förbereder magasinuppslag, affischer och förpackningsskisser från hårt beskurna redaktionella foton eller 1K-koncept.",
+        "outcome": "Levererar ren tryckklar mikrokontrast utan vita skärpeglorior"
+      },
+      {
+        "badge": "AI-arbetsflöden",
+        "title": "AI-art directors och konceptkreatörer",
+        "description": "Designers som skalar upp 1K AI-genererade produktmiljöer och huvudbilder till skarpa 4K-webbanners med naturlig typografi och ytkänsla.",
+        "outcome": "Förvandlar snabba 1K-utkast till skarpa bredbildsbanners för retina"
+      },
+      {
+        "badge": "Arkiv & foto",
+        "title": "Fotografer och familjearkivarier",
+        "description": "Fotografer som räddar långa telebeskärningar samt familjer som vill förbättra bildkvaliteten på chattkomprimerade eller skannade äldre foton inför inramning.",
+        "outcome": "Återställer tydliga kanter med bevarat naturligt bildkorn"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Så förbättrar du bildkvalitet och skalar upp till 4K i tre steg",
+    "items": [
+      {
+        "number": "01",
+        "title": "Ladda upp en liten, beskuren eller komprimerad bild",
+        "description": "Släpp din JPG-, PNG- eller WebP-fil i uppskalningsverktyget ovan. Fungerar särskilt bra på bilder mellan 400 och 1200 px avsedda för högupplösta skärmar."
+      },
+      {
+        "number": "02",
+        "title": "Kör AI-superupplösning och detaljåterställning",
+        "description": "Uppskalaren dämpar JPEG-blockbrus och återställer krispig mikrokontrast i textilier, objektiv, metalldetaljer och ansiktsdrag."
+      },
+      {
+        "number": "03",
+        "title": "Granska skärpan i 1:1 och ladda ner",
+        "description": "Kontrollera kantkvaliteten i detalj och ladda ner en ren högupplöst fil redo för webbutiker, kampanjbanners eller utskrifter."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Därför väljer användare Affinity Studio",
+    "title": "Därför ska du välja Affinity Studio för att skala upp bild till 4K med AI",
+    "intro": "Vanlig bikubisk förstoring drar bara ut suddiga pixlar, medan hårdhänta skärpeappar skapar plastig hud och fula kanter. Affinity Studio återställer autentisk fotostruktur.",
+    "items": [
+      {
+        "title": "Rensar JPEG-brus före uppskalning",
+        "description": "Avlägsnar blockiga komprimeringsartefakter från chattappar först så att bruset aldrig förstoras upp i din 4K-export."
+      },
+      {
+        "title": "Naturlig hud- och textilkänsla",
+        "description": "Bevarar hudporer, vävd fiskbensull och stengodsglasyr utan att smeta ut bilden till plast."
+      },
+      {
+        "title": "2× till 4× uppskalning direkt i webbläsaren",
+        "description": "Kör molnbaserad GPU-superupplösning från valfri bärbar dator eller surfplatta utan lokalt grafikkortsminne eller installation."
+      },
+      {
+        "title": "Samspelar direkt med friläggning och retusch",
+        "description": "Skala upp små produktbilder först och gå sedan direkt vidare till bakgrundsborttagning eller AI fotoförbättrare i samma arbetsyta."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "AI-superupplösning jämfört med vanlig bikubisk förstoring",
+    "leftTitle": "AffinityStudio AI Bilduppskalare",
+    "leftPoints": [
+      "Tar bort JPEG-komprimeringsblock innan skarpa kanter återskapas",
+      "Bevarar vävda tyger, fina hårstrån och metalliska högdagrar",
+      "Körs direkt i webbläsaren med snabb förhandsvisning",
+      "Perfekt för 2×–4× uppskalning av foton och designrenderingar"
+    ],
+    "rightTitle": "Standard bikubisk förstoring",
+    "rightPoints": [
+      "Förstorar bara befintlig oskärpa och fula komprimeringsfel",
+      "Ger trappsteg längs diagonaler och luddiga textkanter",
+      "Kräver manuell oskarp mask i flera steg som lätt skapar vita glorior",
+      "Lämpar sig endast för små storleksändringar under 15 %"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Användaromdömen",
+    "title": "Vad kreatörer säger om vår AI bilduppskalare 4K",
+    "subtitle": "Omdömen från e-handelsansvariga, klockåterförsäljare och art directors som skalar upp riktiga produktionsbilder.",
+    "items": [
+      {
+        "quote": "Vår klockleverantör skickade bara katalogminiatyrer på 600 px. Affinity Studio återställde urtavlans siffror och den borstade boetten tillräckligt skarpt för vår produktzoom.",
+        "author": "Oliver Grant",
+        "role": "Digital Merchandising Lead",
+        "workflow": "4K-uppskalning för klockkatalog"
+      },
+      {
+        "quote": "De flesta AI-uppskalare gör stickade plagg och hud till glansig 3D-grafik. Här förblev ullkappan och ögonreflexerna helt fotografiska.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Redaktionell retuschör",
+        "workflow": "Rädda snävt beskurna porträtt"
+      },
+      {
+        "quote": "Jag använder verktyget varje vecka för att ta 1K-koncept till krispiga 4K-banners för landningssidor. Inget fläktljud från datorn och rena PNG-filer varje gång.",
+        "author": "Kenji Takahashi",
+        "role": "Oberoende produktdesigner",
+        "workflow": "Retina-banners i 4K"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Undvik att överskala kraftigt skakningsoskarpa bilder",
+    "body": "AI-uppskalning ger bäst effekt på små men skarpa foton och JPEG-komprimerade bilder. Om bilden har kraftig skakningsoskärpa eller helt oskarpa ansikten får du bäst resultat genom att kombinera uppskalningen med en varsam promptåterställning i vår AI fotoförbättrare."
+  },
+  "limits": {
+    "title": "Ärliga begränsningar att känna till",
+    "points": [
+      "Superupplösning kan inte pålitligt återskapa helt oläslig mikrotext som avlägsna registreringsskyltar eller 4 px skyltar.",
+      "Färdiga filer levereras i standard sRGB PNG/WebP för digital publicering och RGB-utskrifter."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Hur mycket kan Affinity Studio skala upp mitt foto?",
+      "answer": "Beroende på ursprunglig upplösning kan du skala upp bilder rent med 2× till 4× ända upp till skarp 4K-upplösning."
+    },
+    {
+      "question": "Gör AI-uppskalningen att hud ser onaturligt slät eller plastig ut?",
+      "answer": "Vår motor fokuserar på att rensa komprimeringsbrus och skärpa riktiga kanter i stället för kraftig skönhetsutjämning, så naturligt korn och huddetaljer bevaras."
+    },
+    {
+      "question": "Bör jag ta bort bakgrunden före eller efter uppskalning?",
+      "answer": "För mycket små bilder (< 600 px) rekommenderas att skala upp först så att bakgrundsborttagaren får tydligare motivkanter att följa."
+    },
+    {
+      "question": "Kan jag förbättra bildkvaliteten på gamla skannade familjefoton?",
+      "answer": "Ja. Skanna i högsta optiska DPI som skannern klarar och kör sedan bilden genom uppskalaren eller AI fotoförbättraren för att rensa bort oskärpa och dis."
+    }
+  ]
+}

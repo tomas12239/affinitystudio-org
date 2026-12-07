@@ -1,0 +1,33 @@
+{
+  "lastUpdated": "3 декабря 2026 г.",
+  "atAGlanceLabel": "Главное коротко",
+  "relatedTitle": "Связанные правовые документы и политики",
+  "supportEmail": "support@affinitystudio.org",
+  "links": [
+    {
+      "href": "/privacy-policy/",
+      "label": "Политика конфиденциальности"
+    },
+    {
+      "href": "/terms-of-service/",
+      "label": "Условия использования"
+    },
+    {
+      "href": "/refund-policy/",
+      "label": "Политика возврата"
+    },
+    {
+      "href": "/cookie-policy/",
+      "label": "Политика cookie"
+    },
+    {
+      "href": "/contact/",
+      "label": "Связаться с поддержкой"
+    }
+  ],
+  "lastUpdatedLabel": "Последнее обновление:",
+  "needClarification": "Нужны уточнения? Напишите напрямую в нашу службу поддержки.",
+  "breadcrumbHome": "Главная",
+  "breadcrumbBrand": "Affinity Studio",
+  "visualSummarySuffix": "визуальная сводка AffinityStudio"
+}

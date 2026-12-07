@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "İade Politikası — AffinityStudio Krediler ve Planlar",
+    "description": "AffinityStudio'da net 7 günlük iade uygunluk süresi, kullanılmamış kredi paketi kuralları, abonelik iptal şartları ve 4 adımlı iade süreci."
+  },
+  "h1": "İade Politikası",
+  "intro": "AffinityStudio'da (https://www.affinitystudio.org) faturalandırmanın adil ve öngörülebilir olmasını önemsiyoruz. Bu İade Politikası, aboneliklerin ve tek seferlik kredi paketlerinin hangi koşullarda iadeye uygun olduğunu ve talep oluşturma adımlarını açıklar.",
+  "glance": [
+    {
+      "label": "Uygunluk Süresi",
+      "value": "Kullanılmamış abonelikler veya kredi paketleri için satın alımdan itibaren 7 gün."
+    },
+    {
+      "label": "Çift / Hatalı Çekim",
+      "value": "Kullanımdan bağımsız olarak doğrulama sonrası derhal %100 iade edilir."
+    },
+    {
+      "label": "Abonelik İptali",
+      "value": "Gelecek yenilemeleri durdurmak için Aboneliğim ekranından her an iptal edin."
+    },
+    {
+      "label": "İade Süresi",
+      "value": "Onaylanan iadeler 5–10 iş günü içinde orijinal ödeme yönteminize döner."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Standart 7 Günlük İade Uygunluğu",
+      "paragraphs": [
+        "İlk kez alınan abonelikler ve tek seferlik kredi paketleri, tanımlanan kredilerin %10'undan azı tüketilmiş olmak kaydıyla satın alma tarihinden itibaren 7 takvim günü içinde tam iade kapsamındadır.",
+        "Krediler harcandığında bulut GPU çıkarım işlemleri anında üst akış işlem maliyeti doğurduğundan, yoğun biçimde kullanılmış planlar veya tamamen tüketilmiş kredi paketleri doğrulanmış bir platform kesintisi ya da fatura hatası olmadığı sürece genellikle iade kapsamı dışındadır."
+      ]
+    },
+    {
+      "heading": "2. Teknik veya Faturalandırma Hatalarında Otomatik Koruma",
+      "paragraphs": [
+        "Kazara çift ücretlendirildiyseniz, onaylanmış bir iptal sonrasında tahsilat yapıldıysa veya bir webhook ya da sistem hatası yüzünden hiç tanımlanmayan krediler için ödeme alındıysa her zaman tam düzeltme veya iade hakkına sahipsiniz."
+      ]
+    },
+    {
+      "heading": "3. Abonelik İptalleri",
+      "paragraphs": [
+        "Aylık veya yıllık bir aboneliği iptal ettiğinizde gelecek tüm yinelenen ödemeler anında durdurulur; kalan ücretli kredilerinizi ise mevcut fatura döneminizin sonuna kadar kullanmaya devam edebilirsiniz. İptal işlemi tamamlanmış önceki dönemler için geriye dönük iade sağlamaz."
+      ]
+    },
+    {
+      "heading": "4. Dört Adımlı İade Talebi Süreci",
+      "paragraphs": [
+        "Adım 1: Satın alımla ilişkili hesap e-postanızdan konu satırına 'Refund Request' veya 'İade Talebi' yazarak support@affinitystudio.org adresine e-posta gönderin.",
+        "Adım 2: Sipariş numaranızı (Siparişlerim sayfasında görünür), satın alma tarihini ve iade nedeninizi özetleyen kısa bir not ekleyin.",
+        "Adım 3: Faturalandırma ekibimiz 1–2 iş günü içinde kredi defterinizi ve işlem makbuzunuzu inceleyip onayı e-postayla bildirir.",
+        "Adım 4: Onayın ardından iadeyi ödeme sağlayıcımız üzerinden orijinal ödeme yönteminize başlatırız; tutarın hesabınıza yansıması bankanıza veya kart kuruluşunuza bağlı olarak genellikle 5–10 iş günü sürer."
+      ]
+    }
+  ]
+}

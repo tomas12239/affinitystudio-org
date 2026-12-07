@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "O Affinity Studio — Niezależny Edytor Zdjęć AI Online",
+    "description": "Poznaj AffinityStudio — jak tworzymy szybki, niezależny edytor zdjęć AI w przeglądarce, naszą architekturę, zasady prywatności oraz informację o niezależności."
+  },
+  "hero": {
+    "badge": "O AffinityStudio",
+    "h1": "Niezależna ciemnia w przeglądarce stworzona do realnej pracy ze zdjęciami",
+    "subtitle": "AffinityStudio (affinitystudio.org) łączy retusz zdjęć AI promptem, lokalną korektę w Pixel Lab, precyzyjne usuwanie tła i powiększanie 4K w jednej szybkiej karcie przeglądarki."
+  },
+  "glance": [
+    {
+      "label": "Platforma",
+      "value": "Aplikacja w 100% przeglądarkowa (bez instalacji)"
+    },
+    {
+      "label": "Architektura",
+      "value": "Lokalne płótno HTML5 + wielomodelowe AI w chmurze"
+    },
+    {
+      "label": "Niezależność",
+      "value": "Brak powiązań z Serif (Europe) Ltd. ani Canva Pty Ltd."
+    },
+    {
+      "label": "Wsparcie",
+      "value": "support@affinitystudio.org"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Dlaczego stworzyliśmy AffinityStudio",
+      "paragraphs": [
+        "Większość codziennych zadań fotograficznych — wycinanie tła ze zdjęcia produktowego, ratowanie niedoświetlonego portretu, powiększanie małego kadru na baner czy szybka poprawa kontrastu przed publikacją — nie wymaga uruchamiania wielogigabajtowego pakietu na komputerze.",
+        "AffinityStudio stawia na bezpośredni, dopracowany warsztat w sieci. Każdy ekran utrzymany jest w stonowanej obsydianowej ciemni, aby kolory i tony pozostały wiarygodne dla oka, a kluczowe narzędzia były pod ręką."
+      ]
+    },
+    {
+      "heading": "Co działa lokalnie, a co w chmurze",
+      "paragraphs": [
+        "Regulacje w Pixel Lab (ekspozycja, kontrast, nasycenie, temperatura barw, winieta, wyostrzanie i kadrowanie) działają bezpośrednio na płótnie w Twojej przeglądarce, dając natychmiastowy podgląd bez zużywania kredytów konta.",
+        "Zaawansowany retusz generatywny, zmiana oświetlenia promptem oraz powiększanie 4K Super-Resolution realizowane są na modelach obrazowych w chmurze przez szyfrowane połączenie HTTPS, z pełną izolacją kont i czytelnym rejestrem kredytów."
+      ]
+    },
+    {
+      "heading": "Niezależność usługi i informacja o znakach towarowych",
+      "paragraphs": [
+        "AffinityStudio (https://www.affinitystudio.org) jest niezależnym edytorem zdjęć AI działającym w przeglądarce. Nie jesteśmy powiązani, wspierani, autoryzowani ani sponsorowani przez Serif (Europe) Ltd. ani Canva Pty Ltd. i nie hostujemy, nie dystrybuujemy ani nie modyfikujemy desktopowych pakietów Affinity.",
+        "Wszelkie odniesienia do desktopowych pakietów kreatywnych w tabelach porównawczych mają charakter wyłącznie opisowy, aby pomóc twórcom dobrać odpowiednie środowisko do edycji RGB w sieci względem prepressu CMYK do druku."
+      ]
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Strona główna",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "O nas",
+    "heroImageAlt": "Architektura niezależnej przeglądarkowej ciemni fotograficznej Affinity Studio",
+    "atAGlance": "W skrócie",
+    "ctaTitle": "Chcesz przetestować pracownię w przeglądarce?",
+    "ctaSubtitle": "Otwórz Pixel Lab lub wykonaj retusz promptem AI bez instalowania czegokolwiek.",
+    "ctaButton": "Otwórz Affinity Studio"
+  }
+}

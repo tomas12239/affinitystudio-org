@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Privacybeleid — AffinityStudio AI Foto Editor",
+    "description": "Hoe AffinityStudio accountgegevens, geüploade foto's en facturatiegegevens verzamelt, verwerkt, beveiligt en verwijdert volgens AVG/GDPR- en CCPA-principes."
+  },
+  "h1": "Privacybeleid",
+  "intro": "Dit Privacybeleid legt uit hoe AffinityStudio (https://www.affinitystudio.org) omgaat met accountgegevens, geüploade foto's, betaalmetadata en browservoorkeuren wanneer je onze onafhankelijke AI foto editor gebruikt.",
+  "glance": [
+    {
+      "label": "Geen wachtwoordopslag",
+      "value": "Inloggen gebeurt via Google OAuth; AffinityStudio ziet of bewaart nooit je Google-wachtwoord."
+    },
+    {
+      "label": "Rechten op jouw foto's",
+      "value": "Geüploade foto's worden uitsluitend verwerkt om de door jou gevraagde bewerkingen uit te voeren."
+    },
+    {
+      "label": "Betaalbeveiliging",
+      "value": "Kaart- en betaalgegevens verlopen via onze betaalpartner; wij slaan nooit kaartnummers op."
+    },
+    {
+      "label": "Recht op verwijdering",
+      "value": "Vraag op elk moment volledige verwijdering van account en geschiedenis aan via support@affinitystudio.org."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Welke gegevens wij verzamelen",
+      "paragraphs": [
+        "Accountgegevens: wanneer je inlogt met Google OAuth ontvangen we je e-mailadres, weergavenaam, profielfoto-URL en unieke provider-ID om je account aan te maken, credits bij te houden en je bewerkingsgeschiedenis te bewaren.",
+        "Geüploade media en prompts: wanneer je cloud-AI-tools gebruikt voor fotobewerking, upscaling of retouche, verzenden we je geüploade foto en tekstprompt via HTTPS om het gevraagde resultaat te genereren. Lokale Pixel Lab-aanpassingen gebeuren volledig in je eigen browser zonder cloudupload zolang je de foto niet expliciet naar een AI-tool doorstuurt.",
+        "Facturatie- en bestelgegevens: bij aankoop van een abonnement of creditpakket verwerkt onze betaalprovider de volledige betaalkaart- of walletgegevens. AffinityStudio bewaart alleen transactiereferenties, pakket-ID's, betaalstatus en creditboekingen.",
+        "Technische diagnostiek: standaard serverlogs (IP-adres, landcode, browser user-agent, tijdstempels en foutmeldingen) helpen misbruik te voorkomen, gebruikslimieten te handhaven en mislukte bewerkingen op te lossen."
+      ]
+    },
+    {
+      "heading": "2. Hoe wij gegevens gebruiken",
+      "paragraphs": [
+        "Wij gebruiken verzamelde gegevens uitsluitend om je sessie te verifiëren, aangevraagde AI-fotobewerkingen uit te voeren, je bibliotheek Mijn afbeeldingen bij te houden, aankopen te crediteren en controleren, misbruik of verboden inhoud tegen te gaan en vragen via support@affinitystudio.org te beantwoorden.",
+        "Wij verkopen je persoonsgegevens of geüploade foto's nooit aan datahandelaars of externe advertentienetwerken."
+      ]
+    },
+    {
+      "heading": "3. Externe infrastructuur & subverwerkers",
+      "paragraphs": [
+        "AffinityStudio vertrouwt op zorgvuldig geselecteerde cloudinfrastructuur: Cloudflare Workers en objectopslag voor snelle levering en hosting van bewerkte beelden, Supabase PostgreSQL voor account- en creditregistratie, Google Identity Services voor OAuth-inloggen, Anyway voor betaalafhandeling en AI-inferentie-API's uitsluitend voor het uitvoeren van gevraagde bewerkingen.",
+        "Elke aanbieder verwerkt alleen de minimaal noodzakelijke gegevens voor zijn specifieke taak over een versleutelde verbinding."
+      ]
+    },
+    {
+      "heading": "4. Bewaartermijnen & verwijdering",
+      "paragraphs": [
+        "Accountgegevens en bestelbewijzen blijven bewaard zolang je account actief is of zolang wettelijke boekhoud- en fraudepreventieplichten dat vereisen. Je kunt gegenereerde beelden verwijderen of volledige accountverwijdering aanvragen door vanaf je geregistreerde e-mailadres te mailen naar support@affinitystudio.org; geverifieerde verzoeken worden binnen 30 dagen afgerond."
+      ]
+    },
+    {
+      "heading": "5. AVG/GDPR, CCPA & internationale privacyrechten",
+      "paragraphs": [
+        "Afhankelijk van je woongebied (waaronder de EER, het Verenigd Koninkrijk en Californië) heb je het recht om je persoonsgegevens in te zien, onjuiste profielgegevens te laten corrigeren, verwijdering te vragen, niet-essentiële analytische cookies te beperken via onze pagina Cookie-instellingen en een klacht in te dienen bij een toezichthouder.",
+        "Voor bezoekers uit de Europese Economische Ruimte blijven niet-essentiële analysescripts uitgeschakeld totdat je expliciet toestemming geeft via de cookiebanner of /cookie-settings/."
+      ]
+    },
+    {
+      "heading": "6. Contact & wijzigingen van dit beleid",
+      "paragraphs": [
+        "We kunnen dit Privacybeleid aanpassen naarmate het platform zich ontwikkelt; bovenaan deze pagina staat altijd de actuele datum. Voor vragen over privacy of gegevensbescherming kun je mailen naar support@affinitystudio.org."
+      ]
+    }
+  ]
+}

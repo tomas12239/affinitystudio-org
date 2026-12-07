@@ -1,0 +1,194 @@
+{
+  "slug": "ai-background-remover",
+  "meta": {
+    "title": "Ta Bort Bakgrund på Bild AI Online — Transparent PNG | AffinityStudio",
+    "description": "Frilägg porträtt, lockigt hår och produktbilder med skarpa alfakanter. Ta bort bakgrund på bild med AI online i AffinityStudio och exportera transparent PNG."
+  },
+  "hero": {
+    "badge": "Studio för alfanedtoning & friläggning",
+    "h1": "Affinity Studio — Ta Bort Bakgrund på Bild med AI",
+    "subtitle": "Frilägg porträtt, lockigt hår, glasföremål och produktbilder från röriga bakgrunder i ett steg, och exportera rena transparenta PNG-filer direkt i webbläsaren."
+  },
+  "beforeAfter": {
+    "eyebrow": "Verkliga friläggningsresultat",
+    "title": "Se verkliga före- och efterresultat när du tar bort bakgrund med Affinity Studio",
+    "subtitle": "Dra reglaget på varje bild för att granska skarpa transparenta alfakanter runt skor, lockigt porträtthår och reflekterande bärnstensglas.",
+    "items": [
+      {
+        "id": "bg-sneaker",
+        "toolTag": "E-handel & skor",
+        "beforeLabel": "Verkstadsbänk",
+        "afterLabel": "Transparent PNG",
+        "title": "Från rörig arbetsbänk till skarp friläggning av produktbild",
+        "beforeImage": "/images/affinity-studio/ba/bg-sneaker-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-sneaker-after.webp",
+        "caption": "Tar bort verktyg, hyllor och tegelvägg rent längs stickad mesh och gummisula så att skon kan placeras direkt på valfri butiksbanner."
+      },
+      {
+        "id": "bg-portrait",
+        "toolTag": "Hår- & porträttfriläggning",
+        "beforeLabel": "Kafégata",
+        "afterLabel": "Transparent PNG",
+        "title": "Bevara lockigt hår mot livlig bokeh-bakgrund",
+        "beforeImage": "/images/affinity-studio/ba/bg-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-portrait-after.webp",
+        "caption": "Bevarar fina motljusbelysta lockar och skräddade ullslag medan livliga europeiska gatubakgrunder rensas bort rent."
+      },
+      {
+        "id": "bg-perfume",
+        "toolTag": "Glas & kosmetika",
+        "beforeLabel": "Sminkbord",
+        "afterLabel": "Transparent PNG",
+        "title": "Fasetterad parfymflaska med ren alfaseparering",
+        "beforeImage": "/images/affinity-studio/ba/bg-perfume-before.webp",
+        "afterImage": "/images/affinity-studio/ba/bg-perfume-after.webp",
+        "caption": "Separerar skarpa glasaxlar och borstade mässingskorkar från badrumsspeglar, handdukar och hudvårdsburkar på några sekunder."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Vem som använder verktyget",
+    "title": "Vem som använder Affinity Studio för att ta bort bakgrund på bild med AI",
+    "subtitle": "Byggt för kreatörer och team som levererar rena bildfiler varje dag och inte har tid med 15 minuters manuell ritstiftsmaskning per bild.",
+    "personas": [
+      {
+        "badge": "E-handel",
+        "title": "Shopify-, Amazon- och Etsy-handlare",
+        "description": "Butiksägare och katalogansvariga som fotar nya produkter på arbetsbord eller i enkel studio och snabbt behöver frilägga produktbilder enligt marknadsplatsernas krav.",
+        "outcome": "Levererar enhetliga vita eller varumärkesanpassade produktgallerier på minuter"
+      },
+      {
+        "badge": "Fotografi",
+        "title": "Porträtt- och företagsfotografer",
+        "description": "Studio- och fältfotografer som enar medarbetarporträtt tagna på olika kontor mot en konsekvent och professionell bakgrundston.",
+        "outcome": "Bevarar tunna hårstrån utan hårda vita spökkanter"
+      },
+      {
+        "badge": "Design",
+        "title": "Varumärkes- och sociala medier-designers",
+        "description": "Formgivare som bygger YouTube-miniatyrer, annonskaruseller, lookbooks och presentationer och direkt behöver transparenta PNG-motiv.",
+        "outcome": "Släpp in rena alfafiler direkt i Figma eller Canva"
+      },
+      {
+        "badge": "Second hand & detaljhandel",
+        "title": "Återförsäljare av sneakers, mode och vintage",
+        "description": "Oberoende säljare som fotograferar utvalda skor, väskor och samlarobjekt hemma utan att hyra en fast fotostudio.",
+        "outcome": "Förvandlar vardagsbilder hemifrån till skarpa katalogfoton"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Så tar du bort bakgrund på en bild i tre steg",
+    "items": [
+      {
+        "number": "01",
+        "title": "Ladda upp en bild i JPG, PNG eller WebP",
+        "description": "Dra en produktbild, ett porträtt eller en grafikfil till arbetsytan ovan. Tydlig ljuskontrast längs kanterna ger den skarpaste alfamasken."
+      },
+      {
+        "number": "02",
+        "title": "Granska hår, glas och produktkonturer",
+        "description": "Vår webbläsarbaserade AI-friläggning skiljer motivet från komplexa studio- eller inomhusmiljöer med naturligt mjuka kantövergångar."
+      },
+      {
+        "number": "03",
+        "title": "Ladda ner transparent PNG eller byt miljö",
+        "description": "Spara en äkta PNG med alfakanal för e-handel och presentationer, eller skicka vidare det frilagda motivet till Affinity Studio för en ny studiobakgrund."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Därför väljer användare Affinity Studio",
+    "title": "Därför ska du välja Affinity Studio för AI-bakgrundsborttagning",
+    "intro": "Enkla snabbappar kapar ofta tunna hårstrån eller lämnar taggiga vita ränder runt mörka plagg. Affinity Studio kombinerar exakt alfanedtoning med en smidig bildredigering direkt i webbläsaren.",
+    "items": [
+      {
+        "title": "Äkta alfauttoning på hår och textilier",
+        "description": "Mjuka kantövergångar bevarar naturliga lockar, pälskragar och vävda tyger i stället för hårda trappstegsformade maskningar."
+      },
+      {
+        "title": "Inga vattenstämplar på transparenta exporter",
+        "description": "Ladda ner rena transparenta PNG-filer klara för e-handel, betalda annonser och kundpresentationer."
+      },
+      {
+        "title": "Direkt övergång till AI-genererade miljöer",
+        "description": "Fortsätt redigera i samma flik när du vill placera en frilagd sko eller flaska på natursten, linne eller i mjukt studioljus."
+      },
+      {
+        "title": "Inga tunga program eller GPU-inställningar",
+        "description": "Fungerar smidigt i Chrome, Safari, Firefox och Edge på vilken bärbar dator som helst utan att installera stora skrivbordspaket."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Automatisk AI-friläggning i webbläsaren jämfört med manuell ritstiftsmaskning",
+    "leftTitle": "AffinityStudio AI-friläggning",
+    "leftPoints": [
+      "Skapar en transparent PNG med alfakanal på sekunder",
+      "Hanterar fina hårstrån och mjuka pälskanter utan hårda skarvar",
+      "Ingen programinstallation eller lokala grafikkortsdrivrutiner krävs",
+      "Omedelbar övergång till AI-byte av studiobakgrund"
+    ],
+    "rightTitle": "Manuell bana & maskning på skrivbord",
+    "rightPoints": [
+      "Kräver 5–20 minuters noggrann Bézier-ritning per foto",
+      "Passar när pixel-exakta vektorbanor krävs enligt tryckspecifikation",
+      "Kräver licens för tung bildprogramvara och stark arbetsstation",
+      "Bäst reserverat för specialanpassade förpackningstryck"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Användaromdömen",
+    "title": "Vad kreatörer säger om vår AI-bakgrundsborttagare",
+    "subtitle": "Erfarenheter från e-handlare, porträttretuschörer och designers som dagligen frilägger bilder i webbläsaren.",
+    "items": [
+      {
+        "quote": "Vi laddade upp fyrtio nya skomodeller fotograferade på vår arbetsbänk och hade transparenta PNG-filer klara för Shopify före lunch. Sulkanterna blev knivskarpa.",
+        "author": "Hannah Lindqvist",
+        "role": "Grundare, Nordic Sole Studio",
+        "workflow": "Frilägga produktbilder för e-handel"
+      },
+      {
+        "quote": "Lockigt hår brukar vara där webbaserade friläggningsverktyg faller ihop. Affinity Studio behöll de motljusbelysta lockarna så jag kunde placera hela vårt distansteam på samma mörkgrå bakgrund.",
+        "author": "Devon Brooks",
+        "role": "Varumärkesfotograf",
+        "workflow": "Enhetliga företagsporträtt"
+      },
+      {
+        "quote": "Jag bygger kampanjpresentationer på en Chromebook under resor. Att kunna frilägga parfymflaskor i glas rent utan ett tungt datorprogram sparade två timmar inför lanseringen.",
+        "author": "Camila Ortega",
+        "role": "Senior visuell designer",
+        "workflow": "Kampanj- och pitchpresentationer"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Tips för genomskinligt och reflekterande glas",
+    "body": "Genomskinligt glas och tunn rök bär med sig bakgrundsfärgen rakt genom materialet. För svåra glasobjekt rekommenderar vi att fotografera mot en neutral grå vägg, frilägga siluetten här och sedan finjustera reflektionerna i vår AI fotoförbättrare."
+  },
+  "limits": {
+    "title": "Ärliga begränsningar att känna till",
+    "points": [
+      "Exportformatet är RGB transparent PNG; vektoriserade SVG-banor och CMYK TIFF-urklippsbanor exporteras inte.",
+      "Mycket lågupplösta bilder (< 300 px bredd) med kraftig rörelseoskärpa kan ge mjukare kanter; skala upp bilden först för skarpare konturer."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Bevarar Affinity Studio riktig transparens när jag tar bort bakgrunden?",
+      "answer": "Ja. Borttagna områden sparas med en äkta transparent alfakanal i PNG-format så att du kan lägga motivet på valfri bakgrundsfärg eller designyta."
+    },
+    {
+      "question": "Kan jag ersätta den borttagna bakgrunden med en ny studiomiljö?",
+      "answer": "Ja. Växla till AI-fotoredigerarens arbetsyta på startsidan, ladda upp ditt motiv och beskriv exakt vilket underlag och studioljus du vill ha."
+    },
+    {
+      "question": "Läggs det på någon vattenstämpel på transparenta friläggningar?",
+      "answer": "Nej. Inga logotyper eller vattenstämplar läggs på standardexporter från bakgrundsborttagaren i webbläsaren."
+    },
+    {
+      "question": "Vilken bildupplösning ger bäst resultat för skarpa kanter?",
+      "answer": "Foton mellan 800 px och 4000 px på längsta sidan i JPG, PNG eller WebP ger de renaste siluetterna kring både hår och produkter."
+    }
+  ]
+}

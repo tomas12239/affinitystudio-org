@@ -1,0 +1,33 @@
+{
+  "lastUpdated": "3 dicembre 2026",
+  "atAGlanceLabel": "In sintesi",
+  "relatedTitle": "Documenti legali e di trasparenza correlati",
+  "supportEmail": "support@affinitystudio.org",
+  "links": [
+    {
+      "href": "/privacy-policy/",
+      "label": "Informativa sulla privacy"
+    },
+    {
+      "href": "/terms-of-service/",
+      "label": "Termini di servizio"
+    },
+    {
+      "href": "/refund-policy/",
+      "label": "Politica di rimborso"
+    },
+    {
+      "href": "/cookie-policy/",
+      "label": "Informativa sui cookie"
+    },
+    {
+      "href": "/contact/",
+      "label": "Contatta l'assistenza"
+    }
+  ],
+  "lastUpdatedLabel": "Ultimo aggiornamento:",
+  "needClarification": "Hai bisogno di chiarimenti? Scrivi direttamente al nostro team di supporto.",
+  "breadcrumbHome": "Home",
+  "breadcrumbBrand": "Affinity Studio",
+  "visualSummarySuffix": "riepilogo visivo AffinityStudio"
+}

@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Användarvillkor — AffinityStudio AI Fotoredigering",
+    "description": "Läs AffinityStudios användarvillkor om oberoende tjänst, rättigheter till uppladdade bilder, tillåten användning, krediter och ansvarsbegränsning."
+  },
+  "h1": "Användarvillkor",
+  "intro": "Genom att besöka eller använda AffinityStudio (https://www.affinitystudio.org) godkänner du dessa användarvillkor. Läs noga igenom vårt meddelande om oberoende tjänst, innehållsregler och betalningsvillkor.",
+  "glance": [
+    {
+      "label": "Oberoende studio",
+      "value": "AffinityStudio är oberoende och inte kopplat till Serif (Europe) Ltd. eller Canva Pty Ltd."
+    },
+    {
+      "label": "Äganderätt till innehåll",
+      "value": "Du behåller äganderätten till dina originaluppladdningar och redigerade bilder."
+    },
+    {
+      "label": "Tillåten användning",
+      "value": "Inget olagligt innehåll, bildmissbruk utan samtycke eller stöld av vattenstämplade bilder."
+    },
+    {
+      "label": "Betalningssupport",
+      "value": "Prenumerationer kan avslutas när som helst; kontakta support@affinitystudio.org för hjälp."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Meddelande om oberoende tjänst",
+      "paragraphs": [
+        "AffinityStudio (affinitystudio.org) är en oberoende webbaserad plattform för AI-fotoredigering. AffinityStudio är inte anslutet till, rekommenderat av, sponsrat av eller officiellt förknippat med Serif (Europe) Ltd. eller Canva Pty Ltd., och tillhandahåller eller distribuerar inte skrivbordsprogramvaran Affinity."
+      ]
+    },
+    {
+      "heading": "2. Behörighet och kontoansvar",
+      "paragraphs": [
+        "Du måste vara minst 13 år gammal (eller uppnå lägsta ålder för digitalt samtycke i ditt land) för att använda AffinityStudio. Du ansvarar för att skydda åtkomsten till det Google-konto som är kopplat till din session samt för alla redigeringsjobb och all kreditförbrukning som sker via ditt konto."
+      ]
+    },
+    {
+      "heading": "3. Äganderätt till uppladdningar och resultat",
+      "paragraphs": [
+        "Du behåller alla immateriella rättigheter du redan innehar till de fotografier du laddar upp. Under förutsättning att du följer dessa villkor och tillämplig lag överlåter AffinityStudio eventuella rättigheter vi har till de redigerade resultat som genereras från dina prompter och uppladdningar, inklusive kommersiell användning på betalda planer och lokala exporter.",
+        "Du ger AffinityStudio en begränsad, tillfällig teknisk licens enbart för att lagra, behandla och överföra dina uppladdade bilder och prompter i syfte att utföra dina redigeringsuppdrag och upprätthålla kontosäkerhet."
+      ]
+    },
+    {
+      "heading": "4. Förbjuden användning och säkerhetsregler",
+      "paragraphs": [
+        "Du förbinder dig att inte ladda upp eller generera olagligt innehåll, intima bilder utan samtycke, material som exploaterar minderåriga, vilseledande utgivning i bedrägerisyfte, skadlig kod eller bilder som gör intrång i tredje parts upphovsrätt eller varumärken.",
+        "Du förbinder dig också att inte ta bort upphovsrättsliga vattenstämplar från olicensierat bildbanksmaterial, skrapa eller kringgå API-gränser eller skapa masskonton för att missbruka startkrediter."
+      ]
+    },
+    {
+      "heading": "5. Krediter, prenumerationer och tillgänglighet",
+      "paragraphs": [
+        "Molnbaserade AI-verktyg förbrukar krediter enligt den kostnad som visas i gränssnittet. Misslyckade serverkörningar ska inte dra krediter, alternativt återställs de efter granskning. Vi strävar efter hög tillgänglighet, men AI-modeller och extern infrastruktur kan drabbas av tillfälliga avbrott eller fördröjningar och tjänsten tillhandahålls i befintligt skick."
+      ]
+    },
+    {
+      "heading": "6. Ansvarsbegränsning och kontakt",
+      "paragraphs": [
+        "I den största utsträckning som tillåts enligt lag överstiger AffinityStudios sammanlagda skadeståndsansvar med anledning av tjänsten aldrig de avgifter du har betalat till AffinityStudio under de tolv (12) månader som föregick kravet. Frågor om dessa villkor kan skickas till support@affinitystudio.org."
+      ]
+    }
+  ]
+}

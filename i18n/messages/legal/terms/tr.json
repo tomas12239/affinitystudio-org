@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Kullanım Koşulları — AffinityStudio Yapay Zeka Foto Düzenleyici",
+    "description": "Bağımsız hizmet bildirimi, kullanıcı yükleme hakları, kabul edilebilir kullanım, krediler ve sorumluluk sınırlarını kapsayan AffinityStudio Kullanım Koşullarını okuyun."
+  },
+  "h1": "Kullanım Koşulları",
+  "intro": "AffinityStudio'ya (https://www.affinitystudio.org) erişerek veya hizmeti kullanarak bu Kullanım Koşullarını kabul etmiş olursunuz. Lütfen bağımsız hizmet bildirimimizi, içerik kurallarımızı ve faturalandırma koşullarımızı dikkatle inceleyin.",
+  "glance": [
+    {
+      "label": "Bağımsız Stüdyo",
+      "value": "AffinityStudio bağımsızdır; Serif (Europe) Ltd. veya Canva Pty Ltd. ile bağlantılı değildir."
+    },
+    {
+      "label": "İçerik Mülkiyeti",
+      "value": "Yüklediğiniz orijinal görsellerin ve düzenlenmiş çıktıların mülkiyeti sizde kalır."
+    },
+    {
+      "label": "Kabul Edilebilir Kullanım",
+      "value": "Yasa dışı içerik, izinsiz kimlik/görüntü suistimali veya üçüncü taraf filigran hırsızlığı yasaktır."
+    },
+    {
+      "label": "Ödeme Desteği",
+      "value": "Abonelikler her an iptal edilebilir; destek için support@affinitystudio.org adresine yazın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Bağımsız Hizmet Bildirimi",
+      "paragraphs": [
+        "AffinityStudio (affinitystudio.org), bağımsız olarak işletilen web tabanlı bir yapay zeka fotoğraf düzenleme platformudur. AffinityStudio; Serif (Europe) Ltd. veya Canva Pty Ltd. ile bağlantılı, onlar tarafından onaylanmış, desteklenmiş veya resmi olarak ilişkili değildir ve masaüstü Affinity yazılım ürünlerini sunmaz veya dağıtmaz."
+      ]
+    },
+    {
+      "heading": "2. Uygunluk ve Hesap Sorumluluğu",
+      "paragraphs": [
+        "AffinityStudio'yu kullanmak için en az 13 yaşında (veya ülkenizdeki asgari dijital rıza yaşında) olmalısınız. Oturumunuza bağlı Google hesabının güvenliğinden ve hesabınız altında başlatılan tüm düzenleme işlemleri ile kredi tüketiminden siz sorumlusunuz."
+      ]
+    },
+    {
+      "heading": "3. Yüklemelerin ve Çıktıların Mülkiyeti",
+      "paragraphs": [
+        "Yüklediğiniz fotoğraflar üzerinde halihazırda sahip olduğunuz tüm fikri mülkiyet hakları sizde kalır. Bu Koşullara ve yürürlükteki yasalara uymanız şartıyla AffinityStudio, komutlarınızdan ve yüklemelerinizden üretilen düzenlenmiş çıktılar üzerindeki olası tüm haklarını — ücretli planlarda ve yerel çıktılarda ticari kullanım dahil — size devreder.",
+        "Düzenleme isteklerinizi yerine getirmek ve hesap güvenliğini sağlamak amacıyla yüklediğiniz görselleri ve komutları yalnızca geçici olarak depolamamız, işlememiz ve iletmemiz için AffinityStudio'ya sınırlı bir teknik lisans vermiş olursunuz."
+      ]
+    },
+    {
+      "heading": "4. Yasaklı Davranışlar ve Güvenlik Kuralları",
+      "paragraphs": [
+        "Yasa dışı içerik, rıza dışı mahrem görüntüler, çocuk istismarı materyalleri, dolandırıcılık amaçlı yanıltıcı taklitler, kötü amaçlı yazılım veya üçüncü tarafların telif haklarını ya da ticari markalarını ihlal eden görseller yüklememeyi ve üretmemeyi kabul edersiniz.",
+        "Ayrıca lisanssız stok medyalardaki telif filigranlarını silmemeyi, API hız sınırlarını aşmaya veya kazımaya çalışmamayı ve başlangıç kredilerini kötüye kullanmak için toplu otomatik hesap oluşturmamayı taahhüt edersiniz."
+      ]
+    },
+    {
+      "heading": "5. Krediler, Abonelikler ve Hizmet Kullanılabilirliği",
+      "paragraphs": [
+        "Bulut yapay zeka araçları, stüdyo arayüzünde gösterilen tarifeye göre kredi tüketir. Başarısız sunucu görevleri kredi düşmeyecek şekilde tasarlanmıştır veya inceleme sonrası iade edilir. Yüksek erişilebilirlik hedeflesek de yapay zeka çıkarım modelleri ve üçüncü taraf altyapılar zaman zaman kesinti veya gecikme yaşayabilir; hizmetler 'olduğu gibi' ve 'mevcut olduğu ölçüde' sunulur."
+      ]
+    },
+    {
+      "heading": "6. Sorumluluğun Sınırlandırılması ve İletişim",
+      "paragraphs": [
+        "Yasaların izin verdiği azami ölçüde, AffinityStudio'nun hizmetten doğan veya hizmetle bağlantılı toplam sorumluluğu, talepten önceki on iki (12) ay içinde AffinityStudio'ya ödediğiniz toplam ücretleri aşmayacaktır. Bu Koşullarla ilgili sorularınızı support@affinitystudio.org adresine iletebilirsiniz."
+      ]
+    }
+  ]
+}

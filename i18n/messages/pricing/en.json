@@ -21,5 +21,13 @@
       "title": "Commercial usage rights",
       "description": "Paid exports are clean and watermark-free for storefronts, client campaigns, and published web content."
     }
-  ]
+  ],
+  "ui": {
+    "breadcrumbHome": "Home",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Pricing",
+    "ledgerAriaLabel": "Studio credit ledger overview",
+    "ledgerImageAlt": "Affinity Studio transparent credit ledger and annual pricing overview",
+    "guaranteesAriaLabel": "Billing guarantees"
+  }
 }

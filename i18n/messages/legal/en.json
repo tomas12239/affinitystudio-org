@@ -24,5 +24,10 @@
       "href": "/contact/",
       "label": "Contact Support"
     }
-  ]
+  ],
+  "lastUpdatedLabel": "Last Updated:",
+  "needClarification": "Need clarification? Write directly to our support team.",
+  "breadcrumbHome": "Home",
+  "breadcrumbBrand": "Affinity Studio",
+  "visualSummarySuffix": "AffinityStudio visual summary"
 }

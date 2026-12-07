@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Política de Reembolso — Créditos y Planes de AffinityStudio",
+    "description": "Plazo claro de reembolso de 7 días, política para packs de créditos no usados, reglas de cancelación de suscripciones y nuestro proceso en 4 pasos en AffinityStudio."
+  },
+  "h1": "Política de reembolso",
+  "intro": "Queremos que la facturación en AffinityStudio (https://www.affinitystudio.org) sea justa y predecible. Esta Política de reembolso detalla cuándo las suscripciones y los packs de créditos de pago único son elegibles para devolución y cómo solicitarla.",
+  "glance": [
+    {
+      "label": "Plazo de elegibilidad",
+      "value": "7 días desde la compra en suscripciones o packs de créditos sin usar."
+    },
+    {
+      "label": "Cobros duplicados o erróneos",
+      "value": "Reembolso del 100% de inmediato tras verificación, sin importar el consumo."
+    },
+    {
+      "label": "Cancelar suscripción",
+      "value": "Cancela en cualquier momento desde Mi suscripción para detener renovaciones futuras."
+    },
+    {
+      "label": "Plazo de abono",
+      "value": "Los reembolsos aprobados vuelven a tu método de pago original en 5–10 días laborables."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Elegibilidad estándar de reembolso en 7 días",
+      "paragraphs": [
+        "Las suscripciones contratadas por primera vez y los packs de créditos de pago único tienen derecho a reembolso íntegro dentro de los 7 días naturales posteriores a la compra siempre que se haya consumido menos del 10% de los créditos asignados.",
+        "Dado que la inferencia en GPU en la nube genera costes inmediatos de cómputo en cuanto se gastan créditos, los planes con uso intensivo o los packs consumidos en su totalidad no suelen ser reembolsables, salvo caída verificada de la plataforma o defecto de cobro."
+      ]
+    },
+    {
+      "heading": "2. Cobertura automática ante errores técnicos o de cobro",
+      "paragraphs": [
+        "Siempre tendrás derecho a corrección o reembolso completo si sufriste un cargo duplicado por error, si se realizó un cobro tras una cancelación confirmada o si pagaste créditos que nunca se acreditaron por un fallo técnico o de webhook."
+      ]
+    },
+    {
+      "heading": "3. Cancelación de suscripciones",
+      "paragraphs": [
+        "Cancelar una suscripción mensual o anual detiene de inmediato todos los cobros recurrentes futuros y te permite seguir usando tus créditos de pago restantes hasta que termine el periodo facturado en curso. La cancelación por sí sola no reembolsa de forma retroactiva periodos ya disfrutados."
+      ]
+    },
+    {
+      "heading": "4. Proceso de solicitud de reembolso en cuatro pasos",
+      "paragraphs": [
+        "Paso 1: Escribe a support@affinitystudio.org desde el correo de la cuenta asociada a tu compra con el asunto 'Solicitud de reembolso'.",
+        "Paso 2: Incluye tu número de pedido (visible en Mis pedidos), la fecha de compra y una breve nota indicando el motivo.",
+        "Paso 3: Nuestro equipo de facturación revisa tu registro de créditos y comprobante en 1–2 días laborables y te confirma la aprobación por correo.",
+        "Paso 4: Tras la aprobación, emitimos el reembolso mediante nuestra pasarela de pago al método original, que suele reflejarse en 5–10 días laborables según tu banco o emisor de tarjeta."
+      ]
+    }
+  ]
+}

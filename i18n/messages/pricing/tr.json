@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Affinity Studio Fiyatlandırma — Ücretsiz Başlangıç ve Pro Planlar",
+    "description": "Affinity Studio ücretsiz tarayıcı araçlarını, aylık veya yıllık Pro aboneliklerini ve tek seferlik kredi paketlerini karşılaştırın. Taahhütsüz şeffaf fiyatlandırma."
+  },
+  "hero": {
+    "badge": "Şeffaf Stüdyo Faturalandırması",
+    "h1": "Affinity Studio yapay zeka fotoğraf düzenleme için sade fiyatlandırma",
+    "subtitle": "Ücretsiz tarayıcı piksel araçları ve başlangıç kredileriyle başlayın; yalnızca daha yüksek hacme ihtiyaç duyduğunuzda abonelik veya tek seferlik kredi paketine geçin."
+  },
+  "guarantees": [
+    {
+      "title": "Net kredi hesabı",
+      "description": "Her bulut yapay zeka düzenlemesi, çalıştırmadan önce kaç kredi harcayacağını açıkça gösterir — sürpriz aşım ücreti yoktur."
+    },
+    {
+      "title": "İstediğiniz zaman iptal",
+      "description": "Aboneliğim panelinden tek tıkla mevcut planınızı yönetebilir veya otomatik yenilemeyi anında durdurabilirsiniz."
+    },
+    {
+      "title": "Ticari kullanım hakları",
+      "description": "Ücretli çıktılar mağazalar, müşteri kampanyaları ve web yayınları için temiz ve filigransız olarak teslim edilir."
+    }
+  ],
+  "ui": {
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbBrand": "Affinity Studio",
+    "breadcrumbCurrent": "Fiyatlandırma",
+    "ledgerAriaLabel": "Stüdyo kredi defteri özeti",
+    "ledgerImageAlt": "Affinity Studio şeffaf kredi takibi ve yıllık fiyatlandırma özeti",
+    "guaranteesAriaLabel": "Faturalandırma güvenceleri"
+  }
+}

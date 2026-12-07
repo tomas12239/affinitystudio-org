@@ -1,0 +1,194 @@
+{
+  "slug": "ai-photo-upscaler",
+  "meta": {
+    "title": "4K Fotoğraf Kalitesi Arttırma ve Netleştirme Yapay Zeka — AffinityStudio",
+    "description": "AffinityStudio ile 4K fotoğraf kalitesi arttırma ve bulanık fotoğraf netleştirme: görselleri bulanıklaşmadan 2× ve 4× büyütün, e-ticaret ve baskı için net detay kazanın."
+  },
+  "hero": {
+    "badge": "4K Süper Çözünürlük Motoru",
+    "h1": "Affinity Studio — 4K Fotoğraf Kalitesi Arttırma ve Netleştirme",
+    "subtitle": "Sıkıştırılmış düşük çözünürlüklü görselleri, kırpılmış portreleri ve ürün makro çekimlerini kenarları, yazıları ve gerçek fotoğraf dokusunu koruyarak 4K netliğe taşıyın."
+  },
+  "beforeAfter": {
+    "eyebrow": "Gerçek 4K Netleştirme Sonuçları",
+    "title": "Affinity Studio 4K Fotoğraf Kalitesi Arttırma Öncesi & Sonrası Sonuçları",
+    "subtitle": "Yoğun sıkıştırılmış düşük çözünürlüklü girdilerin saat çeliği, portreler ve seramik dokularında nasıl keskin 4K netliğe ulaştığını görmek için ayırıcıyı kaydırın.",
+    "items": [
+      {
+        "id": "up-watch",
+        "toolTag": "4× Ticari Makro",
+        "beforeLabel": "Düşük Çözünürlük",
+        "afterLabel": "4K Netleştirildi",
+        "title": "Kronograf Kadran ve Fırçalanmış Çelik Kurtarma",
+        "beforeImage": "/images/affinity-studio/ba/up-watch-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-watch-after.webp",
+        "caption": "Karelenmiş 200 px bir kırpmadan jilet gibi keskin işlenmiş kadran rakamlarını, fırçalanmış titanyum pahları ve deri kayış dikişlerini yeniden ortaya çıkarır."
+      },
+      {
+        "id": "up-portrait",
+        "toolTag": "Portre Netleştirme",
+        "beforeLabel": "Bulanık Kırpma",
+        "afterLabel": "4K Netleştirildi",
+        "title": "Göz Işığı, Kirpikler ve Balıksırtı Yün Dokusu",
+        "beforeImage": "/images/affinity-studio/ba/up-portrait-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-portrait-after.webp",
+        "caption": "Cildi yapay balmumu görüntüsüne bozmadan göz ayrıntılarını, tek tek kirpikleri ve dokuma yün kaban dokusunu netleştirir."
+      },
+      {
+        "id": "up-ceramic",
+        "toolTag": "Doku ve Baskı Hazırlığı",
+        "beforeLabel": "Sıkıştırılmış JPEG",
+        "afterLabel": "4K Netleştirildi",
+        "title": "Taş Seramik Sır Benekleri ve Ham Keten Dokuma",
+        "beforeImage": "/images/affinity-studio/ba/up-ceramic-before.webp",
+        "afterImage": "/images/affinity-studio/ba/up-ceramic-after.webp",
+        "caption": "JPEG sıkıştırma gürültüsünü temizler ve yüksek çözünürlüklü mağaza yakınlaştırması için ince seramik benekleriyle keten ipliklerini geri getirir."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Bu Aracı Kimler Kullanıyor",
+    "title": "Affinity Studio 4K Fotoğraf Kalitesi Arttırma Aracını Kimler Kullanıyor",
+    "subtitle": "Eline küçük, sıkıştırılmış veya fazla kırpılmış dosyalar geçen ve kısıtlı sürede yüksek çözünürlüklü keskin görsel yayınlaması gereken ekipler için yapıldı.",
+    "personas": [
+      {
+        "badge": "E-Ticaret",
+        "title": "E-Ticaret ve Pazaryeri Yöneticileri",
+        "description": "Küçük tedarikçi görsellerini Trendyol, Amazon ve Shopify yakınlaştırma standartlarını geçen 2000 px+ net ürün fotoğraflarına dönüştüren katalog ekipleri.",
+        "outcome": "Eski kataloglardaki bulanık zoom redlerini ortadan kaldırır"
+      },
+      {
+        "badge": "Baskı ve Yayıncılık",
+        "title": "Baskı Tasarımcıları ve Editoryal Stüdyolar",
+        "description": "Dar kırpılmış editoryal fotoğraflardan veya 1K konsept üretimlerden dergi sayfaları, afişler ve ambalaj maketleri hazırlayan mizanpaj uzmanları.",
+        "outcome": "Beyaz keskinleştirme haleleri olmadan baskıya hazır mikro kontrast"
+      },
+      {
+        "badge": "Yapay Zeka Akışları",
+        "title": "Yapay Zeka Sanat Yönetmenleri ve Tasarımcılar",
+        "description": "1K yapay zeka ürün sahnelerini ve kapak tasarımlarını yazı ve yüzey dokusunu koruyarak 4K web banner'larına büyüten kreatifler.",
+        "outcome": "Hızlı 1K taslakları keskin geniş ekran Retina kapaklara dönüştürür"
+      },
+      {
+        "badge": "Arşiv ve Restorasyon",
+        "title": "Fotoğrafçılar ve Aile Arşivcileri",
+        "description": "Uzak telefoto kırpmalarını kurtaran fotoğrafçılar ile mesajlaşma uygulamalarında kalitesi düşmüş veya taranmış eski aile fotoğraflarını çerçeve öncesi netleştirenler.",
+        "outcome": "Doğal greni koruyarak okunaklı kenar netliğini geri kazandırır"
+      }
+    ]
+  },
+  "steps": {
+    "title": "Üç adımda fotoğraf kalitesi ve çözünürlüğü nasıl arttırılır",
+    "items": [
+      {
+        "number": "01",
+        "title": "Küçük, kırpılmış veya bulanık fotoğrafınızı yükleyin",
+        "description": "JPG, PNG veya WebP dosyanızı yukarıdaki netleştirme alanına bırakın. Özellikle Retina ekranlara gidecek 400 px–1200 px görsellerde mükemmel çalışır."
+      },
+      {
+        "number": "02",
+        "title": "Süper çözünürlük detay kurtarmayı çalıştırın",
+        "description": "Motor önce JPEG blok gürültüsünü bastırır; ardından kumaş, lens, metal aksam ve yüz hatlarında keskin mikro kontrastı yeniden kurar."
+      },
+      {
+        "number": "03",
+        "title": "1:1 kenar netliğini inceleyin ve indirin",
+        "description": "İnce ayrıntılardaki keskinliği kontrol edin; mağaza vitrinleri, web banner'ları veya çerçeveli baskılar için yüksek çözünürlüklü dosyayı indirin."
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Neden Affinity Studio",
+    "title": "4K Fotoğraf Kalitesi Arttırma İçin Neden Affinity Studio",
+    "intro": "Standart bikübik büyütme yalnızca bulanık pikselleri esnetirken agresif keskinleştirme uygulamaları plastik cilt ve sert haleler yaratır. Affinity Studio gerçekçi fotoğraf dokusunu geri kazandırır.",
+    "items": [
+      {
+        "title": "Büyütmeden önce JPEG sıkıştırmasını temizler",
+        "description": "Mesajlaşma uygulamalarından gelen blok izlerini önce siler, böylece sıkıştırma bozulmaları asla 4K çıktınıza taşınmaz."
+      },
+      {
+        "title": "Ölçülü ve gerçekçi cilt ile kumaş dokusu",
+        "description": "Aşırı yumuşatma yapmak yerine doğal cilt gözeneklerini, balıksırtı yün dokusunu ve seramik beneklerini aynen korur."
+      },
+      {
+        "title": "Her tarayıcıda 2× ile 4× arası büyütme",
+        "description": "Güçlü yerel ekran kartı veya masaüstü yazılım kurulumu olmadan dizüstü bilgisayar ya da tabletten bulut GPU netleştirme çalıştırın."
+      },
+      {
+        "title": "Dekupe ve rötuşla sorunsuz uyum",
+        "description": "Düşük çözünürlüklü ürün fotoğrafını önce 4K netleştirin, ardından aynı stüdyo içinde doğrudan Arka Plan Kaldırma veya Fotoğraf İyileştirmeye geçin."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Yapay zeka süper çözünürlük ve standart bikübik büyütme",
+    "leftTitle": "AffinityStudio 4K Netleştirici AI",
+    "leftPoints": [
+      "Keskin kenarları oluşturmadan önce JPEG sıkıştırma bloklarını temizler",
+      "Doğal kumaş örgüsünü, saç tellerini ve metal parıltılarını korur",
+      "Anlık önizlemeyle doğrudan tarayıcınızda çalışır",
+      "Fotoğraflar ve tasarım render'ları için 2×–4× kalite artışı sağlar"
+    ],
+    "rightTitle": "Standart Bikübik Büyütme",
+    "rightPoints": [
+      "Mevcut bulanıklığı esnetir ve sıkıştırma bozulmalarını büyütür",
+      "Merdivenleşmiş çapraz çizgiler ve bulanık yazı kenarları bırakır",
+      "Beyaz hale oluşturan zahmetli çok aşamalı keskinleştirme maskesi ister",
+      "Yalnızca %15'in altındaki küçük boyut ayarlamaları için uygundur"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Kullanıcı Yorumları",
+    "title": "Üreticiler 4K Fotoğraf Netleştiricimiz Hakkında Ne Diyor",
+    "subtitle": "Gerçek katalog ve prodüksiyon görsellerini 4K'ya yükselten mağaza yöneticileri, saat perakendecileri ve sanat yönetmenlerinin yorumları.",
+    "items": [
+      {
+        "quote": "Saat tedarikçimiz yalnızca 600 px katalog küçük görselleri gönderdi. Affinity Studio kadran rakamlarını ve fırçalanmış çerçeve dokusunu masaüstü zoom aracımız için tertemiz geri getirdi.",
+        "author": "Oliver Grant",
+        "role": "Dijital Merchandising Lideri",
+        "workflow": "Lüks Saat Kataloğu 4K"
+      },
+      {
+        "quote": "Çoğu yapay zeka büyütücü triko kumaşı ve cildi parlak CGI gibi yapar. Burada balıksırtı yün palto ve göz parıltıları gerçekten fotoğraf gibi kaldı.",
+        "author": "Nadia Al-Mansoor",
+        "role": "Editoryal Rötuş Uzmanı",
+        "workflow": "Yakın Portre Kırpma Kurtarma"
+      },
+      {
+        "quote": "Her hafta 1K stüdyo konseptlerini keskin 4K açılış sayfası banner'larına yükseltiyorum. Sıfır ekran kartı fan sesi ve her seferinde tertemiz PNG çıktısı.",
+        "author": "Kenji Takahashi",
+        "role": "Bağımsız Ürün Tasarımcısı",
+        "workflow": "Retina Web Kapak Banner'ları"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Aşırı hareket bulanıklığı olan kareleri zorlamayın",
+    "body": "4K fotoğraf kalitesi arttırma; küçük ama net çekimler ve JPEG sıkıştırılmış karelerde en yüksek verimi verir. Fotoğraf ağır kamera sarsıntısı veya tamamen odak dışı yüzler içeriyorsa netleştirmeyi Yapay Zeka Fotoğraf İyileştirme aracında hafif bir komutla destekleyin."
+  },
+  "limits": {
+    "title": "Akılda tutulması gereken dürüst sınırlar",
+    "points": [
+      "Süper çözünürlük tamamen okunamaz mikroskobik yazıları (örneğin uzaktaki araç plakaları veya 4 px tabelalar) doğru biçimde icat edemez.",
+      "Çıktı dosyaları dijital yayın ve RGB baskı akışları için standart sRGB PNG/WebP olarak teslim edilir."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Affinity Studio fotoğrafımı ne kadar büyütebilir?",
+      "answer": "Başlangıç çözünürlüğünüze bağlı olarak fotoğraflarınızı 2× ile 4× arasında temiz biçimde büyüterek yüksek çözünürlüklü 4K ekran boyutlarına taşıyabilirsiniz."
+    },
+    {
+      "question": "Yapay zeka netleştirme cildi aşırı pürüzsüz veya yapay gösterir mi?",
+      "answer": "İyileştirme hattımız yoğun güzellik yumuşatması yerine sıkıştırma temizliği ve kenar netliğine odaklanır; böylece doğal gren ve cilt dokusu bozulmaz."
+    },
+    {
+      "question": "Önce arka planı mı silmeliyim yoksa önce fotoğraf kalitesini mi arttırmalıyım?",
+      "answer": "Çok küçük görsellerde (< 600 px) önce 4K netleştirme yapın; böylece arka plan kaldırma aracı çok daha keskin nesne sınırlarıyla dekupe çıkarabilir."
+    },
+    {
+      "question": "Eski taranmış aile fotoğraflarını netleştirebilir miyim?",
+      "answer": "Evet. Fotoğrafı mümkün olan en yüksek optik DPI değerinde tarayın; ardından yumuşak greni ve bulanıklığı gidermek için 4K netleştiriciyi veya Fotoğraf İyileştirme aracını çalıştırın."
+    }
+  ]
+}

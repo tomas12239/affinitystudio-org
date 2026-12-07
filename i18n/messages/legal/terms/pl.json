@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Regulamin — AffinityStudio Edytor Zdjęć AI",
+    "description": "Przeczytaj Regulamin AffinityStudio obejmujący informację o niezależności serwisu, prawa do przesyłanych zdjęć, zasady dopuszczalnego użytku, kredyty i odpowiedzialność."
+  },
+  "h1": "Regulamin",
+  "intro": "Korzystając z serwisu AffinityStudio (https://www.affinitystudio.org), akceptujesz niniejszy Regulamin. Zapoznaj się uważnie z informacją o niezależności usługi, zasadami dotyczącymi treści oraz warunkami rozliczeń.",
+  "glance": [
+    {
+      "label": "Niezależna pracownia",
+      "value": "AffinityStudio jest niezależnym serwisem i nie jest powiązane z Serif (Europe) Ltd. ani Canva Pty Ltd."
+    },
+    {
+      "label": "Własność treści",
+      "value": "Zachowujesz pełną własność przesyłanych oryginałów oraz wyedytowanych zdjęć."
+    },
+    {
+      "label": "Dozwolony użytek",
+      "value": "Zakaz nielegalnych treści, naruszania wizerunku bez zgody oraz usuwania cudzych znaków wodnych."
+    },
+    {
+      "label": "Wsparcie rozliczeń",
+      "value": "Subskrypcję anulujesz w każdej chwili; pomoc pod adresem support@affinitystudio.org."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Informacja o niezależności usługi",
+      "paragraphs": [
+        "AffinityStudio (affinitystudio.org) to niezależnie prowadzona platforma internetowa do edycji zdjęć AI. AffinityStudio nie jest powiązane, wspierane, sponsorowane ani oficjalnie połączone z Serif (Europe) Ltd. ani Canva Pty Ltd. i nie dostarcza ani nie dystrybuuje desktopowych produktów oprogramowania Affinity."
+      ]
+    },
+    {
+      "heading": "2. Wymagania wiekowe i odpowiedzialność za konto",
+      "paragraphs": [
+        "Aby korzystać z AffinityStudio, musisz mieć ukończone co najmniej 13 lat (lub minimalny wiek zgody cyfrowej obowiązujący w Twoim kraju). Odpowiadasz za bezpieczeństwo dostępu do konta Google powiązanego z Twoją sesją oraz za wszystkie zlecenia edycji i zużycie kredytów zlecone z tego konta."
+      ]
+    },
+    {
+      "heading": "3. Własność przesyłanych plików i wyników",
+      "paragraphs": [
+        "Zachowujesz wszystkie prawa własności intelektualnej, które przysługują Ci do przesyłanych fotografii. Pod warunkiem przestrzegania niniejszego Regulaminu oraz obowiązujących przepisów prawa AffinityStudio przenosi na Ciebie wszelkie prawa, jakie mogą nam przysługiwać do wyedytowanych wyników powstałych z Twoich promptów i plików, w tym prawo do użytku komercyjnego w planach płatnych i narzędziach lokalnych.",
+        "Udzielasz AffinityStudio ograniczonej, tymczasowej licencji technicznej wyłącznie w zakresie przechowywania, przetwarzania i przesyłania wgranych zdjęć oraz promptów w celu realizacji Twoich zleceń edycji i zapewnienia bezpieczeństwa konta."
+      ]
+    },
+    {
+      "heading": "4. Działania zabronione i zasady bezpieczeństwa",
+      "paragraphs": [
+        "Zobowiązujesz się nie przesyłać ani nie generować treści nielegalnych, materiałów intymnych bez zgody zainteresowanych, materiałów wykorzystujących nieletnich, oszukańczych podszyć mających na celu wyłudzenie, złośliwego oprogramowania ani obrazów naruszających prawa autorskie lub znaki towarowe osób trzecich.",
+        "Zobowiązujesz się również nie usuwać znaków wodnych z nielicencjonowanych zdjęć stockowych, nie omijać limitów zapytań API ani nie tworzyć masowo kont w celu nadużywania startowych kredytów."
+      ]
+    },
+    {
+      "heading": "5. Kredyty, subskrypcje i dostępność usługi",
+      "paragraphs": [
+        "Narzędzia AI w chmurze pobierają kredyty według stawki wyświetlanej w interfejsie pracowni. Nieudane zadania serwerowe nie obciążają salda lub podlegają zwrotowi po weryfikacji. Choć dbamy o wysoką dostępność, modele wnioskowania AI oraz infrastruktura zewnętrzna mogą sporadycznie doświadczać przerw lub opóźnień, a usługa świadczona jest w stanie „tak jak jest” i „w miarę dostępności”."
+      ]
+    },
+    {
+      "heading": "6. Ograniczenie odpowiedzialności i kontakt",
+      "paragraphs": [
+        "W najszerszym zakresie dopuszczonym przez prawo łączna odpowiedzialność AffinityStudio wynikająca z korzystania z serwisu lub z nim związana nie przekroczy łącznej kwoty opłat wniesionych przez Ciebie na rzecz AffinityStudio w ciągu dwunastu (12) miesięcy poprzedzających zgłoszenie roszczenia. Pytania dotyczące Regulaminu kieruj na adres support@affinitystudio.org."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Política de Cookies — Controles de Privacidade AffinityStudio",
+    "description": "Entenda os cookies essenciais de autenticação, preferências e análise opcional usados pelo AffinityStudio e saiba como gerenciar seu consentimento."
+  },
+  "h1": "Política de Cookies",
+  "intro": "Esta Política de Cookies explica como o AffinityStudio (https://www.affinitystudio.org) utiliza cookies e armazenamento local do navegador para proteger sessões de login, lembrar preferências do estúdio e respeitar escolhas regionais de consentimento.",
+  "glance": [
+    {
+      "label": "Cookies essenciais",
+      "value": "Necessários para login Google OAuth, proteção CSRF e checkout seguro."
+    },
+    {
+      "label": "Preferências do estúdio",
+      "value": "Lembra seu modo de edição, escolha de consentimento e rascunhos em andamento."
+    },
+    {
+      "label": "Análise opcional",
+      "value": "Desativada para visitantes do EEE/Reino Unido até consentimento explícito."
+    },
+    {
+      "label": "Seu controle",
+      "value": "Altere preferências quando quiser em /cookie-settings/ ou nas configurações do navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Cookies estritamente necessários",
+      "paragraphs": [
+        "Cookies essenciais garantem funções centrais de segurança e conta — incluindo tokens criptografados de sessão NextAuth, cookies de verificação CSRF, continuidade do checkout e prevenção contra abuso em testes gratuitos. Como o editor não consegue autenticar sessões nem barrar ataques CSRF sem eles, cookies estritamente necessários permanecem ativos quando você faz login ou usa recursos pagos."
+      ]
+    },
+    {
+      "heading": "2. Armazenamento de preferências do ambiente",
+      "paragraphs": [
+        "Utilizamos cookies leves e registros em localStorage para lembrar sua escolha de consentimento de cookies, preservar rascunhos de prompts durante redirecionamentos de login e manter a interface consistente ao recarregar a página."
+      ]
+    },
+    {
+      "heading": "3. Cookies opcionais de análise",
+      "paragraphs": [
+        "Quando configuradas e autorizadas, métricas agregadas nos ajudam a identificar ferramentas lentas ou fluxos com falha. Visitantes do Espaço Econômico Europeu e do Reino Unido nunca recebem scripts de análise opcional sem autorização explícita."
+      ]
+    },
+    {
+      "heading": "4. Como gerenciar suas preferências de cookies",
+      "paragraphs": [
+        "Você pode alterar ou revogar o consentimento de cookies opcionais a qualquer momento na página de Configurações de cookies (/cookie-settings/), ou limpar cookies direto pelos controles de privacidade do navegador. Para dúvidas sobre privacidade, escreva para support@affinitystudio.org."
+      ]
+    }
+  ]
+}

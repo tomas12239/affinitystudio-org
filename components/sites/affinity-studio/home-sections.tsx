@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { localizePath } from "@/i18n/locale";
 import {
   ArrowRight,
   Check,
@@ -102,6 +103,7 @@ const MODE_ACCENTS: Record<
 };
 
 export default function AffinityHomeSections() {
+  const locale = useLocale();
   const t = useTranslations("affinityHome");
 
   const modes = t.raw("modesSection.modes") as ModeItem[];
@@ -114,6 +116,9 @@ export default function AffinityHomeSections() {
   const comparisonRows = t.raw("workflowSection.comparisonRows") as string[][];
   const reviews = t.raw("reviewsSection.items") as ReviewItem[];
   const faqItems = t.raw("faqSection.items") as FaqItem[];
+  const starterFeatures = t.raw("pricingPreview.starter.features") as string[];
+  const proFeatures = t.raw("pricingPreview.pro.features") as string[];
+  const packsFeatures = t.raw("pricingPreview.packs.features") as string[];
 
   const [activeModeId, setActiveModeId] = useState(modes[0]?.id || "prompt");
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -204,11 +209,14 @@ export default function AffinityHomeSections() {
                   </ul>
                   <div className="mt-7">
                     <Link
-                      href={activeMode.ctaHref}
+                      href={localizePath(locale, activeMode.ctaHref)}
                       className="inline-flex items-center gap-2 rounded-xl bg-[#a7f175] px-5 py-3 text-sm font-bold text-[#0c100b] transition hover:bg-[#baf690]"
                     >
                       <span>{activeMode.ctaLabel}</span>
-                      <ArrowRight className="size-4" aria-hidden="true" />
+                      <ArrowRight
+                        className="size-4 rtl:rotate-180"
+                        aria-hidden="true"
+                      />
                     </Link>
                   </div>
                 </div>
@@ -279,11 +287,14 @@ export default function AffinityHomeSections() {
                     <span>{persona.outcome}</span>
                   </p>
                   <Link
-                    href={persona.href}
+                    href={localizePath(locale, persona.href)}
                     className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#a7f175] transition hover:text-[#cef9ad]"
                   >
                     <span>{persona.ctaLabel}</span>
-                    <ArrowRight className="size-3.5" aria-hidden="true" />
+                    <ArrowRight
+                      className="size-3.5 rtl:rotate-180"
+                      aria-hidden="true"
+                    />
                   </Link>
                 </div>
               </article>
@@ -345,7 +356,7 @@ export default function AffinityHomeSections() {
                     </p>
                     <div className="mt-5">
                       <Link
-                        href={card.href}
+                        href={localizePath(locale, card.href)}
                         className={`inline-flex items-center gap-1.5 text-sm font-bold transition ${
                           isCream
                             ? "text-[#121110] hover:underline"
@@ -353,7 +364,10 @@ export default function AffinityHomeSections() {
                         }`}
                       >
                         <span>{card.linkLabel}</span>
-                        <ArrowRight className="size-4" aria-hidden="true" />
+                        <ArrowRight
+                          className="size-4 rtl:rotate-180"
+                          aria-hidden="true"
+                        />
                       </Link>
                     </div>
                   </div>
@@ -439,7 +453,7 @@ export default function AffinityHomeSections() {
 
             {/* Desktop table */}
             <div className="mt-6 hidden overflow-x-auto md:block">
-              <table className="w-full border-collapse text-left text-sm">
+              <table className="w-full border-collapse text-start text-sm">
                 <thead>
                   <tr className="border-b border-white/15">
                     {comparisonCols.map((col, idx) => (
@@ -521,7 +535,7 @@ export default function AffinityHomeSections() {
                 <div>
                   <div
                     className="flex items-center gap-1 text-[#a7f175]"
-                    aria-label="5 out of 5 stars"
+                    aria-label={t("starsAria")}
                   >
                     {[0, 1, 2, 3, 4].map((starIdx) => (
                       <Star
@@ -560,17 +574,13 @@ export default function AffinityHomeSections() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#a7f175]">
-              <span>Transparent Studio Plans</span>
+              <span>{t("pricingPreview.eyebrow")}</span>
             </p>
             <h2 className="mt-3 font-serif text-3xl font-bold tracking-[-0.025em] text-white sm:text-5xl">
-              <span>Start free in Affinity Studio, scale credits when needed</span>
+              <span>{t("pricingPreview.title")}</span>
             </h2>
             <p className="mt-4 text-base leading-7 text-[#b3aea5]">
-              <span>
-                Run browser Pixel Lab locally with zero credit spend, or pick a
-                monthly subscription or non-expiring credit pack for cloud AI
-                retouching and 4K upscaling.
-              </span>
+              <span>{t("pricingPreview.subtitle")}</span>
             </p>
           </div>
 
@@ -578,141 +588,105 @@ export default function AffinityHomeSections() {
             <article className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#0b0a09] p-7">
               <div>
                 <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-xs font-bold text-[#e5e0d8]">
-                  Free Browser Darkroom
+                  {t("pricingPreview.starter.badge")}
                 </span>
                 <h3 className="mt-4 font-serif text-2xl font-bold text-white">
-                  <span>Starter Access</span>
+                  <span>{t("pricingPreview.starter.title")}</span>
                 </h3>
                 <p className="mt-2 font-serif text-4xl font-bold text-white">
-                  <span>$0</span>
-                  <span className="ml-1.5 font-sans text-sm font-normal text-[#9e9990]">
-                    / local tools
+                  <span translate="no">{t("pricingPreview.starter.price")}</span>
+                  <span className="ms-1.5 font-sans text-sm font-normal text-[#9e9990]">
+                    {t("pricingPreview.starter.unit")}
                   </span>
                 </p>
                 <ul className="mt-5 space-y-2.5 text-sm text-[#c8c3ba]">
-                  <li className="flex items-start gap-2">
-                    <Check
-                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
-                      aria-hidden="true"
-                    />
-                    <span>Unlimited client-side Pixel Lab grading &amp; PNG exports</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <Check
-                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
-                      aria-hidden="true"
-                    />
-                    <span>Starter account credits on Google sign-in</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <Check
-                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
-                      aria-hidden="true"
-                    />
-                    <span>Zero desktop installation required</span>
-                  </li>
+                  {starterFeatures.map((feat) => (
+                    <li key={feat} className="flex items-start gap-2">
+                      <Check
+                        className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
+                        aria-hidden="true"
+                      />
+                      <span>{feat}</span>
+                    </li>
+                  ))}
                 </ul>
               </div>
               <Link
-                href="/#studio"
+                href={localizePath(locale, "/#studio")}
                 className="mt-7 inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-sm font-bold text-white transition hover:bg-white/[0.12]"
               >
-                <span>Open Free Pixel Lab</span>
-                <ArrowRight className="size-4" aria-hidden="true" />
+                <span>{t("pricingPreview.starter.cta")}</span>
+                <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
               </Link>
             </article>
 
             <article className="flex flex-col justify-between rounded-3xl border border-[#a7f175]/45 bg-[#191f14] p-7 shadow-2xl">
               <div>
                 <span className="inline-block rounded-full bg-[#a7f175] px-3 py-1 text-xs font-bold text-[#0b0e09]">
-                  Most Popular · Save 50% Yearly
+                  {t("pricingPreview.pro.badge")}
                 </span>
                 <h3 className="mt-4 font-serif text-2xl font-bold text-white">
-                  <span>Pro Darkroom</span>
+                  <span>{t("pricingPreview.pro.title")}</span>
                 </h3>
                 <p className="mt-2 font-serif text-4xl font-bold text-[#a7f175]">
-                  <span>$9.95</span>
-                  <span className="ml-1.5 font-sans text-sm font-normal text-[#c9d6be]">
-                    / mo billed annually
+                  <span translate="no">{t("pricingPreview.pro.price")}</span>
+                  <span className="ms-1.5 font-sans text-sm font-normal text-[#c9d6be]">
+                    {t("pricingPreview.pro.unit")}
                   </span>
                 </p>
                 <ul className="mt-5 space-y-2.5 text-sm text-[#e3ebdc]">
-                  <li className="flex items-start gap-2">
-                    <Check
-                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
-                      aria-hidden="true"
-                    />
-                    <span>12,000 annual AI photo editor &amp; retouch credits</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <Check
-                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
-                      aria-hidden="true"
-                    />
-                    <span>Priority alpha cutouts, object erasure &amp; 4K upscale</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <Check
-                      className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
-                      aria-hidden="true"
-                    />
-                    <span>Watermark-free commercial exports · cancel anytime</span>
-                  </li>
+                  {proFeatures.map((feat) => (
+                    <li key={feat} className="flex items-start gap-2">
+                      <Check
+                        className="mt-0.5 size-4 shrink-0 text-[#a7f175]"
+                        aria-hidden="true"
+                      />
+                      <span>{feat}</span>
+                    </li>
+                  ))}
                 </ul>
               </div>
               <Link
-                href="/pricing/"
+                href={localizePath(locale, "/pricing/")}
                 className="mt-7 inline-flex items-center justify-center gap-2 rounded-xl bg-[#a7f175] px-4 py-3 text-sm font-bold text-[#0b0e09] transition hover:bg-[#baf690]"
               >
-                <span>Compare All Studio Plans</span>
-                <ArrowRight className="size-4" aria-hidden="true" />
+                <span>{t("pricingPreview.pro.cta")}</span>
+                <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
               </Link>
             </article>
 
             <article className="flex flex-col justify-between rounded-3xl border border-[#dfd8cb] bg-[#ece7de] p-7 text-[#121110]">
               <div>
                 <span className="inline-block rounded-full bg-[#121110]/10 px-3 py-1 text-xs font-bold text-[#121110]">
-                  Pay-As-You-Go Top-Ups
+                  {t("pricingPreview.packs.badge")}
                 </span>
                 <h3 className="mt-4 font-serif text-2xl font-bold text-[#121110]">
-                  <span>One-Time Credit Packs</span>
+                  <span>{t("pricingPreview.packs.title")}</span>
                 </h3>
                 <p className="mt-2 font-serif text-4xl font-bold text-[#121110]">
-                  <span>$4.99</span>
-                  <span className="ml-1.5 font-sans text-sm font-normal text-[#4c4842]">
-                    starter pack · no renewal
+                  <span translate="no">{t("pricingPreview.packs.price")}</span>
+                  <span className="ms-1.5 font-sans text-sm font-normal text-[#4c4842]">
+                    {t("pricingPreview.packs.unit")}
                   </span>
                 </p>
                 <ul className="mt-5 space-y-2.5 text-sm text-[#383530]">
-                  <li className="flex items-start gap-2">
-                    <Check
-                      className="mt-0.5 size-4 shrink-0 text-[#121110]"
-                      aria-hidden="true"
-                    />
-                    <span>Non-expiring credits from 150 to 5,000 per pack</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <Check
-                      className="mt-0.5 size-4 shrink-0 text-[#121110]"
-                      aria-hidden="true"
-                    />
-                    <span>Works across every Affinity Studio AI tool</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <Check
-                      className="mt-0.5 size-4 shrink-0 text-[#121110]"
-                      aria-hidden="true"
-                    />
-                    <span>Single secure checkout with zero recurring billing</span>
-                  </li>
+                  {packsFeatures.map((feat) => (
+                    <li key={feat} className="flex items-start gap-2">
+                      <Check
+                        className="mt-0.5 size-4 shrink-0 text-[#121110]"
+                        aria-hidden="true"
+                      />
+                      <span>{feat}</span>
+                    </li>
+                  ))}
                 </ul>
               </div>
               <Link
-                href="/pricing/"
+                href={localizePath(locale, "/pricing/")}
                 className="mt-7 inline-flex items-center justify-center gap-2 rounded-xl bg-[#121110] px-4 py-3 text-sm font-bold text-white transition hover:bg-[#2a2724]"
               >
-                <span>View Credit Packs</span>
-                <ArrowRight className="size-4" aria-hidden="true" />
+                <span>{t("pricingPreview.packs.cta")}</span>
+                <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
               </Link>
             </article>
           </div>
@@ -743,7 +717,7 @@ export default function AffinityHomeSections() {
                     type="button"
                     onClick={() => setOpenFaq(isOpen ? null : idx)}
                     aria-expanded={isOpen}
-                    className="flex w-full items-center justify-between gap-4 text-left"
+                    className="flex w-full items-center justify-between gap-4 text-start"
                   >
                     <h3 className="text-base font-bold text-white sm:text-lg">
                       <span>{item.question}</span>
@@ -756,7 +730,7 @@ export default function AffinityHomeSections() {
                     />
                   </button>
                   {isOpen && (
-                    <p className="mt-3 pr-8 text-sm leading-6 text-[#b3aea5] sm:text-base sm:leading-7">
+                    <p className="mt-3 pe-8 text-sm leading-6 text-[#b3aea5] sm:text-base sm:leading-7">
                       <span>{item.answer}</span>
                     </p>
                   )}

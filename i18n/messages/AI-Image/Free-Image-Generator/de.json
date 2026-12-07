@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "Kostenloser KI-Bildgenerator & Editor ohne Anmeldung",
+    "description": "Erstellen und bearbeiten Sie KI-Bilder kostenlos online – ohne Anmeldung und ohne Zahlung. Prompts testen, Formate wechseln und Ergebnisse direkt herunterladen.",
+    "keywords": "kostenloser KI Bildgenerator, KI Bilder erstellen kostenlos ohne Anmeldung, Text zu Bild KI online, KI Bildeditor gratis"
+  },
+  "nav": {
+    "title": "Kostenloser KI-Bildgenerator",
+    "short_title": "Gratis KI-Bild",
+    "standard_title": "KI-Bild"
+  },
+  "generator": {
+    "badge": "Gratis KI-Bild",
+    "hero_title": "Kostenloser KI-Bildgenerator & Editor ohne Anmeldung",
+    "description": "Erstellen Sie sofort kostenlose KI-Bilder – ohne Registrierung oder Zahlung.",
+    "panel_title": "Text zu Bild",
+    "panel_description": "Prompt-zu-Bild mit Ausweichmodellen.",
+    "model_label": "Modell",
+    "model_placeholder": "Modell auswählen",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "Prompt",
+    "prompt_placeholder": "Beschreiben Sie das Bild, das Sie erzeugen möchten...",
+    "aspect_ratio_label": "Seitenverhältnis",
+    "aspect_ratios": {
+      "1_1": "Quadratisch (1:1)",
+      "9_16": "Hochformat (9:16)",
+      "16_9": "Querformat (16:9)"
+    },
+    "fixed_ratio_note": "Dieses Modell verwendet ein festes Ausgabeformat.",
+    "generate_button": "Bild generieren",
+    "generating_button": "Wird generiert...",
+    "success": "Bild erfolgreich generiert!",
+    "result_title": "Ihr generiertes Bild",
+    "model_used": "Erstellt mit {model}",
+    "result_loading_title": "Bild wird erstellt...",
+    "result_loading": "Das kostenlose Modell benötigt bei hoher Auslastung ggf. einen kurzen Kaltstart oder eine Wartezeit.",
+    "hf": {
+      "guest_status": "Gast-GPU · 2 Min./Tag",
+      "guest_summary": "Verbinden Sie Hugging Face für mehr tägliche GPU-Zeit und höhere Priorität.",
+      "failure_connect_prompt": "Verbinden Sie Hugging Face, um mit Ihrem eigenen GPU-Kontingent weiterzuarbeiten.",
+      "connected_as": "HF verbunden · @{username}",
+      "connected_summary": "Ihr Hugging-Face-GPU-Kontingent und höhere Warteschlangen-Priorität sind aktiv.",
+      "connect_button": "HF verbinden",
+      "connected_button": "HF verbunden",
+      "connecting": "Verbinde...",
+      "disconnect": "Trennen",
+      "loading_connected": "Nutzt Ihr Hugging-Face-GPU-Kontingent",
+      "loading_guest": "Nutzt den Gast-GPU-Zugang von Hugging Face",
+      "connected_success": "Hugging Face erfolgreich verbunden.",
+      "disconnected_success": "Verbindung zu Hugging Face getrennt.",
+      "connection_failed": "Verbindung zu Hugging Face fehlgeschlagen. Bitte erneut versuchen.",
+      "popup_blocked": "Bitte Pop-ups erlauben, um Ihr Hugging-Face-Konto zu verbinden.",
+      "not_configured": "Die Hugging-Face-Verbindung ist noch nicht eingerichtet."
+    },
+    "download": "Herunterladen",
+    "new_image": "Neues Bild",
+    "errors": {
+      "prompt_required": "Bitte geben Sie einen Prompt ein.",
+      "prompt_too_long": "Bitte kürzen Sie Ihren Prompt.",
+      "generation_failed": "Generierung fehlgeschlagen. Modell wechseln und erneut versuchen.",
+      "quota": "Kostenlose Kapazität aufgebraucht. Bitte später erneut versuchen.",
+      "busy": "Modelle sind ausgelastet. Modell wechseln oder später versuchen.",
+      "nsfw": "Bitte Prompt überarbeiten und erneut versuchen.",
+      "timeout": "Modell startet gerade. Kurz warten oder anderes Modell wählen.",
+      "network": "Verbindung unterbrochen. Netzwerk prüfen und erneut versuchen.",
+      "model_unavailable": "Dieses Modell wurde geändert. Bitte anderes Modell wählen.",
+      "image_parse": "Bild konnte nicht gelesen werden. Neu hochladen oder Modell wechseln.",
+      "download_failed": "Download fehlgeschlagen. Bitte erneut versuchen.",
+      "image_required": "Bitte laden Sie ein Bild zum Bearbeiten hoch.",
+      "image_type": "Bitte PNG, JPG oder WebP verwenden.",
+      "image_too_large": "Das Bild darf maximal 8 MB groß sein.",
+      "hf_connection_expired": "Ihre Hugging-Face-Verbindung ist abgelaufen. Bitte neu verbinden.",
+      "hf_quota_exhausted": "Ihr Hugging-Face-GPU-Kontingent ist vorerst aufgebraucht. Warten Sie auf den Reset oder nutzen Sie den Gastzugang.",
+      "daily_limit_exceeded": "Die 10 kostenlosen Generierungen für heute sind verbraucht. Für mehr Volumen upgraden."
+    },
+    "tabs": {
+      "text_to_image": "Text zu Bild",
+      "ai_image_editor": "KI-Bildeditor"
+    },
+    "editor_panel_description": "Laden Sie ein Bild hoch und beschreiben Sie der KI die gewünschte Änderung.",
+    "editor_image_label": "Referenzbild",
+    "editor_image_upload_text": "Klicken, um ein Bild zum Bearbeiten hochzuladen",
+    "editor_prompt_placeholder": "Beschreiben Sie gewünschte Bearbeitung, Stil oder Änderung...",
+    "editor_hint": "Nutzen Sie den Editor-Tab für schnelle Prompt-Anpassungen und Stiltests ohne Anmeldung.",
+    "editor_button": "Bild generieren",
+    "image_formats": "PNG, JPG oder WEBP, bis zu 8 MB"
+  },
+  "how_it_works": {
+    "title": "So nutzen Sie den kostenlosen KI-Bildgenerator",
+    "description": "Prompt schreiben, Format wählen und in Sekunden ein KI-Bild erzeugen.",
+    "steps": {
+      "prompt": {
+        "title": "Prompt formulieren",
+        "description": "Beschreiben Sie der KI Motiv, Stil, Lichtstimmung und wichtige Details."
+      },
+      "generate": {
+        "title": "Format wählen & generieren",
+        "description": "Wählen Sie Quadrat, Hoch- oder Querformat und starten Sie das kostenlose Modell."
+      },
+      "download": {
+        "title": "Ergebnis herunterladen",
+        "description": "Prüfen Sie das Ergebnis, speichern Sie Ihr Bild oder variieren Sie den Prompt."
+      }
+    }
+  },
+  "features": {
+    "title": "Warum diesen kostenlosen KI-Bildgenerator nutzen",
+    "description": "KI-Bilder aus Text in Sekunden erstellen – ohne Anmeldung und ohne Zahlung.",
+    "features": {
+      "no_account": {
+        "title": "Keine Anmeldung nötig",
+        "description": "Sofort loslegen – ohne E-Mail, ohne Passwort und ohne Zahlungsdaten."
+      },
+      "multi_model": {
+        "title": "Automatischer Modellwechsel",
+        "description": "Ist eine kostenlose Route ausgelastet, wechselt der Generator automatisch auf ein verfügbares Ausweichmodell."
+      },
+      "fast_previews": {
+        "title": "Schnelle Bildentwürfe",
+        "description": "Testen Sie rasch verschiedene Motive, Stile und Farbwelten, bis das Ergebnis sitzt."
+      },
+      "aspect_ratios": {
+        "title": "Praxisnahe Formate",
+        "description": "Erzeugen Sie quadratische, vertikale oder horizontale Bilder passend zum Einsatzort."
+      }
+    }
+  },
+  "cta": {
+    "title": "Bereit für einen noch stabileren Kreativ-Arbeitsplatz?",
+    "description": "Für gespeicherten Verlauf, Premium-Modelle und einen konsistenten Fotoworkflow öffnen Sie AffinityStudio.",
+    "button": "AffinityStudio öffnen"
+  },
+  "faq": {
+    "title": "Häufige Fragen zum kostenlosen KI-Bildgenerator",
+    "description": "Kurze Antworten zur Nutzung des kostenlosen KI-Bildgenerators ohne Anmeldung.",
+    "cta_title": "Bereit für Ihr erstes Bild?",
+    "cta_description": "Prompt eingeben, Format wählen und kostenlos ein Bild erstellen.",
+    "cta_button": "Bild generieren",
+    "questions": [
+      {
+        "question": "Ist dieser KI-Bildgenerator wirklich kostenlos?",
+        "answer": "Ja – komplett kostenlos. Seite öffnen, Prompt eingeben und direkt ohne Anmeldung loslegen."
+      },
+      {
+        "question": "Brauche ich ein Benutzerkonto?",
+        "answer": "Nein. Geben Sie einfach Ihren Prompt ein und starten Sie ohne E-Mail oder Registrierung."
+      },
+      {
+        "question": "Kann ich ein vorhandenes Bild bearbeiten?",
+        "answer": "Ja. Wechseln Sie zum Tab „KI-Bildeditor“, laden Sie eine PNG-, JPG- oder WEBP-Datei hoch und beschreiben Sie die gewünschte Änderung."
+      },
+      {
+        "question": "Warum ist meine Bildgenerierung fehlgeschlagen?",
+        "answer": "Kostenlose Modelle können zu Stoßzeiten ausgelastet sein oder Prompts können von Sicherheitsfiltern blockiert werden – wechseln Sie das Modell oder formulieren Sie den Prompt leicht um."
+      },
+      {
+        "question": "Was sollte ich in den Prompt schreiben?",
+        "answer": "Beschreiben Sie Motiv, Stil, Lichtführung, Farben und konkrete Details, um das präziseste Ergebnis zu erzielen."
+      }
+    ]
+  }
+}

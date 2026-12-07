@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "title": "Ücretsiz Yapay Zeka Görsel Oluşturucu ve Foto Düzenleyici — Kayıtsız, Sınırsız",
+    "description": "Online ücretsiz yapay zeka görsel oluşturun ve fotoğraf düzenleyin. Kayıt yok, giriş yok, ödeme yok. Komutları deneyin, boyut değiştirin ve beğendiklerinizi indirin.",
+    "keywords": "ücretsiz yapay zeka görsel oluşturucu, kayıtsız yapay zeka fotoğraf düzenleme, ücretsiz metinden görsele, online yapay zeka resim yapma"
+  },
+  "nav": {
+    "title": "Ücretsiz Yapay Zeka Görsel Oluşturucu",
+    "short_title": "Ücretsiz AI Görsel",
+    "standard_title": "AI Görsel"
+  },
+  "generator": {
+    "badge": "Ücretsiz AI Görsel",
+    "hero_title": "Ücretsiz Yapay Zeka Görsel Oluşturucu ve Foto Düzenleyici — Kayıtsız",
+    "description": "Kayıt olmadan ve ödeme yapmadan anında ücretsiz yapay zeka görselleri üretin.",
+    "panel_title": "Metinden Görsele",
+    "panel_description": "Yedek modellerle kesintisiz metinden görsele üretim.",
+    "model_label": "Model",
+    "model_placeholder": "Bir model seçin",
+    "models": {
+      "zimage": "Z-Image Turbo",
+      "wan2": "Wan 2.2 14B",
+      "qwen": "Qwen Image Fast",
+      "qwen_official": "Qwen Image",
+      "animagine_xl_4": "Animagine XL 4.0",
+      "krea_2_turbo": "Krea 2 Turbo",
+      "flux_klein_9b_kv": "FLUX Klein 9B KV",
+      "ideogram_4": "Ideogram 4",
+      "flux2_klein_9b": "Flux 2 Klein 9B",
+      "flux2_klein_4b": "Flux 2 Klein 4B",
+      "ernie": "ERNIE Image Turbo"
+    },
+    "prompt_label": "Komut (Prompt)",
+    "prompt_placeholder": "Oluşturmak istediğiniz görseli tarif edin...",
+    "aspect_ratio_label": "En boy oranı",
+    "aspect_ratios": {
+      "1_1": "Kare (1:1)",
+      "9_16": "Dikey (9:16)",
+      "16_9": "Yatay (16:9)"
+    },
+    "fixed_ratio_note": "Bu model kendi sabit çıktı boyutunu kullanır.",
+    "generate_button": "Görsel Oluştur",
+    "generating_button": "Oluşturuluyor...",
+    "success": "Görsel başarıyla oluşturuldu!",
+    "result_title": "Oluşturulan Görseliniz",
+    "model_used": "{model} ile oluşturuldu",
+    "result_loading_title": "Görsel oluşturuluyor...",
+    "result_loading": "Ücretsiz model yoğun saatlerde kısa bir başlangıç veya sıra bekleme süresine ihtiyaç duyabilir.",
+    "hf": {
+      "guest_status": "Misafir GPU · günde 2 dk",
+      "guest_summary": "Daha fazla günlük GPU süresi ve yüksek sıra önceliği için Hugging Face hesabınızı bağlayın.",
+      "failure_connect_prompt": "Kendi GPU kotanızla üretime devam etmek için Hugging Face hesabınızı bağlayın.",
+      "connected_as": "HF bağlı · @{username}",
+      "connected_summary": "Hugging Face GPU kotanız ve sıra önceliğiniz etkin.",
+      "connect_button": "HF Bağla",
+      "connected_button": "HF Bağlı",
+      "connecting": "Bağlanıyor...",
+      "disconnect": "Bağlantıyı kes",
+      "loading_connected": "Kendi Hugging Face GPU kotanız kullanılıyor",
+      "loading_guest": "Misafir Hugging Face GPU erişimi kullanılıyor",
+      "connected_success": "Hugging Face başarıyla bağlandı.",
+      "disconnected_success": "Hugging Face bağlantısı kesildi.",
+      "connection_failed": "Hugging Face bağlanamadı. Lütfen tekrar deneyin.",
+      "popup_blocked": "Hugging Face hesabınızı bağlamak için açılır pencerelere izin verin.",
+      "not_configured": "Hugging Face bağlantısı henüz yapılandırılmadı."
+    },
+    "download": "İndir",
+    "new_image": "Yeni Görsel",
+    "errors": {
+      "prompt_required": "Bir komut girin.",
+      "prompt_too_long": "Komutunuzu kısaltın.",
+      "generation_failed": "Oluşturulamadı. Model değiştirip tekrar deneyin.",
+      "quota": "Ücretsiz kapasite doldu. Daha sonra tekrar deneyin.",
+      "busy": "Modeller şu an yoğun. Farklı model seçin veya biraz sonra deneyin.",
+      "nsfw": "Komutunuzu düzenleyip tekrar deneyin.",
+      "timeout": "Model başlatılıyor. Kısa süre sonra tekrar deneyin veya model değiştirin.",
+      "network": "Bağlantı koptu. İnternetinizi kontrol edip tekrar deneyin.",
+      "model_unavailable": "Bu model geçici olarak değişti. Başka bir model seçin.",
+      "image_parse": "Görsel okunamadı. Yeniden yükleyin veya model değiştirin.",
+      "download_failed": "İndirme başarısız oldu. Tekrar deneyin.",
+      "image_required": "Düzenlemek için bir görsel yükleyin.",
+      "image_type": "PNG, JPG veya WebP formatı kullanın.",
+      "image_too_large": "Görsel 8 MB'tan küçük olmalıdır.",
+      "hf_connection_expired": "Hugging Face bağlantınızın süresi doldu. HF hesabını yeniden bağlayıp deneyin.",
+      "hf_quota_exhausted": "Hugging Face GPU kotanız şimdilik doldu. Sıfırlanmasını bekleyin veya misafir erişimiyle devam edin.",
+      "daily_limit_exceeded": "Bugünkü 10 ücretsiz üretim hakkınız doldu. Devam etmek için planınızı yükseltin."
+    },
+    "tabs": {
+      "text_to_image": "Metinden Görsele",
+      "ai_image_editor": "Yapay Zeka Foto Düzenleyici"
+    },
+    "editor_panel_description": "Bir fotoğraf yükleyin ve yapay zekaya neyi değiştireceğini yazın.",
+    "editor_image_label": "Referans görsel",
+    "editor_image_upload_text": "Düzenlenecek fotoğrafı yüklemek için tıklayın",
+    "editor_prompt_placeholder": "İstediğiniz düzenlemeyi, stili veya değişikliği anlatın...",
+    "editor_hint": "Giriş yapmadan hızlı komut rötuşları, stil denemeleri ve küçük değişiklikler için düzenleyici sekmesini kullanın.",
+    "editor_button": "Görsel Oluştur",
+    "image_formats": "PNG, JPG veya WEBP, en fazla 8 MB"
+  },
+  "how_it_works": {
+    "title": "Ücretsiz Yapay Zeka Görsel Oluşturucu Nasıl Kullanılır",
+    "description": "Bir komut yazın, boyut seçin ve saniyeler içinde yapay zeka görseli oluşturun.",
+    "steps": {
+      "prompt": {
+        "title": "Komutunuzu yazın",
+        "description": "Yapay zekaya ne görmek istediğinizi anlatın. Konuyu, stili, atmosferi ve önemli ayrıntıları ekleyin."
+      },
+      "generate": {
+        "title": "Boyutu seçip oluşturun",
+        "description": "Kare, dikey veya yatay oranı belirleyin. Oluştur düğmesine basın, ücretsiz model görselinizi hazırlasın."
+      },
+      "download": {
+        "title": "Sonucu indirin",
+        "description": "Görseli inceleyip cihazınıza indirin ya da yeni bir versiyon denemek için komutu değiştirin."
+      }
+    }
+  },
+  "features": {
+    "title": "Neden Bu Ücretsiz Yapay Zeka Görsel Oluşturucuyu Kullanmalısınız",
+    "description": "Metinden saniyeler içinde yapay zeka görselleri üretin — giriş yok, ödeme yok, sınır yok.",
+    "features": {
+      "no_account": {
+        "title": "Giriş Yapmak Gerekmez",
+        "description": "Hemen üretmeye başlayın. E-posta, şifre veya ödeme bilgisi istemiyoruz."
+      },
+      "multi_model": {
+        "title": "Kesintisiz Yedek Modeller",
+        "description": "Ücretsiz bir hat yoğun olduğunda sistem otomatik olarak başka bir modele geçer ve üretiminiz aksamaz."
+      },
+      "fast_previews": {
+        "title": "Hızlı Görsel Denemeleri",
+        "description": "Farklı konular, stiller ve renk paletlerini hızla test edin; hayalinizdeki sonuca ulaşana dek deneyin."
+      },
+      "aspect_ratios": {
+        "title": "Kullanışlı En Boy Oranları",
+        "description": "Yayınlayacağınız platforma göre kare, dikey veya yatay formatta görseller oluşturun."
+      }
+    }
+  },
+  "cta": {
+    "title": "Daha Kararlı Bir Yaratıcı Çalışma Alanı mı İstiyorsunuz?",
+    "description": "Kayıtlı geçmiş, premium yapay zeka modelleri ve tutarlı fotoğraf düzenleme akışı için AffinityStudio'yu keşfedin.",
+    "button": "AffinityStudio'yu Aç"
+  },
+  "faq": {
+    "title": "Ücretsiz Yapay Zeka Görsel Oluşturucu — SSS",
+    "description": "Giriş yapmadan ücretsiz yapay zeka görsel oluşturma ve düzenleme hakkında hızlı yanıtlar.",
+    "cta_title": "İlk Görselinizi Oluşturmaya Hazır mısınız?",
+    "cta_description": "Bir komut yazın, boyut seçin ve tamamen ücretsiz bir yapay zeka görseli üretin.",
+    "cta_button": "Görsel Oluştur",
+    "questions": [
+      {
+        "question": "Bu yapay zeka görsel oluşturucu gerçekten ücretsiz mi?",
+        "answer": "Evet — tamamen ücretsiz. Sayfayı açın, komutunuzu yazın ve hemen oluşturun. Giriş gerekmez ve sabit günlük engel yoktur."
+      },
+      {
+        "question": "Hesap açmam gerekiyor mu?",
+        "answer": "Hiç gerek yok. Sadece komutu girip üretmeye başlayabilirsiniz — e-posta, şifre veya üyelik gerekmez."
+      },
+      {
+        "question": "Mevcut bir fotoğrafımı düzenleyebilir miyim?",
+        "answer": "Elbette. Yapay Zeka Foto Düzenleyici sekmesine geçin, bir PNG, JPG veya WEBP görsel yükleyin ve ne değiştirmek istediğinizi yazın."
+      },
+      {
+        "question": "Görselim neden oluşturulamadı?",
+        "answer": "Yoğun saatlerde ücretsiz modeller meşgul olabilir. Ayrıca komutunuz güvenlik filtresine takılmış olabilir — ifadeyi değiştirip tekrar deneyin."
+      },
+      {
+        "question": "Komut kutusuna ne yazmalıyım?",
+        "answer": "Aklınızdaki sahneyi net biçimde tarif edin. En iyi sonuç için ana konuyu, stili, ışığı, renkleri ve ayırt edici detayları ekleyin."
+      }
+    ]
+  }
+}
