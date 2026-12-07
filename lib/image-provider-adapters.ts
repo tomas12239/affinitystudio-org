@@ -5,7 +5,7 @@ const GRS_RESULT_PATH = "/v1/draw/result";
 const KIE_CREATE_TASK_URL = "https://api.kie.ai/api/v1/jobs/createTask";
 const KIE_RECORD_INFO_URL = "https://api.kie.ai/api/v1/jobs/recordInfo";
 
-export const GRSAI_PRIMARY_IMAGE_MODEL = "nano-banana-fast";
+export const GRSAI_PRIMARY_IMAGE_MODEL = "gpt-image-2.5";
 export const KIE_NANO_BANANA_MODEL = "google/nano-banana";
 export const KIE_NANO_BANANA_EDIT_MODEL = "google/nano-banana-edit";
 
@@ -82,13 +82,21 @@ export async function createGrsaiImageTask(
     };
   }
 
+  const rawModel = (params.grsaiModel || GRSAI_PRIMARY_IMAGE_MODEL).trim();
+  const grsaiModel =
+    !rawModel ||
+    rawModel === "nano-banana-fast" ||
+    rawModel === "nano-banana-2-lite" ||
+    rawModel === "nano-banana-2"
+      ? GRSAI_PRIMARY_IMAGE_MODEL
+      : rawModel;
+  const isGptImage = grsaiModel === "gpt-image-2.5";
   const body: Record<string, unknown> = {
-    // Frontend model selection is presentation-only. GRS-AI always uses the
-    // configured Nano Banana Fast product route.
-    model: GRSAI_PRIMARY_IMAGE_MODEL,
+    // Frontend model selection is presentation-only; backend routes primary GRSAI requests to gpt-image-2.5.
+    model: grsaiModel,
     prompt: params.prompt,
     aspectRatio: params.aspectRatio,
-    imageSize: params.imageSize,
+    ...(isGptImage ? { quality: "auto" } : { imageSize: params.imageSize }),
     webHook: "-1",
     shutProgress: false,
   };
@@ -96,7 +104,9 @@ export async function createGrsaiImageTask(
 
   let response: Response;
   try {
-    response = await fetch(`${grsaiBaseUrl()}${GRS_CREATE_PATH}`, {
+    response = await fetch(
+      `${grsaiBaseUrl()}${isGptImage ? "/v1/draw/completions" : GRS_CREATE_PATH}`,
+      {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
