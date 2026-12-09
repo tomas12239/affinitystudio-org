@@ -2,8 +2,8 @@ import type { ImageGenerationRequestParams } from "@/types/image-generation";
 
 const GRS_CREATE_PATH = "/v1/draw/nano-banana";
 const GRS_RESULT_PATH = "/v1/draw/result";
-const KIE_CREATE_TASK_URL = "https://api.kie.ai/api/v1/jobs/createTask";
-const KIE_RECORD_INFO_URL = "https://api.kie.ai/api/v1/jobs/recordInfo";
+const KIE_CREATE_TASK_URL = "https://kieai.erweima.ai/api/v1/jobs/createTask";
+const KIE_RECORD_INFO_URL = "https://kieai.erweima.ai/api/v1/jobs/recordInfo";
 
 export const GRSAI_PRIMARY_IMAGE_MODEL = "gpt-image-2.5";
 export const KIE_NANO_BANANA_MODEL = "google/nano-banana";

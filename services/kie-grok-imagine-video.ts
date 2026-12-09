@@ -141,7 +141,7 @@ export class KieGrokImagineVideoService implements VideoFallbackProviderAdapter 
   readonly apiFamily = KIE_GROK_IMAGINE_15_API_FAMILY;
   readonly model = KIE_GROK_IMAGINE_15_MODEL;
   private readonly apiKey: string;
-  private readonly jobsUrl = "https://api.kie.ai/api/v1/jobs";
+  private readonly jobsUrl = "https://kieai.erweima.ai/api/v1/jobs";
 
   constructor(apiKey: string) {
     this.apiKey = apiKey;

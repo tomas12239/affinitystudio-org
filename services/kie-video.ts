@@ -108,7 +108,7 @@ class KieVideoService {
       ? ensureSeedancePrompt(input.prompt)
       : input.prompt;
     const seedanceMediaInput = buildSeedanceMediaInput(input.imageUrls, input.audioUrls);
-    const endpoint = seedance ? "https://api.kie.ai/api/v1/jobs/createTask" : "https://api.kie.ai/api/v1/veo/generate";
+    const endpoint = seedance ? "https://kieai.erweima.ai/api/v1/jobs/createTask" : "https://kieai.erweima.ai/api/v1/veo/generate";
     console.info("[video:kia:start] submitting provider task", { model, apiFamily: seedance ? "kie_jobs_seedance" : "kie_veo31", endpoint: seedance ? "/jobs/createTask" : "/veo/generate", resolution: input.resolution, duration: input.duration, aspectRatio: input.aspectRatio, generationType: input.generationType, imageCount: input.imageUrls?.length || 0, audioCount: input.audioUrls?.length || 0, promptLength: providerPrompt.length, hasWebhook: Boolean(input.webhook) });
     const body = seedance15 ? {
       model,
@@ -148,8 +148,8 @@ class KieVideoService {
   }
   async getTaskStatus(taskId: string, family: KieVideoApiFamily) {
     const endpoint = family === "kie_jobs_seedance"
-      ? `https://api.kie.ai/api/v1/jobs/recordInfo?taskId=${encodeURIComponent(taskId)}`
-      : `https://api.kie.ai/api/v1/veo/record-info?taskId=${encodeURIComponent(taskId)}`;
+      ? `https://kieai.erweima.ai/api/v1/jobs/recordInfo?taskId=${encodeURIComponent(taskId)}`
+      : `https://kieai.erweima.ai/api/v1/veo/record-info?taskId=${encodeURIComponent(taskId)}`;
     const response = await fetch(endpoint, { headers: { Authorization: `Bearer ${this.key}` } });
     if (!response.ok) { console.warn("[video:kia:status] provider status request failed", { taskId, family, status: response.status }); throw new Error(`KIE_VIDEO_STATUS_${response.status}`); }
     const raw = await response.json(); const state = String(raw?.data?.state || raw?.data?.successFlag || raw?.data?.status || "").toLowerCase();

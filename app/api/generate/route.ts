@@ -491,7 +491,7 @@ async function generateWithoutModeration(req: NextRequest) {
     // 8. 调用 kie.ai 创建任务
     let response: Response;
     try {
-      response = await fetch("https://api.kie.ai/api/v1/jobs/createTask", {
+      response = await fetch("https://kieai.erweima.ai/api/v1/jobs/createTask", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

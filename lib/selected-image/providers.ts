@@ -10,7 +10,7 @@ export type SubmissionResult =
   | { outcome: "unknown" }
   | { outcome: "rejected"; code: string; retryable: boolean };
 const runwareUrl = () => (process.env.RUNWARE_BASE_URL || "https://api.runware.ai/v1").replace(/\/$/, "");
-const kieUrl = "https://api.kie.ai/api/v1/jobs";
+const kieUrl = "https://kieai.erweima.ai/api/v1/jobs";
 const key = (target: Target) => process.env[target.provider === "runware" ? "RUNWARE_API_KEY" : "KIE_API_KEY"]?.trim();
 const headers = (target: Target) => ({ Authorization: `Bearer ${key(target)}`, "Content-Type": "application/json" });
 const isPolicy = (code: string) => /policy|moderation|nsfw|safety|prohibited|content.?filter|sensitive/i.test(code);
