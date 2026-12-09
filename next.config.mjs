@@ -126,7 +126,7 @@ const nextConfig = {
         ],
       },
       {
-        source: "/api/(.*)",
+        source: "/api/((?!image-preview).*)",
         headers: [
           {
             key: "Cache-Control",

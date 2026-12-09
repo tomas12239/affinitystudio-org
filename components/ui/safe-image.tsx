@@ -108,7 +108,7 @@ export function SafeImage({
         // 使用原生 img 标签，更可靠
         fill ? (
           <img ref={imageRef} key={reload.key}
-            src={src}
+            src={reload.src}
             alt={alt}
             className={className}
             onError={handleError}
@@ -125,7 +125,7 @@ export function SafeImage({
           />
         ) : (
           <img ref={imageRef} key={reload.key}
-            src={src}
+            src={reload.src}
             alt={alt}
             width={width}
             height={height}
@@ -139,19 +139,19 @@ export function SafeImage({
         // 使用 Next.js Image 组件处理其他情况
         fill ? (
           <Image ref={imageRef} key={reload.key}
-            src={src}
+            src={reload.src}
             alt={alt}
             fill
             className={className}
             sizes={sizes}
             onError={handleError}
             onLoad={handleLoad}
-            unoptimized={shouldUnoptimize}
+            unoptimized={reload.usedFallback ? true : shouldUnoptimize}
             priority={false}
           />
         ) : (
           <Image ref={imageRef} key={reload.key}
-            src={src}
+            src={reload.src}
             alt={alt}
             width={width}
             height={height}
@@ -159,7 +159,7 @@ export function SafeImage({
             sizes={sizes}
             onError={handleError}
             onLoad={handleLoad}
-            unoptimized={shouldUnoptimize}
+            unoptimized={reload.usedFallback ? true : shouldUnoptimize}
             priority={false}
           />
         )

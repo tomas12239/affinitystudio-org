@@ -51,6 +51,7 @@ export function RetryImage({
     <>
       <img
         {...props}
+        src={state.src}
         ref={image}
         key={state.key}
         onError={(event) => {
@@ -90,6 +91,8 @@ export function RetryNextImage({
     <>
       <Image
         {...props}
+        src={typeof props.src === "string" ? state.src : props.src}
+        unoptimized={state.usedFallback ? true : props.unoptimized}
         key={state.key}
         onError={(event) => {
           state.error();
