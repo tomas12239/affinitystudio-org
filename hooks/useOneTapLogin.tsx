@@ -30,6 +30,11 @@ export default function useOneTapLogin(options: OneTapOptions = {}) {
     /\/auth\/|\/login\/confirm|\/pay-success/.test(pathname);
 
   useEffect(() => {
+    const _otPath = typeof window !== "undefined" ? window.location.pathname : "";
+    if (_otPath.includes("/pricing") || _otPath.includes("/my-orders") || _otPath.includes("/pay-success") || _otPath.includes("/checkout")) {
+      try { (globalThis as any).google?.accounts?.id?.cancel?.(); } catch {}
+      return;
+    }
     if (!enabled || suppressed || isAuthOrCheckoutPath) return;
     if (triggeredRef.current || status !== "unauthenticated" || isDismissed()) {
       return;
