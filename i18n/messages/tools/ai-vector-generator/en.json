@@ -1,0 +1,241 @@
+{
+  "slug": "ai-vector-generator",
+  "ogImage": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+  "metaTitle": "AI Vector Generator Online — AffinityStudio",
+  "metaDescription": "Create flat vector graphics, minimalist brand emblems, and bold line-art illustrations online with AffinityStudio AI vector generator in your browser.",
+  "heroBadge": "Flat Graphic & Emblem Studio",
+  "heroTitle": "AI Vector Generator Studio",
+  "heroLead": "Turn concise prompts into crisp flat vector graphics, geometric emblems, and balanced icon sets with bold contours and uniform color palettes.",
+  "defaultPrompt": "Minimalist geometric mountain prism brand emblem, clean flat vector graphic style, crisp uniform contours, limited three-color palette of obsidian black, electric lime, and crisp white on a solid neutral canvas, centered symmetrical composition, zero gradients, zero photographic shading.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+    "alt": "AffinityStudio AI vector generator showcase displaying a layered geometric prism emblem with crisp anchor geometry on a dark obsidian artboard",
+    "caption": "Flat color discipline, symmetrical emblem geometry, and crisp contour clarity drafted directly in the browser studio."
+  },
+  "ui": {
+    "usePromptLabel": "Load Prompt in Studio",
+    "promptLoadedLabel": "Prompt Loaded Above",
+    "promptRecipesLabel": "Pick any graphic study below to load its structured prompt straight into the generator above.",
+    "comparisonLeftBadge": "Prompt Drafting",
+    "comparisonRightBadge": "Manual Pen Tool",
+    "studioCraftNote": "Vector Prompt Craft",
+    "honestScope": "Format & Output Boundaries"
+  },
+  "showcase": {
+    "eyebrow": "Structured Graphic Studies",
+    "heading": "AI Vector Generator Examples Across Design Styles",
+    "subtitle": "Explore three distinct text to vector art directions—from symmetrical brand marks to uniform UI icons and flat editorial spots. Click any recipe to test it immediately above.",
+    "items": [
+      {
+        "id": "vec-geometric-emblem",
+        "tag": "Brand Identity",
+        "title": "Symmetrical Geometric Monogram & Construction Sheet",
+        "image": "/images/affinity-studio/pages/vector-case-geometric-emblem.webp",
+        "alt": "Minimalist geometric A-frame monogram emblem rendered in flat obsidian black and electric lime beside a circular construction grid",
+        "summary": "Built for brand identity emblems and minimalist vector logo prompts that rely on circular proportion grids, clean negative space, and two-tone contrast.",
+        "prompt": "Minimalist geometric monogram emblem combining a clean open circle and sharp architectural peak, flat vector brand mark, bold even stroke weight, matte obsidian and electric lime on warm off-white background, centered balance, no gradients or 3D shadows.",
+        "aspectHint": "1:1 Brand Mark"
+      },
+      {
+        "id": "vec-app-icon-system",
+        "tag": "Product & UI Design",
+        "title": "Uniform-Stroke UI App Icon Grid",
+        "image": "/images/affinity-studio/pages/vector-case-app-icon-system.webp",
+        "alt": "Grid of six crisp flat geometric UI app icons including compass, layers, prism, bolt, cloud, and shield on dark obsidian tiles",
+        "summary": "Structured for ui app icon sets where consistent stroke thickness, rounded corner radii, and clean visual weight keep dashboards cohesive.",
+        "prompt": "Cohesive set of minimalist flat UI app icons on dark charcoal rounded squares, clean monoline geometric strokes with uniform line weight, electric lime and cyan accents, crisp corner geometry, modern SaaS design system aesthetic, flat graphic output.",
+        "aspectHint": "16:9 System Sheet"
+      },
+      {
+        "id": "vec-editorial-spot",
+        "tag": "Editorial & Packaging",
+        "title": "Limited-Palette Editorial Spot Illustration",
+        "image": "/images/affinity-studio/pages/vector-case-editorial-spot.webp",
+        "alt": "Flat-color mid-century geometric landscape spot illustration featuring bold architectural arches, stylized botanical leaves, and a golden sun",
+        "summary": "Designed for editorial spot illustrations using disciplined five-color flat fills, crisp silhouettes, and mid-century poster geometry.",
+        "prompt": "Bold flat vector editorial spot illustration of a modernist studio arch overlooking layered geometric mountains and stylized botanical leaves under a golden circular sun, strict five-color mid-century print palette, solid flat fills, crisp black outlines, zero halftone noise.",
+        "aspectHint": "4:3 Editorial Card"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Rapid Graphic Exploration",
+    "heading": "Why Designers Pick Our AI Vector Generator Workflow",
+    "paragraphs": [
+      "Early-stage identity sprints often stall while translating rough napkin sketches into clean geometric silhouettes. Using an ai vector generator online lets art directors and solo founders test ten visual directions in the time it takes to plot a single manual Bezier curve.",
+      "With AffinityStudio, you create flat vector art online inside the same high-contrast workspace where you upscale exports or strip solid backdrops. Specifying flat fills, strict color counts, and solid backgrounds keeps every text to vector art study sharp enough for client decks or one-click path tracing."
+    ],
+    "highlights": [
+      "Disciplined flat color blocking without unwanted photographic lighting or muddy textures",
+      "Clear silhouettes on solid backgrounds ready for instant alpha cutout or vector tracing",
+      "Fast multi-variation exploration for icons, badges, stickers, and editorial spots"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Three-Step Graphic Flow",
+    "heading": "How to Prompt Vector Illustrations in Three Steps",
+    "subtitle": "Structured prompts keep output lines sharp and free of accidental painterly shading.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Define subject and flat graphic discipline",
+        "description": "Type your core motif to generate vector graphics from text, explicitly naming flat fills, solid backdrop color, and clean geometric shapes."
+      },
+      {
+        "number": "02",
+        "title": "Lock color count and stroke consistency",
+        "description": "Specify two to five colors plus a consistent line style—monoline, bold woodcut, or lineless flat shapes—then choose a 1:1 or widescreen aspect ratio."
+      },
+      {
+        "number": "03",
+        "title": "Refine edges, isolate, and export high-DPI",
+        "description": "Download your finished high-resolution PNG or WebP graphic, or pass it straight to our Background Remover and 4K Upscaler inside the same browser tab."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Graphic Style Controls",
+    "heading": "Flat Vector Graphics and Clean Geometric Artwork",
+    "subtitle": "Built to support practical commercial illustration styles—from stark monoline symbols to colorful editorial spots.",
+    "items": [
+      {
+        "title": "Monoline and bold outline control",
+        "description": "Use the studio as a line art vector maker by specifying uniform stroke weights, crisp black ink contours, and high-contrast white backdrops."
+      },
+      {
+        "title": "Identity and monogram exploration",
+        "description": "Draft scalable logo concepts built around symmetrical grids, negative-space interlocks, and geometric primitives before final node cleanup."
+      },
+      {
+        "title": "Clean geometric artwork discipline",
+        "description": "Constrain shapes to Bauhaus circles, Swiss grid triangles, and crisp isometric facets so visuals stay legible down to 24 px favicon scale."
+      },
+      {
+        "title": "Sticker, badge, and apparel motifs",
+        "description": "Compose die-cut emblems with bold outer borders and limited spot-color palettes tailored for screen printing and physical merchandise."
+      },
+      {
+        "title": "Reference-guided style matching",
+        "description": "Upload an existing brand icon or color sheet as a reference image so new illustrations echo your established stroke weight and palette."
+      },
+      {
+        "title": "Vector style artwork generator workflow",
+        "description": "Combine flat graphic generation with instant alpha cutouts and 4K super-resolution inside one cohesive studio workspace."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Practical Creative Teams",
+    "heading": "Who Uses a Vector Illustration Generator Every Day",
+    "subtitle": "Designed for builders and designers who need crisp graphic concepts without spending hours plotting starter paths by hand.",
+    "personas": [
+      {
+        "badge": "Brand & Packaging",
+        "title": "Brand Designers & Packaging Creators",
+        "description": "Independent studios exploring scalable logo concepts, craft coffee crests, and crisp packaging label badges during early client moodboarding.",
+        "outcome": "Presents three cohesive identity directions in a fraction of the drafting time"
+      },
+      {
+        "badge": "Product & Tech",
+        "title": "UI Engineers, PMs & Startup Founders",
+        "description": "Software teams assembling uniform ui app icon sets, empty-state graphics, and crisp pitch deck diagrams that match dark or light interfaces.",
+        "outcome": "Ships polished product illustrations without waiting on external agency sprints"
+      },
+      {
+        "badge": "Publishing & Merch",
+        "title": "Editorial Designers & Apparel Makers",
+        "description": "Newsletter editors and indie merch labels creating editorial spot illustrations and clean apparel screenprint graphics with bold flat color separation.",
+        "outcome": "Produces sharp limited-color graphics ready for web articles or clean tracing"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Drafting Comparison",
+    "heading": "AI Vector Generator vs Manual Pen-Tool Drafting",
+    "leftTitle": "AffinityStudio AI Vector Generator",
+    "leftPoints": [
+      "Turns concise text briefs into multiple flat graphic directions in seconds",
+      "Ideal for exploring emblem proportions, spot illustrations, and icon silhouettes rapidly",
+      "Pairs directly with browser background removal and 4K upscaling in one tab",
+      "Runs on any laptop or tablet without installing heavy desktop illustration suites"
+    ],
+    "rightTitle": "Manual Desktop Bezier Pen-Tool",
+    "rightPoints": [
+      "Offers direct anchor-point, handle, and mathematical path-node editing",
+      "Essential for final trademarked master files requiring exact Pantone/CMYK specs",
+      "Takes significantly longer during early open-ended visual exploration",
+      "Works best as the final finishing stage after locking a winning concept here"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Studio Feedback",
+    "heading": "What Studios Say About Our AI Icon Generator",
+    "subtitle": "How brand designers, SaaS teams, and indie publishers integrate prompt-guided flat graphics into daily production.",
+    "items": [
+      {
+        "quote": "For pitch decks and onboarding screens, getting six consistent flat icons with the same line weight used to eat an entire afternoon. Now our first drafts are ready in ten minutes.",
+        "author": "Lucas Lindholm",
+        "role": "Product Designer, Gridline App",
+        "workflow": "SaaS UI Icon Exploration"
+      },
+      {
+        "quote": "Because I can specify a strict three-color flat fill on a plain white background, auto-tracing our winning coffee label badges in desktop software takes two clicks.",
+        "author": "Gabriela Morales",
+        "role": "Packaging Art Director",
+        "workflow": "Craft Packaging Emblems"
+      },
+      {
+        "quote": "Our weekly tech newsletter needs a fresh editorial spot graphic every Thursday. Locking a mid-century flat palette in our saved prompt keeps every issue unmistakably ours.",
+        "author": "Owen Gallagher",
+        "role": "Managing Editor, Signal Press",
+        "workflow": "Editorial Spot Illustrations"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Keep prompts crisp: ban gradients and lock your palette",
+    "body": "When writing minimalist vector logo prompts, state both what to include ('flat 2D vector graphic, crisp solid color blocks, centered on pure white background') and what to omit ('no realistic lighting, no gradients, no 3D bevels, no paper texture')."
+  },
+  "limits": {
+    "title": "Format and output scope to note",
+    "points": [
+      "AffinityStudio exports high-resolution crisp PNG and WebP vector-style artwork ready for direct web publishing or clean one-click Image Trace in desktop vector editors; raw editable .svg or .eps XML path files are not exported directly.",
+      "Complex multi-word typography embedded inside intricate emblems should be set manually with real brand fonts after finalizing the icon mark."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Questions & Output Specs",
+    "heading": "AI Vector Generator Frequently Asked Questions",
+    "items": [
+      {
+        "question": "How do I stop the generator from producing photographic 3D renders instead of flat vectors?",
+        "answer": "Anchor your prompt with clear graphic cues such as 'flat 2D vector graphic', 'solid unshaded color fills', and 'clean monoline outlines on a solid white background', while explicitly excluding gradients, soft shadows, and photographic textures."
+      },
+      {
+        "question": "What file formats does AffinityStudio export for vector-style graphics?",
+        "answer": "Finished artwork exports as sharp, high-resolution RGB PNG, JPG, or WebP files up to 4K. Because shapes render with solid fills and high-contrast edges, they drop straight into web layouts or convert cleanly via standard vector trace tools."
+      },
+      {
+        "question": "Can I remove the solid background around my generated icon or emblem?",
+        "answer": "Yes. Generate your mark against a high-contrast solid white or obsidian canvas, then open our AI Background Remover in the same studio to export a clean transparent PNG."
+      },
+      {
+        "question": "Can I use generated illustrations for commercial branding and pitch decks?",
+        "answer": "Yes. You retain usage rights to the flat graphics, icon studies, and pitch deck diagrams you export from your AffinityStudio account, subject to applicable trademark law and our Terms of Service."
+      },
+      {
+        "question": "How do I keep a set of icons looking like they belong to the same family?",
+        "answer": "Reuse one fixed style suffix across every prompt—defining identical stroke width, corner radius, canvas padding, and exact hex-like color names—or attach your first approved icon as a visual reference."
+      },
+      {
+        "question": "Does the AI vector generator work on tablets and Chromebooks without installing software?",
+        "answer": "Yes. The entire workbench runs inside modern desktop and mobile web browsers with zero downloads, plugins, or local GPU requirements."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-photo-upscaler",
+    "ai-object-remover",
+    "ai-product-photography"
+  ]
+}

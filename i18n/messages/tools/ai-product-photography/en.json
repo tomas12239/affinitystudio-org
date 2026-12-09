@@ -1,0 +1,241 @@
+{
+  "slug": "ai-product-photography",
+  "ogImage": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+  "metaTitle": "AI Product Photography Online — AffinityStudio",
+  "metaDescription": "Create studio product shots, natural stone surfaces, and balanced commercial lighting online with AffinityStudio AI product photography in any browser.",
+  "heroBadge": "Commercial Packshot & Tabletop Studio",
+  "heroTitle": "AI Product Photography Studio",
+  "heroLead": "Upload a tabletop phone snapshot or write a scene brief to build studio product shots with authentic shadows, crisp label detail, and clean lighting.",
+  "defaultPrompt": "Place the amber botanical serum bottle on a warm honed travertine stone plinth against a soft limestone cyclorama wall, directional morning sunlight casting crisp diagonal shadow bands, true contact shadow under the glass base, sharp printed label typography, commercial tabletop photography, 85mm macro lens.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+    "alt": "AffinityStudio AI product photography showcase displaying an amber botanical serum bottle on a warm travertine pedestal with directional studio daylight",
+    "caption": "Directional studio daylight, grounded contact shadows, and clean commercial framing staged directly inside the browser workbench."
+  },
+  "ui": {
+    "usePromptLabel": "Load Prompt in Studio",
+    "promptLoadedLabel": "Prompt Loaded Above",
+    "promptRecipesLabel": "Click any scene below to load its prompt directly into the workbench above.",
+    "comparisonLeftBadge": "Browser Studio",
+    "comparisonRightBadge": "Physical Set",
+    "studioCraftNote": "Lighting & Prompt Craft",
+    "honestScope": "Scope & Practical Limits"
+  },
+  "showcase": {
+    "eyebrow": "Commercial Scene Recipes",
+    "heading": "AI Product Photography Examples for Real Catalogs",
+    "subtitle": "Inspect three tabletop lighting setups built for cosmetics, horology, and specialty food brands. Select any card to send its exact lighting brief into the generator above.",
+    "items": [
+      {
+        "id": "prod-botanical-serum",
+        "tag": "Skincare & Cosmetics",
+        "title": "Botanical Amber Serum on Honed Travertine",
+        "image": "/images/affinity-studio/pages/product-case-botanical-serum.webp",
+        "alt": "Amber glass serum dropper bottle and matte balm jar arranged on a porous travertine slab with soft morning sunlight shadows",
+        "summary": "Designed for skincare bottle shoots that require warm porous stone grain, specular glass highlights, and legible front-of-pack typography.",
+        "prompt": "Stage an amber glass skincare serum bottle beside a matte ceramic balm jar on a stepped honed travertine stone slab, soft morning sunlight raking across a warm plaster backdrop, realistic grounded contact shadows, crisp bottle typography, editorial commercial catalog frame.",
+        "aspectHint": "4:5 / 1:1 Storefront"
+      },
+      {
+        "id": "prod-chronograph-slate",
+        "tag": "Horology & Accessories",
+        "title": "Brushed Titanium Chronograph on Dark Slate",
+        "image": "/images/affinity-studio/pages/product-case-chronograph-slate.webp",
+        "alt": "Brushed titanium chronograph wristwatch resting on dark charcoal basalt slabs with cool directional rim lighting",
+        "summary": "Built for jewelry macro lighting where dark basalt texture, controlled specular falloff, and crisp dial reflections keep metal edges refined.",
+        "prompt": "Macro commercial watch photograph of a brushed titanium chronograph resting on layered dark basalt slate stones, subtle cool rim light along the metallic bezel, crisp sub-dial numerals, deep obsidian shadows, studio luxury campaign framing.",
+        "aspectHint": "16:9 Hero Banner"
+      },
+      {
+        "id": "prod-ceramic-espresso",
+        "tag": "Specialty Food & Roasters",
+        "title": "Stoneware Espresso Set on Sunlit Oak Counter",
+        "image": "/images/affinity-studio/pages/product-case-ceramic-espresso.webp",
+        "alt": "Speckled stoneware espresso cup with rich crema on a linen coaster beside a matte coffee roaster pouch on sunlit oak",
+        "summary": "Tailored for beverage packaging ads and lifestyle product photos pairing matte kraft pouches with warm wood grain and natural window light.",
+        "prompt": "Lifestyle tabletop photograph of a speckled stoneware espresso cup on a woven linen coaster beside a matte charcoal coffee pouch on a sunlit oak kitchen counter, gentle morning window key light, shallow depth of field, authentic hospitality color balance.",
+        "aspectHint": "4:3 Campaign Card"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Built for Modern Merchandising",
+    "heading": "Why Teams Choose Our AI Product Photography Workflow",
+    "paragraphs": [
+      "Shipping a new seasonal SKU collection used to mean booking a rental cyclorama, sourcing limestone props, and waiting days for tethered retouching. With AffinityStudio, your team runs ai product photography online directly inside a standard browser tab without heavy desktop installers or studio overhead.",
+      "Our ai product photo generator pairs natural-language art direction with multi-model image synthesis so contact shadows, glass reflections, and fabric weave behave coherently. Whether you are refreshing seasonal hero banners or testing ai commercial photography angles before committing to a print run, every frame exports cleanly up to 4K."
+    ],
+    "highlights": [
+      "Grounded contact shadows and realistic specular highlights across glass, ceramic, and metal",
+      "Consistent color temperature across multi-SKU catalog grids and storefront banners",
+      "Direct switching between prompt staging, Pixel Lab tone control, and crisp cutouts"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Three-Step Production",
+    "heading": "How to Make AI Product Photos in Three Clear Steps",
+    "subtitle": "Move from a plain warehouse snapshot or blank concept brief to publish-ready commercial photography in minutes.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload a reference photo or start fresh",
+        "description": "Drop a clean product photography from phone photo capture into the workbench above, or begin with a text brief when pitching packaging concepts early."
+      },
+      {
+        "number": "02",
+        "title": "Specify surface, light angle, and lens mood",
+        "description": "Describe custom product scenes with prompts covering plinth material, softbox direction, backdrop tone, and aspect ratio for your target storefront."
+      },
+      {
+        "number": "03",
+        "title": "Inspect fine label edges and export in 4K",
+        "description": "Review typography clarity, reflections, and shadow falloff at full scale, then download clean JPG, PNG, or WebP packshot photography online."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Workbench Precision",
+    "heading": "Studio Product Shots and Background Control",
+    "subtitle": "Every control inside the AffinityStudio image workbench supports disciplined commercial art direction rather than noisy random filters.",
+    "items": [
+      {
+        "title": "Directional softbox and daylight lighting",
+        "description": "Direct ai studio lighting for products with specific cues such as raking window light, diffused overhead bounce, or moody rim illumination."
+      },
+      {
+        "title": "Material-accurate plinths and props",
+        "description": "Generate product backgrounds online featuring honed travertine, brushed aluminum, raw Belgian linen, dark basalt, or matte plaster backdrops."
+      },
+      {
+        "title": "Editorial lifestyle storytelling",
+        "description": "Produce lifestyle product photos set on sunlit oak counters, ceramic bath ledges, or architectural concrete without hauling gear on location."
+      },
+      {
+        "title": "Multi-aspect storefront framing",
+        "description": "Switch cleanly between 1:1 square catalog cards, 4:5 vertical social feeds, 9:16 mobile stories, and 16:9 widescreen launch headers."
+      },
+      {
+        "title": "Reference-anchored label fidelity",
+        "description": "Upload crisp front-lit product references so bottle silhouettes, cap finishes, and structural proportions stay anchored across lighting tests."
+      },
+      {
+        "title": "Multiple cloud imaging models",
+        "description": "Compare model rendering styles inside one toolbar to pick the sharpest fabric texture, glass refraction, or shadow softness for your brand."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Built for Real Sellers",
+    "heading": "Who Relies on Ecommerce Product Photography Online",
+    "subtitle": "From solo makers launching their first ten SKUs to agencies turning around weekly ad variations, teams use browser staging to cut production bottlenecks.",
+    "personas": [
+      {
+        "badge": "Store Owners",
+        "title": "Independent D2C & Marketplace Merchants",
+        "description": "Founders building cohesive shopify store listings and compliant amazon product images from quick desk shots without renting lighting kits every month.",
+        "outcome": "Publishes cohesive multi-SKU catalog grids in one afternoon"
+      },
+      {
+        "badge": "Beauty & Luxury",
+        "title": "Cosmetics, Fragrance & Jewelry Brands",
+        "description": "Art directors running skincare bottle shoots and delicate metal closeups who need tactile stone plinths, water droplets, and clean glass highlights.",
+        "outcome": "Tests five distinct campaign moods before booking a full print shoot"
+      },
+      {
+        "badge": "Growth Teams",
+        "title": "Performance Marketers & Packaging Studios",
+        "description": "Creative strategists assembling seasonal beverage packaging ads and high-converting social media ad creatives across multiple aspect ratios quickly.",
+        "outcome": "Refreshes paid creative hooks weekly without reshooting physical inventory"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Workflow Comparison",
+    "heading": "AI Product Photography vs Traditional Tabletop Shoots",
+    "leftTitle": "AffinityStudio AI Product Photography",
+    "leftPoints": [
+      "Stages stone plinths, sunlit counters, and studio cycloramas directly in your browser",
+      "Produces rapid lighting variations from a single well-lit reference photograph",
+      "Adapts one product angle cleanly across 1:1, 4:5, and 16:9 storefront formats",
+      "Keeps per-campaign testing costs predictable with transparent account credits"
+    ],
+    "rightTitle": "Traditional Physical Studio Shoots",
+    "rightPoints": [
+      "Requires studio day rates, physical prop sourcing, and sample shipping logistics",
+      "Excels for regulated macro photography of intricate physical mechanisms or legal pack labels",
+      "Needs separate lighting resets for every seasonal backdrop or mood direction",
+      "Best reserved for flagship hero billboards and tactile print lookbooks"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Customer Feedback",
+    "heading": "What Brands Say About Our Product Background Generator",
+    "subtitle": "Direct notes from e-commerce operators, beauty founders, and studio art directors shipping live catalogs with AffinityStudio.",
+    "items": [
+      {
+        "quote": "We photographed twelve new ceramic vessels on a grey folding table and staged the entire autumn collection on warm travertine before our launch email went out.",
+        "author": "Sonia Bergstrom",
+        "role": "Founder, Kiln & Clay Home",
+        "workflow": "Seasonal Collection Launch"
+      },
+      {
+        "quote": "What stood out was shadow realism. Most generators float bottles above the table, whereas careful directional light prompts grounded our amber glass cleanly.",
+        "author": "Daniel Okafor",
+        "role": "Creative Producer, Verve Botanics",
+        "workflow": "Skincare Catalog Staging"
+      },
+      {
+        "quote": "Our paid social team tests three visual environments every Monday. Pulling clean 4:5 and 16:9 product banners from one workspace saved thousands in prop rentals.",
+        "author": "Mei-Ling Zhou",
+        "role": "Performance Creative Lead",
+        "workflow": "Weekly Paid Ad Variations"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Prompt structure for sharp product labels and believable shadows",
+    "body": "Upload an evenly lit source photo shot at the same eye-level angle as your desired scene. Lock the item first in your prompt ('Keep the exact bottle shape, cap color, and printed label unchanged'), then specify one primary surface material and one clear light direction."
+  },
+  "limits": {
+    "title": "Honest boundaries to keep in mind",
+    "points": [
+      "Tiny legal micro-text (under 6 pt ingredient lists on back panels) may soften during generative restaging; keep front-facing hero labels clean and verify fine typography at 100% zoom before publishing.",
+      "Outputs export in standard sRGB JPG, PNG, and WebP formats tailored for web storefronts and digital ads rather than press-ready CMYK offset separations."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Answers & Guidance",
+    "heading": "AI Product Photography Frequently Asked Questions",
+    "items": [
+      {
+        "question": "How do I get the sharpest result when uploading a smartphone product photo?",
+        "answer": "Shoot near a shaded window with soft even light so the original item does not carry harsh overhead glare or heavy flash reflections. Match the camera elevation—straight-on or slight three-quarter angle—to the final tabletop scene you describe in your prompt."
+      },
+      {
+        "question": "Can I use AffinityStudio AI product photography for commercial stores?",
+        "answer": "Yes. Exports generated in your workspace are watermark-free and ready for commercial storefronts, email campaigns, marketplace galleries, and paid digital advertising under our Terms of Service."
+      },
+      {
+        "question": "Which aspect ratios work best for marketplace and social channels?",
+        "answer": "Select 1:1 square for standard catalog grids and amazon product images, 4:5 vertical for Instagram feed posts, 9:16 for mobile stories, and 16:9 widescreen for homepage hero banners."
+      },
+      {
+        "question": "Should I remove the messy room background before restaging a product?",
+        "answer": "For cluttered rooms with strong color casts, passing your source photo through our AI Background Remover first gives the scene generator cleaner silhouettes and prevents stray room colors from tinting glossy glass or metal."
+      },
+      {
+        "question": "How can I keep visual consistency across twenty different products?",
+        "answer": "Save one reusable base prompt describing your brand's signature surface, wall tone, and light angle, then swap only the subject name and minor accent prop across each SKU in the collection."
+      },
+      {
+        "question": "How do credits work for generating product scenes?",
+        "answer": "Cloud image generations draw a transparent per-run credit cost displayed right on the Generate button. New signed-in accounts receive starter credits to test prompts, and optional monthly plans or one-time credit packs scale with catalog volume."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-background-remover",
+    "ai-photo-enhancer",
+    "ai-vector-generator"
+  ]
+}

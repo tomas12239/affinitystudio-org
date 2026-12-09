@@ -78,6 +78,8 @@ const ALL_TOOL_SLUGS = [
   { slug: "ai-object-remover", href: "/ai-object-remover/" },
   { slug: "ai-photo-upscaler", href: "/ai-photo-upscaler/" },
   { slug: "ai-photo-enhancer", href: "/ai-photo-enhancer/" },
+  { slug: "ai-product-photography", href: "/ai-product-photography/" },
+  { slug: "ai-vector-generator", href: "/ai-vector-generator/" },
 ] as const;
 
 export default async function ToolPageShell({

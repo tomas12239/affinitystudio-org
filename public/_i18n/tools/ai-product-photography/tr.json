@@ -1,0 +1,241 @@
+{
+  "slug": "ai-product-photography",
+  "ogImage": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+  "metaTitle": "Yapay Zeka Ürün Fotoğrafçılığı — AffinityStudio",
+  "metaDescription": "AffinityStudio yapay zeka ürün fotoğrafçılığı ile tarayıcıda taş kaideler, dengeli stüdyo ışığı ve 4K ticari ürün görselleri oluşturun.",
+  "heroBadge": "Ticari Packshot Stüdyosu",
+  "heroTitle": "Yapay Zeka Ürün Fotoğrafçılığı",
+  "heroLead": "Telefonla çekilen ürün fotoğrafını yükleyin veya sahne tarifini yazın; gerçek temas gölgeleri, net etiketler ve temiz ışıkla stüdyo çekimleri üretin.",
+  "defaultPrompt": "Place the amber botanical serum bottle on a warm honed travertine stone plinth against a soft limestone cyclorama wall, directional morning sunlight casting crisp diagonal shadow bands, true contact shadow under the glass base, sharp printed label typography, commercial tabletop photography, 85mm macro lens.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+    "alt": "Yapay Zeka Ürün Fotoğrafçılığı — Doğrudan tarayıcı çalışma alanında yönlü gün ışığı, doğal temas gölgeleri ve ticari kadraj.",
+    "caption": "Doğrudan tarayıcı çalışma alanında yönlü gün ışığı, doğal temas gölgeleri ve ticari kadraj."
+  },
+  "ui": {
+    "usePromptLabel": "Promptu Stüdyoya Yükle",
+    "promptLoadedLabel": "Prompt Yukarı Yüklendi",
+    "promptRecipesLabel": "Aşağıdaki herhangi bir sahneye tıklayarak promptu doğrudan yukarıdaki araca yükleyin.",
+    "comparisonLeftBadge": "Tarayıcı Stüdyosu",
+    "comparisonRightBadge": "Fiziksel Set",
+    "studioCraftNote": "Işık ve Prompt İpucu",
+    "honestScope": "Kapsam ve Sınırlar"
+  },
+  "showcase": {
+    "eyebrow": "Ticari Sahne Tarifleri",
+    "heading": "Gerçek Kataloglar İçin Yapay Zeka Ürün Fotoğrafçılığı",
+    "subtitle": "Kozmetik, saatçilik ve kahve markaları için üç ışık kurgusunu inceleyin. Kartlara tıklayarak promptu yukarıda deneyin.",
+    "items": [
+      {
+        "id": "prod-botanical-serum",
+        "tag": "Cilt Bakımı ve Kozmetik",
+        "title": "Mat Traverten Üzerinde Kehribar Serum",
+        "image": "/images/affinity-studio/pages/product-case-botanical-serum.webp",
+        "alt": "Mat Traverten Üzerinde Kehribar Serum — Cilt Bakımı ve Kozmetik",
+        "summary": "Sıcak gözenekli taş dokusu, gerçekçi cam yansımaları ve okunaklı etiket isteyen kozmetik çekimleri için.",
+        "prompt": "Stage an amber glass skincare serum bottle beside a matte ceramic balm jar on a stepped honed travertine stone slab, soft morning sunlight raking across a warm plaster backdrop, realistic grounded contact shadows, crisp bottle typography, editorial commercial catalog frame.",
+        "aspectHint": "4:5 / 1:1 Mağaza"
+      },
+      {
+        "id": "prod-chronograph-slate",
+        "tag": "Saat ve Takı",
+        "title": "Koyu Arduvaz Üzerinde Titanyum Kronograf",
+        "image": "/images/affinity-studio/pages/product-case-chronograph-slate.webp",
+        "alt": "Koyu Arduvaz Üzerinde Titanyum Kronograf — Saat ve Takı",
+        "summary": "Koyu bazalt doku, kontrollü kenar ışığı ve keskin kadran yansımalarıyla takı ve saat makro çekimleri için.",
+        "prompt": "Macro commercial watch photograph of a brushed titanium chronograph resting on layered dark basalt slate stones, subtle cool rim light along the metallic bezel, crisp sub-dial numerals, deep obsidian shadows, studio luxury campaign framing.",
+        "aspectHint": "16:9 Hero Banner"
+      },
+      {
+        "id": "prod-ceramic-espresso",
+        "tag": "Gıda ve Kahve",
+        "title": "Güneşli Meşe Tezgahta Seramik Espresso",
+        "image": "/images/affinity-studio/pages/product-case-ceramic-espresso.webp",
+        "alt": "Güneşli Meşe Tezgahta Seramik Espresso — Gıda ve Kahve",
+        "summary": "Mat kahve paketi, sıcak ahşap dokusu ve sabah pencere ışığını birleştiren yaşam tarzı ürün çekimleri için.",
+        "prompt": "Lifestyle tabletop photograph of a speckled stoneware espresso cup on a woven linen coaster beside a matte charcoal coffee pouch on a sunlit oak kitchen counter, gentle morning window key light, shallow depth of field, authentic hospitality color balance.",
+        "aspectHint": "4:3 Kampanya"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Modern E-Ticaret İçin",
+    "heading": "Ekipler Neden Yapay Zeka Ürün Fotoğrafçılığı Akışımızı Seçiyor",
+    "paragraphs": [
+      "Yeni bir sezon koleksiyonu çıkarmak eskiden stüdyo kiralama, dekor bulma ve günlerce rötuş beklemek demekti. AffinityStudio ile yapay zeka ürün fotoğrafçılığını kurulum gerekmeden tarayıcıda yönetirsiniz.",
+      "Doğal dilde sanat yönetimi ile çoklu görüntü modellerini birleştirerek cam, seramik ve metal üzerinde gerçekçi gölgeler ve 4K netliğinde çıktılar elde edersiniz."
+    ],
+    "highlights": [
+      "Cam, seramik ve metalde doğal temas gölgeleri ve gerçekçi parlamalar",
+      "Tüm ürün kataloğu ve mağaza afişlerinde tutarlı renk sıcaklığı",
+      "Sahne üretimi, Pixel Lab ve şeffaf arka plan kaldırma arasında hızlı geçiş"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Üç Adımlı Üretim",
+    "heading": "Üç Net Adımda Yapay Zeka Ürün Fotoğrafları",
+    "subtitle": "Sade bir masa çekiminden dakikalar içinde yayına hazır ticari görsellere geçin.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Referans fotoğraf yükleyin veya metinle başlayın",
+        "description": "Dengeli ışıkta çekilmiş telefon fotoğrafını yukarıya bırakın ya da doğrudan ambalaj fikrinizi yazın."
+      },
+      {
+        "number": "02",
+        "title": "Yüzey, ışık açısı ve en-boy oranını seçin",
+        "description": "Kaide malzemesi, softbox yönü, fon tonu ve mağazanıza uygun kadrajı tanımlayın."
+      },
+      {
+        "number": "03",
+        "title": "Etiket detaylarını kontrol edip 4K indirin",
+        "description": "Yazı netliğini ve gölgeleri inceleyin; filigransız JPG, PNG veya WebP olarak dışa aktarın."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Stüdyo Hassasiyeti",
+    "heading": "Stüdyo Ürün Çekimleri ve Arka Plan Kontrolü",
+    "subtitle": "Rastgele filtreler yerine kontrollü ticari sanat yönetimine odaklanan araçlar.",
+    "items": [
+      {
+        "title": "Yönlü softbox ve gün ışığı",
+        "description": "Pencereden süzülen ışık, yumuşak tepe ışığı veya dramatik kenar ışığını metinle yönetin."
+      },
+      {
+        "title": "Gerçekçi kaide ve dokular",
+        "description": "Traverten, fırçalanmış alüminyum, ham keten, koyu bazalt veya mat sıva fonları oluşturun."
+      },
+      {
+        "title": "Doğal yaşam tarzı sahneleri",
+        "description": "Dış çekime çıkmadan ürünleri meşe tezgahlara, taş raflara veya mimari betona yerleştirin."
+      },
+      {
+        "title": "Çoklu mağaza ve sosyal formatlar",
+        "description": "Katalog için 1:1, Instagram için 4:5, hikaye için 9:16 ve banner için 16:9 arasında geçiş yapın."
+      },
+      {
+        "title": "Referans odaklı etiket sadakati",
+        "description": "Önden dengeli çekilen referans fotoğraf, ışık denemelerinde şişe formunu korur."
+      },
+      {
+        "title": "Çoklu bulut görüntü modelleri",
+        "description": "Kumaş, cam ve metal dokusu için en keskin sonucu veren modeli tek araç çubuğundan seçin."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Gerçek Satıcılar İçin",
+    "heading": "E-Ticaret Ürün Fotoğrafçılığını Kimler Kullanıyor",
+    "subtitle": "Bağımsız butiklerden reklam ekiplerine kadar görsel üretim darboğazını kaldırır.",
+    "personas": [
+      {
+        "badge": "Mağaza Sahipleri",
+        "title": "Shopify, Amazon ve Etsy Satıcıları",
+        "description": "Her ay stüdyo kiralamadan basit masa çekimlerinden tutarlı ürün galerileri oluşturur.",
+        "outcome": "Tek bir öğleden sonrada uyumlu katalog yayınlar"
+      },
+      {
+        "badge": "Güzellik ve Lüks",
+        "title": "Kozmetik, Parfüm ve Takı Markaları",
+        "description": "Büyük çekimler öncesi taş kaideleri, su damlalarını ve cam ışıklarını hızla test eder.",
+        "outcome": "Baskı çekimi öncesi beş kampanya atmosferi dener"
+      },
+      {
+        "badge": "Büyüme Ekipleri",
+        "title": "Performans Pazarlama ve Ambalaj Stüdyoları",
+        "description": "Ürünleri yeniden çekmeden her hafta farklı formatlarda reklam görselleri hazırlar.",
+        "outcome": "Ücretli reklam kreatiflerini haftalık yeniler"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "İş Akışı Karşılaştırması",
+    "heading": "Yapay Zeka Ürün Fotoğrafçılığı vs Geleneksel Stüdyo",
+    "leftTitle": "AffinityStudio Yapay Zeka Ürün Fotoğrafçılığı",
+    "leftPoints": [
+      "Taş kaideleri, güneşli tezgahları ve stüdyo fonlarını tarayıcıda kurar",
+      "Tek bir referans fotoğraftan hızlı ışık varyasyonları üretir",
+      "Aynı ürünü 1:1, 4:5 ve 16:9 formatlarına hızla uyarlar",
+      "Şeffaf hesap kredileriyle öngörülebilir kampanya maliyeti sunar"
+    ],
+    "rightTitle": "Geleneksel Fiziksel Stüdyo Çekimi",
+    "rightPoints": [
+      "Stüdyo kirası, dekor temini ve numune kargo süreci gerektirir",
+      "Hassas mekanik parçaların yasal makro çekimleri için güçlüdür",
+      "Her sezon fonu için ayrı ışık kurulumu ister",
+      "Büyük açık hava ilanları ve basılı kataloglar için uygundur"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Müşteri Görüşleri",
+    "heading": "Markalar Ürün Arka Plan Oluşturucu Hakkında Ne Diyor",
+    "subtitle": "E-ticaret kurucuları ve sanat yönetmenlerinden gerçek yorumlar.",
+    "items": [
+      {
+        "quote": "On iki seramik ürünü gri bir masada çektik ve lansman öncesi tüm sonbahar koleksiyonunu traverten üzerine yerleştirdik.",
+        "author": "Sonia Bergstrom",
+        "role": "Kurucu, Kiln & Clay Home",
+        "workflow": "Koleksiyon Lansmanı"
+      },
+      {
+        "quote": "Gölge gerçekçiliği fark yarattı. Şişeler havada durmak yerine doğal biçimde taşın üzerine oturdu.",
+        "author": "Daniel Okafor",
+        "role": "Kreatif Yapımcı, Verve Botanics",
+        "workflow": "Kozmetik Kataloğu"
+      },
+      {
+        "quote": "Reklam ekibimiz her pazartesi üç yeni fon deniyor. Tek panelden 4:5 ve 16:9 banner almak dekor bütçesini ciddi azalttı.",
+        "author": "Mei-Ling Zhou",
+        "role": "Performans Kreatif Lideri",
+        "workflow": "Haftalık Reklam Testleri"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Keskin etiketler ve inandırıcı gölgeler için prompt ipucu",
+    "body": "Hedef sahneyle aynı göz hizasında, yumuşak ve dengeli ışıkta çekilmiş fotoğraf yükleyin. Promptta önce ürün formunu ve etiketini sabitleyin, ardından tek bir yüzey malzemesi ve tek bir ışık yönü belirtin."
+  },
+  "limits": {
+    "title": "Göz önünde bulundurulması gereken sınırlar",
+    "points": [
+      "Arka yüzdeki çok küçük yasal içerik metinleri yumuşayabilir; yayından önce ince yazıları %100 yakınlaştırmada kontrol edin.",
+      "Çıktılar web mağazaları ve dijital reklamlar için sRGB (JPG, PNG, WebP) formatındadır, CMYK matbaa ayrımı içermez."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Sık Sorulan Sorular",
+    "heading": "Yapay Zeka Ürün Fotoğrafçılığı — Sık Sorulan Sorular",
+    "items": [
+      {
+        "question": "Telefon fotoğrafından en keskin sonucu nasıl alırım?",
+        "answer": "Sert flaş olmadan, pencere kenarında yumuşak ışıkta ve promptta tanımlayacağınız açıyla çekim yapın."
+      },
+      {
+        "question": "Oluşturulan görselleri ticari mağazamda kullanabilir miyim?",
+        "answer": "Evet. Filigransız çıktılar Kullanım Koşullarımız kapsamında mağaza, e-posta ve reklamlarda kullanılabilir."
+      },
+      {
+        "question": "Hangi en-boy oranları en iyi sonucu verir?",
+        "answer": "Katalog ve Amazon için 1:1, Instagram için 4:5, hikaye için 9:16 ve web başlıkları için 16:9 önerilir."
+      },
+      {
+        "question": "Sahne değiştirmeden önce dağınık arka planı kaldırmalı mıyım?",
+        "answer": "Renkli veya kalabalık odalarda önce Arka Plan Kaldırıcı kullanmak cam ve metalde renk yansımasını önler."
+      },
+      {
+        "question": "Yirmi farklı üründe görsel tutarlılığı nasıl korurum?",
+        "answer": "Aynı taş yüzey, duvar tonu ve ışık açısını içeren tek bir temel prompt kaydedin ve yalnızca ürün adını değiştirin."
+      },
+      {
+        "question": "Ürün sahnesi üretimi için krediler nasıl çalışır?",
+        "answer": "Her işlemin kredi bedeli buton üzerinde şeffafça gösterilir. Yeni hesaplara başlangıç kredisi verilir; plan veya paket eklenebilir."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-background-remover",
+    "ai-photo-enhancer",
+    "ai-vector-generator"
+  ]
+}

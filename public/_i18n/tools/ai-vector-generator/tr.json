@@ -1,0 +1,241 @@
+{
+  "slug": "ai-vector-generator",
+  "ogImage": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+  "metaTitle": "Yapay Zeka Vektör Oluşturucu — AffinityStudio",
+  "metaDescription": "AffinityStudio yapay zeka vektör oluşturucu ile tarayıcıda düz vektör grafikler, minimalist amblemler ve tutarlı çizgi illüstrasyonlar üretin.",
+  "heroBadge": "Düz Grafik ve Amblem Stüdyosu",
+  "heroTitle": "Yapay Zeka Vektör Oluşturucu",
+  "heroLead": "Kısa komutları keskin konturlara ve uyumlu renk paletlerine sahip düz vektör grafiklere, geometrik amblemlere ve dengeli ikon setlerine dönüştürün.",
+  "defaultPrompt": "Minimalist geometric mountain prism brand emblem, clean flat vector graphic style, crisp uniform contours, limited three-color palette of obsidian black, electric lime, and crisp white on a solid neutral canvas, centered symmetrical composition, zero gradients, zero photographic shading.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+    "alt": "Yapay Zeka Vektör Oluşturucu — Düz renk blokları, simetrik amblem geometrisi ve temiz konturlar doğrudan tarayıcı stüdyosunda.",
+    "caption": "Düz renk blokları, simetrik amblem geometrisi ve temiz konturlar doğrudan tarayıcı stüdyosunda."
+  },
+  "ui": {
+    "usePromptLabel": "Promptu Stüdyoya Yükle",
+    "promptLoadedLabel": "Prompt Yukarı Yüklendi",
+    "promptRecipesLabel": "Aşağıdaki herhangi bir grafik çalışmasına tıklayarak promptu doğrudan yukarıdaki araca yükleyin.",
+    "comparisonLeftBadge": "Prompt Taslağı",
+    "comparisonRightBadge": "Manuel Kalem Aracı",
+    "studioCraftNote": "Vektör Prompt İpucu",
+    "honestScope": "Format ve Çıktı Sınırları"
+  },
+  "showcase": {
+    "eyebrow": "Yapılandırılmış Grafik Çalışmaları",
+    "heading": "Tasarım Stillerine Göre Yapay Zeka Vektör Oluşturucu Örnekleri",
+    "subtitle": "Metinden vektör sanatına üç farklı yaklaşımı inceleyin: simetrik monogramlar, tutarlı UI ikonları ve düz editoryal illüstrasyonlar.",
+    "items": [
+      {
+        "id": "vec-geometric-emblem",
+        "tag": "Marka Kimliği",
+        "title": "Simetrik Geometrik Monogram",
+        "image": "/images/affinity-studio/pages/vector-case-geometric-emblem.webp",
+        "alt": "Simetrik Geometrik Monogram — Marka Kimliği",
+        "summary": "Dairesel oran ızgaraları, temiz negatif alan ve iki tonlu kontrast kullanan minimalist logo amblemleri için.",
+        "prompt": "Minimalist geometric monogram emblem combining a clean open circle and sharp architectural peak, flat vector brand mark, bold even stroke weight, matte obsidian and electric lime on warm off-white background, centered balance, no gradients or 3D shadows.",
+        "aspectHint": "1:1 Marka İşareti"
+      },
+      {
+        "id": "vec-app-icon-system",
+        "tag": "Ürün ve UI Tasarımı",
+        "title": "Eşit Çizgi Kalınlıklı UI İkon Seti",
+        "image": "/images/affinity-studio/pages/vector-case-app-icon-system.webp",
+        "alt": "Eşit Çizgi Kalınlıklı UI İkon Seti — Ürün ve UI Tasarımı",
+        "summary": "Aynı çizgi kalınlığı, köşe yarıçapı ve görsel dengeye sahip tutarlı uygulama ikonları için.",
+        "prompt": "Cohesive set of minimalist flat UI app icons on dark charcoal rounded squares, clean monoline geometric strokes with uniform line weight, electric lime and cyan accents, crisp corner geometry, modern SaaS design system aesthetic, flat graphic output.",
+        "aspectHint": "16:9 Sistem Sayfası"
+      },
+      {
+        "id": "vec-editorial-spot",
+        "tag": "Editoryal ve Ambalaj",
+        "title": "Sınırlı Paletli Düz Editoryal İllüstrasyon",
+        "image": "/images/affinity-studio/pages/vector-case-editorial-spot.webp",
+        "alt": "Sınırlı Paletli Düz Editoryal İllüstrasyon — Editoryal ve Ambalaj",
+        "summary": "Beş net düz renk, keskin siluet ve modern afiş geometrisi kullanan makale illüstrasyonları için.",
+        "prompt": "Bold flat vector editorial spot illustration of a modernist studio arch overlooking layered geometric mountains and stylized botanical leaves under a golden circular sun, strict five-color mid-century print palette, solid flat fills, crisp black outlines, zero halftone noise.",
+        "aspectHint": "4:3 Editoryal Kart"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Hızlı Grafik Keşfi",
+    "heading": "Tasarımcılar Neden Yapay Zeka Vektör Oluşturucu Akışımızı Seçiyor",
+    "paragraphs": [
+      "Erken aşama marka çalışmaları, her taslağı elle çizmek gerektiğinde yavaşlar. Çevrimiçi yapay zeka vektör oluşturucu sayesinde birkaç dakikada on farklı geometrik yön test edebilirsiniz.",
+      "AffinityStudio'da düz vektör grafiklerini arka plan kaldırma ve 4K büyütme ile aynı sekmede üretir, sunumlara veya tek tıkla vektör izlemeye hazır temiz çıktılar alırsınız."
+    ],
+    "highlights": [
+      "İstenmeyen fotoğraf gölgeleri olmadan temiz düz renk alanları",
+      "Anında şeffaf PNG veya vektör izleme için düz fon üzerinde net siluetler",
+      "İkon, rozet, çıkartma ve editoryal çizimler için hızlı varyasyon üretimi"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Üç Adımlı Grafik Akışı",
+    "heading": "Üç Adımda Vektör İllüstrasyon Promptu Nasıl Yazılır",
+    "subtitle": "Yapılandırılmış komutlar çizgileri keskin tutar ve istenmeyen geçişleri engeller.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Konuyu ve düz grafik disiplinini belirleyin",
+        "description": "Ana motifi yazarken düz dolgular, tek renkli zemin ve temiz geometrik şekilleri açıkça belirtin."
+      },
+      {
+        "number": "02",
+        "title": "Renk sayısını ve çizgi kalınlığını kilitleyin",
+        "description": "İki ila beş renk ve tek tip çizgi stili seçin; ardından 1:1 veya geniş ekran oranını belirleyin."
+      },
+      {
+        "number": "03",
+        "title": "Kenarları inceleyin, ayırın ve yüksek çözünürlüklü indirin",
+        "description": "Yüksek çözünürlüklü PNG veya WebP dosyasını indirin ya da aynı sekmede arka plan kaldırıcıya gönderin."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Grafik Stil Kontrolü",
+    "heading": "Düz Vektör Grafikler ve Temiz Geometrik Sanat",
+    "subtitle": "Tek çizgi sembollerden renkli editoryal illüstrasyonlara kadar pratik ticari stiller için tasarlandı.",
+    "items": [
+      {
+        "title": "Tek çizgi ve net kontur kontrolü",
+        "description": "Eşit çizgi kalınlığı ve yüksek kontrastla beyaz zemin üzerinde temiz çizgi sanatı oluşturun."
+      },
+      {
+        "title": "Kimlik ve monogram taslakları",
+        "description": "Son düğüm temizliğinden önce simetrik ızgaralarla ölçeklenebilir logo fikirleri deneyin."
+      },
+      {
+        "title": "Okunaklı geometrik yapı",
+        "description": "Temiz temel şekiller 24 px favicon boyutunda bile netliğini korur."
+      },
+      {
+        "title": "Çıkartma, rozet ve baskı motifleri",
+        "description": "Serigrafi ve ambalaj için kalın dış çerçeveli, az renkli amblemler tasarlayın."
+      },
+      {
+        "title": "Referans görselle stil uyumu",
+        "description": "Mevcut bir ikonu yükleyerek yeni çizimlerin aynı çizgi kalınlığını ve paleti izlemesini sağlayın."
+      },
+      {
+        "title": "Tek sekmede bütünleşik akış",
+        "description": "Düz grafik üretimi, şeffaf kesim ve 4K büyütmeyi aynı stüdyoda birleştirin."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Yaratıcı Ekipler İçin",
+    "heading": "Vektör İllüstrasyon Oluşturucuyu Kimler Kullanıyor",
+    "subtitle": "Saatlerce başlangıç çizimi yapmadan temiz grafik konseptler arayan tasarımcılar ve ürün ekipleri için.",
+    "personas": [
+      {
+        "badge": "Marka ve Ambalaj",
+        "title": "Marka ve Ambalaj Tasarımcıları",
+        "description": "İlk sunum panolarında logo konseptleri, mühürler ve etiket rozetleri geliştirir.",
+        "outcome": "Üç tutarlı kimlik yönünü çok daha hızlı sunar"
+      },
+      {
+        "badge": "Ürün ve Teknoloji",
+        "title": "UI Tasarımcıları, PM'ler ve Kurucular",
+        "description": "Tutarlı uygulama ikon setleri, boş ekran görselleri ve net sunum diyagramları oluşturur.",
+        "outcome": "Ajans beklemeden ürün grafikleri yayınlar"
+      },
+      {
+        "badge": "Yayıncılık ve Tekstil",
+        "title": "Editörler ve Giyim Markaları",
+        "description": "Bülten illüstrasyonları ve düz renk ayrımlı baskı grafikleri hazırlar.",
+        "outcome": "Web veya vektör izleme için keskin çizimler üretir"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Taslak Karşılaştırması",
+    "heading": "Yapay Zeka Vektör Oluşturucu vs Manuel Kalem Çizimi",
+    "leftTitle": "AffinityStudio Yapay Zeka Vektör Oluşturucu",
+    "leftPoints": [
+      "Kısa metin tariflerini saniyeler içinde birden fazla düz grafik yönüne dönüştürür",
+      "Amblem oranlarını ve ikon siluetlerini hızla test etmek için idealdir",
+      "Aynı tarayıcıda arka plan kaldırma ve 4K büyütme ile birlikte çalışır",
+      "Ağır masaüstü kurulumu olmadan her dizüstü veya tablette çalışır"
+    ],
+    "rightTitle": "Manuel Masaüstü Bezier Kalem Aracı",
+    "rightPoints": [
+      "Her bağlantı noktası ve matematiksel eğri üzerinde doğrudan kontrol sunar",
+      "Pantone/CMYK gerektiren nihai tescilli ana dosyalar için vazgeçilmezdir",
+      "Açık uçlu ilk keşif aşamasında çok daha fazla zaman alır",
+      "Burada seçilen konseptin son ince işçiliği için en verimlidir"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Stüdyo Yorumları",
+    "heading": "Stüdyolar Yapay Zeka İkon Oluşturucumuz Hakkında Ne Diyor",
+    "subtitle": "Marka tasarımcıları ve SaaS ekiplerinin günlük üretim deneyimleri.",
+    "items": [
+      {
+        "quote": "Sunumlar için aynı çizgi kalınlığında altı tutarlı ikon hazırlamak eskiden tüm öğleden sonrayı alırdı. Şimdi ilk taslaklar on dakikada hazır.",
+        "author": "Lucas Lindholm",
+        "role": "Ürün Tasarımcısı, Gridline App",
+        "workflow": "SaaS UI İkon Keşfi"
+      },
+      {
+        "quote": "Beyaz zeminde üç düz renk kilitleyebildiğim için kahve etiketlerimizi masaüstünde vektöre çevirmek iki tıklama sürüyor.",
+        "author": "Gabriela Morales",
+        "role": "Ambalaj Sanat Yönetmeni",
+        "workflow": "Ambalaj Amblemleri"
+      },
+      {
+        "quote": "Haftalık bültenimiz her perşembe yeni bir illüstrasyon gerektiriyor. Kayıtlı prompttaki sabit palet tarzımızı koruyor.",
+        "author": "Owen Gallagher",
+        "role": "Yazı İşleri Müdürü, Signal Press",
+        "workflow": "Editoryal İllüstrasyonlar"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Promptları net tutun: degrade kullanmayın ve paleti kilitleyin",
+    "body": "Minimalist logo promptlarında hem neyin ekleneceğini (düz 2D vektör grafik, saf beyaz zeminde net renk blokları) hem neyin hariç tutulacağını (degrade yok, 3D gölge yok, kağıt dokusu yok) yazın."
+  },
+  "limits": {
+    "title": "Format ve çıktı kapsamı",
+    "points": [
+      "AffinityStudio, doğrudan web kullanımı veya vektör yazılımlarında tek tıkla izleme için yüksek çözünürlüklü PNG ve WebP vektör tarzı grafikler dışa aktarır; düzenlenebilir .svg veya .eps XML yol dosyaları doğrudan aktarılmaz.",
+      "Karmaşık çok kelimeli marka yazıları, sembol netleştikten sonra gerçek marka fontlarıyla manuel yerleştirilmelidir."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Sorular ve Formatlar",
+    "heading": "Yapay Zeka Vektör Oluşturucu — Sık Sorulan Sorular",
+    "items": [
+      {
+        "question": "Düz vektör yerine 3D fotoğraf çıkmasını nasıl engellerim?",
+        "answer": "Promptta 'flat 2D vector graphic', düz dolgu ve tek renk zemin ifadelerini kullanın; degrade ve yumuşak gölgeleri açıkça hariç tutun."
+      },
+      {
+        "question": "AffinityStudio hangi dosya formatlarını dışa aktarır?",
+        "answer": "Tamamlanan çalışmalar 4K'ya kadar keskin RGB PNG, JPG veya WebP formatında indirilir."
+      },
+      {
+        "question": "Oluşturulan ikonun düz arka planını kaldırabilir miyim?",
+        "answer": "Evet. Yüksek kontrastlı beyaz veya siyah zeminde üretip aynı stüdyodaki Arka Plan Kaldırıcı ile şeffaf PNG alabilirsiniz."
+      },
+      {
+        "question": "Üretilen illüstrasyonları ticari marka ve sunumlarda kullanabilir miyim?",
+        "answer": "Evet. Marka hukuku ve Kullanım Koşullarımız çerçevesinde dışa aktarılan grafiklerin kullanım hakkı sizde kalır."
+      },
+      {
+        "question": "Bir ikon setinin aynı aileden görünmesini nasıl sağlarım?",
+        "answer": "Çizgi kalınlığı, köşe yuvarlaklığı ve renk paleti için aynı stil ekini tekrar kullanın veya ilk onaylanan ikonu referans ekleyin."
+      },
+      {
+        "question": "Kurulum yapmadan tablet ve Chromebook'ta çalışır mı?",
+        "answer": "Evet. Tüm çalışma alanı indirme veya yerel GPU gerektirmeden modern tarayıcılarda çalışır."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-photo-upscaler",
+    "ai-object-remover",
+    "ai-product-photography"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "slug": "ai-vector-generator",
+  "ogImage": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+  "metaTitle": "Generator Wektorów AI Online — AffinityStudio",
+  "metaDescription": "Twórz płaską grafikę wektorową, minimalistyczne emblematy i wyraźne ilustracje liniowe online w AffinityStudio Generator Wektorów AI w przeglądarce.",
+  "heroBadge": "Studio Płaskiej Grafiki i Emblematów",
+  "heroTitle": "Studio Generatora Wektorów AI",
+  "heroLead": "Zamieniaj zwięzłe opisy w płaską grafikę wektorową, geometryczne emblematy i spójne zestawy ikon o równej linii i czystej palecie barw.",
+  "defaultPrompt": "Minimalist geometric mountain prism brand emblem, clean flat vector graphic style, crisp uniform contours, limited three-color palette of obsidian black, electric lime, and crisp white on a solid neutral canvas, centered symmetrical composition, zero gradients, zero photographic shading.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+    "alt": "Studio Generatora Wektorów AI — Czyste plamy barwne, symetryczna geometria i wyraźne kontury tworzone bezpośrednio w przeglądarce.",
+    "caption": "Czyste plamy barwne, symetryczna geometria i wyraźne kontury tworzone bezpośrednio w przeglądarce."
+  },
+  "ui": {
+    "usePromptLabel": "Wczytaj prompt do studia",
+    "promptLoadedLabel": "Prompt wczytany wyżej",
+    "promptRecipesLabel": "Wybierz dowolne studium graficzne poniżej, aby wczytać jego prompt prosto do generatora.",
+    "comparisonLeftBadge": "Szkic z Promptu",
+    "comparisonRightBadge": "Ręczne Pióro",
+    "studioCraftNote": "Wskazówka do promptów",
+    "honestScope": "Formaty i ograniczenia"
+  },
+  "showcase": {
+    "eyebrow": "Gotowe studia graficzne",
+    "heading": "Przykłady Generatora Wektorów AI w różnych stylach",
+    "subtitle": "Zobacz trzy kierunki tekstu na grafikę wektorową: symetryczne monogramy, jednolite ikony UI oraz płaskie ilustracje redakcyjne.",
+    "items": [
+      {
+        "id": "vec-geometric-emblem",
+        "tag": "Identyfikacja Marki",
+        "title": "Symetryczny monogram geometryczny",
+        "image": "/images/affinity-studio/pages/vector-case-geometric-emblem.webp",
+        "alt": "Symetryczny monogram geometryczny — Identyfikacja Marki",
+        "summary": "Dla emblematów i minimalistycznych logo opartych na siatkach kołowych, czystej przestrzeni negatywnej i silnym kontraście.",
+        "prompt": "Minimalist geometric monogram emblem combining a clean open circle and sharp architectural peak, flat vector brand mark, bold even stroke weight, matte obsidian and electric lime on warm off-white background, centered balance, no gradients or 3D shadows.",
+        "aspectHint": "1:1 Znak Marki"
+      },
+      {
+        "id": "vec-app-icon-system",
+        "tag": "Produkt i UI",
+        "title": "Siatka ikon aplikacji o równej linii",
+        "image": "/images/affinity-studio/pages/vector-case-app-icon-system.webp",
+        "alt": "Siatka ikon aplikacji o równej linii — Produkt i UI",
+        "summary": "Dla spójnych zestawów ikon UI o jednakowej grubości kreski, zaokrągleniach i wyważeniu optycznym.",
+        "prompt": "Cohesive set of minimalist flat UI app icons on dark charcoal rounded squares, clean monoline geometric strokes with uniform line weight, electric lime and cyan accents, crisp corner geometry, modern SaaS design system aesthetic, flat graphic output.",
+        "aspectHint": "16:9 Arkusz UI"
+      },
+      {
+        "id": "vec-editorial-spot",
+        "tag": "Redakcja i Opakowania",
+        "title": "Płaska ilustracja redakcyjna o ograniczonej palecie",
+        "image": "/images/affinity-studio/pages/vector-case-editorial-spot.webp",
+        "alt": "Płaska ilustracja redakcyjna o ograniczonej palecie — Redakcja i Opakowania",
+        "summary": "Dla grafik artykułowych w pięciu jednolitych kolorach z czytelną sylwetką i geometrią plakatu.",
+        "prompt": "Bold flat vector editorial spot illustration of a modernist studio arch overlooking layered geometric mountains and stylized botanical leaves under a golden circular sun, strict five-color mid-century print palette, solid flat fills, crisp black outlines, zero halftone noise.",
+        "aspectHint": "4:3 Redakcja"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Szybka eksploracja graficzna",
+    "heading": "Dlaczego projektanci wybierają nasz Generator Wektorów AI",
+    "paragraphs": [
+      "Wczesne prace nad identyfikacją często zwalniają przy ręcznym rysowaniu pierwszych koncepcji. Generator wektorów AI online pozwala sprawdzić dziesięć geometrycznych kierunków w kilka minut.",
+      "W AffinityStudio tworzysz płaską grafikę w tym samym panelu co usuwanie tła i powiększanie 4K — z czystymi plamami koloru gotowymi do prezentacji lub szybkiego trasowania."
+    ],
+    "highlights": [
+      "Czyste płaskie kolory bez fotograficznego cieniowania i zbędnych faktur",
+      "Wyraźne kontury na jednolitym tle gotowe do wycięcia PNG lub wektoryzacji",
+      "Szybkie warianty ikon, odznak, naklejek i ilustracji redakcyjnych"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Trzy kroki projektowania",
+    "heading": "Jak pisać prompty do ilustracji wektorowych w trzech krokach",
+    "subtitle": "Uporządkowane instrukcje utrzymują ostrą linię bez przypadkowych gradientów.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Określ motyw i płaski styl graficzny",
+        "description": "Wpisz główny kształt i wyraźnie zaznacz płaskie wypełnienia, jednolite tło oraz czystą geometrię."
+      },
+      {
+        "number": "02",
+        "title": "Ogranicz liczbę kolorów i styl kreski",
+        "description": "Podaj od dwóch do pięciu kolorów i stały styl: monoline, drzeworyt lub płaskie bryły bez obrysu."
+      },
+      {
+        "number": "03",
+        "title": "Sprawdź krawędzie, wytnij tło i zapisz w wysokiej jakości",
+        "description": "Pobierz ostry plik PNG lub WebP albo przekaż go od razu do usuwania tła i upscalera 4K."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Kontrola stylu graficznego",
+    "heading": "Płaska grafika wektorowa i czysta geometria",
+    "subtitle": "Wspiera praktyczne style komercyjne — od prostych symboli liniowych po barwne ilustracje.",
+    "items": [
+      {
+        "title": "Kontrola linii monoline",
+        "description": "Twórz ilustracje liniowe o jednolitej grubości i wysokim kontraście na białym tle."
+      },
+      {
+        "title": "Koncepcje logo i monogramów",
+        "description": "Testuj symetryczne siatki i grę przestrzeni negatywnej przed finalnym dopracowaniem krzywych."
+      },
+      {
+        "title": "Czytelna dyscyplina geometryczna",
+        "description": "Proste kształty pozostają wyraźne nawet w rozmiarze favicony 24 px."
+      },
+      {
+        "title": "Naklejki, odznaki i sitodruk",
+        "description": "Projektuj emblematy z wyraźnym obrysem i małą liczbą kolorów do nadruków."
+      },
+      {
+        "title": "Spójność na podstawie referencji",
+        "description": "Wgraj istniejącą ikonę, aby nowe grafiki zachowały grubość linii i kolorystykę."
+      },
+      {
+        "title": "Pełny proces w jednej karcie",
+        "description": "Łącz płaską grafikę, przezroczyste tło PNG i skalowanie 4K w jednym miejscu."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Zespoły kreatywne",
+    "heading": "Kto codziennie korzysta z generatora ilustracji wektorowych",
+    "subtitle": "Dla projektantów i zespołów produktowych potrzebujących szybkich, czystych koncepcji.",
+    "personas": [
+      {
+        "badge": "Marka i Opakowania",
+        "title": "Projektanci identyfikacji i etykiet",
+        "description": "Badają kierunki emblematów, pieczęci i odznak opakowaniowych na wczesnym etapie.",
+        "outcome": "Prezentuje trzy spójne koncepcje znacznie szybciej"
+      },
+      {
+        "badge": "Produkt i Tech",
+        "title": "Projektanci UI, PM-owie i założyciele",
+        "description": "Tworzą spójne ikony aplikacji, ilustracje pustych stanów i przejrzyste diagramy do prezentacji.",
+        "outcome": "Dostarcza grafiki produktowe bez czekania na agencję"
+      },
+      {
+        "badge": "Wydawnictwa i Merch",
+        "title": "Redaktorzy i marki odzieżowe",
+        "description": "Tworzą ilustracje do newsletterów oraz wzory do sitodruku o czystym podziale barw.",
+        "outcome": "Przygotowuje ostre grafiki do sieci i trasowania"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Porównanie metod",
+    "heading": "Generator Wektorów AI vs ręczne rysowanie piórem",
+    "leftTitle": "AffinityStudio Generator Wektorów AI",
+    "leftPoints": [
+      "Zamienia krótkie opisy w kilka płaskich kierunków graficznych w sekundy",
+      "Świetny do szybkiego sprawdzania proporcji emblematów i ikon",
+      "Połączony z usuwaniem tła i skalowaniem 4K w przeglądarce",
+      "Działa na dowolnym laptopie lub tablecie bez instalacji"
+    ],
+    "rightTitle": "Ręczne narzędzie pióra Béziera",
+    "rightPoints": [
+      "Zapewnia bezpośrednią edycję węzłów i matematycznych krzywych",
+      "Niezbędne dla ostatecznych ksiąg znaku w Pantone i CMYK",
+      "Znacznie wolniejsze na etapie otwartej eksploracji pomysłów",
+      "Najlepsze jako etap końcowy po wybraniu zwycięskiej koncepcji"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opinie studiów",
+    "heading": "Co studia mówią o naszym generatorze ikon AI",
+    "subtitle": "Jak projektanci marek i zespoły SaaS korzystają z płaskiej grafiki w codziennej pracy.",
+    "items": [
+      {
+        "quote": "Zrobienie sześciu spójnych ikon o tej samej linii do prezentacji zajmowało całe popołudnie. Teraz pierwsze szkice mamy w dziesięć minut.",
+        "author": "Lucas Lindholm",
+        "role": "Product Designer, Gridline App",
+        "workflow": "Ikony UI dla SaaS"
+      },
+      {
+        "quote": "Ponieważ mogę zablokować trzy płaskie kolory na białym tle, automatyczne trasowanie naszych etykiet kawy trwa dwa kliknięcia.",
+        "author": "Gabriela Morales",
+        "role": "Packaging Art Director",
+        "workflow": "Emblematy opakowań"
+      },
+      {
+        "quote": "Nasz cotygodniowy newsletter potrzebuje nowej ilustracji w każdy czwartek. Stała paleta w prompcie utrzymuje rozpoznawalny styl.",
+        "author": "Owen Gallagher",
+        "role": "Redaktor naczelny, Signal Press",
+        "workflow": "Ilustracje redakcyjne"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Precyzyjne prompty: wyklucz gradienty i zablokuj paletę",
+    "body": "W minimalistycznych promptach logo napisz zarówno co uwzględnić (płaska grafika 2D, pełne bloki koloru na czystym białym tle), jak i co wykluczyć (bez gradientów, bez cieni 3D, bez faktury papieru)."
+  },
+  "limits": {
+    "title": "Zakres formatów wyjściowych",
+    "points": [
+      "AffinityStudio eksportuje ostre pliki PNG i WebP w stylu wektorowym gotowe do publikacji w sieci lub szybkiego trasowania w edytorach wektorowych; bezpośredni eksport edytowalnych ścieżek XML .svg i .eps nie jest dostępny.",
+      "Rozbudowane napisy w emblematach najlepiej złożyć ręcznie właściwym krojem pisma po zatwierdzeniu znaku."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Pytania i formaty",
+    "heading": "Generator Wektorów AI — Najczęstsze pytania",
+    "items": [
+      {
+        "question": "Jak uniknąć fotorealistycznych renderów 3D zamiast płaskich wektorów?",
+        "answer": "Wpisz w prompcie 'flat 2D vector graphic', jednolite plamy barwne i białe tło oraz wyklucz gradienty i miękkie cienie."
+      },
+      {
+        "question": "Jakie formaty plików eksportuje AffinityStudio?",
+        "answer": "Gotowe grafiki zapisywane są jako ostre pliki RGB PNG, JPG lub WebP do 4K, gotowe do sieci i trasowania."
+      },
+      {
+        "question": "Czy mogę usunąć jednolite tło wokół ikony lub emblematu?",
+        "answer": "Tak. Wygeneruj znak na czystym białym lub czarnym tle i użyj naszego Usuwania Tła AI do eksportu PNG."
+      },
+      {
+        "question": "Czy mogę używać ilustracji komercyjnie w projektach marek?",
+        "answer": "Tak. Zachowujesz prawa do używania wyeksportowanych grafik zgodnie z prawem znaków towarowych i Regulaminem."
+      },
+      {
+        "question": "Jak utrzymać spójność całej rodziny ikon?",
+        "answer": "Używaj stałego dopisku określającego grubość linii, zaokrąglenia i paletę lub załącz pierwszą zaakceptowaną ikonę jako referencję."
+      },
+      {
+        "question": "Czy narzędzie działa na tabletach i Chromebookach bez instalacji?",
+        "answer": "Tak. Całe studio działa w nowoczesnych przeglądarkach na komputerach i urządzeniach mobilnych bez pobierania plików."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-photo-upscaler",
+    "ai-object-remover",
+    "ai-product-photography"
+  ]
+}

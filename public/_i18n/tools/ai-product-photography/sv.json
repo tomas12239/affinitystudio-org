@@ -1,0 +1,241 @@
+{
+  "slug": "ai-product-photography",
+  "ogImage": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+  "metaTitle": "AI Produktfotografering Online — AffinityStudio",
+  "metaDescription": "Skapa studioproduktbilder, naturstenssocklar och balanserat kommersiellt ljus online med AffinityStudio AI produktfotografering direkt i webbläsaren.",
+  "heroBadge": "Kommersiell Packshot-studio",
+  "heroTitle": "AI Produktfotografering Studio",
+  "heroLead": "Ladda upp en enkel mobilbild eller skriv en scenbeskrivning för studioproduktbilder med äkta kontaktskuggor, skarpa etiketter och rent ljus.",
+  "defaultPrompt": "Place the amber botanical serum bottle on a warm honed travertine stone plinth against a soft limestone cyclorama wall, directional morning sunlight casting crisp diagonal shadow bands, true contact shadow under the glass base, sharp printed label typography, commercial tabletop photography, 85mm macro lens.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+    "alt": "AI Produktfotografering Studio — Riktat dagsljus, trovärdiga kontaktskuggor och kommersiell inramning direkt i webbläsaren.",
+    "caption": "Riktat dagsljus, trovärdiga kontaktskuggor och kommersiell inramning direkt i webbläsaren."
+  },
+  "ui": {
+    "usePromptLabel": "Ladda prompt i studion",
+    "promptLoadedLabel": "Prompt laddad ovan",
+    "promptRecipesLabel": "Klicka på en scen nedan för att ladda prompten direkt i generatorn ovan.",
+    "comparisonLeftBadge": "Webbstudio",
+    "comparisonRightBadge": "Fysisk Studio",
+    "studioCraftNote": "Ljus- & prompttips",
+    "honestScope": "Praktiska gränser"
+  },
+  "showcase": {
+    "eyebrow": "Färdiga scenrecept",
+    "heading": "AI Produktfotografering — Exempel för kataloger",
+    "subtitle": "Granska tre ljussättningar för hudvård, klockor och kafferosterier. Klicka på ett kort för att testa prompten ovan.",
+    "items": [
+      {
+        "id": "prod-botanical-serum",
+        "tag": "Hudvård & Kosmetik",
+        "title": "Bärnstensserum på slipad travertin",
+        "image": "/images/affinity-studio/pages/product-case-botanical-serum.webp",
+        "alt": "Bärnstensserum på slipad travertin — Hudvård & Kosmetik",
+        "summary": "Utformad för flaskor som kräver varm natursten, verklighetstrogna glasreflexer och tydlig etikett.",
+        "prompt": "Stage an amber glass skincare serum bottle beside a matte ceramic balm jar on a stepped honed travertine stone slab, soft morning sunlight raking across a warm plaster backdrop, realistic grounded contact shadows, crisp bottle typography, editorial commercial catalog frame.",
+        "aspectHint": "4:5 / 1:1 Butik"
+      },
+      {
+        "id": "prod-chronograph-slate",
+        "tag": "Klockor & Smycken",
+        "title": "Titankronograf på mörk skiffer",
+        "image": "/images/affinity-studio/pages/product-case-chronograph-slate.webp",
+        "alt": "Titankronograf på mörk skiffer — Klockor & Smycken",
+        "summary": "För smyckes- och klockmakro med mörk basalt, kontrollerat kantljus och skarpa metallreflexer.",
+        "prompt": "Macro commercial watch photograph of a brushed titanium chronograph resting on layered dark basalt slate stones, subtle cool rim light along the metallic bezel, crisp sub-dial numerals, deep obsidian shadows, studio luxury campaign framing.",
+        "aspectHint": "16:9 Hero-banner"
+      },
+      {
+        "id": "prod-ceramic-espresso",
+        "tag": "Mat & Kaffe",
+        "title": "Stengodskopp på solbelyst ekbänk",
+        "image": "/images/affinity-studio/pages/product-case-ceramic-espresso.webp",
+        "alt": "Stengodskopp på solbelyst ekbänk — Mat & Kaffe",
+        "summary": "Anpassad för livsstilsbilder som kombinerar matt kaffepåse, träådring och mjukt morgonljus.",
+        "prompt": "Lifestyle tabletop photograph of a speckled stoneware espresso cup on a woven linen coaster beside a matte charcoal coffee pouch on a sunlit oak kitchen counter, gentle morning window key light, shallow depth of field, authentic hospitality color balance.",
+        "aspectHint": "4:3 Kampanj"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Byggd för modern e-handel",
+    "heading": "Varför team väljer vår AI Produktfotografering",
+    "paragraphs": [
+      "Att lansera nya produkter innebar tidigare studiohyra, rekvisita och dagars väntan på retusch. Med AffinityStudio kör du AI produktfotografering online direkt i webbläsaren utan installation.",
+      "Vår arbetsyta förenar tydlig ljusregi med flera AI-bildmodeller så att kontaktskuggor, glas och textilier samspelar naturligt med skarp 4K-export."
+    ],
+    "highlights": [
+      "Trovärdiga kontaktskuggor och reflexer på glas, keramik och metall",
+      "Enhetlig färgtemperatur genom hela produktkatalogen",
+      "Direkt byte mellan scenbygge, Pixel Lab och transparent friläggning"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Tre tydliga steg",
+    "heading": "Så skapar du AI-produktbilder i tre steg",
+    "subtitle": "Gå från en enkel bordsbild till färdiga säljbilder på några minuter.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Ladda upp en referensbild eller börja med text",
+        "description": "Släpp en jämnt belyst mobilbild i verktyget ovan eller skriv ett förpackningskoncept direkt."
+      },
+      {
+        "number": "02",
+        "title": "Ange yta, ljusvinkel och bildformat",
+        "description": "Beskriv sockelmaterial, softbox-riktning, bakgrundston och bildformat för din butik."
+      },
+      {
+        "number": "03",
+        "title": "Granska etiketter och exportera i 4K",
+        "description": "Kontrollera skärpa och skuggor och ladda ned rena JPG-, PNG- eller WebP-filer utan vattenstämpel."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Studioprecision",
+    "heading": "Studioproduktbilder och bakgrundskontroll",
+    "subtitle": "Varje reglage stöder disciplinerad kommersiell bildstil istället för slumpmässiga filter.",
+    "items": [
+      {
+        "title": "Riktat softbox- och dagsljus",
+        "description": "Styr släpljus från fönster, mjukt överljus eller tydligt kantljus med text."
+      },
+      {
+        "title": "Materialtrogna socklar",
+        "description": "Skapa bakgrunder i travertin, borstad aluminium, linne, basalt eller matt puts."
+      },
+      {
+        "title": "Äkta livsstilsmiljöer",
+        "description": "Placera produkter på ekbänkar, stenskivor eller arkitektonisk betong utan location-kostnad."
+      },
+      {
+        "title": "Alla butiks- och socialformat",
+        "description": "Växla mellan 1:1 katalog, 4:5 flöde, 9:16 stories och 16:9 breda banners."
+      },
+      {
+        "title": "Stabil form och etikett",
+        "description": "En jämn framifrån-bild håller flaskformer och korkar konsekventa mellan ljustester."
+      },
+      {
+        "title": "Flera AI-bildmodeller",
+        "description": "Jämför modeller direkt i verktygsfältet för bästa materialkänsla."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "För aktiva varumärken",
+    "heading": "Vem använder e-handel produktfotografering online",
+    "subtitle": "Från mindre märken till marknadsteam som behöver snabbare kampanjproduktion.",
+    "personas": [
+      {
+        "badge": "Nätbutiker",
+        "title": "Shopify-, Amazon- & Etsy-säljare",
+        "description": "Bygger enhetliga kataloger från snabba bordsbilder utan månatlig studiohyra.",
+        "outcome": "Publicerar hela katalogserier på en eftermiddag"
+      },
+      {
+        "badge": "Skönhet & Lyx",
+        "title": "Hudvårds-, doft- & smyckesmärken",
+        "description": "Testar stensocklar och rena glasreflexer innan större produktioner bokas.",
+        "outcome": "Utvärderar fem bildmanér innan stor fotografering"
+      },
+      {
+        "badge": "Tillväxt",
+        "title": "Annonsteam & förpackningsstudior",
+        "description": "Tar fram nya annonsvarianter i flera format varje vecka utan omfotografering.",
+        "outcome": "Förnyar betalda annonser löpande"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Arbetsflödesjämförelse",
+    "heading": "AI Produktfotografering vs traditionell fysisk studio",
+    "leftTitle": "AffinityStudio AI Produktfotografering",
+    "leftPoints": [
+      "Bygger stensocklar, träbänkar och studioväggar direkt i webbläsaren",
+      "Skapar snabba ljusvarianter från en enda referensbild",
+      "Anpassar motivet smidigt till 1:1, 4:5 och 16:9",
+      "Förutsägbar kostnad med tydliga kontokrediter"
+    ],
+    "rightTitle": "Traditionell fysisk fotostudio",
+    "rightPoints": [
+      "Kräver studiohyra, rekvisita och provleveranser",
+      "Bäst för strikt makrodokumentation av fin mekanik",
+      "Kräver ny ljussättning för varje säsongstema",
+      "Passar bäst för stora utomhuskampanjer och tryckta kataloger"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Kundomdömen",
+    "heading": "Vad varumärken säger om produktbakgrundsgeneratorn",
+    "subtitle": "Röster från e-handlare och kreativa ledare i daglig produktion.",
+    "items": [
+      {
+        "quote": "Vi fotade tolv keramikföremål på ett grått bord och satte hela höstkollektionen på travertin innan lanseringen.",
+        "author": "Sonia Bergstrom",
+        "role": "Grundare, Kiln & Clay Home",
+        "workflow": "Säsongslansering"
+      },
+      {
+        "quote": "Skuggornas realism sticker ut. Istället för svävande flaskor stod vårt bärnstensglas stadigt på stenen.",
+        "author": "Daniel Okafor",
+        "role": "Creative Producer, Verve Botanics",
+        "workflow": "Hudvårdskatalog"
+      },
+      {
+        "quote": "Vårt annonsteam testar tre miljöer varje måndag. Rena 4:5- och 16:9-banners ur en arbetsyta sparar mycket tid.",
+        "author": "Mei-Ling Zhou",
+        "role": "Performance Creative Lead",
+        "workflow": "Veckovisa annonstester"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Promptstruktur för skarpa etiketter och naturliga skuggor",
+    "body": "Ladda upp en jämnt belyst bild i samma vinkel som slutscenen. Lås produktens form och etikett först i prompten och ange sedan en tydlig yta och en ljusriktning."
+  },
+  "limits": {
+    "title": "Viktiga praktiska gränser",
+    "points": [
+      "Mycket finstilt innehållstext på baksidor kan mjukas upp; granska alltid små texter i 100 % zoom före publicering.",
+      "Export sker i sRGB (JPG, PNG, WebP) för webb och digital annonsering, inte CMYK-tryckseparation."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Vanliga frågor",
+    "heading": "AI Produktfotografering — Vanliga frågor",
+    "items": [
+      {
+        "question": "Hur får jag bäst skärpa från en mobilbild?",
+        "answer": "Fotografera nära ett fönster i mjukt ljus utan hård blixt, i samma vinkel som du beskriver i prompten."
+      },
+      {
+        "question": "Får jag använda bilderna kommersiellt i min butik?",
+        "answer": "Ja. Exporter är vattenstämpelfria och klara för e-handel, nyhetsbrev och annonser enligt våra villkor."
+      },
+      {
+        "question": "Vilka bildformat passar bäst för butik och sociala medier?",
+        "answer": "1:1 för kataloger och Amazon, 4:5 för Instagram, 9:16 för stories och 16:9 för webbheaders."
+      },
+      {
+        "question": "Bör jag ta bort rörig bakgrund innan jag byter miljö?",
+        "answer": "Vid starkt färgade rum ger vår bakgrundsborttagare renare kanter och hindrar färgstick på glas och metall."
+      },
+      {
+        "question": "Hur håller jag tjugo produkter visuellt enhetliga?",
+        "answer": "Spara en fast grundprompt med samma sten, väggton och ljusvinkel och byt endast ut produkten."
+      },
+      {
+        "question": "Hur fungerar krediter för produktbilder?",
+        "answer": "Kreditkostnaden visas tydligt på knappen. Nya konton får startkrediter och kan fylla på via abonnemang eller engångspaket."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-background-remover",
+    "ai-photo-enhancer",
+    "ai-vector-generator"
+  ]
+}

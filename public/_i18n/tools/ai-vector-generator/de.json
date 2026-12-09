@@ -1,0 +1,241 @@
+{
+  "slug": "ai-vector-generator",
+  "ogImage": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+  "metaTitle": "KI Vektor-Generator online — AffinityStudio",
+  "metaDescription": "Erstellen Sie flache Vektorgrafiken, minimalistische Marken-Embleme und klare Line-Art-Illustrationen online mit AffinityStudio KI Vektor-Generator im Browser.",
+  "heroBadge": "Studio für flache Grafik & Embleme",
+  "heroTitle": "KI Vektor-Generator Studio",
+  "heroLead": "Verwandeln Sie kurze Prompts in klare flache Vektorgrafiken, geometrische Embleme und einheitliche Icon-Sets mit sauberer Kontur und fester Farbpalette.",
+  "defaultPrompt": "Minimalist geometric mountain prism brand emblem, clean flat vector graphic style, crisp uniform contours, limited three-color palette of obsidian black, electric lime, and crisp white on a solid neutral canvas, centered symmetrical composition, zero gradients, zero photographic shading.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+    "alt": "KI Vektor-Generator Studio — Flache Farbflächen, symmetrische Emblem-Geometrie und scharfe Konturen direkt im Browser-Studio.",
+    "caption": "Flache Farbflächen, symmetrische Emblem-Geometrie und scharfe Konturen direkt im Browser-Studio."
+  },
+  "ui": {
+    "usePromptLabel": "Prompt im Studio laden",
+    "promptLoadedLabel": "Prompt oben geladen",
+    "promptRecipesLabel": "Wählen Sie eine Grafikstudie aus, um den strukturierten Prompt direkt oben zu laden.",
+    "comparisonLeftBadge": "Prompt-Entwurf",
+    "comparisonRightBadge": "Manuelles Pfadwerkzeug",
+    "studioCraftNote": "Vektor-Prompt-Handwerk",
+    "honestScope": "Format- & Ausgabegrenzen"
+  },
+  "showcase": {
+    "eyebrow": "Strukturierte Grafikstudien",
+    "heading": "KI Vektor-Generator Beispiele für verschiedene Stile",
+    "subtitle": "Drei Text-zu-Vektor-Richtungen von symmetrischen Markenzeichen über einheitliche UI-Icons bis zu flachen Editorial-Motiven.",
+    "items": [
+      {
+        "id": "vec-geometric-emblem",
+        "tag": "Markenidentität",
+        "title": "Symmetrisches geometrisches Monogramm",
+        "image": "/images/affinity-studio/pages/vector-case-geometric-emblem.webp",
+        "alt": "Symmetrisches geometrisches Monogramm — Markenidentität",
+        "summary": "Entwickelt für Marken-Embleme und minimalistische Logo-Prompts mit Kreisraster, klarem Negativraum und Zweifarb-Kontrast.",
+        "prompt": "Minimalist geometric monogram emblem combining a clean open circle and sharp architectural peak, flat vector brand mark, bold even stroke weight, matte obsidian and electric lime on warm off-white background, centered balance, no gradients or 3D shadows.",
+        "aspectHint": "1:1 Markenzeichen"
+      },
+      {
+        "id": "vec-app-icon-system",
+        "tag": "Produkt- & UI-Design",
+        "title": "UI-App-Icon-Raster mit einheitlicher Strichstärke",
+        "image": "/images/affinity-studio/pages/vector-case-app-icon-system.webp",
+        "alt": "UI-App-Icon-Raster mit einheitlicher Strichstärke — Produkt- & UI-Design",
+        "summary": "Konzipiert für konsistente App-Icon-Sets mit gleicher Linienstärke, klaren Radien und ausgewogenem visuellen Gewicht.",
+        "prompt": "Cohesive set of minimalist flat UI app icons on dark charcoal rounded squares, clean monoline geometric strokes with uniform line weight, electric lime and cyan accents, crisp corner geometry, modern SaaS design system aesthetic, flat graphic output.",
+        "aspectHint": "16:9 System-Übersicht"
+      },
+      {
+        "id": "vec-editorial-spot",
+        "tag": "Editorial & Verpackung",
+        "title": "Flache Editorial-Illustration mit fester Farbpalette",
+        "image": "/images/affinity-studio/pages/vector-case-editorial-spot.webp",
+        "alt": "Flache Editorial-Illustration mit fester Farbpalette — Editorial & Verpackung",
+        "summary": "Gestaltet für redaktionelle Spot-Illustrationen mit fünf klaren Volltonflächen und ruhiger Poster-Geometrie.",
+        "prompt": "Bold flat vector editorial spot illustration of a modernist studio arch overlooking layered geometric mountains and stylized botanical leaves under a golden circular sun, strict five-color mid-century print palette, solid flat fills, crisp black outlines, zero halftone noise.",
+        "aspectHint": "4:3 Editorial-Karte"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Schnelle Grafik-Exploration",
+    "heading": "Warum Designer unseren KI Vektor-Generator Workflow nutzen",
+    "paragraphs": [
+      "Frühe Marken-Sprints geraten oft ins Stocken, wenn grobe Skizzen erst mühsam nachgezeichnet werden müssen. Mit einem KI Vektor-Generator online testen Teams zehn klare Richtungen in wenigen Minuten.",
+      "In AffinityStudio erstellen Sie flache Vektorgrafik direkt im selben Arbeitsplatz wie Hintergrund-Entferner und 4K-Upscaler — mit klaren Volltonflächen, die sich sauber für Präsentationen oder Ein-Klick-Vektorisierung eignen."
+    ],
+    "highlights": [
+      "Klare flache Farbflächen ohne störende Foto-Schattierungen oder unruhige Texturen",
+      "Scharfe Konturen auf einfarbigem Hintergrund für sofortiges Freistellen oder Nachzeichnen",
+      "Schnelle Varianten für Icons, Abzeichen, Sticker und redaktionelle Grafiken"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Drei-Schritte-Grafikablauf",
+    "heading": "So prompten Sie Vektor-Illustrationen in drei Schritten",
+    "subtitle": "Klare Vorgaben halten Linien sauber und verhindern ungewollte malerische Verläufe.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Motiv und flache Grafikdisziplin festlegen",
+        "description": "Nennen Sie Ihr Hauptmotiv plus flache Farbflächen, einfarbigen Hintergrund und klare geometrische Formen."
+      },
+      {
+        "number": "02",
+        "title": "Farbanzahl und Strichstärke begrenzen",
+        "description": "Definieren Sie zwei bis fünf Farben sowie einen klaren Linienstil — Monoline, Holzschnitt oder flache Formen ohne Kontur."
+      },
+      {
+        "number": "03",
+        "title": "Kanten prüfen, freistellen und hochauflösend speichern",
+        "description": "Laden Sie das fertige PNG oder WebP herunter oder übergeben Sie es direkt an Freisteller und 4K-Upscaler."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Grafikstil-Kontrolle",
+    "heading": "Flache Vektorgrafik und klare geometrische Kunst",
+    "subtitle": "Für praktische kommerzielle Illustrationsstile — von schlichten Monoline-Symbolen bis zu farbigen Spot-Motiven.",
+    "items": [
+      {
+        "title": "Monoline- & Konturensteuerung",
+        "description": "Nutzen Sie den Editor als Line-Art-Generator mit einheitlicher Linienstärke und hohem Kontrast."
+      },
+      {
+        "title": "Marken- & Monogramm-Konzepte",
+        "description": "Entwerfen Sie skalierbare Logo-Ideen auf symmetrischen Rastern vor der finalen Reinzeichnung."
+      },
+      {
+        "title": "Klare geometrische Formen",
+        "description": "Bauhaus-Kreise, Schweizer Raster und saubere Flächen bleiben selbst in Favicon-Größe gut lesbar."
+      },
+      {
+        "title": "Sticker-, Badge- & Merch-Motive",
+        "description": "Erstellen Sie Embleme mit klarer Außenkontur und reduzierter Farbzahl für Siebdruck und Etiketten."
+      },
+      {
+        "title": "Referenzgestützte Stil-Anpassung",
+        "description": "Laden Sie ein bestehendes Icon hoch, damit neue Grafiken Strichstärke und Palette übernehmen."
+      },
+      {
+        "title": "Durchgängiger Grafik-Workflow",
+        "description": "Kombinieren Sie flache Grafikgenerierung direkt mit transparentem Freistellen und 4K-Skalierung."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Für produktive Kreativteams",
+    "heading": "Wer täglich einen Vektor-Illustrations-Generator einsetzt",
+    "subtitle": "Für Designer und Produktteams, die schnelle, saubere Grafikkonzepte ohne stundenlanges Vorzeichnen brauchen.",
+    "personas": [
+      {
+        "badge": "Marke & Verpackung",
+        "title": "Brand-Designer & Verpackungsgestalter",
+        "description": "Testen Logo-Konzepte, Kaffeeröster-Wappen und klare Etiketten-Badges in frühen Moodboards.",
+        "outcome": "Präsentiert drei stimmige Markenrichtungen in kurzer Zeit"
+      },
+      {
+        "badge": "Produkt & Tech",
+        "title": "UI-Teams, PMs & Startup-Gründer",
+        "description": "Erstellen einheitliche App-Icons, Empty-State-Grafiken und klare Pitch-Deck-Diagramme.",
+        "outcome": "Liefert Produktgrafiken ohne externe Agentur-Wartezeit"
+      },
+      {
+        "badge": "Verlag & Merch",
+        "title": "Editorial-Designer & Textillabels",
+        "description": "Gestalten Spot-Illustrationen und Siebdruck-Motive mit klarer Farbtrennung.",
+        "outcome": "Erzeugt scharfe Grafiken für Artikel und Nachzeichnung"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Entwurfsvergleich",
+    "heading": "KI Vektor-Generator vs. manuelles Pfadwerkzeug",
+    "leftTitle": "AffinityStudio KI Vektor-Generator",
+    "leftPoints": [
+      "Wandelt kurze Textbriefings in Sekunden in mehrere flache Grafikentwürfe",
+      "Ideal zum schnellen Prüfen von Emblem-Proportionen und Icon-Silhouetten",
+      "Direkt gekoppelt mit Browser-Freisteller und 4K-Upscaler in einem Tab",
+      "Läuft auf jedem Laptop oder Tablet ohne lokale Desktop-Suite"
+    ],
+    "rightTitle": "Manuelles Bezier-Pfadwerkzeug",
+    "rightPoints": [
+      "Bietet direkte Bearbeitung einzelner Ankerpunkte und mathematischer Pfade",
+      "Unverzichtbar für finale Marken-Masterdateien mit exakten Pantone/CMYK-Werten",
+      "Deutlich zeitintensiver in der offenen frühen Ideenfindung",
+      "Ideal als letzter Feinschliff nach Auswahl der besten Richtung"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Studio-Stimmen",
+    "heading": "Was Studios über unseren KI Icon-Generator sagen",
+    "subtitle": "Wie Designer, SaaS-Teams und Redaktionen promptgestützte Flachgrafiken täglich nutzen.",
+    "items": [
+      {
+        "quote": "Sechs konsistente Icons mit gleicher Strichstärke für Pitch-Decks kosteten früher einen halben Tag. Jetzt stehen die ersten Entwürfe in zehn Minuten.",
+        "author": "Lucas Lindholm",
+        "role": "Product Designer, Gridline App",
+        "workflow": "SaaS UI-Icon-Konzepte"
+      },
+      {
+        "quote": "Weil ich drei klare Volltonfarben auf weißem Grund vorgeben kann, dauert der Bildnachzeichner für unsere Etiketten nur zwei Klicks.",
+        "author": "Gabriela Morales",
+        "role": "Packaging Art Director",
+        "workflow": "Verpackungs-Embleme"
+      },
+      {
+        "quote": "Unser wöchentlicher Newsletter braucht jeden Donnerstag eine neue Spot-Grafik. Eine gespeicherte Farbpalette hält jede Ausgabe unverwechselbar.",
+        "author": "Owen Gallagher",
+        "role": "Chefredakteur, Signal Press",
+        "workflow": "Editorial-Illustrationen"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Prompts klar halten: Verläufe ausschließen und Palette festlegen",
+    "body": "Nennen Sie bei minimalistischen Logo-Prompts sowohl gewünschte Merkmale (flache 2D-Vektorgrafik, klare Farbblöcke auf reinem Weiß) als auch Ausschlüsse (keine Verläufe, kein 3D-Licht, keine Papierstruktur)."
+  },
+  "limits": {
+    "title": "Format- und Ausgabehinweise",
+    "points": [
+      "AffinityStudio exportiert hochauflösende scharfe PNG- und WebP-Grafiken im Vektorstil für direktes Web-Publishing oder schnelles Nachzeichnen in Desktop-Vektorprogrammen; direkte editierbare .svg- oder .eps-Pfaddateien werden nicht exportiert.",
+      "Komplexe mehrzeilige Wortmarken sollten nach Fertigstellung des Bildzeichens manuell mit echten Markenschriften gesetzt werden."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Fragen & Ausgabeformate",
+    "heading": "KI Vektor-Generator — Häufige Fragen",
+    "items": [
+      {
+        "question": "Wie verhindere ich fotorealistische 3D-Ergebnisse statt flacher Vektoren?",
+        "answer": "Verankern Sie den Prompt mit Begriffen wie flache 2D-Vektorgrafik, einfarbige Flächen und saubere Linien auf weißem Grund und schließen Sie Verläufe und Schatten aus."
+      },
+      {
+        "question": "Welche Dateiformate exportiert AffinityStudio?",
+        "answer": "Fertige Grafiken werden als gestochen scharfe RGB-PNG-, JPG- oder WebP-Dateien bis 4K gespeichert — ideal fürs Web oder Standard-Vektorisierung."
+      },
+      {
+        "question": "Kann ich den einfarbigen Hintergrund meines Emblems transparent entfernen?",
+        "answer": "Ja. Generieren Sie Ihr Zeichen auf stark kontrastierendem Weiß oder Schwarz und nutzen Sie direkt unseren KI Hintergrund-Entferner."
+      },
+      {
+        "question": "Darf ich die Grafiken kommerziell für Branding und Pitch-Decks nutzen?",
+        "answer": "Ja. Sie behalten die Nutzungsrechte an Ihren Exporten gemäß unseren Nutzungsbedingungen und dem Markenrecht."
+      },
+      {
+        "question": "Wie bleiben mehrere Icons stilistisch aus einem Guss?",
+        "answer": "Verwenden Sie denselben Stil-Zusatz für Strichstärke, Eckenradius und Farbnamen oder hängen Sie das erste fertige Icon als Referenz an."
+      },
+      {
+        "question": "Läuft der KI Vektor-Generator ohne Installation auf Tablets und Chromebooks?",
+        "answer": "Ja. Der komplette Arbeitsplatz läuft direkt in modernen Desktop- und Mobilbrowsern ohne Downloads."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-photo-upscaler",
+    "ai-object-remover",
+    "ai-product-photography"
+  ]
+}

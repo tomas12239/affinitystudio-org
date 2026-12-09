@@ -1526,7 +1526,11 @@
       "upLabel": "Améliorer la qualité 4K IA",
       "upDesc": "Agrandir une image 2× à 4× sans perte de qualité",
       "enhLabel": "Améliorer une photo IA",
-      "enhDesc": "Correction lumière, balance des blancs et couleurs par prompt"
+      "enhDesc": "Correction lumière, balance des blancs et couleurs par prompt",
+      "prodLabel": "Photographie Produit IA",
+      "prodDesc": "Socles en pierre, lumière studio et packshots 4K",
+      "vecLabel": "Générateur Vectoriel IA",
+      "vecDesc": "Graphismes plats, emblèmes géométriques et icônes nets"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "Supprimer l'arrière-plan IA",
       "ai-object-remover": "Effacer un objet IA",
       "ai-photo-upscaler": "Améliorer la qualité 4K IA",
-      "ai-photo-enhancer": "Améliorer une photo IA"
+      "ai-photo-enhancer": "Améliorer une photo IA",
+      "ai-product-photography": "Photographie Produit IA",
+      "ai-vector-generator": "Générateur Vectoriel IA"
     }
   },
   "pixelLab": {

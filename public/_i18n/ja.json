@@ -1526,7 +1526,11 @@
       "upLabel": "AI画像高画質化 4K",
       "upDesc": "Web・印刷向けに2倍〜4倍の超解像アップスケール",
       "enhLabel": "AI写真補正",
-      "enhDesc": "プロンプト指示による明るさ・照明・色調補正"
+      "enhDesc": "プロンプト指示による明るさ・照明・色調補正",
+      "prodLabel": "AI 商品写真生成",
+      "prodDesc": "石材台座・自然光シャドウ・4K パックショット",
+      "vecLabel": "AI ベクター生成",
+      "vecDesc": "フラット図形・幾何学エンブレム・統一UIアイコン"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "AI背景透過・切り抜き",
       "ai-object-remover": "AIオブジェクト消去",
       "ai-photo-upscaler": "AI画像高画質化 4K",
-      "ai-photo-enhancer": "AI写真補正"
+      "ai-photo-enhancer": "AI写真補正",
+      "ai-product-photography": "AI 商品写真生成",
+      "ai-vector-generator": "AI ベクター生成"
     }
   },
   "pixelLab": {

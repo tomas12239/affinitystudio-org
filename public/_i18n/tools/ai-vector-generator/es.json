@@ -1,0 +1,241 @@
+{
+  "slug": "ai-vector-generator",
+  "ogImage": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+  "metaTitle": "Generador de Vectores IA Online — AffinityStudio",
+  "metaDescription": "Crea gráficos vectoriales planos, emblemas minimalistas e ilustraciones de líneas limpias online con AffinityStudio Generador de Vectores IA en tu navegador.",
+  "heroBadge": "Estudio Gráfico Plano y Emblemas",
+  "heroTitle": "Estudio Generador de Vectores IA",
+  "heroLead": "Convierte prompts concisos en gráficos vectoriales planos, emblemas geométricos y juegos de iconos equilibrados con contornos firmes y paleta uniforme.",
+  "defaultPrompt": "Minimalist geometric mountain prism brand emblem, clean flat vector graphic style, crisp uniform contours, limited three-color palette of obsidian black, electric lime, and crisp white on a solid neutral canvas, centered symmetrical composition, zero gradients, zero photographic shading.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+    "alt": "Estudio Generador de Vectores IA — Bloques de color plano, geometría simétrica y contornos nítidos creados directamente en el navegador.",
+    "caption": "Bloques de color plano, geometría simétrica y contornos nítidos creados directamente en el navegador."
+  },
+  "ui": {
+    "usePromptLabel": "Cargar prompt en estudio",
+    "promptLoadedLabel": "Prompt cargado arriba",
+    "promptRecipesLabel": "Elige cualquier estudio gráfico abajo para cargar su prompt en el generador superior.",
+    "comparisonLeftBadge": "Boceto por Prompt",
+    "comparisonRightBadge": "Pluma Manual",
+    "studioCraftNote": "Arte del prompt vectorial",
+    "honestScope": "Formatos y alcance"
+  },
+  "showcase": {
+    "eyebrow": "Estudios gráficos estructurados",
+    "heading": "Ejemplos del Generador de Vectores IA por estilo",
+    "subtitle": "Explora tres enfoques de texto a arte vectorial: monogramas simétricos, iconos UI uniformes e ilustraciones editoriales planas.",
+    "items": [
+      {
+        "id": "vec-geometric-emblem",
+        "tag": "Identidad de Marca",
+        "title": "Monograma geométrico simétrico",
+        "image": "/images/affinity-studio/pages/vector-case-geometric-emblem.webp",
+        "alt": "Monograma geométrico simétrico — Identidad de Marca",
+        "summary": "Pensado para emblemas de marca y prompts de logos minimalistas basados en cuadrículas circulares y alto contraste.",
+        "prompt": "Minimalist geometric monogram emblem combining a clean open circle and sharp architectural peak, flat vector brand mark, bold even stroke weight, matte obsidian and electric lime on warm off-white background, centered balance, no gradients or 3D shadows.",
+        "aspectHint": "1:1 Emblema"
+      },
+      {
+        "id": "vec-app-icon-system",
+        "tag": "Diseño de Producto y UI",
+        "title": "Cuadrícula de iconos UI con trazo uniforme",
+        "image": "/images/affinity-studio/pages/vector-case-app-icon-system.webp",
+        "alt": "Cuadrícula de iconos UI con trazo uniforme — Diseño de Producto y UI",
+        "summary": "Diseñado para conjuntos de iconos de aplicación con mismo grosor de línea, esquinas consistentes y equilibrio visual.",
+        "prompt": "Cohesive set of minimalist flat UI app icons on dark charcoal rounded squares, clean monoline geometric strokes with uniform line weight, electric lime and cyan accents, crisp corner geometry, modern SaaS design system aesthetic, flat graphic output.",
+        "aspectHint": "16:9 Hoja de Sistema"
+      },
+      {
+        "id": "vec-editorial-spot",
+        "tag": "Editorial y Empaques",
+        "title": "Ilustración editorial plana de paleta limitada",
+        "image": "/images/affinity-studio/pages/vector-case-editorial-spot.webp",
+        "alt": "Ilustración editorial plana de paleta limitada — Editorial y Empaques",
+        "summary": "Ideal para ilustraciones de artículos con cinco tintas planas, siluetas claras y geometría de cartel.",
+        "prompt": "Bold flat vector editorial spot illustration of a modernist studio arch overlooking layered geometric mountains and stylized botanical leaves under a golden circular sun, strict five-color mid-century print palette, solid flat fills, crisp black outlines, zero halftone noise.",
+        "aspectHint": "4:3 Tarjeta Editorial"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Exploración gráfica ágil",
+    "heading": "Por qué los diseñadores eligen nuestro Generador de Vectores IA",
+    "paragraphs": [
+      "Las fases iniciales de identidad suelen frenarse al trazar cada boceto a mano. Usar un generador de vectores IA online permite probar diez direcciones geométricas claras en minutos.",
+      "Con AffinityStudio creas arte vectorial plano en el mismo espacio donde quitas fondos o escalas a 4K, logrando rellenos sólidos listos para presentaciones o trazado rápido."
+    ],
+    "highlights": [
+      "Colores planos disciplinados sin sombras fotográficas ni texturas sucias",
+      "Siluetas definidas sobre fondo sólido listas para recorte transparente o vectorización",
+      "Variaciones rápidas para iconos, insignias, pegatinas e ilustraciones editoriales"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Flujo gráfico en tres pasos",
+    "heading": "Cómo escribir prompts para ilustraciones vectoriales",
+    "subtitle": "Indicaciones precisas mantienen líneas nítidas y evitan degradados no deseados.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Define el motivo y el estilo gráfico plano",
+        "description": "Describe la figura principal pidiendo rellenos planos, fondo sólido y formas geométricas limpias."
+      },
+      {
+        "number": "02",
+        "title": "Fija número de colores y grosor de línea",
+        "description": "Indica de dos a cinco tonos y un estilo uniforme: monolineal, grabado o formas planas sin borde."
+      },
+      {
+        "number": "03",
+        "title": "Revisa bordes, aísla y exporta en alta resolución",
+        "description": "Descarga en PNG o WebP de alta nitidez o pásalo al quitafondos y escalador 4K en la misma pestaña."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Control de estilo gráfico",
+    "heading": "Gráficos vectoriales planos y arte geométrico limpio",
+    "subtitle": "Preparado para estilos comerciales reales, desde símbolos monolineales hasta viñetas editoriales.",
+    "items": [
+      {
+        "title": "Control monolineal y contornos firmes",
+        "description": "Genera arte lineal con grosor de trazo uniforme y alto contraste sobre fondo blanco."
+      },
+      {
+        "title": "Exploración de logos y monogramas",
+        "description": "Boceta conceptos escalables basados en simetría y espacio negativo antes de pulir nodos."
+      },
+      {
+        "title": "Disciplina geométrica pura",
+        "description": "Círculos, triángulos y facetas limpias mantienen legibilidad incluso a tamaño favicon."
+      },
+      {
+        "title": "Insignias, stickers y serigrafía",
+        "description": "Crea emblemas con borde sólido y pocos colores pensados para estampado y empaques."
+      },
+      {
+        "title": "Coherencia mediante referencia visual",
+        "description": "Sube un icono existente para que nuevas ilustraciones respeten el mismo trazo y paleta."
+      },
+      {
+        "title": "Flujo completo en una sola pestaña",
+        "description": "Une generación plana, transparencia PNG y mejora 4K sin cambiar de herramienta."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Equipos creativos reales",
+    "heading": "Quién usa un generador de ilustraciones vectoriales a diario",
+    "subtitle": "Creado para diseñadores y equipos de producto que necesitan conceptos nítidos sin horas de dibujo inicial.",
+    "personas": [
+      {
+        "badge": "Marca y Empaque",
+        "title": "Diseñadores de identidad y packaging",
+        "description": "Exploran emblemas, sellos de café e insignias de etiquetas en tableros de dirección.",
+        "outcome": "Presenta tres rutas visuales en menos tiempo"
+      },
+      {
+        "badge": "Producto y Tech",
+        "title": "Equipos UI, PMs y fundadores",
+        "description": "Arman juegos de iconos uniformes, pantallas vacías y diagramas claros para presentaciones.",
+        "outcome": "Publica gráficos de producto sin esperar agencias"
+      },
+      {
+        "badge": "Editorial y Merch",
+        "title": "Editores y marcas de indumentaria",
+        "description": "Crean ilustraciones de boletines y gráficos para serigrafía con separación plana limpia.",
+        "outcome": "Produce piezas listas para web o trazado"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Comparativa de bocetado",
+    "heading": "Generador de Vectores IA vs trazado manual con pluma",
+    "leftTitle": "AffinityStudio Generador de Vectores IA",
+    "leftPoints": [
+      "Convierte textos breves en varias rutas gráficas planas en segundos",
+      "Ideal para evaluar proporciones de emblemas y siluetas de iconos",
+      "Conectado con quitafondos y escalado 4K dentro del navegador",
+      "Funciona en portátil o tablet sin instalar suites pesadas"
+    ],
+    "rightTitle": "Pluma Bézier manual de escritorio",
+    "rightPoints": [
+      "Ofrece control directo sobre cada nodo, manejador y curva matemática",
+      "Indispensable para artes finales registrados en Pantone o CMYK",
+      "Mucho más lento durante la exploración visual abierta",
+      "Funciona mejor como acabado final tras elegir concepto aquí"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opiniones de estudios",
+    "heading": "Qué dicen los estudios sobre nuestro generador de iconos IA",
+    "subtitle": "Cómo diseñadores de marca y equipos SaaS integran gráficos planos en su producción diaria.",
+    "items": [
+      {
+        "quote": "Conseguir seis iconos coherentes con el mismo grosor para un pitch deck nos llevaba toda la tarde. Ahora tenemos los primeros bocetos en diez minutos.",
+        "author": "Lucas Lindholm",
+        "role": "Product Designer, Gridline App",
+        "workflow": "Iconos UI para SaaS"
+      },
+      {
+        "quote": "Como puedo fijar tres colores planos sobre fondo blanco, vectorizar nuestras insignias de café en escritorio lleva dos clics.",
+        "author": "Gabriela Morales",
+        "role": "Directora de Arte en Packaging",
+        "workflow": "Emblemas de empaque"
+      },
+      {
+        "quote": "Nuestro boletín semanal necesita una ilustración nueva cada jueves. Mantener una paleta fija en el prompt conserva nuestra identidad.",
+        "author": "Owen Gallagher",
+        "role": "Editor Jefe, Signal Press",
+        "workflow": "Ilustraciones editoriales"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Prompts limpios: evita degradados y bloquea tu paleta",
+    "body": "En prompts de logos minimalistas indica tanto qué incluir (gráfico 2D plano, bloques sólidos centrados en blanco puro) como qué excluir (sin iluminación realista, sin degradados, sin biseles 3D)."
+  },
+  "limits": {
+    "title": "Alcance de formato a tener en cuenta",
+    "points": [
+      "AffinityStudio exporta arte de estilo vectorial en PNG y WebP de alta nitidez listo para web o trazado rápido en editores vectoriales; no exporta archivos XML .svg o .eps editables directamente.",
+      "La tipografía compleja dentro de emblemas debe componerse manualmente con fuentes reales tras definir el símbolo."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Preguntas y formatos",
+    "heading": "Generador de Vectores IA — Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Cómo evito renders 3D fotográficos en lugar de vectores planos?",
+        "answer": "Ancla el prompt con 'flat 2D vector graphic', rellenos sólidos y fondo blanco, excluyendo degradados y sombras realistas."
+      },
+      {
+        "question": "¿Qué formatos de archivo exporta AffinityStudio?",
+        "answer": "Exporta archivos RGB PNG, JPG o WebP de alta resolución hasta 4K, ideales para web o calco vectorial rápido."
+      },
+      {
+        "question": "¿Puedo quitar el fondo sólido alrededor de mi emblema o icono?",
+        "answer": "Sí. Genera el gráfico sobre blanco o negro puro y pásalo por nuestro Quitafondos IA para obtener PNG transparente."
+      },
+      {
+        "question": "¿Puedo usar las ilustraciones para marcas y presentaciones comerciales?",
+        "answer": "Sí. Conservas los derechos de uso sobre tus exportaciones según la legislación de marcas y nuestros Términos."
+      },
+      {
+        "question": "¿Cómo consigo que un conjunto de iconos pertenezca a la misma familia?",
+        "answer": "Usa siempre el mismo sufijo de grosor de línea, radio de esquina y paleta, o adjunta tu primer icono aprobado como referencia."
+      },
+      {
+        "question": "¿Funciona en tablets y Chromebooks sin instalar programas?",
+        "answer": "Sí. Todo el estudio corre en navegadores modernos de escritorio y móvil sin descargas ni GPU local."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-photo-upscaler",
+    "ai-object-remover",
+    "ai-product-photography"
+  ]
+}

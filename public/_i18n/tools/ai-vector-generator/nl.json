@@ -1,0 +1,241 @@
+{
+  "slug": "ai-vector-generator",
+  "ogImage": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+  "metaTitle": "AI Vectorgenerator Online — AffinityStudio",
+  "metaDescription": "Maak platte vectorgraphics, minimalistische merk-emblemen en strakke lijntekeningen online met AffinityStudio AI vectorgenerator in uw browser.",
+  "heroBadge": "Platte Grafiek & Embleem Studio",
+  "heroTitle": "AI Vectorgenerator Studio",
+  "heroLead": "Zet korte prompts om in strakke platte vectorgraphics, geometrische emblemen en uniforme iconensets met heldere lijnen en vaste kleurpaletten.",
+  "defaultPrompt": "Minimalist geometric mountain prism brand emblem, clean flat vector graphic style, crisp uniform contours, limited three-color palette of obsidian black, electric lime, and crisp white on a solid neutral canvas, centered symmetrical composition, zero gradients, zero photographic shading.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+    "alt": "AI Vectorgenerator Studio — Strakke kleurvlakken, symmetrische geometrie en scherpe contouren direct ontworpen in de browser.",
+    "caption": "Strakke kleurvlakken, symmetrische geometrie en scherpe contouren direct ontworpen in de browser."
+  },
+  "ui": {
+    "usePromptLabel": "Prompt laden in studio",
+    "promptLoadedLabel": "Prompt boven geladen",
+    "promptRecipesLabel": "Kies hieronder een grafische studie om de prompt direct boven in de generator te laden.",
+    "comparisonLeftBadge": "Prompt-ontwerp",
+    "comparisonRightBadge": "Handmatige Pen",
+    "studioCraftNote": "Vectorprompt-tip",
+    "honestScope": "Formaten & grenzen"
+  },
+  "showcase": {
+    "eyebrow": "Gestructureerde grafische studies",
+    "heading": "AI Vectorgenerator voorbeelden in verschillende stijlen",
+    "subtitle": "Ontdek drie richtingen voor tekst-naar-vectorstijl: symmetrische monogrammen, uniforme UI-iconen en platte redactionele illustraties.",
+    "items": [
+      {
+        "id": "vec-geometric-emblem",
+        "tag": "Merkidentiteit",
+        "title": "Symmetrisch geometrisch monogram",
+        "image": "/images/affinity-studio/pages/vector-case-geometric-emblem.webp",
+        "alt": "Symmetrisch geometrisch monogram — Merkidentiteit",
+        "summary": "Gemaakt voor merk-emblemen en minimalistische logoprompts met cirkelrasters en sterk tweekleurig contrast.",
+        "prompt": "Minimalist geometric monogram emblem combining a clean open circle and sharp architectural peak, flat vector brand mark, bold even stroke weight, matte obsidian and electric lime on warm off-white background, centered balance, no gradients or 3D shadows.",
+        "aspectHint": "1:1 Merkteken"
+      },
+      {
+        "id": "vec-app-icon-system",
+        "tag": "Product & UI Design",
+        "title": "UI app-iconen met gelijke lijndikte",
+        "image": "/images/affinity-studio/pages/vector-case-app-icon-system.webp",
+        "alt": "UI app-iconen met gelijke lijndikte — Product & UI Design",
+        "summary": "Voor consistente iconensets met dezelfde lijnbreedte, afgeronde hoeken en rustige balans.",
+        "prompt": "Cohesive set of minimalist flat UI app icons on dark charcoal rounded squares, clean monoline geometric strokes with uniform line weight, electric lime and cyan accents, crisp corner geometry, modern SaaS design system aesthetic, flat graphic output.",
+        "aspectHint": "16:9 Systeemblad"
+      },
+      {
+        "id": "vec-editorial-spot",
+        "tag": "Redactioneel & Verpakking",
+        "title": "Platte redactionele illustratie met vast palet",
+        "image": "/images/affinity-studio/pages/vector-case-editorial-spot.webp",
+        "alt": "Platte redactionele illustratie met vast palet — Redactioneel & Verpakking",
+        "summary": "Voor artikel-illustraties met vijf effen kleurvlakken, sterke silhouetten en postergeometrie.",
+        "prompt": "Bold flat vector editorial spot illustration of a modernist studio arch overlooking layered geometric mountains and stylized botanical leaves under a golden circular sun, strict five-color mid-century print palette, solid flat fills, crisp black outlines, zero halftone noise.",
+        "aspectHint": "4:3 Redactioneel"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Snelle grafische verkenning",
+    "heading": "Waarom ontwerpers kiezen voor onze AI Vectorgenerator",
+    "paragraphs": [
+      "Vroege identiteitssprints vertragen vaak wanneer elk schetsidee handmatig moet worden uitgetekend. Met een AI vectorgenerator online test u tien strakke richtingen in enkele minuten.",
+      "In AffinityStudio maakt u platte vectorstijl-illustraties in dezelfde omgeving als achtergrondverwijdering en 4K-upscaling — klaar voor presentaties of snelle vectorisatie."
+    ],
+    "highlights": [
+      "Strakke effen kleurvlakken zonder ongewenste fotobelichting of ruis",
+      "Scherpe contouren op egale achtergronden voor direct vrijstaand PNG of tracing",
+      "Snelle varianten voor iconen, badges, stickers en redactionele grafiek"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Grafisch proces in drie stappen",
+    "heading": "Hoe u vectorillustraties prompt in drie stappen",
+    "subtitle": "Duidelijke instructies houden lijnen strak en voorkomen ongewenste kleurverlopen.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Bepaal onderwerp en platte grafiekstijl",
+        "description": "Beschrijf uw motief en benoem expliciet platte vlakken, egale achtergrond en strakke geometrie."
+      },
+      {
+        "number": "02",
+        "title": "Leg kleuraantal en lijndikte vast",
+        "description": "Kies twee tot vijf kleuren plus een consistente lijnstijl — monoline, houtsnede of platte vormen zonder rand."
+      },
+      {
+        "number": "03",
+        "title": "Controleer randen, snijd vrij en exporteer scherp",
+        "description": "Download uw hoge-resolutie PNG of WebP of stuur het direct naar de achtergrondverwijderaar en 4K-upscaler."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Stijlbeheersing",
+    "heading": "Platte vectorgraphics en strakke geometrische kunst",
+    "subtitle": "Voor bruikbare commerciële stijlen — van monoline symbolen tot kleurrijke redactionele illustraties.",
+    "items": [
+      {
+        "title": "Monoline en vaste contouren",
+        "description": "Maak lijntekeningen met gelijke lijndikte en hoog contrast op een witte achtergrond."
+      },
+      {
+        "title": "Logo- en monogramconcepten",
+        "description": "Verken symmetrische rasters en negatieve ruimte vóór de definitieve uitwerking."
+      },
+      {
+        "title": "Heldere geometrische vormen",
+        "description": "Eenvoudige basisvormen blijven leesbaar tot op 24 px favicon-formaat."
+      },
+      {
+        "title": "Stickers, badges en zeefdruk",
+        "description": "Ontwerp emblemen met stevige buitenrand en beperkt kleurenpalet voor textiel en labels."
+      },
+      {
+        "title": "Stijlconsistentie via referentie",
+        "description": "Upload een bestaand icoon zodat nieuwe grafieken dezelfde lijndikte en kleuren volgen."
+      },
+      {
+        "title": "Eén tabblad voor het hele proces",
+        "description": "Combineer platte generatie, transparant PNG en 4K-upscaling zonder van app te wisselen."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Creatieve teams",
+    "heading": "Wie dagelijks een vectorillustratie-generator gebruikt",
+    "subtitle": "Voor ontwerpers en productteams die snel strakke concepten nodig hebben.",
+    "personas": [
+      {
+        "badge": "Merk & Verpakking",
+        "title": "Brand- en verpakkingsontwerpers",
+        "description": "Verkennen emblemen en etiket-badges tijdens vroege moodboard-rondes.",
+        "outcome": "Toont drie sterke richtingen in een fractie van de tijd"
+      },
+      {
+        "badge": "Product & Tech",
+        "title": "UI-ontwerpers, PM's & oprichters",
+        "description": "Maken consistente app-iconen, lege-status illustraties en heldere pitch-diagrammen.",
+        "outcome": "Levert productgrafiek zonder externe doorlooptijd"
+      },
+      {
+        "badge": "Media & Merch",
+        "title": "Redacteuren & kledinglabels",
+        "description": "Ontwerpen nieuwsbrief-illustraties en zeefdrukgraphics met strakke kleurscheiding.",
+        "outcome": "Maakt scherpe beelden klaar voor web of tracing"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Ontwerpvergelijking",
+    "heading": "AI Vectorgenerator vs handmatig pentool-tekenen",
+    "leftTitle": "AffinityStudio AI Vectorgenerator",
+    "leftPoints": [
+      "Zet korte briefings in seconden om in meerdere platte grafische richtingen",
+      "Ideaal om snel embleemverhoudingen en icoonsilhouetten te testen",
+      "Direct gekoppeld aan achtergrondverwijdering en 4K-upscaling",
+      "Werkt op elke laptop of tablet zonder zware desktopsoftware"
+    ],
+    "rightTitle": "Handmatige Bézier-pentool",
+    "rightPoints": [
+      "Biedt directe controle over elk ankerpunt en elke wiskundige curve",
+      "Onmisbaar voor definitieve merkbestanden met exacte Pantone/CMYK-waarden",
+      "Kost aanzienlijk meer tijd in de vroege oriëntatiefase",
+      "Ideaal als eindafwerking nadat het beste concept hier gekozen is"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Studio-ervaringen",
+    "heading": "Wat studio's zeggen over onze AI iconengenerator",
+    "subtitle": "Hoe merkdesigners en SaaS-teams platte grafiek inzetten in de dagelijkse praktijk.",
+    "items": [
+      {
+        "quote": "Zes consistente iconen met dezelfde lijndikte voor een pitch deck kostten vroeger een hele middag. Nu staan de schetsen er in tien minuten.",
+        "author": "Lucas Lindholm",
+        "role": "Product Designer, Gridline App",
+        "workflow": "SaaS UI-iconen"
+      },
+      {
+        "quote": "Doordat ik drie egale kleuren op wit kan afdwingen, kost het overtrekken van onze koffiebadges maar twee klikken.",
+        "author": "Gabriela Morales",
+        "role": "Packaging Art Director",
+        "workflow": "Verpakkingsemblemen"
+      },
+      {
+        "quote": "Onze wekelijkse nieuwsbrief heeft elke donderdag een verse illustratie nodig. Een vast palet in de prompt houdt onze stijl herkenbaar.",
+        "author": "Owen Gallagher",
+        "role": "Hoofdredacteur, Signal Press",
+        "workflow": "Redactionele illustraties"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Houd prompts strak: sluit verlopen uit en leg het palet vast",
+    "body": "Benoem bij minimalistische logo's zowel wat erin moet (platte 2D-vectorgrafiek, effen kleurvlakken op zuiver wit) als wat wegblijft (geen verlopen, geen 3D-schaduw, geen papiertextuur)."
+  },
+  "limits": {
+    "title": "Formaat- en uitvoerbereik",
+    "points": [
+      "AffinityStudio exporteert scherpe PNG- en WebP-bestanden in vectorstijl voor web of snelle Image Trace in vectorsoftware; bewerkbare .svg- of .eps-padbestanden worden niet direct geëxporteerd.",
+      "Complexe typografie binnen emblemen zet u het best handmatig met echte merklettertypen nadat het symbool vaststaat."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Vragen & formaten",
+    "heading": "AI Vectorgenerator — Veelgestelde vragen",
+    "items": [
+      {
+        "question": "Hoe voorkom ik fotorealistische 3D-beelden in plaats van platte vectoren?",
+        "answer": "Gebruik termen als 'flat 2D vector graphic', effen kleurvlakken en witte achtergrond, en sluit verlopen en schaduwen uit."
+      },
+      {
+        "question": "Welke bestandsformaten exporteert AffinityStudio?",
+        "answer": "Afgewerkte grafieken worden geëxporteerd als scherpe RGB PNG-, JPG- of WebP-bestanden tot 4K."
+      },
+      {
+        "question": "Kan ik de egale achtergrond rond mijn icoon of embleem verwijderen?",
+        "answer": "Ja. Genereer op een sterk contrasterende witte of zwarte achtergrond en gebruik onze achtergrondverwijderaar."
+      },
+      {
+        "question": "Mag ik de illustraties commercieel gebruiken voor merken en presentaties?",
+        "answer": "Ja. U behoudt de gebruiksrechten op uw exports conform merkenrecht en onze Voorwaarden."
+      },
+      {
+        "question": "Hoe houd ik een set iconen uit één familie?",
+        "answer": "Hergebruik hetzelfde stijlsuffix voor lijndikte, hoekradius en kleuren of upload uw eerste goedgekeurde icoon als referentie."
+      },
+      {
+        "question": "Werkt de AI vectorgenerator op tablets en Chromebooks zonder installatie?",
+        "answer": "Ja. De volledige werkruimte draait in moderne desktop- en mobiele browsers zonder downloads."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-photo-upscaler",
+    "ai-object-remover",
+    "ai-product-photography"
+  ]
+}

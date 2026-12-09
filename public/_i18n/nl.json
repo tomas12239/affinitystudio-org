@@ -1526,7 +1526,11 @@
       "upLabel": "AI Foto Upscaler 4K",
       "upDesc": "2×–4× foto vergroten zonder kwaliteitsverlies",
       "enhLabel": "AI Foto Verbeteren",
-      "enhDesc": "Belichting, witbalans & kleurherstel via prompt"
+      "enhDesc": "Belichting, witbalans & kleurherstel via prompt",
+      "prodLabel": "AI Productfotografie",
+      "prodDesc": "Stenen sokkels, daglichtschaduwen & 4K-packshots",
+      "vecLabel": "AI Vectorgenerator",
+      "vecDesc": "Platte graphics, geometrische emblemen & iconensets"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "Achtergrond Verwijderen AI",
       "ai-object-remover": "Objecten Verwijderen AI",
       "ai-photo-upscaler": "AI Foto Upscaler 4K",
-      "ai-photo-enhancer": "AI Foto Verbeteren"
+      "ai-photo-enhancer": "AI Foto Verbeteren",
+      "ai-product-photography": "AI Productfotografie",
+      "ai-vector-generator": "AI Vectorgenerator"
     }
   },
   "pixelLab": {

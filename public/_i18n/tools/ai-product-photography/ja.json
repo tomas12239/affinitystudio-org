@@ -1,0 +1,241 @@
+{
+  "slug": "ai-product-photography",
+  "ogImage": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+  "metaTitle": "AI 商品写真生成オンライン — AffinityStudio",
+  "metaDescription": "AffinityStudioのAI商品写真生成で、天然石台座・自然な接地影・商業スタジオ照明の4K商品画像をブラウザだけで作成できます。",
+  "heroBadge": "商業パックショット＆商品撮影スタジオ",
+  "heroTitle": "AI 商品写真生成スタジオ",
+  "heroLead": "スマホで撮った商品写真をアップするかシーンを入力するだけで、自然な接地影と鮮明なラベルを備えたスタジオ品質の商品画像を生成します。",
+  "defaultPrompt": "Place the amber botanical serum bottle on a warm honed travertine stone plinth against a soft limestone cyclorama wall, directional morning sunlight casting crisp diagonal shadow bands, true contact shadow under the glass base, sharp printed label typography, commercial tabletop photography, 85mm macro lens.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+    "alt": "AI 商品写真生成スタジオ — 指向性のある自然光、リアルな接地影、EC向け構図をブラウザ上で直接仕上げられます。",
+    "caption": "指向性のある自然光、リアルな接地影、EC向け構図をブラウザ上で直接仕上げられます。"
+  },
+  "ui": {
+    "usePromptLabel": "プロンプトを読み込む",
+    "promptLoadedLabel": "上部に反映しました",
+    "promptRecipesLabel": "下の事例をクリックすると、上部のワークベンチにプロンプトが即座に反映されます。",
+    "comparisonLeftBadge": "ブラウザスタジオ",
+    "comparisonRightBadge": "実地スタジオ撮影",
+    "studioCraftNote": "ライティングとプロンプトのコツ",
+    "honestScope": "対応範囲と注意点"
+  },
+  "showcase": {
+    "eyebrow": "商業シーンレシピ",
+    "heading": "実店舗・EC向けのAI商品写真生成サンプル",
+    "subtitle": "コスメ・腕時計・スペシャルティコーヒー向けの3つのライティング構成を確認し、クリックで上部に適用できます。",
+    "items": [
+      {
+        "id": "prod-botanical-serum",
+        "tag": "スキンケア・コスメ",
+        "title": "マットトラバーチン上の琥珀色セラム",
+        "image": "/images/affinity-studio/pages/product-case-botanical-serum.webp",
+        "alt": "マットトラバーチン上の琥珀色セラム — スキンケア・コスメ",
+        "summary": "温かみのある多孔質石材、ガラスの自然な反射、読みやすいラベル描写を両立した化粧品向け構成。",
+        "prompt": "Stage an amber glass skincare serum bottle beside a matte ceramic balm jar on a stepped honed travertine stone slab, soft morning sunlight raking across a warm plaster backdrop, realistic grounded contact shadows, crisp bottle typography, editorial commercial catalog frame.",
+        "aspectHint": "4:5 / 1:1 EC商品"
+      },
+      {
+        "id": "prod-chronograph-slate",
+        "tag": "時計・ジュエリー",
+        "title": "ダークスレート上のチタンクロノグラフ",
+        "image": "/images/affinity-studio/pages/product-case-chronograph-slate.webp",
+        "alt": "ダークスレート上のチタンクロノグラフ — 時計・ジュエリー",
+        "summary": "濃い玄武岩と繊細なリムライトで金属エッジと文字盤の質感を引き立てるマクロ撮影向け。",
+        "prompt": "Macro commercial watch photograph of a brushed titanium chronograph resting on layered dark basalt slate stones, subtle cool rim light along the metallic bezel, crisp sub-dial numerals, deep obsidian shadows, studio luxury campaign framing.",
+        "aspectHint": "16:9 ヒーローバナー"
+      },
+      {
+        "id": "prod-ceramic-espresso",
+        "tag": "フード・コーヒー",
+        "title": "陽光差すオーク材のエスプレッソセット",
+        "image": "/images/affinity-studio/pages/product-case-ceramic-espresso.webp",
+        "alt": "陽光差すオーク材のエスプレッソセット — フード・コーヒー",
+        "summary": "マットなコーヒー袋とリネン・木目・朝の窓光を組み合わせたライフスタイル撮影向け。",
+        "prompt": "Lifestyle tabletop photograph of a speckled stoneware espresso cup on a woven linen coaster beside a matte charcoal coffee pouch on a sunlit oak kitchen counter, gentle morning window key light, shallow depth of field, authentic hospitality color balance.",
+        "aspectHint": "4:3 キャンペーン"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "モダンEC制作のために",
+    "heading": "AffinityStudioのAI商品写真生成が選ばれる理由",
+    "paragraphs": [
+      "新作SKUの撮影には従来、スタジオ予約や小道具手配、数日間のレタッチが必要でした。AffinityStudioなら専用ソフトを入れずブラウザ上でAI商品写真生成を完結できます。",
+      "自然言語でのアートディレクションと複数画像モデルを組み合わせることで、ガラス反射・接地影・布地の質感を破綻なく再現し、最大4Kでクリーンに書き出せます。"
+    ],
+    "highlights": [
+      "ガラス・陶器・金属になじむ自然な接地影とハイライト表現",
+      "複数SKUの商品一覧やバナー全体で統一した色温度を維持",
+      "背景生成・Pixel Lab色調補正・透過切り抜きを同じ画面で連携"
+    ]
+  },
+  "steps": {
+    "eyebrow": "3ステップ制作フロー",
+    "heading": "AI商品写真を作る3つの明確なステップ",
+    "subtitle": "シンプルな机上写真や企画メモから数分で公開用の商業商品ビジュアルを作成します。",
+    "items": [
+      {
+        "number": "01",
+        "title": "参考写真をアップロードまたはテキスト入力",
+        "description": "均一な光で撮ったスマホ写真を上部にドロップするか、パッケージ企画のテキストから開始します。"
+      },
+      {
+        "number": "02",
+        "title": "台座素材・光の向き・比率を指定",
+        "description": "石材や木材などの質感、ソフトボックス方向、背景色、ショップ向けのアスペクト比を選びます。"
+      },
+      {
+        "number": "03",
+        "title": "ラベルの鮮明さを確認して4K書き出し",
+        "description": "文字の輪郭や影の落ち方を原寸で確認し、透かしなしのJPG・PNG・WebPで保存します。"
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "スタジオ精度の制御",
+    "heading": "スタジオ商品カットと背景コントロール機能",
+    "subtitle": "ランダムなフィルターではなく、意図どおりの商業アートディレクションを支えます。",
+    "items": [
+      {
+        "title": "指向性ソフトボックス＆自然光",
+        "description": "斜めの窓光、柔らかなトップライト、シャープなリムライトを言葉で指定できます。"
+      },
+      {
+        "title": "リアルな台座と背景素材",
+        "description": "トラバーチン石、ヘアライン金属、リネン、玄武岩、マット漆喰の背景を生成。"
+      },
+      {
+        "title": "説得力あるライフスタイル演出",
+        "description": "ロケに出かけずオーク材のキッチンや石材カウンター上の使用シーンを構築できます。"
+      },
+      {
+        "title": "各EC・SNS比率に即対応",
+        "description": "1:1商品一覧、4:5フィード、9:16ストーリーズ、16:9バナーを自在に切り替え。"
+      },
+      {
+        "title": "商品シルエットとラベル保持",
+        "description": "正面から明るく撮った参考画像により、容器形状やキャップの統一感を保ちます。"
+      },
+      {
+        "title": "複数のクラウド画像モデル",
+        "description": "ツールバー内でモデルを比較し、ガラスや布地に最適な描写を選択できます。"
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "実務チームで活用",
+    "heading": "オンラインEC商品写真生成を使う主なユーザー",
+    "subtitle": "個人ブランドから広告運用チームまで、ビジュアル制作のボトルネックを解消します。",
+    "personas": [
+      {
+        "badge": "EC運営者",
+        "title": "Shopify・Amazon・BASE出品者",
+        "description": "机上で撮った新商品写真から、スタジオ機材なしで統一感のある商品ページを作成。",
+        "outcome": "1日で統一感のあるSKU一覧を公開"
+      },
+      {
+        "badge": "美容・ラグジュアリー",
+        "title": "コスメ・フレグランス・宝飾ブランド",
+        "description": "石材台座や透明感あるガラス反射のムードを本撮影前に素早く比較検証。",
+        "outcome": "本撮影前に5案の方向性を検証"
+      },
+      {
+        "badge": "マーケティング",
+        "title": "広告運用・パッケージ企画チーム",
+        "description": "毎週のSNS広告や季節キャンペーン用バナーを複数比率で効率よく量産。",
+        "outcome": "再撮影なしで広告クリエイティブを更新"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "制作手法の比較",
+    "heading": "AI商品写真生成 vs 従来のスタジオ物撮り",
+    "leftTitle": "AffinityStudio AI商品写真生成",
+    "leftPoints": [
+      "石材台座・木製カウンター・白ホリ背景をブラウザ内で演出",
+      "1枚の参考写真から複数のライティング案を短時間で生成",
+      "同じ商品を1:1・4:5・16:9の各媒体比率へスムーズに展開",
+      "明確なクレジット消費でキャンペーンごとのコストを管理"
+    ],
+    "rightTitle": "従来の物理スタジオ撮影",
+    "rightPoints": [
+      "スタジオレンタル費、小道具調達、サンプル発送が必要",
+      "精密機構や法定表示の厳密なマクロ実写に強み",
+      "季節背景ごとにライティングとセットを都度組み直す必要",
+      "大型屋外広告や高級印刷カタログの本番撮影に最適"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "ユーザーの声",
+    "heading": "商品背景ジェネレーター導入ブランドの声",
+    "subtitle": "ECオーナーやアートディレクターからの実務フィードバック。",
+    "items": [
+      {
+        "quote": "グレーのテーブルで撮った12点の陶器を、発売メール前にすべてトラバーチン台座へ統一できました。",
+        "author": "Sonia Bergstrom",
+        "role": "Kiln & Clay Home 創業者",
+        "workflow": "秋コレクション発売"
+      },
+      {
+        "quote": "特に接地影の自然さが際立っていました。ボトルが浮かず石材にしっかり乗る仕上がりです。",
+        "author": "Daniel Okafor",
+        "role": "Verve Botanics プロデューサー",
+        "workflow": "スキンケアカタログ"
+      },
+      {
+        "quote": "毎週月曜に3パターンの広告背景を検証しています。4:5と16:9を一画面で作れて小道具費が大幅減。",
+        "author": "Mei-Ling Zhou",
+        "role": "パフォーマンスクリエイティブ責任者",
+        "workflow": "週次広告バリエーション"
+      }
+    ]
+  },
+  "callout": {
+    "title": "鮮明なラベルと自然な影を作るプロンプトのコツ",
+    "body": "理想のシーンと同じ目線・角度で均一に照明した参考写真をアップロードしてください。プロンプト冒頭で形状とラベルの保持を指定し、表面素材と光の方向を1つずつ明確に記述します。"
+  },
+  "limits": {
+    "title": "ご利用上の実務的な注意点",
+    "points": [
+      "裏面などの極小成分表記は生成時に柔らかくなる場合があります。公開前に必ず100%拡大で文字をご確認ください。",
+      "書き出しはWeb・デジタル広告向けのsRGB形式（JPG・PNG・WebP）となり、印刷用CMYK分版には非対応です。"
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "よくある質問",
+    "heading": "AI商品写真生成に関するよくある質問",
+    "items": [
+      {
+        "question": "スマホ写真から最も鮮明に仕上げるコツは？",
+        "answer": "強いフラッシュを避けて窓辺の柔らかい光で撮影し、プロンプトで指定するシーンと同じ角度に合わせます。"
+      },
+      {
+        "question": "生成した商品写真は商用ECサイトで使えますか？",
+        "answer": "はい。透かしなしで書き出され、利用規約の範囲内でショップ・メルマガ・広告に商用利用できます。"
+      },
+      {
+        "question": "モールやSNSにおすすめの比率は？",
+        "answer": "カタログやAmazonには1:1、Instagramには4:5、ストーリーズには9:16、バナーには16:9が適しています。"
+      },
+      {
+        "question": "背景が雑然としている場合は先に切り抜くべきですか？",
+        "answer": "色かぶりの強い室内写真では、先にAI背景透過を使うことでガラスや金属への不要な色移りを防げます。"
+      },
+      {
+        "question": "20商品以上でブランドの世界観を統一するには？",
+        "answer": "石材・壁色・光の角度を固定したベースプロンプトを保存し、商品名と小物だけ差し替えて生成します。"
+      },
+      {
+        "question": "クレジットはどのように消費されますか？",
+        "answer": "生成ボタンに1回あたりのクレジット数が明示されます。新規登録時の初回クレジットのほか、月額や買い切りパックを選べます。"
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-background-remover",
+    "ai-photo-enhancer",
+    "ai-vector-generator"
+  ]
+}

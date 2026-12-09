@@ -5,10 +5,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import {
+  Camera,
   ChevronDown,
   Eraser,
   ImageUp,
   Menu,
+  PenTool,
   Scissors,
   Sparkles,
   Wand2,
@@ -55,6 +57,20 @@ export default function AffinityHeader() {
       desc: t("tools.enhDesc"),
       icon: Wand2,
       accent: "text-[#a7f175]",
+    },
+    {
+      href: "/ai-product-photography/",
+      label: t("tools.prodLabel"),
+      desc: t("tools.prodDesc"),
+      icon: Camera,
+      accent: "text-[#38bdf8]",
+    },
+    {
+      href: "/ai-vector-generator/",
+      label: t("tools.vecLabel"),
+      desc: t("tools.vecDesc"),
+      icon: PenTool,
+      accent: "text-[#f472b6]",
     },
   ];
 

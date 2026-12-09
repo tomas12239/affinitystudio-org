@@ -1,0 +1,241 @@
+{
+  "slug": "ai-vector-generator",
+  "ogImage": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+  "metaTitle": "AI 벡터 생성기 온라인 — AffinityStudio",
+  "metaDescription": "AffinityStudio AI 벡터 생성기로 브라우저에서 플랫 벡터 그래픽, 미니멀 브랜드 엠블럼, 깔끔한 라인 아트 일러스트를 제작하세요.",
+  "heroBadge": "플랫 그래픽 & 엠블럼 스튜디오",
+  "heroTitle": "AI 벡터 생성기 스튜디오",
+  "heroLead": "간결한 프롬프트로 선명한 윤곽선과 통일된 컬러 팔레트를 갖춘 플랫 벡터 그래픽, 기하학 엠블럼, 균형 잡힌 아이콘 세트를 생성합니다.",
+  "defaultPrompt": "Minimalist geometric mountain prism brand emblem, clean flat vector graphic style, crisp uniform contours, limited three-color palette of obsidian black, electric lime, and crisp white on a solid neutral canvas, centered symmetrical composition, zero gradients, zero photographic shading.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+    "alt": "AI 벡터 생성기 스튜디오 — 깔끔한 단색 면 분할, 대칭 엠블럼 구조, 선명한 윤곽을 브라우저에서 바로 설계합니다.",
+    "caption": "깔끔한 단색 면 분할, 대칭 엠블럼 구조, 선명한 윤곽을 브라우저에서 바로 설계합니다."
+  },
+  "ui": {
+    "usePromptLabel": "스튜디오에 프롬프트 적용",
+    "promptLoadedLabel": "상단에 프롬프트 적용됨",
+    "promptRecipesLabel": "아래 그래픽 스터디를 클릭하면 구조화된 프롬프트가 위 생성기에 바로 입력됩니다.",
+    "comparisonLeftBadge": "프롬프트 초안",
+    "comparisonRightBadge": "수동 펜 툴",
+    "studioCraftNote": "벡터 프롬프트 작성 팁",
+    "honestScope": "포맷 및 출력 안내"
+  },
+  "showcase": {
+    "eyebrow": "구조화된 그래픽 스터디",
+    "heading": "디자인 스타일별 AI 벡터 생성기 예시",
+    "subtitle": "대칭 브랜드 마크, 균일한 선 굵기의 UI 아이콘, 플랫 에디토리얼 일러스트 3가지 방향을 클릭해 바로 테스트하세요.",
+    "items": [
+      {
+        "id": "vec-geometric-emblem",
+        "tag": "브랜드 아이덴티티",
+        "title": "대칭형 기하학 모노그램",
+        "image": "/images/affinity-studio/pages/vector-case-geometric-emblem.webp",
+        "alt": "대칭형 기하학 모노그램 — 브랜드 아이덴티티",
+        "summary": "원형 비율 그리드, 깔끔한 여백, 2도 대비를 활용한 미니멀 로고 엠블럼 시안에 적합합니다.",
+        "prompt": "Minimalist geometric monogram emblem combining a clean open circle and sharp architectural peak, flat vector brand mark, bold even stroke weight, matte obsidian and electric lime on warm off-white background, centered balance, no gradients or 3D shadows.",
+        "aspectHint": "1:1 브랜드 마크"
+      },
+      {
+        "id": "vec-app-icon-system",
+        "tag": "제품 & UI 디자인",
+        "title": "균일 스트로크 UI 앱 아이콘 그리드",
+        "image": "/images/affinity-studio/pages/vector-case-app-icon-system.webp",
+        "alt": "균일 스트로크 UI 앱 아이콘 그리드 — 제품 & UI 디자인",
+        "summary": "동일한 선 굵기, 모서리 반경, 시각적 무게감을 맞추는 SaaS 아이콘 시스템에 최적화.",
+        "prompt": "Cohesive set of minimalist flat UI app icons on dark charcoal rounded squares, clean monoline geometric strokes with uniform line weight, electric lime and cyan accents, crisp corner geometry, modern SaaS design system aesthetic, flat graphic output.",
+        "aspectHint": "16:9 시스템 시트"
+      },
+      {
+        "id": "vec-editorial-spot",
+        "tag": "에디토리얼 & 패키지",
+        "title": "제한된 팔레트의 플랫 에디토리얼 일러스트",
+        "image": "/images/affinity-studio/pages/vector-case-editorial-spot.webp",
+        "alt": "제한된 팔레트의 플랫 에디토리얼 일러스트 — 에디토리얼 & 패키지",
+        "summary": "5가지 단색 면과 포스터 감성의 기하학으로 구성하는 기사 및 패키지 스폿 일러스트.",
+        "prompt": "Bold flat vector editorial spot illustration of a modernist studio arch overlooking layered geometric mountains and stylized botanical leaves under a golden circular sun, strict five-color mid-century print palette, solid flat fills, crisp black outlines, zero halftone noise.",
+        "aspectHint": "4:3 에디토리얼"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "빠른 그래픽 탐색",
+    "heading": "디자이너가 AffinityStudio AI 벡터 생성기를 선택하는 이유",
+    "paragraphs": [
+      "초기 아이덴티티 작업은 스케치를 일일이 수동 패스로 옮기는 과정에서 시간이 많이 걸립니다. 온라인 AI 벡터 생성기를 활용하면 몇 분 만에 열 가지 기하학 방향을 검토할 수 있습니다.",
+      "AffinityStudio에서는 배경 제거 및 4K 업스케일과 같은 작업 공간에서 플랫 벡터 스타일 아트를 제작하며, 프레젠테이션이나 원클릭 벡터 트레이싱에 적합한 선명한 결과물을 얻습니다."
+    ],
+    "highlights": [
+      "불필요한 사진 조명이나 노이즈 없이 정돈된 플랫 컬러 블록 구현",
+      "단색 배경 위의 선명한 실루엣으로 투명 PNG 분리 및 트레이싱 용이",
+      "아이콘, 배지, 스티커, 에디토리얼 그래픽 시안을 빠르게 다변화"
+    ]
+  },
+  "steps": {
+    "eyebrow": "3단계 그래픽 워크플로우",
+    "heading": "세 단계로 벡터 일러스트 프롬프트 작성하기",
+    "subtitle": "구조화된 지시로 선명한 윤곽을 유지하고 의도치 않은 그라데이션을 방지합니다.",
+    "items": [
+      {
+        "number": "01",
+        "title": "주제와 플랫 그래픽 원칙 명시",
+        "description": "핵심 모티프와 함께 플랫 채우기, 단색 배경, 깔끔한 기하학 형태를 명확히 적습니다."
+      },
+      {
+        "number": "02",
+        "title": "색상 수와 선 스타일 고정",
+        "description": "2~5가지 색상과 모노라인·볼드 아웃라인·선 없는 플랫 스타일 중 하나를 일관되게 지정합니다."
+      },
+      {
+        "number": "03",
+        "title": "외곽선 확인 후 배경 분리 및 고해상도 저장",
+        "description": "고해상도 PNG 또는 WebP로 저장하거나 같은 탭의 배경 제거·4K 업스케일러로 바로 이어갑니다."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "그래픽 스타일 제어",
+    "heading": "플랫 벡터 그래픽과 정교한 기하학 아트워크",
+    "subtitle": "단순한 모노라인 심볼부터 다채로운 에디토리얼 일러스트까지 실무 스타일을 폭넓게 지원합니다.",
+    "items": [
+      {
+        "title": "모노라인 및 굵은 윤곽 제어",
+        "description": "균일한 선 굵기와 높은 대비로 깔끔한 라인 아트 그래픽을 생성합니다."
+      },
+      {
+        "title": "아이덴티티·모노그램 탐색",
+        "description": "최종 노드 정리 전에 대칭 그리드와 네거티브 스페이스 로고 아이디어를 빠르게 검증합니다."
+      },
+      {
+        "title": "작은 크기에서도 선명한 기하학",
+        "description": "간결한 도형 구조로 24px 파비콘 크기에서도 가독성을 유지합니다."
+      },
+      {
+        "title": "스티커·배지·의류 프린트 도안",
+        "description": "스크린 프린트와 굿즈에 맞는 선명한 테두리와 제한 색상의 엠블럼을 구성합니다."
+      },
+      {
+        "title": "참고 이미지 기반 스타일 일치",
+        "description": "기존 브랜드 아이콘을 첨부해 새 일러스트에도 동일한 선 굵기와 팔레트를 반영합니다."
+      },
+      {
+        "title": "한 탭에서 끝내는 그래픽 작업",
+        "description": "플랫 생성, 투명 배경 제거, 4K 초고해상도 변환을 끊김 없이 연결합니다."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "실무 크리에이티브 팀",
+    "heading": "벡터 일러스트 생성기를 매일 활용하는 팀",
+    "subtitle": "초기 패스 작업에 시간을 쓰지 않고 깔끔한 그래픽 시안을 빠르게 도출하려는 팀을 위해 설계했습니다.",
+    "personas": [
+      {
+        "badge": "브랜드 & 패키지",
+        "title": "브랜드·패키지 디자이너",
+        "description": "초기 무드보드 단계에서 로고 엠블럼, 크레스트, 라벨 배지를 신속히 탐색합니다.",
+        "outcome": "짧은 시간 안에 3가지 통일된 방향 제시"
+      },
+      {
+        "badge": "프로덕트 & 테크",
+        "title": "UI 디자이너, PM, 스타트업 창업자",
+        "description": "통일된 앱 아이콘 세트, 빈 상태 일러스트, 깔끔한 피치 덱 다이어그램을 직접 제작합니다.",
+        "outcome": "외주 대기 없이 제품 그래픽 즉시 제작"
+      },
+      {
+        "badge": "퍼블리싱 & 굿즈",
+        "title": "에디터 및 의류 브랜드",
+        "description": "뉴스레터 스폿 일러스트와 깔끔한 단색 분리 의류 그래픽을 제작합니다.",
+        "outcome": "웹 게시와 벡터 트레이싱 모두에 적합한 결과물"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "작업 방식 비교",
+    "heading": "AI 벡터 생성기 vs 수동 펜 툴 드로잉",
+    "leftTitle": "AffinityStudio AI 벡터 생성기",
+    "leftPoints": [
+      "짧은 텍스트 브리프를 몇 초 만에 여러 플랫 그래픽 시안으로 변환",
+      "엠블럼 비율과 아이콘 실루엣을 빠르게 실험하는 데 최적화",
+      "브라우저 내 배경 제거 및 4K 업스케일과 즉시 연계",
+      "무거운 설치 없이 노트북과 태블릿에서 바로 실행"
+    ],
+    "rightTitle": "데스크톱 수동 베지어 펜 툴",
+    "rightPoints": [
+      "개별 앵커 포인트와 수학적 패스 곡선을 정밀하게 직접 편집",
+      "상표 출원이나 Pantone/CMYK 규격의 최종 마스터 파일에 필수",
+      "초기 개방형 아이디어 탐색 단계에서는 시간이 크게 소요됨",
+      "여기서 방향을 확정한 뒤 최종 마감 단계로 활용할 때 가장 효율적"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "스튜디오 후기",
+    "heading": "AI 아이콘 생성기에 대한 스튜디오 평가",
+    "subtitle": "브랜드 디자이너와 SaaS 팀이 플랫 그래픽을 실무에 적용한 사례입니다.",
+    "items": [
+      {
+        "quote": "피치 덱용으로 선 굵기가 같은 아이콘 6개를 맞추는 데 반나절이 걸렸는데, 이제 10분이면 첫 시안이 나옵니다.",
+        "author": "Lucas Lindholm",
+        "role": "Gridline App 프로덕트 디자이너",
+        "workflow": "SaaS UI 아이콘 탐색"
+      },
+      {
+        "quote": "흰 배경에 단색 3가지를 고정할 수 있어 커피 라벨 배지를 데스크톱에서 자동 트레이싱하는 데 클릭 두 번이면 충분합니다.",
+        "author": "Gabriela Morales",
+        "role": "패키지 아트 디렉터",
+        "workflow": "패키지 엠블럼"
+      },
+      {
+        "quote": "매주 목요일 뉴스레터에 새 일러스트가 필요합니다. 저장된 프롬프트 팔레트로 매호 브랜드 정체성을 유지합니다.",
+        "author": "Owen Gallagher",
+        "role": "Signal Press 편집장",
+        "workflow": "에디토리얼 일러스트"
+      }
+    ]
+  },
+  "callout": {
+    "title": "프롬프트 핵심: 그라데이션 제외와 팔레트 고정",
+    "body": "미니멀 로고 프롬프트에서는 포함 요소(플랫 2D 벡터 그래픽, 순백 배경의 단색 블록)와 제외 요소(사실적 조명 없음, 그라데이션 없음, 3D 입체감 없음)를 함께 명시하세요."
+  },
+  "limits": {
+    "title": "파일 형식 및 출력 범위 안내",
+    "points": [
+      "AffinityStudio는 웹 게시나 데스크톱 벡터 편집기의 원클릭 이미지 트레이스에 적합한 고해상도 PNG 및 WebP 벡터 스타일 아트워크를 내보냅니다. 편집 가능한 .svg/.eps XML 패스 파일은 직접 내보내지 않습니다.",
+      "복잡한 다중 단어 타이포그래피는 심볼을 확정한 뒤 실제 브랜드 폰트로 별도 조판하는 것을 권장합니다."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "질문 및 출력 사양",
+    "heading": "AI 벡터 생성기 자주 묻는 질문",
+    "items": [
+      {
+        "question": "사진 같은 3D 대신 완전한 플랫 벡터 스타일을 얻으려면?",
+        "answer": "'flat 2D vector graphic', 'solid unshaded color fills', 'white background'를 명시하고 그라데이션과 부드러운 그림자를 제외하세요."
+      },
+      {
+        "question": "어떤 파일 형식으로 내보낼 수 있나요?",
+        "answer": "최대 4K 해상도의 선명한 RGB PNG, JPG, WebP로 저장되며 경계가 또렷해 벡터 변환 도구와 잘 맞습니다."
+      },
+      {
+        "question": "생성한 아이콘의 단색 배경을 투명하게 지울 수 있나요?",
+        "answer": "네. 대비가 뚜렷한 흰색이나 검은색 배경으로 생성한 뒤 AI 배경 제거로 깔끔한 투명 PNG를 얻을 수 있습니다."
+      },
+      {
+        "question": "상업용 브랜딩과 발표 자료에 사용해도 되나요?",
+        "answer": "네. 관련 상표법 및 이용약관 범위 내에서 내보낸 그래픽과 다이어그램의 사용 권한을 보유합니다."
+      },
+      {
+        "question": "아이콘 세트를 하나의 패밀리처럼 통일하려면?",
+        "answer": "선 굵기, 모서리 반경, 색상 이름을 담은 고정 스타일 문구를 유지하거나 첫 승인 아이콘을 참고 이미지로 첨부하세요."
+      },
+      {
+        "question": "설치 없이 태블릿과 크롬북에서도 쓸 수 있나요?",
+        "answer": "네. 다운로드나 로컬 GPU 없이 최신 데스크톱 및 모바일 브라우저에서 바로 실행됩니다."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-photo-upscaler",
+    "ai-object-remover",
+    "ai-product-photography"
+  ]
+}

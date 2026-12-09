@@ -1526,7 +1526,11 @@
       "upLabel": "AI 사진 4K 업스케일링",
       "upDesc": "웹·인쇄용 2배–4배 초해상도 이미지 화질 개선",
       "enhLabel": "AI 사진 보정",
-      "enhDesc": "프롬프트 기반 조명·화이트밸런스·색감 복원"
+      "enhDesc": "프롬프트 기반 조명·화이트밸런스·색감 복원",
+      "prodLabel": "AI 제품 사진 촬영",
+      "prodDesc": "스톤 받침대, 스튜디오 조명 및 4K 팩샷",
+      "vecLabel": "AI 벡터 생성기",
+      "vecDesc": "플랫 그래픽, 기하학 엠블럼 및 일관된 아이콘 세트"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "AI 배경 제거·누끼 따기",
       "ai-object-remover": "AI 사진 개체 지우기",
       "ai-photo-upscaler": "AI 사진 4K 업스케일링",
-      "ai-photo-enhancer": "AI 사진 보정"
+      "ai-photo-enhancer": "AI 사진 보정",
+      "ai-product-photography": "AI 제품 사진 촬영",
+      "ai-vector-generator": "AI 벡터 생성기"
     }
   },
   "pixelLab": {

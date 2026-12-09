@@ -1,0 +1,241 @@
+{
+  "slug": "ai-vector-generator",
+  "ogImage": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+  "metaTitle": "AI Vektorgenerator Online — AffinityStudio",
+  "metaDescription": "Skapa platt vektorgrafik, minimalistiska emblem och tydliga linjeillustrationer online med AffinityStudio AI vektorgenerator direkt i webbläsaren.",
+  "heroBadge": "Studio för Platt Grafik & Emblem",
+  "heroTitle": "AI Vektorgenerator Studio",
+  "heroLead": "Förvandla korta prompts till skarp platt vektorgrafik, geometriska emblem och enhetliga ikonset med tydliga konturer och kontrollerad färgpalett.",
+  "defaultPrompt": "Minimalist geometric mountain prism brand emblem, clean flat vector graphic style, crisp uniform contours, limited three-color palette of obsidian black, electric lime, and crisp white on a solid neutral canvas, centered symmetrical composition, zero gradients, zero photographic shading.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+    "alt": "AI Vektorgenerator Studio — Platta färgytor, symmetrisk geometri och skarpa konturer framtagna direkt i webbläsaren.",
+    "caption": "Platta färgytor, symmetrisk geometri och skarpa konturer framtagna direkt i webbläsaren."
+  },
+  "ui": {
+    "usePromptLabel": "Ladda prompt i studion",
+    "promptLoadedLabel": "Prompt laddad ovan",
+    "promptRecipesLabel": "Välj en grafisk studie nedan för att ladda prompten direkt i generatorn ovan.",
+    "comparisonLeftBadge": "Promptskiss",
+    "comparisonRightBadge": "Manuellt Ritstift",
+    "studioCraftNote": "Tips för vektorprompts",
+    "honestScope": "Format & gränser"
+  },
+  "showcase": {
+    "eyebrow": "Strukturerade grafikstudier",
+    "heading": "AI Vektorgenerator — Exempel på designstilar",
+    "subtitle": "Utforska tre riktningar från text till vektorstil: symmetriska monogram, enhetliga UI-ikoner och platta redaktionella illustrationer.",
+    "items": [
+      {
+        "id": "vec-geometric-emblem",
+        "tag": "Varumärkesidentitet",
+        "title": "Symmetriskt geometriskt monogram",
+        "image": "/images/affinity-studio/pages/vector-case-geometric-emblem.webp",
+        "alt": "Symmetriskt geometriskt monogram — Varumärkesidentitet",
+        "summary": "För märkesemblem och minimalistiska logoprompts med cirkelrutnät, ren negativ yta och tydlig kontrast.",
+        "prompt": "Minimalist geometric monogram emblem combining a clean open circle and sharp architectural peak, flat vector brand mark, bold even stroke weight, matte obsidian and electric lime on warm off-white background, centered balance, no gradients or 3D shadows.",
+        "aspectHint": "1:1 Varumärke"
+      },
+      {
+        "id": "vec-app-icon-system",
+        "tag": "Produkt & UI",
+        "title": "Enhetligt UI-ikonrutnät med jämn linje",
+        "image": "/images/affinity-studio/pages/vector-case-app-icon-system.webp",
+        "alt": "Enhetligt UI-ikonrutnät med jämn linje — Produkt & UI",
+        "summary": "För sammanhållna app-ikoner med identisk linjetjocklek, rundade hörn och balanserad vikt.",
+        "prompt": "Cohesive set of minimalist flat UI app icons on dark charcoal rounded squares, clean monoline geometric strokes with uniform line weight, electric lime and cyan accents, crisp corner geometry, modern SaaS design system aesthetic, flat graphic output.",
+        "aspectHint": "16:9 Systemark"
+      },
+      {
+        "id": "vec-editorial-spot",
+        "tag": "Redaktionellt & Förpackning",
+        "title": "Platt redaktionell illustration i begränsad palett",
+        "image": "/images/affinity-studio/pages/vector-case-editorial-spot.webp",
+        "alt": "Platt redaktionell illustration i begränsad palett — Redaktionellt & Förpackning",
+        "summary": "För artikelgrafik med fem rena färgytor, tydliga silhuetter och affischgeometri.",
+        "prompt": "Bold flat vector editorial spot illustration of a modernist studio arch overlooking layered geometric mountains and stylized botanical leaves under a golden circular sun, strict five-color mid-century print palette, solid flat fills, crisp black outlines, zero halftone noise.",
+        "aspectHint": "4:3 Redaktionellt"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Snabb grafisk utforskning",
+    "heading": "Varför designers väljer vår AI Vektorgenerator",
+    "paragraphs": [
+      "Tidiga varumärkessprintar stannar ofta upp när varje skiss måste ritas manuellt. Med en AI vektorgenerator online testar ni tio geometriska spår på några minuter.",
+      "I AffinityStudio skapar du platt vektorstilsgrafik i samma arbetsyta som bakgrundsborttagning och 4K-uppskalning — skarpt nog för presentationer eller snabb vektorisering."
+    ],
+    "highlights": [
+      "Rena platta färgytor utan oönskat fotoljus eller brusiga texturer",
+      "Tydliga silhuetter mot enfärgad bakgrund redo för friläggning eller spårning",
+      "Snabba varianter för ikoner, märken, klistermärken och artikelbilder"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Tre steg till ren grafik",
+    "heading": "Så promptar du vektorillustrationer i tre steg",
+    "subtitle": "Tydliga instruktioner håller linjerna skarpa och fria från oönskade toningar.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Ange motiv och platt grafikstil",
+        "description": "Beskriv motivet och ange uttryckligen platta ytor, enfärgad bakgrund och rena geometriska former."
+      },
+      {
+        "number": "02",
+        "title": "Lås antal färger och linjetjocklek",
+        "description": "Välj två till fem färger och en enhetlig linjestil — monoline, träsnitt eller platta former utan kontur."
+      },
+      {
+        "number": "03",
+        "title": "Granska kanter, frilägg och exportera högupplöst",
+        "description": "Ladda ned skarp PNG eller WebP eller skicka vidare till bakgrundsborttagning och 4K-upscaler."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Grafisk stilkontroll",
+    "heading": "Platt vektorgrafik och ren geometrisk konst",
+    "subtitle": "Utformad för användbara kommersiella stilar från enkla linjeikoner till färgstarka artikelbilder.",
+    "items": [
+      {
+        "title": "Monoline och skarpa konturer",
+        "description": "Skapa linjegrafik med jämn linjebredd och hög kontrast mot vit bakgrund."
+      },
+      {
+        "title": "Logo- och monogramkoncept",
+        "description": "Testa symmetriska rutnät och negativt utrymme innan slutlig renritning."
+      },
+      {
+        "title": "Tydlig geometrisk skärpa",
+        "description": "Rena grundformer håller läsbarheten ned till 24 px favicon-storlek."
+      },
+      {
+        "title": "Märken, stickers och screentryck",
+        "description": "Bygg emblem med kraftig kontur och få färger för textil och förpackningar."
+      },
+      {
+        "title": "Stilmatchning med referensbild",
+        "description": "Ladda upp en befintlig ikon så att nya motiv följer samma linje och färgskala."
+      },
+      {
+        "title": "Hela flödet i en flik",
+        "description": "Kombinera platt generering, transparent PNG och 4K-uppskalning direkt i webbläsaren."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Kreativa team",
+    "heading": "Vem använder en vektorillustrationsgenerator dagligen",
+    "subtitle": "För designers och produktteam som vill ta fram skarpa koncept utan timmar av grundritning.",
+    "personas": [
+      {
+        "badge": "Varumärke & Förpackning",
+        "title": "Identitets- och förpackningsdesigners",
+        "description": "Utforskar emblem, kaffemärken och etikettbadges i tidiga moodboards.",
+        "outcome": "Visar tre sammanhållna förslag på kortare tid"
+      },
+      {
+        "badge": "Produkt & Tech",
+        "title": "UI-designers, PM:er & grundare",
+        "description": "Bygger enhetliga app-ikoner, tomma vyer och tydliga presentationsdiagram.",
+        "outcome": "Levererar produktgrafik utan långa ledtider"
+      },
+      {
+        "badge": "Redaktion & Merch",
+        "title": "Redaktörer & klädmärken",
+        "description": "Skapar nyhetsbrevsillustrationer och screentrycksmotiv med ren färgseparation.",
+        "outcome": "Ger skarpa underlag för webb eller spårning"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Metodjämförelse",
+    "heading": "AI Vektorgenerator vs manuellt ritstift",
+    "leftTitle": "AffinityStudio AI Vektorgenerator",
+    "leftPoints": [
+      "Förvandlar korta texter till flera platta grafikförslag på sekunder",
+      "Perfekt för att testa emblemproportioner och ikonsilhuetter snabbt",
+      "Direkt kopplad till friläggning och 4K-uppskalning i webbläsaren",
+      "Körs på valfri dator eller surfplatta utan tunga program"
+    ],
+    "rightTitle": "Manuellt Bézier-ritstift",
+    "rightPoints": [
+      "Ger exakt kontroll över varje ankarpunkt och matematisk kurva",
+      "Nödvändigt för slutgiltiga varumärkesoriginal i Pantone/CMYK",
+      "Tar betydligt längre tid i tidig idéutforskning",
+      "Fungerar bäst som slutfinish när rätt riktning är vald här"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Studioröster",
+    "heading": "Vad studior säger om vår AI ikongenerator",
+    "subtitle": "Så använder varumärkesdesigners och SaaS-team promptstyrd platt grafik.",
+    "items": [
+      {
+        "quote": "Sex konsekventa ikoner med samma linjetjocklek till en pitch brukade ta en hel eftermiddag. Nu har vi första utkasten på tio minuter.",
+        "author": "Lucas Lindholm",
+        "role": "Product Designer, Gridline App",
+        "workflow": "SaaS UI-ikoner"
+      },
+      {
+        "quote": "Eftersom jag kan låsa tre platta färger mot vit bakgrund tar bildspårningen av våra kaffeetiketter bara två klick.",
+        "author": "Gabriela Morales",
+        "role": "Packaging Art Director",
+        "workflow": "Förpackningsemblem"
+      },
+      {
+        "quote": "Vårt veckobrev behöver en ny illustration varje torsdag. En fast palett i prompten håller varje nummer tydligt igenkännbart.",
+        "author": "Owen Gallagher",
+        "role": "Chefredaktör, Signal Press",
+        "workflow": "Redaktionella illustrationer"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Håll prompten ren: uteslut toningar och lås färgpaletten",
+    "body": "Ange i logoprompts både vad som ska ingå (platt 2D-vektorgrafik, rena färgblock på vit bakgrund) och vad som ska bort (inga toningar, inget 3D-ljus, ingen papperstextur)."
+  },
+  "limits": {
+    "title": "Format och utdata att känna till",
+    "points": [
+      "AffinityStudio exporterar högupplöst PNG- och WebP-grafik i vektorstil redo för webb eller snabb Image Trace i vektorprogram; redigerbara XML-filer i .svg eller .eps exporteras inte direkt.",
+      "Komplex text inuti emblem bör sättas manuellt med riktiga typsnitt när symbolen är klar."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Frågor & format",
+    "heading": "AI Vektorgenerator — Vanliga frågor",
+    "items": [
+      {
+        "question": "Hur undviker jag fotorealistiska 3D-bilder istället för platta vektorer?",
+        "answer": "Använd fraser som 'flat 2D vector graphic', solida färgytor och vit bakgrund, och uteslut gradienter och mjuka skuggor."
+      },
+      {
+        "question": "Vilka filformat exporterar AffinityStudio?",
+        "answer": "Färdiga bilder sparas som skarpa RGB PNG-, JPG- eller WebP-filer upp till 4K, redo för webben eller spårning."
+      },
+      {
+        "question": "Kan jag ta bort den enfärgade bakgrunden runt ikonen?",
+        "answer": "Ja. Generera motivet mot vit eller svart bakgrund med hög kontrast och använd vår bakgrundsborttagare."
+      },
+      {
+        "question": "Får jag använda bilderna kommersiellt i varumärken och presentationer?",
+        "answer": "Ja. Du behåller nyttjanderätten till dina exporter enligt varumärkesrätt och våra villkor."
+      },
+      {
+        "question": "Hur får jag en hel ikonserie att se sammanhängande ut?",
+        "answer": "Återanvänd samma stilsuffix för linjebredd, hörnradie och färger, eller bifoga din första godkända ikon som referens."
+      },
+      {
+        "question": "Fungerar verktyget på surfplatta och Chromebook utan installation?",
+        "answer": "Ja. Hela arbetsytan körs direkt i moderna webbläsare utan nedladdningar eller lokal GPU."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-photo-upscaler",
+    "ai-object-remover",
+    "ai-product-photography"
+  ]
+}

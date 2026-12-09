@@ -1526,7 +1526,11 @@
       "upLabel": "KI Bild-Upscaler 4K",
       "upDesc": "Bildqualität verbessern & 2×–4× vergrößern ohne Qualitätsverlust",
       "enhLabel": "KI Foto verbessern",
-      "enhDesc": "Licht, Weißabgleich und Farben per Prompt präzise optimieren"
+      "enhDesc": "Licht, Weißabgleich und Farben per Prompt präzise optimieren",
+      "prodLabel": "KI Produktfotografie",
+      "prodDesc": "Steinsockel, Tageslichtschatten & 4K-Packshots",
+      "vecLabel": "KI Vektor-Generator",
+      "vecDesc": "Flache Vektorgrafik, geometrische Embleme & Icons"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "KI Hintergrund entfernen",
       "ai-object-remover": "Objekte entfernen KI",
       "ai-photo-upscaler": "KI Bild-Upscaler 4K",
-      "ai-photo-enhancer": "KI Foto verbessern"
+      "ai-photo-enhancer": "KI Foto verbessern",
+      "ai-product-photography": "KI Produktfotografie",
+      "ai-vector-generator": "KI Vektor-Generator"
     }
   },
   "pixelLab": {

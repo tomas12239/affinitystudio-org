@@ -1,6 +1,7 @@
 import { normalizeLocale } from "@/i18n/locale";
 import { loadLocaleAssetJson } from "@/lib/i18n-asset-loader";
 import type { ToolPageCopy } from "@/components/sites/affinity-studio/tool-page-shell";
+import type { StudioInnerToolCopy } from "@/components/sites/affinity-studio/studio-inner-tool-view";
 import type { LegalPageCopy } from "@/components/sites/affinity-studio/legal-page-shell";
 import type { IntlMessages } from "@/components/blocks/homepage-generator-tabs";
 
@@ -9,6 +10,10 @@ export type ToolSlug =
   | "ai-object-remover"
   | "ai-photo-upscaler"
   | "ai-photo-enhancer";
+
+export type StudioInnerToolSlug =
+  | "ai-product-photography"
+  | "ai-vector-generator";
 
 export type LegalDocSlug =
   | "privacy"
@@ -130,6 +135,26 @@ export async function loadToolCopy(
         locale,
         "tools/ai-photo-enhancer",
         () => import("@/i18n/messages/tools/ai-photo-enhancer/en.json"),
+      );
+  }
+}
+
+export async function loadStudioInnerToolCopy(
+  slug: StudioInnerToolSlug,
+  locale: string | undefined,
+): Promise<StudioInnerToolCopy> {
+  switch (slug) {
+    case "ai-product-photography":
+      return loadFromAssetOrEnglish(
+        locale,
+        "tools/ai-product-photography",
+        () => import("@/i18n/messages/tools/ai-product-photography/en.json"),
+      );
+    case "ai-vector-generator":
+      return loadFromAssetOrEnglish(
+        locale,
+        "tools/ai-vector-generator",
+        () => import("@/i18n/messages/tools/ai-vector-generator/en.json"),
       );
   }
 }

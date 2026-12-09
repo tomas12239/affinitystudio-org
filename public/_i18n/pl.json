@@ -1526,7 +1526,11 @@
       "upLabel": "Powiększanie zdjęć 4K AI",
       "upDesc": "Poprawa jakości 2×–4× pod sklepy, WWW i wydruk",
       "enhLabel": "Ulepszanie zdjęć AI",
-      "enhDesc": "Retusz promptem, światło, balans bieli i korekta barw"
+      "enhDesc": "Retusz promptem, światło, balans bieli i korekta barw",
+      "prodLabel": "Fotografia Produktowa AI",
+      "prodDesc": "Kamienne cokoły, światło studyjne i packshoty 4K",
+      "vecLabel": "Generator Wektorów AI",
+      "vecDesc": "Płaska grafika, geometryczne emblematy i ikony UI"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "Usuwanie tła ze zdjęcia AI",
       "ai-object-remover": "Usuwanie obiektów ze zdjęcia AI",
       "ai-photo-upscaler": "Powiększanie zdjęć 4K AI",
-      "ai-photo-enhancer": "Ulepszanie zdjęć AI online"
+      "ai-photo-enhancer": "Ulepszanie zdjęć AI online",
+      "ai-product-photography": "Fotografia Produktowa AI",
+      "ai-vector-generator": "Generator Wektorów AI"
     }
   },
   "pixelLab": {

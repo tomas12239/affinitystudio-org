@@ -1,0 +1,241 @@
+{
+  "slug": "ai-product-photography",
+  "ogImage": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+  "metaTitle": "AI Productfotografie Online — AffinityStudio",
+  "metaDescription": "Maak strakke studioproductfoto's, natuurstenen sokkels en gebalanceerd commercieel licht online met AffinityStudio AI productfotografie in uw browser.",
+  "heroBadge": "Commerciële Packshot Studio",
+  "heroTitle": "AI Productfotografie Studio",
+  "heroLead": "Upload een telefoonfoto of schrijf een scènebeschrijving voor strakke productfoto's met echte contactschaduwen, scherpe labels en rustig licht.",
+  "defaultPrompt": "Place the amber botanical serum bottle on a warm honed travertine stone plinth against a soft limestone cyclorama wall, directional morning sunlight casting crisp diagonal shadow bands, true contact shadow under the glass base, sharp printed label typography, commercial tabletop photography, 85mm macro lens.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+    "alt": "AI Productfotografie Studio — Gericht daglicht, geloofwaardige contactschaduwen en commerciële kadrering rechtstreeks in uw browser.",
+    "caption": "Gericht daglicht, geloofwaardige contactschaduwen en commerciële kadrering rechtstreeks in uw browser."
+  },
+  "ui": {
+    "usePromptLabel": "Prompt laden in studio",
+    "promptLoadedLabel": "Prompt boven geladen",
+    "promptRecipesLabel": "Klik op een scène hieronder om de prompt direct in de generator boven te laden.",
+    "comparisonLeftBadge": "Browserstudio",
+    "comparisonRightBadge": "Fysieke Set",
+    "studioCraftNote": "Licht- & prompttip",
+    "honestScope": "Praktische grenzen"
+  },
+  "showcase": {
+    "eyebrow": "Commerciële scènes",
+    "heading": "AI Productfotografie voorbeelden voor echte catalogi",
+    "subtitle": "Bekijk drie lichtopstellingen voor cosmetica, horloges en koffie. Klik op een kaart om de prompt direct boven te testen.",
+    "items": [
+      {
+        "id": "prod-botanical-serum",
+        "tag": "Skincare & Cosmetica",
+        "title": "Amberkleurig serum op travertijn",
+        "image": "/images/affinity-studio/pages/product-case-botanical-serum.webp",
+        "alt": "Amberkleurig serum op travertijn — Skincare & Cosmetica",
+        "summary": "Ontworpen voor cosmeticaflessen met warme steenstructuur, heldere glasreflecties en leesbare typografie.",
+        "prompt": "Stage an amber glass skincare serum bottle beside a matte ceramic balm jar on a stepped honed travertine stone slab, soft morning sunlight raking across a warm plaster backdrop, realistic grounded contact shadows, crisp bottle typography, editorial commercial catalog frame.",
+        "aspectHint": "4:5 / 1:1 Webshop"
+      },
+      {
+        "id": "prod-chronograph-slate",
+        "tag": "Horloges & Sieraden",
+        "title": "Titanium chronograaf op donker leisteen",
+        "image": "/images/affinity-studio/pages/product-case-chronograph-slate.webp",
+        "alt": "Titanium chronograaf op donker leisteen — Horloges & Sieraden",
+        "summary": "Voor sieraden- en horlogemacro met donker basalt, gecontroleerd randlicht en strakke metaalreflecties.",
+        "prompt": "Macro commercial watch photograph of a brushed titanium chronograph resting on layered dark basalt slate stones, subtle cool rim light along the metallic bezel, crisp sub-dial numerals, deep obsidian shadows, studio luxury campaign framing.",
+        "aspectHint": "16:9 Hero Banner"
+      },
+      {
+        "id": "prod-ceramic-espresso",
+        "tag": "Food & Koffie",
+        "title": "Keramieken espressokop op zonnig eiken",
+        "image": "/images/affinity-studio/pages/product-case-ceramic-espresso.webp",
+        "alt": "Keramieken espressokop op zonnig eiken — Food & Koffie",
+        "summary": "Geschikt voor lifestyle-productfoto's met matte koffiezak, linnen onderzetter en zacht ochtendlicht.",
+        "prompt": "Lifestyle tabletop photograph of a speckled stoneware espresso cup on a woven linen coaster beside a matte charcoal coffee pouch on a sunlit oak kitchen counter, gentle morning window key light, shallow depth of field, authentic hospitality color balance.",
+        "aspectHint": "4:3 Campagne"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Voor moderne webshops",
+    "heading": "Waarom teams kiezen voor onze AI Productfotografie",
+    "paragraphs": [
+      "Een nieuwe collectie fotograferen betekende vroeger studiohuur, rekwisieten inkopen en dagen wachten op retouche. Met AffinityStudio maakt u AI productfotografie online in een normaal browsertabblad.",
+      "Onze werkruimte combineert duidelijke lichtinstructies met meerdere AI-beeldmodellen zodat schaduwen, glasbreking en textiel natuurlijk ogen en tot 4K scherp exporteren."
+    ],
+    "highlights": [
+      "Realistische contactschaduwen en glans op glas, keramiek en metaal",
+      "Consistente kleurtemperatuur voor uw volledige productcatalogus",
+      "Direct schakelen tussen achtergronden, Pixel Lab en vrijstaand PNG"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Productie in drie stappen",
+    "heading": "Hoe u AI productfoto's maakt in drie duidelijke stappen",
+    "subtitle": "Van een simpele tafelfoto naar publicatieklare webshopbeelden in minuten.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload een referentiefoto of begin met tekst",
+        "description": "Sleep een gelijkmatig belichte telefoonfoto naar de studio boven of beschrijf uw verpakkingsidee."
+      },
+      {
+        "number": "02",
+        "title": "Kies ondergrond, lichthoek en formaat",
+        "description": "Benoem het sokkelmateriaal, softbox-richting, achtergrondkleur en beeldverhouding voor uw winkel."
+      },
+      {
+        "number": "03",
+        "title": "Controleer labels en exporteer in 4K",
+        "description": "Inspecteer scherpte, reflecties en schaduwverloop en download schone JPG, PNG of WebP zonder watermerk."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Studio-precisie",
+    "heading": "Studioproductfoto's en achtergrondcontrole",
+    "subtitle": "Elke optie ondersteunt gerichte artdirection in plaats van willekeurige filters.",
+    "items": [
+      {
+        "title": "Gericht softbox- en daglicht",
+        "description": "Stuur strijklicht, zachte bovenverlichting of krachtig randlicht via duidelijke tekst."
+      },
+      {
+        "title": "Natuurgetrouwe sokkels en props",
+        "description": "Genereer achtergronden van travertijn, geborsteld aluminium, linnen, basalt of mat stucwerk."
+      },
+      {
+        "title": "Overtuigende lifestyle-scènes",
+        "description": "Plaats artikelen op eiken aanrechten, stenen bladen of architectonisch beton zonder locatiekosten."
+      },
+      {
+        "title": "Alle winkel- en socialformaten",
+        "description": "Schakel tussen 1:1 catalogus, 4:5 social feed, 9:16 stories en 16:9 webheaders."
+      },
+      {
+        "title": "Vorm- en labelbehoud",
+        "description": "Een frontale referentiefoto houdt flessilhouetten en doppen stabiel bij elke lichttest."
+      },
+      {
+        "title": "Meerdere AI-beeldmodellen",
+        "description": "Vergelijk modellen in één werkbalk voor de scherpste materiaalweergave."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Voor echte verkopers",
+    "heading": "Wie online vertrouwt op e-commerce productfotografie",
+    "subtitle": "Van zelfstandige makers tot marketingteams: minder wachttijd bij elke lancering.",
+    "personas": [
+      {
+        "badge": "Webshops",
+        "title": "Shopify-, Amazon- & Etsy-verkopers",
+        "description": "Maken uniforme productgalerijen van snelle bureaufoto's zonder maandelijkse studiohuur.",
+        "outcome": "Publiceert een complete catalogus in één middag"
+      },
+      {
+        "badge": "Beauty & Luxe",
+        "title": "Cosmetica-, parfum- & sieradenmerken",
+        "description": "Testen natuurstenen sokkels en heldere glasreflecties voorafgaand aan grote campagnes.",
+        "outcome": "Test vijf sferen voordat de printshoot start"
+      },
+      {
+        "badge": "Groei",
+        "title": "Performance- & verpakkingsteams",
+        "description": "Leveren wekelijks nieuwe advertentievarianten in meerdere formaten zonder nieuwe opnames.",
+        "outcome": "Ververst advertenties continu zonder herschieten"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Workflow-vergelijking",
+    "heading": "AI Productfotografie vs traditionele studioshoot",
+    "leftTitle": "AffinityStudio AI Productfotografie",
+    "leftPoints": [
+      "Bouwt stenen sokkels, houten bladen en studiofondsen direct in de browser",
+      "Maakt snelle lichtvariaties vanuit één goed belichte referentiefoto",
+      "Past hetzelfde product direct aan voor 1:1, 4:5 en 16:9",
+      "Voorspelbare kosten per run met transparante credits"
+    ],
+    "rightTitle": "Traditionele fysieke fotostudio",
+    "rightPoints": [
+      "Vereist studiohuur, rekwisieten en verzending van samples",
+      "Sterk voor gereguleerde macrofotografie van fijne techniek",
+      "Vraagt nieuwe lichtopstelling voor elk seizoensdecor",
+      "Het best bewaard voor grote billboards en gedrukte lookbooks"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Klantervaringen",
+    "heading": "Wat merken zeggen over onze productachtergrond-generator",
+    "subtitle": "Directe ervaringen van webshopeigenaren en artdirectors.",
+    "items": [
+      {
+        "quote": "We fotografeerden twaalf keramieken vazen op een grijze tafel en zetten de hele herfstcollectie op travertijn vóór onze lancering.",
+        "author": "Sonia Bergstrom",
+        "role": "Oprichter, Kiln & Clay Home",
+        "workflow": "Collectielancering"
+      },
+      {
+        "quote": "De schaduwen vallen echt op. In plaats van zwevende flesjes rust ons amberglas natuurlijk op het steen.",
+        "author": "Daniel Okafor",
+        "role": "Creative Producer, Verve Botanics",
+        "workflow": "Skincare-catalogus"
+      },
+      {
+        "quote": "Ons advertentieteam test elke maandag drie decors. Schone 4:5- en 16:9-banners uit één werkruimte besparen veel budget.",
+        "author": "Mei-Ling Zhou",
+        "role": "Performance Creative Lead",
+        "workflow": "Wekelijkse advertenties"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Prompttip voor scherpe labels en geloofwaardige schaduwen",
+    "body": "Upload een gelijkmatig belichte foto in dezelfde kijkhoek als uw gewenste scène. Vergrendel eerst de vorm en het label in de prompt en noem één hoofdmateriaal en één duidelijke lichtrichting."
+  },
+  "limits": {
+    "title": "Praktische grenzen om te weten",
+    "points": [
+      "Zeer kleine ingrediëntenlijsten op achterkanten kunnen zachter worden; controleer fijne tekst altijd op 100% zoom.",
+      "Exports zijn in sRGB (JPG, PNG, WebP) voor webshops en digitale ads, geen CMYK-drukwerk."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Veelgestelde vragen",
+    "heading": "AI Productfotografie — Veelgestelde vragen",
+    "items": [
+      {
+        "question": "Hoe krijg ik het scherpste resultaat met een telefoonfoto?",
+        "answer": "Fotografeer bij een raam met zacht daglicht zonder harde flits, onder dezelfde hoek als in uw prompt."
+      },
+      {
+        "question": "Mag ik de productfoto's commercieel gebruiken?",
+        "answer": "Ja. Exports zijn vrij van watermerken en geschikt voor webshops, nieuwsbrieven en advertenties volgens onze Voorwaarden."
+      },
+      {
+        "question": "Welke beeldverhoudingen werken het best?",
+        "answer": "1:1 voor catalogi en Amazon, 4:5 voor Instagram, 9:16 voor stories en 16:9 voor webheaders."
+      },
+      {
+        "question": "Moet ik eerst de rommelige achtergrond verwijderen?",
+        "answer": "Bij drukke of felgekleurde kamers voorkomt onze achtergrondverwijderaar ongewenste kleurzweem op glas of metaal."
+      },
+      {
+        "question": "Hoe houd ik twintig producten visueel consistent?",
+        "answer": "Gebruik één vaste basisprompt voor ondergrond, wandtint en lichthoek en wissel alleen het product."
+      },
+      {
+        "question": "Hoe werken credits voor productscènes?",
+        "answer": "De creditprijs staat duidelijk op de knop. Nieuwe accounts krijgen startcredits, uit te breiden met abonnementen of losse pakketten."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-background-remover",
+    "ai-photo-enhancer",
+    "ai-vector-generator"
+  ]
+}

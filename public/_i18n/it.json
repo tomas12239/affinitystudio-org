@@ -1526,7 +1526,11 @@
       "upLabel": "Upscaler Foto 4K IA",
       "upDesc": "Aumenta la risoluzione 2x–4x per web e stampa",
       "enhLabel": "Migliora Foto IA",
-      "enhDesc": "Recupero luce, colori e bilanciamento da prompt"
+      "enhDesc": "Recupero luce, colori e bilanciamento da prompt",
+      "prodLabel": "Fotografia Prodotti IA",
+      "prodDesc": "Piedistalli in pietra, luce naturale e packshot 4K",
+      "vecLabel": "Generatore Vettoriale IA",
+      "vecDesc": "Grafica piatta, emblemi geometrici e set di icone"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "Rimuovi Sfondo IA",
       "ai-object-remover": "Rimuovi Oggetti IA",
       "ai-photo-upscaler": "Upscaler Foto 4K IA",
-      "ai-photo-enhancer": "Migliora Foto IA"
+      "ai-photo-enhancer": "Migliora Foto IA",
+      "ai-product-photography": "Fotografia Prodotti IA",
+      "ai-vector-generator": "Generatore Vettoriale IA"
     }
   },
   "pixelLab": {

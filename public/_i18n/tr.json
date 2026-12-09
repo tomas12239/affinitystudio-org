@@ -1526,7 +1526,11 @@
       "upLabel": "4K Kalite Arttırma AI",
       "upDesc": "Web ve baskı için 2×–4× bulanık fotoğraf netleştirme",
       "enhLabel": "Fotoğraf İyileştirme AI",
-      "enhDesc": "Komutla ışık, beyaz dengesi ve renk düzenleme"
+      "enhDesc": "Komutla ışık, beyaz dengesi ve renk düzenleme",
+      "prodLabel": "Yapay Zeka Ürün Fotoğrafçılığı",
+      "prodDesc": "Taş kaideler, stüdyo ışığı ve 4K ürün çekimleri",
+      "vecLabel": "Yapay Zeka Vektör Oluşturucu",
+      "vecDesc": "Düz grafikler, geometrik amblemler ve tutarlı ikonlar"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "Arka Plan Kaldırma & Dekupe AI",
       "ai-object-remover": "Fotoğraftan Nesne Silme AI",
       "ai-photo-upscaler": "4K Fotoğraf Kalitesi Arttırma AI",
-      "ai-photo-enhancer": "Yapay Zeka Fotoğraf İyileştirme"
+      "ai-photo-enhancer": "Yapay Zeka Fotoğraf İyileştirme",
+      "ai-product-photography": "Yapay Zeka Ürün Fotoğrafçılığı",
+      "ai-vector-generator": "Yapay Zeka Vektör Oluşturucu"
     }
   },
   "pixelLab": {

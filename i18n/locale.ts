@@ -89,6 +89,8 @@ export const pathnames = {
   "/ai-object-remover": "/ai-object-remover",
   "/ai-photo-upscaler": "/ai-photo-upscaler",
   "/ai-photo-enhancer": "/ai-photo-enhancer",
+  "/ai-product-photography": "/ai-product-photography",
+  "/ai-vector-generator": "/ai-vector-generator",
   "/pricing": "/pricing",
   "/about": "/about",
   "/contact": "/contact",

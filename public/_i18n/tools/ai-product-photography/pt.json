@@ -1,0 +1,241 @@
+{
+  "slug": "ai-product-photography",
+  "ogImage": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+  "metaTitle": "Fotografia de Produto IA Online — AffinityStudio",
+  "metaDescription": "Crie fotos de produto em estúdio, pedestais de pedra natural e iluminação comercial online com AffinityStudio Fotografia de Produto IA no navegador.",
+  "heroBadge": "Estúdio de Packshots e Cenas",
+  "heroTitle": "Estúdio de Fotografia de Produto IA",
+  "heroLead": "Envie uma foto tirada no celular ou escreva o briefing da cena para gerar fotos de produto com sombras reais, rótulos nítidos e luz equilibrada.",
+  "defaultPrompt": "Place the amber botanical serum bottle on a warm honed travertine stone plinth against a soft limestone cyclorama wall, directional morning sunlight casting crisp diagonal shadow bands, true contact shadow under the glass base, sharp printed label typography, commercial tabletop photography, 85mm macro lens.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+    "alt": "Estúdio de Fotografia de Produto IA — Luz natural direcional, sombras de contato reais e enquadramento comercial direto no navegador.",
+    "caption": "Luz natural direcional, sombras de contato reais e enquadramento comercial direto no navegador."
+  },
+  "ui": {
+    "usePromptLabel": "Carregar prompt no estúdio",
+    "promptLoadedLabel": "Prompt carregado acima",
+    "promptRecipesLabel": "Clique em qualquer cena abaixo para carregar o prompt diretamente no gerador.",
+    "comparisonLeftBadge": "Estúdio Web",
+    "comparisonRightBadge": "Estúdio Físico",
+    "studioCraftNote": "Dica de luz e prompt",
+    "honestScope": "Escopo e limites"
+  },
+  "showcase": {
+    "eyebrow": "Cenas comerciais prontas",
+    "heading": "Exemplos de Fotografia de Produto IA para catálogos",
+    "subtitle": "Veja três montagens de luz para cosméticos, relojoaria e cafés especiais. Clique em qualquer card para testar o prompt acima.",
+    "items": [
+      {
+        "id": "prod-botanical-serum",
+        "tag": "Cosméticos e Skincare",
+        "title": "Sérum âmbar em travertino fosco",
+        "image": "/images/affinity-studio/pages/product-case-botanical-serum.webp",
+        "alt": "Sérum âmbar em travertino fosco — Cosméticos e Skincare",
+        "summary": "Ideal para frascos que pedem pedra natural porosa, reflexos de vidro reais e rótulo legível.",
+        "prompt": "Stage an amber glass skincare serum bottle beside a matte ceramic balm jar on a stepped honed travertine stone slab, soft morning sunlight raking across a warm plaster backdrop, realistic grounded contact shadows, crisp bottle typography, editorial commercial catalog frame.",
+        "aspectHint": "4:5 / 1:1 Loja"
+      },
+      {
+        "id": "prod-chronograph-slate",
+        "tag": "Relógios e Joias",
+        "title": "Cronógrafo de titânio em ardósia escura",
+        "image": "/images/affinity-studio/pages/product-case-chronograph-slate.webp",
+        "alt": "Cronógrafo de titânio em ardósia escura — Relógios e Joias",
+        "summary": "Criado para macro de joalheria com basalto escuro, luz de recorte precisa e reflexos metálicos controlados.",
+        "prompt": "Macro commercial watch photograph of a brushed titanium chronograph resting on layered dark basalt slate stones, subtle cool rim light along the metallic bezel, crisp sub-dial numerals, deep obsidian shadows, studio luxury campaign framing.",
+        "aspectHint": "16:9 Banner Hero"
+      },
+      {
+        "id": "prod-ceramic-espresso",
+        "tag": "Alimentos e Café",
+        "title": "Xícara de cerâmica em bancada de carvalho",
+        "image": "/images/affinity-studio/pages/product-case-ceramic-espresso.webp",
+        "alt": "Xícara de cerâmica em bancada de carvalho — Alimentos e Café",
+        "summary": "Perfeito para fotos lifestyle combinando embalagem fosca, textura de madeira e luz suave da manhã.",
+        "prompt": "Lifestyle tabletop photograph of a speckled stoneware espresso cup on a woven linen coaster beside a matte charcoal coffee pouch on a sunlit oak kitchen counter, gentle morning window key light, shallow depth of field, authentic hospitality color balance.",
+        "aspectHint": "4:3 Campanha"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Feito para e-commerce",
+    "heading": "Por que marcas escolhem nossa Fotografia de Produto IA",
+    "paragraphs": [
+      "Lançar uma linha nova costumava exigir aluguel de estúdio, compra de objetos e dias de pós-produção. Com o AffinityStudio você produz fotografia de produto IA online direto no navegador.",
+      "O estúdio combina direção de arte em linguagem natural com múltiplos modelos de imagem para manter sombras firmes, reflexos naturais e exportação nítida até 4K."
+    ],
+    "highlights": [
+      "Sombras de contato realistas e brilhos fiéis em vidro, cerâmica e metal",
+      "Temperatura de cor consistente em toda a grade de produtos da loja",
+      "Alternância imediata entre criação de cenas, Pixel Lab e recorte PNG"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Fluxo em três etapas",
+    "heading": "Como fazer fotos de produto com IA em três passos",
+    "subtitle": "Saia de uma foto simples de mesa para imagens comerciais prontas para publicar em minutos.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Envie uma foto de referência ou comece do zero",
+        "description": "Solte uma foto bem iluminada do celular no gerador acima ou descreva o conceito da embalagem."
+      },
+      {
+        "number": "02",
+        "title": "Defina superfície, ângulo de luz e proporção",
+        "description": "Especifique material do pedestal, direção do softbox, tom de fundo e formato ideal da loja."
+      },
+      {
+        "number": "03",
+        "title": "Revise os detalhes e exporte em 4K",
+        "description": "Inspecione a nitidez do rótulo e das sombras e baixe em JPG, PNG ou WebP sem marca d'água."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Precisão de estúdio",
+    "heading": "Fotos de produto em estúdio e controle de cenário",
+    "subtitle": "Cada recurso entrega direção visual previsível em vez de filtros aleatórios.",
+    "items": [
+      {
+        "title": "Luz de softbox e luz natural",
+        "description": "Direcione luz lateral de janela, difusão suave ou recorte dramático com instruções simples."
+      },
+      {
+        "title": "Pedestais e texturas autênticas",
+        "description": "Crie cenários em travertino, alumínio escovado, linho cru, basalto escuro ou gesso fosco."
+      },
+      {
+        "title": "Cenas lifestyle naturais",
+        "description": "Posicione produtos em bancadas de carvalho, lavabos de pedra ou concreto arquitetônico."
+      },
+      {
+        "title": "Múltiplas proporções de venda",
+        "description": "Alterne entre 1:1 para catálogo, 4:5 para Instagram, 9:16 para stories e 16:9 para banners."
+      },
+      {
+        "title": "Fidelidade ao frasco e rótulo",
+        "description": "Uma foto frontal bem iluminada preserva proporções e tampas durante os testes de luz."
+      },
+      {
+        "title": "Vários modelos de imagem IA",
+        "description": "Compare motores no mesmo painel para obter a melhor textura de tecido, vidro ou metal."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Para marcas reais",
+    "heading": "Quem usa fotografia de produto e-commerce online",
+    "subtitle": "De marcas autorais a equipes de mídia paga, acelere campanhas sem travar na produção.",
+    "personas": [
+      {
+        "badge": "Lojistas",
+        "title": "Vendedores de Shopify, Amazon e marketplaces",
+        "description": "Criam vitrines uniformes a partir de fotos feitas na mesa sem alugar estúdio todo mês.",
+        "outcome": "Publica catálogos coesos em uma tarde"
+      },
+      {
+        "badge": "Beleza e Luxo",
+        "title": "Marcas de skincare, perfumes e joias",
+        "description": "Testam pedestais minerais, gotículas e luz limpa em vidro antes de produções maiores.",
+        "outcome": "Valida cinco direções visuais antes da campanha"
+      },
+      {
+        "badge": "Mídia Paga",
+        "title": "Equipes de performance e estúdios de embalagem",
+        "description": "Produzem variações sazonais em vários formatos sem refazer sessões físicas.",
+        "outcome": "Atualiza criativos semanais sem novo ensaio"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Comparação de fluxo",
+    "heading": "Fotografia de Produto IA vs ensaio físico tradicional",
+    "leftTitle": "AffinityStudio Fotografia de Produto IA",
+    "leftPoints": [
+      "Monta pedestais de pedra, bancadas e fundos infinitos no navegador",
+      "Gera variações rápidas de iluminação a partir de uma única foto",
+      "Adapta o mesmo produto para 1:1, 4:5 e 16:9 com rapidez",
+      "Custo previsível por campanha com créditos transparentes"
+    ],
+    "rightTitle": "Estúdio fotográfico físico tradicional",
+    "rightPoints": [
+      "Exige diária de estúdio, compra de props e envio de amostras",
+      "Indicado para macros regulados de mecanismos ou rótulos técnicos",
+      "Demanda remontagem de luz para cada cenário sazonal",
+      "Mais indicado para outdoors principais e catálogos impressos"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Avaliações de clientes",
+    "heading": "O que marcas dizem sobre o gerador de fundos de produto",
+    "subtitle": "Relatos de fundadores de lojas e diretores de arte usando o AffinityStudio.",
+    "items": [
+      {
+        "quote": "Fotografamos doze cerâmicas em uma mesa cinza e ambientamos toda a coleção de outono em travertino antes do lançamento.",
+        "author": "Sonia Bergstrom",
+        "role": "Fundadora, Kiln & Clay Home",
+        "workflow": "Lançamento de coleção"
+      },
+      {
+        "quote": "O realismo das sombras chamou atenção. Em vez de frascos flutuando, o vidro âmbar apoiou naturalmente sobre a pedra.",
+        "author": "Daniel Okafor",
+        "role": "Produtor criativo, Verve Botanics",
+        "workflow": "Catálogo skincare"
+      },
+      {
+        "quote": "Nossa equipe testa três cenários toda segunda-feira. Gerar banners 4:5 e 16:9 no mesmo painel economizou muito em locação.",
+        "author": "Mei-Ling Zhou",
+        "role": "Líder de criação performance",
+        "workflow": "Criativos semanais"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Dica de prompt para rótulos nítidos e sombras convincentes",
+    "body": "Envie uma foto iluminada por igual no mesmo ângulo da cena final. Peça primeiro para manter o formato e o rótulo intactos e defina uma superfície principal e uma direção clara de luz."
+  },
+  "limits": {
+    "title": "Limites práticos importantes",
+    "points": [
+      "Textos minúsculos de ingredientes no verso podem suavizar; revise sempre detalhes finos em zoom de 100% antes de publicar.",
+      "Os arquivos saem em sRGB (JPG, PNG, WebP) para lojas virtuais e anúncios digitais, sem separação CMYK."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Dúvidas frequentes",
+    "heading": "Fotografia de Produto IA — Perguntas frequentes",
+    "items": [
+      {
+        "question": "Como conseguir a melhor nitidez usando foto de celular?",
+        "answer": "Fotografe perto de uma janela com luz suave, sem flash forte, e no mesmo ângulo descrito no prompt."
+      },
+      {
+        "question": "Posso usar as imagens comercialmente na minha loja?",
+        "answer": "Sim. As exportações não levam marca d'água e estão liberadas para lojas, anúncios e e-mails conforme os Termos."
+      },
+      {
+        "question": "Quais proporções funcionam melhor para loja e redes?",
+        "answer": "1:1 para catálogos e Amazon, 4:5 para feed do Instagram, 9:16 para stories e 16:9 para banners."
+      },
+      {
+        "question": "Devo remover o fundo bagunçado antes de criar a nova cena?",
+        "answer": "Para ambientes muito coloridos, passar antes pelo removedor de fundo evita reflexos indesejados em vidro ou metal."
+      },
+      {
+        "question": "Como manter consistência visual em vinte produtos?",
+        "answer": "Salve um prompt base com a mesma pedra, cor de parede e ângulo de luz, trocando apenas o item."
+      },
+      {
+        "question": "Como funcionam os créditos de geração?",
+        "answer": "O custo em créditos aparece no botão antes de gerar. Contas novas recebem créditos iniciais, com planos ou pacotes avulsos."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-background-remover",
+    "ai-photo-enhancer",
+    "ai-vector-generator"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "slug": "ai-product-photography",
+  "ogImage": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+  "metaTitle": "KI Produktfotografie online — AffinityStudio",
+  "metaDescription": "Erstellen Sie professionelle Studio-Produktfotos, Natursteinsockel und ausgewogenes Werbelicht mit AffinityStudio KI Produktfotografie direkt im Browser.",
+  "heroBadge": "Studio für Packshots & Produktfotos",
+  "heroTitle": "KI Produktfotografie Studio",
+  "heroLead": "Laden Sie ein Tischfoto vom Smartphone hoch oder beschreiben Sie eine Szene für realistische Produktfotos mit echten Kontaktschatten und klarem Licht.",
+  "defaultPrompt": "Place the amber botanical serum bottle on a warm honed travertine stone plinth against a soft limestone cyclorama wall, directional morning sunlight casting crisp diagonal shadow bands, true contact shadow under the glass base, sharp printed label typography, commercial tabletop photography, 85mm macro lens.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+    "alt": "KI Produktfotografie Studio — Gerichtetes Tageslicht, echte Kontaktschatten und ruhige Werbekomposition direkt im Browser-Arbeitsplatz.",
+    "caption": "Gerichtetes Tageslicht, echte Kontaktschatten und ruhige Werbekomposition direkt im Browser-Arbeitsplatz."
+  },
+  "ui": {
+    "usePromptLabel": "Prompt im Studio laden",
+    "promptLoadedLabel": "Prompt oben geladen",
+    "promptRecipesLabel": "Klicken Sie auf eine Szene, um den Prompt direkt oben in den Generator zu übernehmen.",
+    "comparisonLeftBadge": "Browser-Studio",
+    "comparisonRightBadge": "Physisches Set",
+    "studioCraftNote": "Licht- & Prompt-Handwerk",
+    "honestScope": "Ehrliche Grenzen"
+  },
+  "showcase": {
+    "eyebrow": "Kommerzielle Szenen-Rezepte",
+    "heading": "KI Produktfotografie Beispiele für echte Kataloge",
+    "subtitle": "Entdecken Sie drei Licht-Setups für Kosmetik, Uhren und Kaffeemarken. Ein Klick lädt das passende Licht-Briefing direkt oben in das Studio.",
+    "items": [
+      {
+        "id": "prod-botanical-serum",
+        "tag": "Kosmetik & Pflege",
+        "title": "Bernstein-Serum auf geschliffenem Travertin",
+        "image": "/images/affinity-studio/pages/product-case-botanical-serum.webp",
+        "alt": "Bernstein-Serum auf geschliffenem Travertin — Kosmetik & Pflege",
+        "summary": "Ideal für Kosmetikflaschen mit warmem Naturstein, realistischen Glasreflexen und gut lesbarer Etikettentypografie.",
+        "prompt": "Stage an amber glass skincare serum bottle beside a matte ceramic balm jar on a stepped honed travertine stone slab, soft morning sunlight raking across a warm plaster backdrop, realistic grounded contact shadows, crisp bottle typography, editorial commercial catalog frame.",
+        "aspectHint": "4:5 / 1:1 Shop"
+      },
+      {
+        "id": "prod-chronograph-slate",
+        "tag": "Uhren & Accessoires",
+        "title": "Titan-Chronograph auf dunklem Basalt",
+        "image": "/images/affinity-studio/pages/product-case-chronograph-slate.webp",
+        "alt": "Titan-Chronograph auf dunklem Basalt — Uhren & Accessoires",
+        "summary": "Entwickelt für Schmuck- und Uhren-Makros mit kontrolliertem Kantenlicht, feinem Metallglanz und tiefen Schatten.",
+        "prompt": "Macro commercial watch photograph of a brushed titanium chronograph resting on layered dark basalt slate stones, subtle cool rim light along the metallic bezel, crisp sub-dial numerals, deep obsidian shadows, studio luxury campaign framing.",
+        "aspectHint": "16:9 Hero-Banner"
+      },
+      {
+        "id": "prod-ceramic-espresso",
+        "tag": "Food & Röstereien",
+        "title": "Steinzeug-Espressotasse auf sonniger Eiche",
+        "image": "/images/affinity-studio/pages/product-case-ceramic-espresso.webp",
+        "alt": "Steinzeug-Espressotasse auf sonniger Eiche — Food & Röstereien",
+        "summary": "Abgestimmt auf Verpackungs- und Lifestyle-Produktfotos mit matter Kaffeetüte, Leinenstruktur und weichem Morgenlicht.",
+        "prompt": "Lifestyle tabletop photograph of a speckled stoneware espresso cup on a woven linen coaster beside a matte charcoal coffee pouch on a sunlit oak kitchen counter, gentle morning window key light, shallow depth of field, authentic hospitality color balance.",
+        "aspectHint": "4:3 Kampagne"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Für modernes Merchandising",
+    "heading": "Warum Teams unseren KI Produktfotografie Workflow wählen",
+    "paragraphs": [
+      "Neue Produktlinien erforderten bisher Mietstudios, Deko-Einkauf und lange Wartezeiten auf die Retusche. Mit AffinityStudio erstellen Sie KI Produktfotografie direkt im Browser ohne lokale Installation.",
+      "Unser Arbeitsplatz kombiniert präzise Lichtanweisungen mit mehreren KI-Bildmodellen, sodass Kontaktschatten, Glasbrechung und Stoffstrukturen glaubwürdig zusammenspielen und sauber bis 4K exportieren."
+    ],
+    "highlights": [
+      "Verankerte Kontaktschatten und realistische Glanzlichter auf Glas, Keramik und Metall",
+      "Einheitliche Farbtemperatur über ganze Onlineshop-Kategorien und Banner hinweg",
+      "Direkter Wechsel zwischen Szenengenerierung, Pixel Lab und transparentem Freistellen"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Drei Schritte zum Packshot",
+    "heading": "Produktfotos mit KI in drei klaren Schritten erstellen",
+    "subtitle": "Vom einfachen Handyfoto oder Konzept-Briefing in Minuten zu veröffentlichungsreifen Produktbildern.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Referenzfoto hochladen oder neu starten",
+        "description": "Ziehen Sie eine gleichmäßig beleuchtete Smartphone-Aufnahme in den Editor oben oder starten Sie direkt mit einem Text-Briefing."
+      },
+      {
+        "number": "02",
+        "title": "Oberfläche, Lichtwinkel und Format festlegen",
+        "description": "Beschreiben Sie Sockelmaterial, Softbox-Richtung, Hintergrundton und das gewünschte Seitenverhältnis für Ihren Shop."
+      },
+      {
+        "number": "03",
+        "title": "Etikettenschärfe prüfen und in 4K exportieren",
+        "description": "Kontrollieren Sie Typografie, Reflexionen und Schattenverlauf und laden Sie saubere JPG-, PNG- oder WebP-Dateien herunter."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Präzision im Arbeitsplatz",
+    "heading": "Studio-Produktfotos und Hintergrund-Steuerung",
+    "subtitle": "Jede Einstellung unterstützt planbare Werbefotografie statt zufälliger Effektfilter.",
+    "items": [
+      {
+        "title": "Gerichtetes Softbox- & Tageslicht",
+        "description": "Steuern Sie Streiflicht vom Fenster, weiches Deckenlicht oder klares Kantenlicht präzise per Text."
+      },
+      {
+        "title": "Realistische Sockel & Materialien",
+        "description": "Generieren Sie Hintergründe aus Travertin, gebürstetem Aluminium, Leinen, Schiefer oder mattem Putz."
+      },
+      {
+        "title": "Glaubwürdige Lifestyle-Szenen",
+        "description": "Inszenieren Sie Produkte auf Eichenholz, Badkeramik oder Sichtbeton ohne aufwendige Location-Drehs."
+      },
+      {
+        "title": "Alle Shop- & Social-Formate",
+        "description": "Wechseln Sie zwischen 1:1 für Kataloge, 4:5 für Feeds, 9:16 für Stories und 16:9 für Web-Header."
+      },
+      {
+        "title": "Treue Produkt- & Etikettenform",
+        "description": "Nutzen Sie ein frontal fotografiertes Referenzbild, damit Flaschenform und Deckel stabil bleiben."
+      },
+      {
+        "title": "Mehrere KI-Bildmodelle",
+        "description": "Vergleichen Sie Modellstile in einer Oberfläche für optimale Stoff-, Glas- oder Metallwiedergabe."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Für echte Marken & Händler",
+    "heading": "Wer online auf E-Commerce Produktfotografie setzt",
+    "subtitle": "Von kleinen Manufakturen bis zu Performance-Teams sparen Anwender Zeit bei Katalog- und Kampagnenbildern.",
+    "personas": [
+      {
+        "badge": "Onlineshops",
+        "title": "Shopify-, Amazon- & Etsy-Händler",
+        "description": "Gründer erstellen einheitliche Produktgalerien aus einfachen Tischaufnahmen ohne teures Licht-Equipment.",
+        "outcome": "Veröffentlicht stimmige Katalogserien an einem Nachmittag"
+      },
+      {
+        "badge": "Beauty & Schmuck",
+        "title": "Kosmetik-, Duft- & Schmuckmarken",
+        "description": "Art-Direktoren testen Steinsockel, Tautropfen und klares Glaslicht für hochwertige Flakon-Serien.",
+        "outcome": "Prüft fünf Kampagnenstimmungen vor dem großen Print-Shooting"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Performance- & Verpackungsteams",
+        "description": "Kreativteams produzieren wöchentlich frische Social-Ads und Verpackungsvisuals in allen Formaten.",
+        "outcome": "Aktualisiert Anzeigenmotive laufend ohne Nachdrehs"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Workflow-Vergleich",
+    "heading": "KI Produktfotografie vs. klassisches Tischstudio",
+    "leftTitle": "AffinityStudio KI Produktfotografie",
+    "leftPoints": [
+      "Inszeniert Steinsockel, Holztische und Hohlkehlen direkt im Browser",
+      "Erzeugt mehrere Lichtstimmungen aus einem einzigen Referenzfoto",
+      "Passt ein Motiv flexibel an 1:1-, 4:5- und 16:9-Formate an",
+      "Planbare Kosten pro Durchlauf dank transparenter Konto-Credits"
+    ],
+    "rightTitle": "Klassisches Fotostudio vor Ort",
+    "rightPoints": [
+      "Erfordert Studiomiete, Requisitenbeschaffung und Musterversand",
+      "Unverzichtbar für rechtlich geprüfte Makros feinster Mechanik",
+      "Braucht neue Licht-Setups für jede saisonale Kulisse",
+      "Ideal für große Plakatkampagnen und gedruckte Lookbooks"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Kundenstimmen",
+    "heading": "Das sagen Marken zum Produkt-Hintergrund-Generator",
+    "subtitle": "Direktes Feedback von Shop-Gründern, Beauty-Teams und Art-Direktoren.",
+    "items": [
+      {
+        "quote": "Wir haben zwölf Keramikgefäße am Klapptisch fotografiert und die gesamte Herbstkollektion vor dem Newsletter-Versand auf Travertin gesetzt.",
+        "author": "Sonia Bergstrom",
+        "role": "Gründerin, Kiln & Clay Home",
+        "workflow": "Herbstkollektion"
+      },
+      {
+        "quote": "Besonders stark ist die Schattenwirkung. Statt schwebender Flaschen lagen unsere Braunglas-Seren sauber auf dem Stein auf.",
+        "author": "Daniel Okafor",
+        "role": "Creative Producer, Verve Botanics",
+        "workflow": "Kosmetik-Katalog"
+      },
+      {
+        "quote": "Unser Paid-Social-Team testet jeden Montag drei neue Hintergründe. Saubere 4:5- und 16:9-Banner aus einem Tab sparen enorm viel Budget.",
+        "author": "Mei-Ling Zhou",
+        "role": "Performance Creative Lead",
+        "workflow": "Wöchentliche Ad-Tests"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Prompt-Tipp für scharfe Etiketten und echte Schatten",
+    "body": "Fotografieren Sie das Produkt bei weichem Fensterlicht auf derselben Augenhöhe wie die Zielszene. Verankern Sie zuerst Form und Etikett im Prompt und benennen Sie genau eine Oberfläche sowie eine klare Lichtrichtung."
+  },
+  "limits": {
+    "title": "Wichtige praktische Grenzen",
+    "points": [
+      "Sehr kleine Pflichttexte auf Rückseiten (unter 6 pt) können beim Neu-Inszenieren weicher werden; prüfen Sie feine Schrift vor dem Livegang bei 100 % Zoom.",
+      "Exporte erfolgen in sRGB (JPG, PNG, WebP) für Webshops und digitale Anzeigen, nicht als CMYK-Druckseparation."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Antworten & Hinweise",
+    "heading": "KI Produktfotografie — Häufige Fragen",
+    "items": [
+      {
+        "question": "Wie erhalte ich die beste Schärfe aus einem Smartphone-Foto?",
+        "answer": "Fotografieren Sie bei indirektem Tageslicht ohne Blitzreflexe und aus derselben Perspektive, die Sie später im Prompt beschreiben."
+      },
+      {
+        "question": "Darf ich die Produktfotos kommerziell im Onlineshop nutzen?",
+        "answer": "Ja. Ihre Exporte sind frei von Wasserzeichen und gemäß unseren Nutzungsbedingungen für Shops, Newsletter und Anzeigen nutzbar."
+      },
+      {
+        "question": "Welche Seitenverhältnisse eignen sich für Marktplätze und Social Media?",
+        "answer": "1:1 eignet sich für Katalogkarten und Amazon, 4:5 für Instagram-Feeds, 9:16 für Stories und 16:9 für Website-Header."
+      },
+      {
+        "question": "Soll ich unruhige Hintergründe vorher entfernen?",
+        "answer": "Bei bunten oder vollen Räumen hilft unser KI Hintergrund-Entferner vorab, damit keine fremden Farbstiche auf Glas oder Metall abfärben."
+      },
+      {
+        "question": "Wie halte ich zwanzig verschiedene Produkte visuell einheitlich?",
+        "answer": "Speichern Sie einen festen Basis-Prompt für Material, Wandfarbe und Lichtwinkel und tauschen Sie pro Artikel nur das Produkt aus."
+      },
+      {
+        "question": "Wie funktionieren die Credits für Produktbilder?",
+        "answer": "Jede Cloud-Generierung zeigt ihren klaren Credit-Verbrauch direkt auf der Schaltfläche. Neue Konten erhalten Start-Credits, ergänzt durch Monatspläne oder einmalige Pakete."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-background-remover",
+    "ai-photo-enhancer",
+    "ai-vector-generator"
+  ]
+}

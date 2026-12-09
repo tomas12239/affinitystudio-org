@@ -1,0 +1,241 @@
+{
+  "slug": "ai-vector-generator",
+  "ogImage": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+  "metaTitle": "AI ベクター生成オンライン — AffinityStudio",
+  "metaDescription": "AffinityStudioのAIベクター生成で、フラット図形・幾何学エンブレム・統一感のあるラインアートをブラウザだけで作成できます。",
+  "heroBadge": "フラット図形＆エンブレムスタジオ",
+  "heroTitle": "AI ベクター生成スタジオ",
+  "heroLead": "簡潔なプロンプトから、輪郭の整ったフラットベクター風グラフィック、幾何学エンブレム、統一されたUIアイコン群を生成します。",
+  "defaultPrompt": "Minimalist geometric mountain prism brand emblem, clean flat vector graphic style, crisp uniform contours, limited three-color palette of obsidian black, electric lime, and crisp white on a solid neutral canvas, centered symmetrical composition, zero gradients, zero photographic shading.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-vector-generator-og.webp",
+    "alt": "AI ベクター生成スタジオ — 均一なフラットカラー、対称的な幾何学構造、明快な輪郭線をブラウザ上で直接設計できます。",
+    "caption": "均一なフラットカラー、対称的な幾何学構造、明快な輪郭線をブラウザ上で直接設計できます。"
+  },
+  "ui": {
+    "usePromptLabel": "プロンプトを読み込む",
+    "promptLoadedLabel": "上部に反映しました",
+    "promptRecipesLabel": "下の事例をクリックすると、構成済みプロンプトが上部の生成ツールに反映されます。",
+    "comparisonLeftBadge": "プロンプト試作",
+    "comparisonRightBadge": "手動ペンツール",
+    "studioCraftNote": "ベクター向けプロンプトのコツ",
+    "honestScope": "出力形式と対応範囲"
+  },
+  "showcase": {
+    "eyebrow": "構成済みグラフィック事例",
+    "heading": "デザイン様式別のAIベクター生成サンプル",
+    "subtitle": "対称ロゴマーク、均一ストロークのUIアイコン、限定色エディトリアル挿絵の3案をクリックしてすぐ試せます。",
+    "items": [
+      {
+        "id": "vec-geometric-emblem",
+        "tag": "ブランドアイデンティティ",
+        "title": "対称的な幾何学モノグラム",
+        "image": "/images/affinity-studio/pages/vector-case-geometric-emblem.webp",
+        "alt": "対称的な幾何学モノグラム — ブランドアイデンティティ",
+        "summary": "円形グリッド・明確な余白・2色コントラストで設計するミニマルなエンブレム試作向け。",
+        "prompt": "Minimalist geometric monogram emblem combining a clean open circle and sharp architectural peak, flat vector brand mark, bold even stroke weight, matte obsidian and electric lime on warm off-white background, centered balance, no gradients or 3D shadows.",
+        "aspectHint": "1:1 ブランドマーク"
+      },
+      {
+        "id": "vec-app-icon-system",
+        "tag": "プロダクト＆UI",
+        "title": "均一ストロークのUIアプリアイコン群",
+        "image": "/images/affinity-studio/pages/vector-case-app-icon-system.webp",
+        "alt": "均一ストロークのUIアプリアイコン群 — プロダクト＆UI",
+        "summary": "線幅・角丸・視覚バランスをそろえたモダンなSaaSアイコンシステム向け。",
+        "prompt": "Cohesive set of minimalist flat UI app icons on dark charcoal rounded squares, clean monoline geometric strokes with uniform line weight, electric lime and cyan accents, crisp corner geometry, modern SaaS design system aesthetic, flat graphic output.",
+        "aspectHint": "16:9 システム一覧"
+      },
+      {
+        "id": "vec-editorial-spot",
+        "tag": "エディトリアル＆パッケージ",
+        "title": "限定5色のフラット挿絵グラフィック",
+        "image": "/images/affinity-studio/pages/vector-case-editorial-spot.webp",
+        "alt": "限定5色のフラット挿絵グラフィック — エディトリアル＆パッケージ",
+        "summary": "はっきりしたフラット面とポスター調の幾何学で構成する記事・パッケージ向け挿絵。",
+        "prompt": "Bold flat vector editorial spot illustration of a modernist studio arch overlooking layered geometric mountains and stylized botanical leaves under a golden circular sun, strict five-color mid-century print palette, solid flat fills, crisp black outlines, zero halftone noise.",
+        "aspectHint": "4:3 エディトリアル"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "素早いグラフィック探索",
+    "heading": "デザイナーがAffinityStudioのAIベクター生成を選ぶ理由",
+    "paragraphs": [
+      "ブランド設計の初期段階では、ラフ案を一つずつ手作業で清書する時間がボトルネックになります。オンラインAIベクター生成を使えば、数分で10通りの幾何学案を比較できます。",
+      "AffinityStudioなら透過切り抜きや4Kアップスケールと同じ画面でフラット図形を生成でき、資料掲載やワンクリックの画像トレースに適した鮮明な面構成を得られます。"
+    ],
+    "highlights": [
+      "写真的な陰影や雑味を抑えた、整理されたフラットカラー設計",
+      "単色背景上のくっきりした輪郭で透過PNG化やトレースがスムーズ",
+      "アイコン・バッジ・ステッカー・記事挿絵の方向性を短時間で展開"
+    ]
+  },
+  "steps": {
+    "eyebrow": "3ステップ制作フロー",
+    "heading": "ベクター風イラストをプロンプトする3ステップ",
+    "subtitle": "要素を構造化して伝えることで、意図しないグラデーションや立体化を防ぎます。",
+    "items": [
+      {
+        "number": "01",
+        "title": "モチーフとフラット表現を明示",
+        "description": "主役となる図形とあわせて、フラット塗り・単色背景・クリーンな幾何学形状を指定します。"
+      },
+      {
+        "number": "02",
+        "title": "色数と線のスタイルを固定",
+        "description": "2〜5色のパレットと、モノライン・太線・線なしフラットなど統一した描線ルールを決めます。"
+      },
+      {
+        "number": "03",
+        "title": "輪郭を確認して切り抜き・高解像度保存",
+        "description": "高精細PNG・WebPで保存するか、同じタブの背景透過や4Kアップスケーラーへ連携します。"
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "スタイル制御機能",
+    "heading": "フラットベクターグラフィックと端正な幾何学表現",
+    "subtitle": "モノライン記号から彩り豊かな記事挿絵まで、実務で使える図形表現に対応します。",
+    "items": [
+      {
+        "title": "モノライン＆太線アウトライン",
+        "description": "均一な線幅と高コントラストな白背景で整ったラインアートを作成。"
+      },
+      {
+        "title": "ロゴ・モノグラム試作",
+        "description": "最終パス清書の前に、対称グリッドやネガティブスペース案を素早く検証。"
+      },
+      {
+        "title": "ファビコンでも潰れない幾何学",
+        "description": "円・三角形・シンプルな面構成により24px縮小表示でも視認性を保ちます。"
+      },
+      {
+        "title": "バッジ・ステッカー・アパレル図案",
+        "description": "シルクスクリーン印刷やラベルに合う太枠・限定色エンブレムを構成。"
+      },
+      {
+        "title": "参考画像によるスタイル統一",
+        "description": "既存アイコンを参考画像に添えて、線幅や配色を揃えた追加カットを作成。"
+      },
+      {
+        "title": "1タブ完結のグラフィック環境",
+        "description": "フラット生成・背景透過・4K高精細化を切り替えずに連続処理できます。"
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "実務クリエイター向け",
+    "heading": "AIベクター生成を日常業務に活かすチーム",
+    "subtitle": "初期作画に何時間もかけず、整ったグラフィック案を素早く提示したい現場に最適です。",
+    "personas": [
+      {
+        "badge": "ブランド＆パッケージ",
+        "title": "ブランド・パッケージデザイナー",
+        "description": "ムードボード段階でエンブレム案やラベルバッジを多角的に検討。",
+        "outcome": "短時間で3案の方向性を提案"
+      },
+      {
+        "badge": "プロダクト＆開発",
+        "title": "UIデザイナー・PM・スタートアップ",
+        "description": "統一感あるアプリアイコン、空状態イラスト、ピッチ資料図解を内製。",
+        "outcome": "外注待ちなしでUI図版を制作"
+      },
+      {
+        "badge": "出版＆グッズ",
+        "title": "編集チーム・アパレル制作",
+        "description": "ニュースレター挿絵や限定色のプリント図案を安定したテイストで量産。",
+        "outcome": "Web掲載・トレース両対応の素材を出力"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "制作プロセスの比較",
+    "heading": "AIベクター生成 vs 手動ペンツール作図",
+    "leftTitle": "AffinityStudio AIベクター生成",
+    "leftPoints": [
+      "短いテキストから数秒で複数のフラット図形案を出力",
+      "エンブレム比率やアイコンシルエットの初期検討に最適",
+      "ブラウザ内で背景透過や4Kアップスケールと直接連携",
+      "重いソフトを入れずにノートPCやタブレットで利用可能"
+    ],
+    "rightTitle": "デスクトップ手動ベジェペンツール",
+    "rightPoints": [
+      "アンカーポイントと数式パスを1点ずつ厳密に編集可能",
+      "商標登録やPantone・CMYK指定の最終入稿データに必須",
+      "アイデアを広く試す初期探索では作業時間がかかりやすい",
+      "ここで案を固めた後の最終仕上げ工程として最適"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "導入スタジオの声",
+    "heading": "AIアイコン生成に対する制作現場の評価",
+    "subtitle": "ブランドデザイナーやSaaSチームがフラット図形制作に取り入れた感想です。",
+    "items": [
+      {
+        "quote": "ピッチ資料用に同じ線幅のアイコンを6点揃えるのに半日かかっていましたが、初稿が10分で出せるようになりました。",
+        "author": "Lucas Lindholm",
+        "role": "Gridline App プロダクトデザイナー",
+        "workflow": "SaaS UIアイコン探索"
+      },
+      {
+        "quote": "白背景にフラット3色を固定できるため、コーヒーラベルのバッジ案をデスクトップでトレースする手間が激減しました。",
+        "author": "Gabriela Morales",
+        "role": "パッケージアートディレクター",
+        "workflow": "パッケージエンブレム"
+      },
+      {
+        "quote": "毎週木曜のニュースレター挿絵に活用しています。固定パレットをプロンプトに保つだけで統一感が出ます。",
+        "author": "Owen Gallagher",
+        "role": "Signal Press 編集長",
+        "workflow": "エディトリアル挿絵"
+      }
+    ]
+  },
+  "callout": {
+    "title": "プロンプトの鉄則：グラデーション禁止とパレット固定",
+    "body": "ミニマルなロゴ案では、含める条件（フラット2D、純白背景の単色面）と同時に除外条件（写真照明なし、グラデーションなし、3D陰影なし）を明記すると輪郭が格段に整います。"
+  },
+  "limits": {
+    "title": "書き出し形式と仕様のご案内",
+    "points": [
+      "AffinityStudioはWeb公開やデスクトップソフトでのワンクリック・トレースに適した高精細PNG・WebPのベクター調画像を書き出します。編集可能な.svg/.epsパスファイルの直接書き出しには非対応です。",
+      "エンブレム内の複雑な文字組みは、シンボル確定後に正規フォントで手動レイアウトすることをおすすめします。"
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "よくある質問と仕様",
+    "heading": "AIベクター生成に関するよくある質問",
+    "items": [
+      {
+        "question": "写真風の3D画像ではなく完全なフラット図形にするには？",
+        "answer": "「flat 2D vector graphic」「solid unshaded color fills」「white background」を指定し、グラデーションや立体影を除外してください。"
+      },
+      {
+        "question": "どのファイル形式で書き出せますか？",
+        "answer": "最大4Kの高精細RGB PNG・JPG・WebP形式で保存できます。エッジが明瞭なためトレース変換もスムーズです。"
+      },
+      {
+        "question": "生成したアイコンの単色背景を透過にできますか？",
+        "answer": "はい。高コントラストな白または黒背景で生成後、同じスタジオのAI背景透過でクリーンな透過PNGにできます。"
+      },
+      {
+        "question": "商用ブランディングや提案資料に使えますか？",
+        "answer": "はい。商標関連法令および利用規約の範囲内で、書き出したイラストや図版を商用利用できます。"
+      },
+      {
+        "question": "複数アイコンのデザインテイストを統一するコツは？",
+        "answer": "線幅・角丸・配色をまとめた固定フレーズを末尾に使い回すか、最初に採用したアイコンを参考画像として添付します。"
+      },
+      {
+        "question": "タブレットやChromebookでもインストール不要で使えますか？",
+        "answer": "はい。最新のPC・モバイルブラウザからダウンロード不要でそのまま利用できます。"
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-photo-upscaler",
+    "ai-object-remover",
+    "ai-product-photography"
+  ]
+}

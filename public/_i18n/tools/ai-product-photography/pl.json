@@ -1,0 +1,241 @@
+{
+  "slug": "ai-product-photography",
+  "ogImage": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+  "metaTitle": "Fotografia Produktowa AI Online — AffinityStudio",
+  "metaDescription": "Twórz studyjne zdjęcia produktowe, kamienne cokoły i naturalne oświetlenie komercyjne online w AffinityStudio Fotografia Produktowa AI w przeglądarce.",
+  "heroBadge": "Studio Packshotów i Scen",
+  "heroTitle": "Studio Fotografii Produktowej AI",
+  "heroLead": "Prześlij zdjęcie ze smartfona lub opisz scenę, aby stworzyć zdjęcia produktowe z realistycznymi cieniami, ostrą etykietą i czystym światłem.",
+  "defaultPrompt": "Place the amber botanical serum bottle on a warm honed travertine stone plinth against a soft limestone cyclorama wall, directional morning sunlight casting crisp diagonal shadow bands, true contact shadow under the glass base, sharp printed label typography, commercial tabletop photography, 85mm macro lens.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+    "alt": "Studio Fotografii Produktowej AI — Kierunkowe światło dzienne, wiarygodne cienie stykowe i kadrowanie komercyjne bezpośrednio w przeglądarce.",
+    "caption": "Kierunkowe światło dzienne, wiarygodne cienie stykowe i kadrowanie komercyjne bezpośrednio w przeglądarce."
+  },
+  "ui": {
+    "usePromptLabel": "Wczytaj prompt do studia",
+    "promptLoadedLabel": "Prompt wczytany wyżej",
+    "promptRecipesLabel": "Kliknij dowolną scenę poniżej, aby wczytać jej prompt prosto do generatora powyżej.",
+    "comparisonLeftBadge": "Studio w Przeglądarce",
+    "comparisonRightBadge": "Plan Fizyczny",
+    "studioCraftNote": "Wskazówka świetlna",
+    "honestScope": "Zakres i ograniczenia"
+  },
+  "showcase": {
+    "eyebrow": "Gotowe sceny komercyjne",
+    "heading": "Przykłady Fotografii Produktowej AI dla katalogów",
+    "subtitle": "Zobacz trzy konfiguracje światła dla kosmetyków, zegarków i palarni kawy. Kliknij kartę, aby wczytać prompt powyżej.",
+    "items": [
+      {
+        "id": "prod-botanical-serum",
+        "tag": "Kosmetyki",
+        "title": "Bursztynowe serum na matowym trawertynie",
+        "image": "/images/affinity-studio/pages/product-case-botanical-serum.webp",
+        "alt": "Bursztynowe serum na matowym trawertynie — Kosmetyki",
+        "summary": "Stworzone dla flakonów wymagających ciepłego kamienia, realistycznych refleksów szkła i czytelnej etykiety.",
+        "prompt": "Stage an amber glass skincare serum bottle beside a matte ceramic balm jar on a stepped honed travertine stone slab, soft morning sunlight raking across a warm plaster backdrop, realistic grounded contact shadows, crisp bottle typography, editorial commercial catalog frame.",
+        "aspectHint": "4:5 / 1:1 Sklep"
+      },
+      {
+        "id": "prod-chronograph-slate",
+        "tag": "Zegarki i Biżuteria",
+        "title": "Tytanowy chronograf na ciemnym łupku",
+        "image": "/images/affinity-studio/pages/product-case-chronograph-slate.webp",
+        "alt": "Tytanowy chronograf na ciemnym łupku — Zegarki i Biżuteria",
+        "summary": "Do ujęć makro biżuterii i zegarków z ciemnym bazaltem, światłem konturowym i czystym połyskiem metalu.",
+        "prompt": "Macro commercial watch photograph of a brushed titanium chronograph resting on layered dark basalt slate stones, subtle cool rim light along the metallic bezel, crisp sub-dial numerals, deep obsidian shadows, studio luxury campaign framing.",
+        "aspectHint": "16:9 Baner Hero"
+      },
+      {
+        "id": "prod-ceramic-espresso",
+        "tag": "Kawa i Żywność",
+        "title": "Kamionkowa filiżanka na dębowym blacie",
+        "image": "/images/affinity-studio/pages/product-case-ceramic-espresso.webp",
+        "alt": "Kamionkowa filiżanka na dębowym blacie — Kawa i Żywność",
+        "summary": "Idealna do zdjęć lifestyle łączących matowe opakowania, słoje drewna i poranne światło z okna.",
+        "prompt": "Lifestyle tabletop photograph of a speckled stoneware espresso cup on a woven linen coaster beside a matte charcoal coffee pouch on a sunlit oak kitchen counter, gentle morning window key light, shallow depth of field, authentic hospitality color balance.",
+        "aspectHint": "4:3 Kampania"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Dla nowoczesnego e-commerce",
+    "heading": "Dlaczego zespoły wybierają naszą Fotografię Produktową AI",
+    "paragraphs": [
+      "Wprowadzanie nowej kolekcji wymagało dawniej wynajmu studia, rekwizytów i długiego retuszu. Z AffinityStudio realizujesz fotografię produktową AI online w zwykłej karcie przeglądarki.",
+      "Narzędzie łączy precyzyjne instrukcje świetlne z wieloma modelami obrazu, dzięki czemu cienie stykowe, szkło i tkaniny wyglądają naturalnie i eksportują się ostro do 4K."
+    ],
+    "highlights": [
+      "Wiarygodne cienie stykowe i refleksy na szkle, ceramice i metalu",
+      "Spójna temperatura barwowa w całym katalogu sklepu",
+      "Szybkie przejście między generowaniem scen, Pixel Lab i wycinaniem tła"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Trzy proste kroki",
+    "heading": "Jak tworzyć zdjęcia produktowe AI w trzech krokach",
+    "subtitle": "Przejdź od prostego zdjęcia na stole do gotowej grafiki sprzedażowej w kilka minut.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Wgraj zdjęcie referencyjne lub wpisz opis",
+        "description": "Wrzuć równo oświetlone zdjęcie z telefonu do panelu powyżej lub zacznij od opisu koncepcji opakowania."
+      },
+      {
+        "number": "02",
+        "title": "Określ podłoże, kąt światła i proporcje",
+        "description": "Wpisz materiał cokołu, kierunek softboxa, barwę tła i format dopasowany do sklepu."
+      },
+      {
+        "number": "03",
+        "title": "Sprawdź detale etykiety i pobierz w 4K",
+        "description": "Oceń ostrość napisów i cieni, a następnie zapisz czysty plik JPG, PNG lub WebP bez znaku wodnego."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Precyzja robocza",
+    "heading": "Studyjne zdjęcia produktów i kontrola tła",
+    "subtitle": "Każda funkcja wspiera spójną kompozycję reklamową zamiast przypadkowych filtrów.",
+    "items": [
+      {
+        "title": "Światło dzienne i softbox",
+        "description": "Steruj światłem z okna, miękkim odbiciem z góry lub wyraźnym konturem za pomocą tekstu."
+      },
+      {
+        "title": "Realistyczne cokoły i materiały",
+        "description": "Twórz tła z trawertynu, szczotkowanego aluminium, lnu, bazaltu i matowego tynku."
+      },
+      {
+        "title": "Naturalne sceny lifestyle",
+        "description": "Umieszczaj produkty na dębowych blatach, ceramice lub betonie architektonicznym bez wyjazdu w plener."
+      },
+      {
+        "title": "Formaty do sklepów i social media",
+        "description": "Przełączaj między 1:1 do katalogu, 4:5 do feedu, 9:16 do relacji i 16:9 do banerów."
+      },
+      {
+        "title": "Zachowanie kształtu i etykiety",
+        "description": "Dobre zdjęcie frontowe utrzymuje kształt butelki i nakrętki w kolejnych testach światła."
+      },
+      {
+        "title": "Wiele modeli generowania",
+        "description": "Porównuj silniki w jednym pasku narzędzi dla najlepszej faktury materiałów."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Dla marek i sklepów",
+    "heading": "Kto korzysta z fotografii produktowej e-commerce online",
+    "subtitle": "Od małych pracowni po działy performance — szybsze wdrożenia wizualne bez przestojów.",
+    "personas": [
+      {
+        "badge": "Sklepy Online",
+        "title": "Sprzedawcy Shopify, Amazon i Etsy",
+        "description": "Tworzą jednolite galerie produktów z szybkich zdjęć biurkowych bez stałego wynajmu studia.",
+        "outcome": "Publikuje spójny katalog w jedno popołudnie"
+      },
+      {
+        "badge": "Beauty i Luksus",
+        "title": "Marki kosmetyczne, perfumy i biżuteria",
+        "description": "Testują kamienne podesty i czyste refleksy szkła przed pełną sesją drukowaną.",
+        "outcome": "Sprawdza pięć klimatów przed dużą sesją"
+      },
+      {
+        "badge": "Marketing",
+        "title": "Zespoły reklamowe i studia opakowań",
+        "description": "Tworzą cotygodniowe warianty kreacji w kilku formatach bez ponownych zdjęć.",
+        "outcome": "Odświeża kreacje reklamowe każdego tygodnia"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Porównanie metod",
+    "heading": "Fotografia Produktowa AI vs tradycyjna sesja studyjna",
+    "leftTitle": "AffinityStudio Fotografia Produktowa AI",
+    "leftPoints": [
+      "Tworzy cokoły, blaty i cykloramy bezpośrednio w przeglądarce",
+      "Generuje szybkie warianty światła z jednego zdjęcia referencyjnego",
+      "Dopasowuje ujęcie do formatów 1:1, 4:5 i 16:9 w kilka chwil",
+      "Przewidywalny koszt dzięki czytelnym kredytom na koncie"
+    ],
+    "rightTitle": "Tradycyjna fizyczna sesja studyjna",
+    "rightPoints": [
+      "Wymaga wynajmu studia, zakupu rekwizytów i wysyłki próbek",
+      "Niezastąpiona przy regulowanych zbliżeniach złożonych mechanizmów",
+      "Wymaga przestawiania lamp dla każdej sezonowej scenerii",
+      "Najlepsza do flagowych billboardów i drukowanych lookbooków"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Opinie klientów",
+    "heading": "Co marki mówią o generatorze teł produktowych",
+    "subtitle": "Bezpośrednie opinie właścicieli sklepów i dyrektorów kreatywnych.",
+    "items": [
+      {
+        "quote": "Sfotografowaliśmy dwanaście naczyń ceramicznych na szarym stole i całą jesienną kolekcję ustawiliśmy na trawertynie przed premierą.",
+        "author": "Sonia Bergstrom",
+        "role": "Założycielka, Kiln & Clay Home",
+        "workflow": "Premiera kolekcji"
+      },
+      {
+        "quote": "Wyróżnia się realizm cieni. Zamiast lewitujących butelek bursztynowe szkło naturalnie osiadło na kamieniu.",
+        "author": "Daniel Okafor",
+        "role": "Creative Producer, Verve Botanics",
+        "workflow": "Katalog kosmetyczny"
+      },
+      {
+        "quote": "Nasz zespół reklamowy testuje trzy tła w każdy poniedziałek. Banery 4:5 i 16:9 z jednego panelu oszczędzają budżet.",
+        "author": "Mei-Ling Zhou",
+        "role": "Performance Creative Lead",
+        "workflow": "Cotygodniowe testy reklam"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Jak pisać prompty dla ostrych etykiet i naturalnych cieni",
+    "body": "Wgraj równo oświetlone zdjęcie wykonane pod tym samym kątem co docelowa scena. Najpierw wskaż zachowanie kształtu i etykiety, a następnie określ jedną powierzchnię i jeden kierunek światła."
+  },
+  "limits": {
+    "title": "Praktyczne ograniczenia",
+    "points": [
+      "Bardzo drobny tekst składu z tyłu opakowania może ulec zmiękczeniu; zawsze sprawdź detale w powiększeniu 100% przed publikacją.",
+      "Pliki zapisywane są w sRGB (JPG, PNG, WebP) do sklepów i reklam cyfrowych, bez separacji CMYK."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Najczęstsze pytania",
+    "heading": "Fotografia Produktowa AI — Najczęstsze pytania",
+    "items": [
+      {
+        "question": "Jak uzyskać najlepszą ostrość ze zdjęcia z telefonu?",
+        "answer": "Rób zdjęcie przy oknie w rozproszonym świetle bez lampy błyskowej, pod tym samym kątem co opisana scena."
+      },
+      {
+        "question": "Czy mogę używać wygenerowanych zdjęć komercyjnie?",
+        "answer": "Tak. Pliki nie mają znaku wodnego i są gotowe do sklepów, kampanii e-mail i reklam zgodnie z Regulaminem."
+      },
+      {
+        "question": "Jakie proporcje wybrać do sklepów i social media?",
+        "answer": "1:1 do katalogów i Amazon, 4:5 na Instagram, 9:16 do relacji i 16:9 na banery stron."
+      },
+      {
+        "question": "Czy warto najpierw usunąć bałagan z tła?",
+        "answer": "Przy kolorowych lub zatłoczonych wnętrzach wcześniejsze wycięcie tła zapobiega obcym zafarbieniom na szkle."
+      },
+      {
+        "question": "Jak utrzymać spójność dla dwudziestu produktów?",
+        "answer": "Zapisz bazowy prompt z tą samą powierzchnią, kolorem ściany i kątem światła, zmieniając tylko nazwę produktu."
+      },
+      {
+        "question": "Jak działają kredyty na zdjęcia produktowe?",
+        "answer": "Koszt kredytów widać bezpośrednio na przycisku Generuj. Nowe konta otrzymują kredyty startowe, a potem plany lub pakiety."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-background-remover",
+    "ai-photo-enhancer",
+    "ai-vector-generator"
+  ]
+}

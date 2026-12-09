@@ -1526,7 +1526,11 @@
       "upLabel": "AI Photo Upscaler",
       "upDesc": "2x–4x super-resolution clarity for web & print",
       "enhLabel": "AI Photo Enhancer",
-      "enhDesc": "Prompt-guided lighting, color & tone recovery"
+      "enhDesc": "Prompt-guided lighting, color & tone recovery",
+      "prodLabel": "AI Product Photography",
+      "prodDesc": "Studio plinths, daylight shadows & 4K packshots",
+      "vecLabel": "AI Vector Generator",
+      "vecDesc": "Flat graphics, geometric emblems & clean icon sets"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "AI Background Remover",
       "ai-object-remover": "AI Object Remover",
       "ai-photo-upscaler": "AI Photo Upscaler",
-      "ai-photo-enhancer": "AI Photo Enhancer"
+      "ai-photo-enhancer": "AI Photo Enhancer",
+      "ai-product-photography": "AI Product Photography",
+      "ai-vector-generator": "AI Vector Generator"
     }
   },
   "pixelLab": {

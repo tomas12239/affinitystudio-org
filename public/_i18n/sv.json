@@ -1526,7 +1526,11 @@
       "upLabel": "AI Bilduppskalare 4K",
       "upDesc": "Förbättra bildkvalitet 2×–4× för webb och tryck",
       "enhLabel": "AI Fotoförbättrare",
-      "enhDesc": "Promptstyrd förbättring av ljus, vitbalans och färgton"
+      "enhDesc": "Promptstyrd förbättring av ljus, vitbalans och färgton",
+      "prodLabel": "AI Produktfotografering",
+      "prodDesc": "Stensocklar, dagsljusskuggor och 4K-packshots",
+      "vecLabel": "AI Vektorgenerator",
+      "vecDesc": "Platt grafik, geometriska emblem och rena ikoner"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "Ta bort bakgrund AI",
       "ai-object-remover": "Ta bort objekt AI",
       "ai-photo-upscaler": "AI Bilduppskalare 4K",
-      "ai-photo-enhancer": "AI Fotoförbättrare"
+      "ai-photo-enhancer": "AI Fotoförbättrare",
+      "ai-product-photography": "AI Produktfotografering",
+      "ai-vector-generator": "AI Vektorgenerator"
     }
   },
   "pixelLab": {

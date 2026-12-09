@@ -1526,7 +1526,11 @@
       "upLabel": "Aumentar resolução 4K IA",
       "upDesc": "Melhore a qualidade 2x–4x para lojas, web e impressão",
       "enhLabel": "Melhorar fotos online IA",
-      "enhDesc": "Luz, balanço de branco e nitidez guiados por prompt"
+      "enhDesc": "Luz, balanço de branco e nitidez guiados por prompt",
+      "prodLabel": "Fotografia de Produto IA",
+      "prodDesc": "Pedestais de pedra, luz natural e packshots 4K",
+      "vecLabel": "Gerador de Vetores IA",
+      "vecDesc": "Gráficos planos, emblemas geométricos e ícones limpos"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "Remover fundo de imagem IA",
       "ai-object-remover": "Remover objetos de foto IA",
       "ai-photo-upscaler": "Aumentar resolução 4K IA",
-      "ai-photo-enhancer": "Melhorar fotos online IA"
+      "ai-photo-enhancer": "Melhorar fotos online IA",
+      "ai-product-photography": "Fotografia de Produto IA",
+      "ai-vector-generator": "Gerador de Vetores IA"
     }
   },
   "pixelLab": {

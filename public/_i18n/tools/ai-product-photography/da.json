@@ -1,0 +1,241 @@
+{
+  "slug": "ai-product-photography",
+  "ogImage": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+  "metaTitle": "AI Produktfotografering Online — AffinityStudio",
+  "metaDescription": "Skab skarpe studieproduktbilleder, naturstensplinte og balanceret kommercielt lys online med AffinityStudio AI produktfotografering i browseren.",
+  "heroBadge": "Kommercielt Packshot-studie",
+  "heroTitle": "AI Produktfotografering Studie",
+  "heroLead": "Upload et mobilbillede eller skriv en scenebeskrivelse for studieproduktbilleder med ægte kontaktskygger, skarpe etiketter og rent lys.",
+  "defaultPrompt": "Place the amber botanical serum bottle on a warm honed travertine stone plinth against a soft limestone cyclorama wall, directional morning sunlight casting crisp diagonal shadow bands, true contact shadow under the glass base, sharp printed label typography, commercial tabletop photography, 85mm macro lens.",
+  "heroVisual": {
+    "src": "/images/affinity-studio/pages/ai-product-photography-og.webp",
+    "alt": "AI Produktfotografering Studie — Retningsbestemt dagslys, troværdige kontaktskygger og kommerciel indramning direkte i browseren.",
+    "caption": "Retningsbestemt dagslys, troværdige kontaktskygger og kommerciel indramning direkte i browseren."
+  },
+  "ui": {
+    "usePromptLabel": "Indlæs prompt i studiet",
+    "promptLoadedLabel": "Prompt indlæst øverst",
+    "promptRecipesLabel": "Klik på en scene herunder for at indlæse prompten direkte i generatoren øverst.",
+    "comparisonLeftBadge": "Browserstudie",
+    "comparisonRightBadge": "Fysisk Studie",
+    "studioCraftNote": "Lys- & prompttip",
+    "honestScope": "Praktiske grænser"
+  },
+  "showcase": {
+    "eyebrow": "Kommercielle opskrifter",
+    "heading": "AI Produktfotografering — Eksempler til kataloger",
+    "subtitle": "Se tre lyssætninger til hudpleje, ure og kafferisterier. Klik på et kort for at afprøve prompten øverst.",
+    "items": [
+      {
+        "id": "prod-botanical-serum",
+        "tag": "Hudpleje & Kosmetik",
+        "title": "Ravfarvet serum på slebet travertin",
+        "image": "/images/affinity-studio/pages/product-case-botanical-serum.webp",
+        "alt": "Ravfarvet serum på slebet travertin — Hudpleje & Kosmetik",
+        "summary": "Skabt til flasker der kræver varm natursten, autentiske glasreflekser og læselig etiket.",
+        "prompt": "Stage an amber glass skincare serum bottle beside a matte ceramic balm jar on a stepped honed travertine stone slab, soft morning sunlight raking across a warm plaster backdrop, realistic grounded contact shadows, crisp bottle typography, editorial commercial catalog frame.",
+        "aspectHint": "4:5 / 1:1 Webshop"
+      },
+      {
+        "id": "prod-chronograph-slate",
+        "tag": "Ure & Smykker",
+        "title": "Titankronograf på mørk skifer",
+        "image": "/images/affinity-studio/pages/product-case-chronograph-slate.webp",
+        "alt": "Titankronograf på mørk skifer — Ure & Smykker",
+        "summary": "Til makro af ure og smykker med mørk basalt, styret kantlys og skarpe metalreflekser.",
+        "prompt": "Macro commercial watch photograph of a brushed titanium chronograph resting on layered dark basalt slate stones, subtle cool rim light along the metallic bezel, crisp sub-dial numerals, deep obsidian shadows, studio luxury campaign framing.",
+        "aspectHint": "16:9 Hero-banner"
+      },
+      {
+        "id": "prod-ceramic-espresso",
+        "tag": "Mad & Kaffe",
+        "title": "Stentøjskop på solbelyst egebord",
+        "image": "/images/affinity-studio/pages/product-case-ceramic-espresso.webp",
+        "alt": "Stentøjskop på solbelyst egebord — Mad & Kaffe",
+        "summary": "Velegnet til livsstilsbilleder med mat kaffepose, varm træstruktur og blødt morgenlys.",
+        "prompt": "Lifestyle tabletop photograph of a speckled stoneware espresso cup on a woven linen coaster beside a matte charcoal coffee pouch on a sunlit oak kitchen counter, gentle morning window key light, shallow depth of field, authentic hospitality color balance.",
+        "aspectHint": "4:3 Kampagne"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Til moderne webshops",
+    "heading": "Hvorfor teams vælger vores AI Produktfotografering",
+    "paragraphs": [
+      "Nye produktserier krævede tidligere studieleje, rekvisitter og dages retouchering. Med AffinityStudio skaber du AI produktfotografering online direkte i browseren uden installation.",
+      "Værktøjet kombinerer præcis lysstyring med flere AI-billedmodeller, så kontaktskygger, glas og tekstiler fremstår naturlige med skarp 4K-eksport."
+    ],
+    "highlights": [
+      "Troværdige kontaktskygger og reflekser på glas, keramik og metal",
+      "Ensartet farvetemperatur på tværs af hele varekataloget",
+      "Hurtigt skift mellem scenegenerering, Pixel Lab og fritlægning"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Tre klare trin",
+    "heading": "Sådan laver du AI-produktbilleder i tre trin",
+    "subtitle": "Fra et enkelt bordfoto til salgsbilleder klar til publicering på få minutter.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Upload referencefoto eller start med tekst",
+        "description": "Slip et jævnt belyst mobilfoto i studiet øverst, eller beskriv et nyt emballagekoncept."
+      },
+      {
+        "number": "02",
+        "title": "Vælg overflade, lysvinkel og format",
+        "description": "Beskriv sokkelmateriale, softbox-retning, baggrundstone og billedformat til din butik."
+      },
+      {
+        "number": "03",
+        "title": "Tjek detaljer og eksportér i 4K",
+        "description": "Kontrollér etiket og skygger, og hent rene JPG-, PNG- eller WebP-filer uden vandmærke."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Studiepræcision",
+    "heading": "Studieproduktbilleder og baggrundskontrol",
+    "subtitle": "Hver funktion støtter planlagt kommerciel stil frem for tilfældige filtre.",
+    "items": [
+      {
+        "title": "Retningsbestemt softbox og dagslys",
+        "description": "Styr vindueslys, blødt ovenlys eller markant kantlys via klar tekst."
+      },
+      {
+        "title": "Materialetro sokler og rekvisitter",
+        "description": "Skab baggrunde i travertin, børstet aluminium, hør, basalt eller mat puds."
+      },
+      {
+        "title": "Troværdige livsstilsscener",
+        "description": "Sæt produkter på egeborde, stenflader eller arkitektonisk beton uden optagelser på location."
+      },
+      {
+        "title": "Alle shop- og socialformater",
+        "description": "Skift mellem 1:1 katalog, 4:5 feed, 9:16 stories og 16:9 webbannere."
+      },
+      {
+        "title": "Stabil form og etiket",
+        "description": "Et jævnt frontfoto fastholder flaskeform og låg gennem alle lyseksperimenter."
+      },
+      {
+        "title": "Flere AI-billedmodeller",
+        "description": "Sammenlign modeller i én værktøjslinje for bedste overfladegengivelse."
+      }
+    ]
+  },
+  "whoUses": {
+    "eyebrow": "Til rigtige brands",
+    "heading": "Hvem bruger e-handels produktfotografering online",
+    "subtitle": "Fra mindre brands til marketingteams der vil fjerne flaskehalse i billedproduktionen.",
+    "personas": [
+      {
+        "badge": "Webshops",
+        "title": "Shopify-, Amazon- & Etsy-sælgere",
+        "description": "Skaber ensartede produktgallerier ud fra hurtige bordfotos uden fast studieleje.",
+        "outcome": "Udgiver sammenhængende kataloger på én eftermiddag"
+      },
+      {
+        "badge": "Beauty & Luksus",
+        "title": "Kosmetik-, duft- & smykkemærker",
+        "description": "Tester stensokler og klare glasreflekser inden større kampagner.",
+        "outcome": "Afprøver fem stemninger før fysisk optagelse"
+      },
+      {
+        "badge": "Vækst",
+        "title": "Annonceteams & emballagestudier",
+        "description": "Laver ugentlige annoncevarianter i flere formater uden nye optagelser.",
+        "outcome": "Fornyer annoncer løbende uden nyt shoot"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Workflow-sammenligning",
+    "heading": "AI Produktfotografering vs traditionelt fysisk studie",
+    "leftTitle": "AffinityStudio AI Produktfotografering",
+    "leftPoints": [
+      "Opbygger stensokler, træborde og studiebaggrunde i browseren",
+      "Skaber hurtige lysvarianter fra ét enkelt referencefoto",
+      "Tilpasser produktet til 1:1, 4:5 og 16:9 uden besvær",
+      "Forudsigelig pris per kørsel med gennemsigtige kreditter"
+    ],
+    "rightTitle": "Traditionelt fysisk fotostudie",
+    "rightPoints": [
+      "Kræver studieleje, rekvisitter og vareforsendelse",
+      "Bedst til reguleret makro af avanceret mekanik",
+      "Kræver ny lyssætning for hver sæsonbaggrund",
+      "Oplagt til store billboards og trykte kataloger"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Kundeudtalelser",
+    "heading": "Hvad brands siger om produktbaggrundsgeneratoren",
+    "subtitle": "Direkte erfaringer fra webshopejere og art directors.",
+    "items": [
+      {
+        "quote": "Vi fotograferede tolv keramikvaser på et gråt bord og satte hele efterårskollektionen på travertin før lanceringen.",
+        "author": "Sonia Bergstrom",
+        "role": "Stifter, Kiln & Clay Home",
+        "workflow": "Kollektionslancering"
+      },
+      {
+        "quote": "Skyggerealismen gør forskellen. Vores ravfarvede glas står solidt på stenen i stedet for at svæve.",
+        "author": "Daniel Okafor",
+        "role": "Creative Producer, Verve Botanics",
+        "workflow": "Hudplejekatalog"
+      },
+      {
+        "quote": "Vores annonceteam tester tre miljøer hver mandag. Rene 4:5- og 16:9-bannere fra ét sted sparer stort på rekvisitter.",
+        "author": "Mei-Ling Zhou",
+        "role": "Performance Creative Lead",
+        "workflow": "Ugentlige annoncetests"
+      }
+    ]
+  },
+  "callout": {
+    "title": "Promptstruktur til skarpe etiketter og naturlige skygger",
+    "body": "Upload et jævnt belyst foto i samme vinkel som slutscenen. Fasthold produktform og etiket først i prompten, og vælg én overflade og én lysretning."
+  },
+  "limits": {
+    "title": "Praktiske grænser at huske",
+    "points": [
+      "Meget små ingredienslister på bagsider kan blive blødere; tjek altid fin tekst i 100 % zoom før udgivelse.",
+      "Eksport sker i sRGB (JPG, PNG, WebP) til webshops og digitale annoncer, ikke CMYK-tryk."
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Ofte stillede spørgsmål",
+    "heading": "AI Produktfotografering — Ofte stillede spørgsmål",
+    "items": [
+      {
+        "question": "Hvordan får jeg skarpeste resultat fra et mobilfoto?",
+        "answer": "Tag billedet ved et vindue i blødt dagslys uden blitz, i samme kameravinkel som scenen i prompten."
+      },
+      {
+        "question": "Må jeg bruge billederne kommercielt i min webshop?",
+        "answer": "Ja. Eksporter er uden vandmærke og klar til webshops, nyhedsbreve og annoncer under vores vilkår."
+      },
+      {
+        "question": "Hvilke formater passer bedst til butik og sociale medier?",
+        "answer": "1:1 til kataloger og Amazon, 4:5 til Instagram, 9:16 til stories og 16:9 til webbannere."
+      },
+      {
+        "question": "Bør jeg fjerne rodede baggrunde før ny iscenesættelse?",
+        "answer": "Ved stærkt farvede rum giver vores baggrundsfjerner renere kanter og undgår farvestik på glas."
+      },
+      {
+        "question": "Hvordan holder jeg tyve produkter visuelt ensartede?",
+        "answer": "Gem én fast grundprompt med samme sten, vægtone og lysvinkel, og skift kun selve produktet."
+      },
+      {
+        "question": "Hvordan fungerer kreditter til produktbilleder?",
+        "answer": "Kreditprisen vises på knappen. Nye konti får startkreditter, og du kan tilkøbe abonnement eller engangspakker."
+      }
+    ]
+  },
+  "relatedSlugs": [
+    "ai-background-remover",
+    "ai-photo-enhancer",
+    "ai-vector-generator"
+  ]
+}

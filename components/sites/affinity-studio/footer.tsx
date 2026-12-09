@@ -17,6 +17,8 @@ export default async function AffinityFooter() {
     { href: "/ai-object-remover/", label: navT("tools.objLabel") },
     { href: "/ai-photo-upscaler/", label: navT("tools.upLabel") },
     { href: "/ai-photo-enhancer/", label: navT("tools.enhLabel") },
+    { href: "/ai-product-photography/", label: navT("tools.prodLabel") },
+    { href: "/ai-vector-generator/", label: navT("tools.vecLabel") },
   ];
 
   const platformLinks = [

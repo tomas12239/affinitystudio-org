@@ -1526,7 +1526,11 @@
       "upLabel": "AI Billedopskalering 4K",
       "upDesc": "Opskaler billeder 2×–4× med skarp opløsning til web & tryk",
       "enhLabel": "AI Fotoforbedring",
-      "enhDesc": "Promptstyret lys-, farve- og hvidbalanceforbedring"
+      "enhDesc": "Promptstyret lys-, farve- og hvidbalanceforbedring",
+      "prodLabel": "AI Produktfotografering",
+      "prodDesc": "Studieplinte, dagslysskygger og 4K-packshots",
+      "vecLabel": "AI Vektorgenerator",
+      "vecDesc": "Flad grafik, geometriske emblemer og rene ikonsæt"
     }
   },
   "affinityFooter": {
@@ -1558,7 +1562,9 @@
       "ai-background-remover": "Fjern Baggrund AI",
       "ai-object-remover": "Fjern Objekter AI",
       "ai-photo-upscaler": "AI Billedopskalering 4K",
-      "ai-photo-enhancer": "AI Fotoforbedring"
+      "ai-photo-enhancer": "AI Fotoforbedring",
+      "ai-product-photography": "AI Produktfotografering",
+      "ai-vector-generator": "AI Vektorgenerator"
     }
   },
   "pixelLab": {

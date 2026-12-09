@@ -6,6 +6,8 @@ export const PHASE_ONE_PUBLIC_PATHS = [
   "/ai-object-remover",
   "/ai-photo-upscaler",
   "/ai-photo-enhancer",
+  "/ai-product-photography",
+  "/ai-vector-generator",
   "/pricing",
   "/about",
   "/contact",
