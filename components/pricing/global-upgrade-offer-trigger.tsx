@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useAppContext } from "@/contexts/app";
 
@@ -13,6 +14,10 @@ const STORAGE_KEY = "nbp_pricing_modal_last_shown";
 const COOL_DOWN_MS = 2 * 60 * 60 * 1000;
 
 export default function GlobalUpgradeOfferTrigger() {
+  const pathname = usePathname();
+  const isPricingPage = Boolean(
+    pathname && /(?:^|\/)pricing(?:\/|$)/.test(pathname),
+  );
   const {
     user,
     showSignModal,
@@ -22,6 +27,10 @@ export default function GlobalUpgradeOfferTrigger() {
   const [showUpgradeOffer, setShowUpgradeOffer] = useState(false);
 
   useEffect(() => {
+    if (isPricingPage) {
+      setShowUpgradeOffer(false);
+      return;
+    }
     if (!user || showSignModal || showPricingModal) return;
 
     // Trial credits must not make an unpaid user look like a paid customer.
@@ -45,9 +54,9 @@ export default function GlobalUpgradeOfferTrigger() {
     } catch {
       // Ignore storage failures; they must not block the post-login offer.
     }
-  }, [showPricingModal, showSignModal, user]);
+  }, [isPricingPage, showPricingModal, showSignModal, user]);
 
-  if (!user || !showUpgradeOffer) return null;
+  if (isPricingPage || !user || !showUpgradeOffer) return null;
 
   return (
     <LoginUpgradeOfferModal

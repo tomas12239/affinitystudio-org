@@ -91,7 +91,8 @@ export async function POST(req: Request) {
         return respErr("checkout attempt conflict");
       }
       const detail = parseCheckoutAttemptDetail(existing);
-      if (typeof detail.checkout_url === "string") {
+      const __ageMs = Number.isFinite(Date.parse(existing.created_at || "")) ? Date.now() - Date.parse(existing.created_at || "") : Infinity;
+      if (existing.status === "created" && __ageMs < 20 * 60 * 1000 && typeof detail.checkout_url === "string") {
         const __res = respData({
           order_no: existing.order_no,
           session_id:
