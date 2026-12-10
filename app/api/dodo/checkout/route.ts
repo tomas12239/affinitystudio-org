@@ -6,7 +6,6 @@ import { getSnowId } from "@/lib/hash";
 import {
   createCheckoutAttemptDetail,
   normalizeCheckoutAttemptId,
-  parseCheckoutAttemptDetail,
 } from "@/lib/payment/checkout-attempt";
 import {
   getDodoClient,
@@ -55,7 +54,7 @@ export async function POST(req: Request) {
 
   try {
     const input = (await req.json()) as Record<string, unknown>;
-    const checkoutAttemptId = normalizeCheckoutAttemptId(
+    let checkoutAttemptId = normalizeCheckoutAttemptId(
       input.checkout_attempt_id,
     );
     const product = resolveDodoProduct(input.product_id);
@@ -78,29 +77,10 @@ export async function POST(req: Request) {
     if (!userEmail) return respErr("invalid user");
 
     if (checkoutAttemptId) {
-      const existing = await findOrderByCheckoutAttemptId(
-        userUuid,
-        checkoutAttemptId,
-      );
-      if (
-        existing?.payment_provider === "dodo" &&
-        existing.product_id === product.product_id
-      ) {
-        const detail = parseCheckoutAttemptDetail(existing);
-        if (
-          existing.dodo_checkout_session_id &&
-          typeof detail.checkout_url === "string"
-        ) {
-          return respData({
-            order_no: existing.order_no,
-            session_id: existing.dodo_checkout_session_id,
-            checkout_url: detail.checkout_url,
-          });
-        }
-        return Response.json(
-          { code: 1, message: "Dodo checkout is still being created" },
-          { status: 202, headers: { "Retry-After": "2" } },
-        );
+      const existing = await findOrderByCheckoutAttemptId(userUuid, checkoutAttemptId);
+      if (existing) {
+        // Always create a fresh order and checkout URL on every click; never reuse stale sessions.
+        checkoutAttemptId = `${checkoutAttemptId.slice(0, 56)}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`.slice(0, 80);
       }
     }
 

@@ -6,7 +6,6 @@ import { getSnowId } from "@/lib/hash";
 import {
   createCheckoutAttemptDetail,
   normalizeCheckoutAttemptId,
-  parseCheckoutAttemptDetail,
 } from "@/lib/payment/checkout-attempt";
 import { createClinkCheckoutSession } from "@/lib/payment/clink";
 import { resolveClinkProduct } from "@/lib/payment/clink-catalog";
@@ -54,7 +53,7 @@ export async function POST(req: Request) {
 
     const input = (await req.json()) as Record<string, unknown>;
     const product = resolveClinkProduct(input.product_id);
-    const checkoutAttemptId = normalizeCheckoutAttemptId(
+    let checkoutAttemptId = normalizeCheckoutAttemptId(
       input.checkout_attempt_id,
     );
 
@@ -71,29 +70,10 @@ export async function POST(req: Request) {
     if (!userEmail) return respErr("invalid user");
 
     if (checkoutAttemptId) {
-      const existing = await findOrderByCheckoutAttemptId(
-        userUuid,
-        checkoutAttemptId,
-      );
-      if (
-        existing?.payment_provider === "clink" &&
-        existing.product_id === product.productKey
-      ) {
-        const detail = parseCheckoutAttemptDetail(existing);
-        if (
-          existing.clink_session_id &&
-          typeof detail.checkout_url === "string"
-        ) {
-          return respData({
-            order_no: existing.order_no,
-            session_id: existing.clink_session_id,
-            checkout_url: detail.checkout_url,
-          });
-        }
-        return Response.json(
-          { code: 1, message: "Clink checkout is still being created" },
-          { status: 202, headers: { "Retry-After": "2" } },
-        );
+      const existing = await findOrderByCheckoutAttemptId(userUuid, checkoutAttemptId);
+      if (existing) {
+        // Always create a fresh order and checkout URL on every click; never reuse stale sessions.
+        checkoutAttemptId = `${checkoutAttemptId.slice(0, 56)}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`.slice(0, 80);
       }
     }
 

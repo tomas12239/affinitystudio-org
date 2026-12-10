@@ -7,7 +7,6 @@ import { getSnowId } from "@/lib/hash";
 import {
   createCheckoutAttemptDetail,
   normalizeCheckoutAttemptId,
-  parseCheckoutAttemptDetail,
 } from "@/lib/payment/checkout-attempt";
 import {
   createAnywayCheckoutSession,
@@ -68,7 +67,7 @@ export async function POST(req: Request) {
     const productId = typeof body.product_id === "string" ? body.product_id : "";
     const product = getPaymentProduct(productId);
     if (!product) return respErr("invalid product_id");
-    const checkoutAttemptId = normalizeCheckoutAttemptId(body.checkout_attempt_id);
+    let checkoutAttemptId = normalizeCheckoutAttemptId(body.checkout_attempt_id);
     if (!checkoutAttemptId) return respErr("invalid checkout_attempt_id");
 
     let userUuid = await getUserUuid();
@@ -87,27 +86,8 @@ export async function POST(req: Request) {
 
     const existing = await findOrderByCheckoutAttemptId(userUuid, checkoutAttemptId);
     if (existing) {
-      if (existing.payment_provider !== "anyway" || existing.product_id !== productId) {
-        return respErr("checkout attempt conflict");
-      }
-      const detail = parseCheckoutAttemptDetail(existing);
-      const __ageMs = Number.isFinite(Date.parse(existing.created_at || "")) ? Date.now() - Date.parse(existing.created_at || "") : Infinity;
-      if (existing.status === "created" && __ageMs < 20 * 60 * 1000 && typeof detail.checkout_url === "string") {
-        const __res = respData({
-          order_no: existing.order_no,
-          session_id:
-            typeof detail.anyway_checkout_session_id === "string"
-              ? detail.anyway_checkout_session_id
-              : existing.order_no,
-          checkout_url: detail.checkout_url,
-        });
-        if (guestCookieHeader) __res.headers.append("Set-Cookie", guestCookieHeader);
-        return __res;
-      }
-      if (existing.anyway_status === "failed") {
-        return respErr("Previous checkout session failed, please try again");
-      }
-      return respErr("checkout attempt is still processing");
+      // Always mint a fresh order and checkout URL on every click; never reuse stale sessions.
+      checkoutAttemptId = `${checkoutAttemptId.slice(0, 56)}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`.slice(0, 80);
     }
 
     const orderNo = getSnowId();

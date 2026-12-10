@@ -89,32 +89,11 @@ async function createCheckout(req: Request) {
         .order("created_at", { ascending: false });
       if (error) throw error;
       for (const attempt of attempts || []) {
-        let detail: any = {};
-        try {
-          detail = JSON.parse(attempt.order_detail || "{}");
-        } catch {}
         let previous: Stripe.Checkout.Session | null = null;
-        const attemptAgeMs = Number.isFinite(Date.parse(attempt.created_at))
-          ? Date.now() - Date.parse(attempt.created_at)
-          : Infinity;
         if (attempt.stripe_session_id) {
           try {
             previous = await stripe.checkout.sessions.retrieve(
               attempt.stripe_session_id,
-            );
-          } catch {
-            previous = null;
-          }
-        } else if (detail.checkout_options && attemptAgeMs < 25 * 60 * 1000) {
-          try {
-            previous = await stripe.checkout.sessions.create(
-              detail.checkout_options,
-              { idempotencyKey: `affinitystudio:checkout:${attempt.order_no}` },
-            );
-            await updateOrderSession(
-              attempt.order_no,
-              previous.id,
-              attempt.order_detail,
             );
           } catch {
             previous = null;
@@ -128,25 +107,11 @@ async function createCheckout(req: Request) {
           );
         }
         if (previous && previous.status === "open") {
-          const expiresSoon =
-            typeof previous.expires_at === "number" &&
-            previous.expires_at * 1000 - Date.now() < 15 * 60 * 1000;
-          if (
-            attempt.product_id === product_id &&
-            previous.url &&
-            !expiresSoon &&
-            attemptAgeMs < 25 * 60 * 1000
-          ) {
-            return respData({
-              public_key: process.env.STRIPE_PUBLIC_KEY,
-              order_no: attempt.order_no,
-              session_id: previous.id,
-              checkout_url: previous.url,
-            });
-          }
           try {
             await stripe.checkout.sessions.expire(previous.id);
-          } catch {}
+          } catch {
+            // Already expired or completed; proceed to create a brand-new session.
+          }
         }
         const { error: expireError } = await billingDb()
           .from(getTableName("orders"))
@@ -267,7 +232,7 @@ async function createCheckout(req: Request) {
       is_subscription && annualStorageReady()
         ? { idempotencyKey: `affinitystudio:checkout:${order_no}` }
         : checkoutAttemptId
-          ? { idempotencyKey: `checkout_${checkoutAttemptId}` }
+          ? { idempotencyKey: `checkout_${order_no}` }
           : undefined,
     );
 

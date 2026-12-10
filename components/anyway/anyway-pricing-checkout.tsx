@@ -105,7 +105,7 @@ export function AnywayPricingCheckout({
       { currency: normalizedCurrency, amount: amountMajor },
     );
 
-    const checkoutAttemptId = attemptRef.current || newAttemptId();
+    const checkoutAttemptId = newAttemptId();
     attemptRef.current = checkoutAttemptId;
     try {
       const response = await fetch("/api/anyway/checkout", {
