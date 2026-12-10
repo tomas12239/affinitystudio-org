@@ -10,6 +10,31 @@ Disallow: /api/
 Disallow: /_vercel/
 Disallow: /.well-known/
 
+# Explicit AI search and retrieval crawlers
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+
 # Machine-readable LLM archives stay crawlable via explicit URL
 Sitemap: ${BASE_URL.replace(/\/+$/, "")}/sitemap.xml
 `;

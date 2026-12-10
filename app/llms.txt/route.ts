@@ -1,63 +1,45 @@
 import { BASE_URL, SITE_EMAIL, SITE_NAME } from "@/lib/seo";
-import en from "@/i18n/messages/en.json";
-import bgTool from "@/i18n/messages/tools/ai-background-remover/en.json";
-import objTool from "@/i18n/messages/tools/ai-object-remover/en.json";
-import upTool from "@/i18n/messages/tools/ai-photo-upscaler/en.json";
-import enhTool from "@/i18n/messages/tools/ai-photo-enhancer/en.json";
 
 export const dynamic = "force-dynamic";
 
 export function GET() {
   const base = BASE_URL.replace(/\/+$/, "");
-  const faqLines = en.affinityHome.faqSection.items
-    .slice(0, 6)
-    .map((item) => `- **${item.question}** ${item.answer}`)
-    .join("\n");
 
-  const body = `# ${SITE_NAME} (Affinity Studio — AI Photo Editor Online)
+  const body = `# ${SITE_NAME}
 
-> ${en.metadata.description}
+> ${SITE_NAME} (www.affinitystudio.org) is an independent browser-based AI photo editor pairing a free client-side HTML5 Pixel Lab with cloud AI prompt retouching, alpha background cutouts, object erasure, and 4K upscaling. Local Pixel Lab adjustments cost 0 credits in the browser, while eligible new accounts receive 30 free cloud trial credits (3 AI edits at 10 credits each, no card needed). Annual plans start at $4.95/month ($59.40/year for 3,600 credits), monthly plans at $9.90/month (300 credits), and non-expiring one-time packs at $4.99 (150 credits).
 
-- Canonical URL: ${base}/
-- Support Contact: ${SITE_EMAIL}
-- Independence Notice: ${SITE_NAME} (affinitystudio.org) is an independent browser-based AI photo editor. It is not affiliated with, endorsed by, or sponsored by Serif (Europe) Ltd. or Canva Pty Ltd.
+## Key facts
 
-## Which page answers my question?
+- **Free tier / Trial:** Client-side HTML5 Pixel Lab (exposure, contrast, saturation, warmth, vignette, sharpness, crop, PNG export) is free in the browser at 0 credit cost. Eligible new accounts receive 30 free cloud trial credits upon sign-in (3 standard AI edits at 10 credits each, no credit card needed; up to 2 trial signups per IP per 30 days). Failed cloud runs restore credits automatically.
+- **Watermark & Commercial Rights:** Exports (PNG, JPG, WebP up to native 4K) are watermark-free with full commercial publishing rights for e-commerce, client work, and ads.
+- **Supported Models, Capabilities & Specs:** Four browser workbench modes—AI Prompt Studio (Fast Prompt Retouch and High-Fidelity Studio models for natural-language lighting, backdrop, and wardrobe edits), Client-Side Pixel Lab, Cutout & Erase (Alpha Cutout Background Remover and Context-Aware Object Eraser), and 2x–4x 4K Super-Resolution Upscaler. Accepts RGB JPG, PNG, and WebP up to 10 MB. Scope limit: built for RGB web, commerce, and portrait photos; not CMYK prepress or native .af/.psd multi-layer archives.
+- **Pricing & Plans:** Standard cloud AI edit = 10 credits. Monthly: Basic $9.90/mo (300 credits), Pro $19.90/mo (1,000), Studio $39.90/mo (3,000). Annual (Save 50%, upfront 12-month bank): Basic $4.95/mo ($59.40/yr, 3,600 credits), Pro $9.95/mo ($119.40/yr, 12,000), Studio $19.95/mo ($239.40/yr, 36,000). One-time Credit Packs (never expire, no subscription): Starter Pass $4.99 (150 credits), Creator Pack $12.90 (500), Pro Pack $29.90 (1,500), Studio Pack $69.90 (5,000). Cancel subscriptions anytime.
+- **Target Users & Use Cases:** E-commerce sellers, portrait and product photographers, designers, and creators handling prompt relighting, storefront cutouts, object cleanup, and 4K upscaling in one browser tab.
+- **Independence Notice:** ${SITE_NAME} (affinitystudio.org) is an independent browser AI photo editor, not affiliated with Serif (Europe) Ltd. or Canva Pty Ltd.
+- **How it compares to Adobe Photoshop Web, Canva, and Photopea:** Unlike Photoshop Web (Creative Cloud subscription required) or Photopea (ad-supported manual layers without cloud prompt retouching or 4K upscaling), ${SITE_NAME} unifies zero-credit browser Pixel Lab grading with cloud AI retouching, object removal, cutouts, and 4K upscaling from $4.99 one-time packs or $4.95/mo annually.
 
-- Full AI photo editor workbench, Pixel Lab & overview: ${base}/
-- Remove image backgrounds & export transparent PNG: ${base}/ai-background-remover/
-- Erase wires, clutter, blemishes & unwanted objects: ${base}/ai-object-remover/
-- Upscale photos 2x–4x up to 4K resolution: ${base}/ai-photo-upscaler/
-- Enhance lighting, white balance & portrait tone via prompts: ${base}/ai-photo-enhancer/
-- Free browser tools, Pro subscriptions & credit packs: ${base}/pricing/
-- Architecture, privacy boundary & independence disclosure: ${base}/about/
-- Direct customer support, billing & legal requests: ${base}/contact/
+## Pages
 
-## Core Tools
+- [Home — AI Photo Editor Workbench](${base}/): Unified AI Prompt Studio, free local Pixel Lab, and split-view preview.
+- [AI Background Remover](${base}/ai-background-remover/): Isolate foreground subjects and export transparent PNG cutouts.
+- [AI Object Remover](${base}/ai-object-remover/): Erase wires, clutter, blemishes, and unwanted objects.
+- [AI Photo Upscaler](${base}/ai-photo-upscaler/): Upscale photos 2x–4x up to 4K resolution with detail recovery.
+- [AI Photo Enhancer](${base}/ai-photo-enhancer/): Natural-language lighting, white balance, and portrait tone edits.
+- [Pricing](${base}/pricing/): Free Pixel Lab, Monthly/Annual plans (from $4.95/mo), and non-expiring packs (from $4.99).
+- [About](${base}/about/): Product architecture, RGB privacy scope, and independence notice.
+- [Contact](${base}/contact/): Customer support, billing, and legal inquiries.
 
-- [${bgTool.hero.h1}](${base}/ai-background-remover/): ${bgTool.meta.description}
-- [${objTool.hero.h1}](${base}/ai-object-remover/): ${objTool.meta.description}
-- [${upTool.hero.h1}](${base}/ai-photo-upscaler/): ${upTool.meta.description}
-- [${enhTool.hero.h1}](${base}/ai-photo-enhancer/): ${enhTool.meta.description}
+## Policies
 
-## Methodology & Honest Boundaries
+- [Terms of Service](${base}/terms-of-service/): Commercial export rights, acceptable use, credit billing, and independence notice.
+- [Privacy Policy](${base}/privacy-policy/): Local browser processing vs. HTTPS cloud AI processing and user rights.
+- [Refund Policy](${base}/refund-policy/): Automatic credit restoration on failed runs, cancellations, and refund rules.
+- [Cookie Policy](${base}/cookie-policy/): Essential session cookies and analytics controls.
 
-- Supported inputs: RGB JPG, PNG, and WebP up to 10 MB per upload.
-- Client-side Pixel Lab (exposure, contrast, saturation, warmth, vignette, PNG export) runs locally in the browser with 0 credit cost.
-- Cloud AI prompt editing, relighting, and super-resolution run over HTTPS using account credits with clear upfront pricing.
-- Scope limits: Built for RGB web, commerce, and portrait workflows. Does not edit CMYK prepress separations, multi-page DTP books, or native desktop .af/.psd multi-layer archives.
+## Contact
 
-## Key FAQ
-
-${faqLines}
-
-## Legal & Trust Policies
-
-- [Privacy Policy](${base}/privacy-policy/)
-- [Terms of Service](${base}/terms-of-service/)
-- [Refund Policy](${base}/refund-policy/)
-- [Cookie Policy](${base}/cookie-policy/)
-- Full reference archive: ${base}/llms-full.txt
+- Email: ${SITE_EMAIL}
 `;
 
   return new Response(body, {
