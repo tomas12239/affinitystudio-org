@@ -80,11 +80,7 @@ export function AnywayPricingCheckout({
       payment_method: "anyway",
     });
 
-    if (!user) {
-      rememberAuthSource(`checkout_${productId}`);
-      setShowSignModal(true);
-      return;
-    }
+    // DAW-1413: server creates a 0-credit guest checkout session automatically if unauthenticated.
     if (enabled === false) {
       toast.info(
         t("checkout_activating", {

@@ -1,3 +1,4 @@
+import { getVerifiedGuestCheckoutUuid, mergeGuestCheckoutAccountIntoUser } from "@/lib/guest-checkout-session";
 import { CreditsAmount, CreditsTransType } from "./credit";
 import { findUserByEmail, findUserByUuid, insertUser, findUserBySigninProviderOpenid } from "@/models/user";
 
@@ -126,6 +127,7 @@ export async function saveUser(user: User) {
     console.log("save user failed: ", e);
     throw e;
   }
+  if (user.uuid) await mergeGuestCheckoutAccountIntoUser(user.uuid).catch(() => {});
 }
 
 export async function getUserUuid() {
@@ -147,6 +149,9 @@ export async function getUserUuid() {
     user_uuid = session.user.uuid;
   }
 
+  if (!user_uuid) {
+    user_uuid = await getVerifiedGuestCheckoutUuid();
+  }
   return user_uuid;
 }
 
@@ -168,6 +173,13 @@ export async function getUserEmail() {
     user_email = session.user.email;
   }
 
+  if (!user_email) {
+    const guestUuid = await getVerifiedGuestCheckoutUuid();
+    if (guestUuid) {
+      const guestUser = await findUserByUuid(guestUuid);
+      if (guestUser?.email) user_email = guestUser.email;
+    }
+  }
   return user_email;
 }
 

@@ -1,3 +1,4 @@
+import { buildGuestCookieHeader, ensureZeroCreditCheckoutGuest } from "@/lib/guest-checkout-session";
 export const runtime = "nodejs";
 
 import { isSupportedLocale, normalizeLocale } from "@/i18n/locale";
@@ -70,11 +71,19 @@ export async function POST(req: Request) {
     const checkoutAttemptId = normalizeCheckoutAttemptId(body.checkout_attempt_id);
     if (!checkoutAttemptId) return respErr("invalid checkout_attempt_id");
 
-    const userUuid = await getUserUuid();
-    if (!userUuid) return respErr("no auth, please sign-in");
-    const user = await findUserByUuid(userUuid);
-    const userEmail = (await getUserEmail()) || user?.email;
-    if (!userEmail) return respErr("invalid user");
+    let userUuid = await getUserUuid();
+    let user = userUuid ? await findUserByUuid(userUuid) : undefined;
+    let userEmail = (await getUserEmail()) || user?.email || "";
+    let guestCookieHeader = "";
+    let guestRecoveryToken = "";
+    if (!userUuid || !userEmail) {
+      const guest = await ensureZeroCreditCheckoutGuest(req, "affinitystudio.org");
+      userUuid = guest.userUuid;
+      userEmail = guest.userEmail;
+      guestCookieHeader = buildGuestCookieHeader(guest.cookieValue);
+      guestRecoveryToken = guest.recoveryToken;
+      user = await findUserByUuid(userUuid);
+    }
 
     const existing = await findOrderByCheckoutAttemptId(userUuid, checkoutAttemptId);
     if (existing) {
@@ -83,7 +92,7 @@ export async function POST(req: Request) {
       }
       const detail = parseCheckoutAttemptDetail(existing);
       if (typeof detail.checkout_url === "string") {
-        return respData({
+        const __res = respData({
           order_no: existing.order_no,
           session_id:
             typeof detail.anyway_checkout_session_id === "string"
@@ -91,6 +100,8 @@ export async function POST(req: Request) {
               : existing.order_no,
           checkout_url: detail.checkout_url,
         });
+        if (guestCookieHeader) __res.headers.append("Set-Cookie", guestCookieHeader);
+        return __res;
       }
       if (existing.anyway_status === "failed") {
         return respErr("Previous checkout session failed, please try again");
@@ -132,7 +143,10 @@ export async function POST(req: Request) {
     const baseUrl = resolveReturnBaseUrl(req);
     const requestLocale = resolveRequestLocale(req, body.locale);
     const localePrefix = requestLocale === "en" ? "" : `/${requestLocale}`;
-    const successUrl = `${baseUrl}${localePrefix}/pay-success/${encodeURIComponent(orderNo)}`;
+    const rawSuccessPath = `${localePrefix}/pay-success/${encodeURIComponent(orderNo)}`;
+    const successUrl = guestRecoveryToken
+      ? `${baseUrl}/api/guest/recover?rt=${encodeURIComponent(guestRecoveryToken)}&next=${encodeURIComponent(rawSuccessPath)}`
+      : `${baseUrl}${rawSuccessPath}`;
     const cancelUrl = `${baseUrl}${localePrefix}/pricing/`;
 
     const {
@@ -165,11 +179,13 @@ export async function POST(req: Request) {
       orderDetail: detail,
     });
 
-    return respData({
+    const __res = respData({
       order_no: orderNo,
       session_id: sessionId,
       checkout_url: checkoutUrl,
     });
+    if (guestCookieHeader) __res.headers.append("Set-Cookie", guestCookieHeader);
+    return __res;
   } catch (error) {
     const message = error instanceof Error ? error.message : "unknown error";
     console.error("[Anyway][Checkout] failed", { message });
