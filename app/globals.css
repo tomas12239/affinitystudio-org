@@ -7543,3 +7543,15 @@ img:not([src]), img[src=""] {
     overflow: visible !important;
   }
 }
+
+/* Mobile UX safeguards: prevent horizontal overflow & iOS Safari input auto-zoom */
+html, body {
+  overflow-x: clip;
+}
+@media (max-width: 768px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  textarea,
+  select {
+    font-size: max(16px, 1em);
+  }
+}
