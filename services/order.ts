@@ -38,7 +38,7 @@ export async function handleOrderSession(
     const paid_detail = JSON.stringify(session);
 
     const order = await findOrderByOrderNo(order_no);
-    if (!order || !["created", "paid"].includes(order.status)) {
+    if (!order || !["created", "deleted", "paid"].includes(order.status)) {
       throw new Error("invalid order");
     }
 
@@ -49,7 +49,7 @@ export async function handleOrderSession(
       return;
     }
     const paid_at = getIsoTimestr();
-    if (order.status === "created") {
+    if (order.status === "created" || order.status === "deleted") {
       await updateOrderStatus(order_no, "paid", paid_at, paid_email, paid_detail);
     }
 
@@ -91,7 +91,7 @@ export async function handlePayPalOrder(
   payment: Record<string, any>
 ) {
   const order = await findOrderByOrderNo(order_no);
-  if (!order || !["created", "paid"].includes(order.status)) {
+  if (!order || !["created", "deleted", "paid"].includes(order.status)) {
     throw new Error("invalid order");
   }
 
@@ -100,7 +100,7 @@ export async function handlePayPalOrder(
   if (payment?.purchase_units && capture?.status !== "COMPLETED") {
     throw new Error(`PayPal capture was not completed: ${capture?.status || payment?.status || "unknown"}`);
   }
-  if (order.status === "created") {
+  if (order.status === "created" || order.status === "deleted") {
     await updateOrderPayPalCapture(
       order_no,
       capture?.id || "",

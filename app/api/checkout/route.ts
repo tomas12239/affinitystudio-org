@@ -106,19 +106,27 @@ async function createCheckout(req: Request) {
             "Your checkout is processing. Please refresh Billing.",
           );
         }
+        let canRetire = previous?.status === "expired";
         if (previous && previous.status === "open") {
           try {
             await stripe.checkout.sessions.expire(previous.id);
-          } catch {
-            // Already expired or completed; proceed to create a brand-new session.
+            canRetire = true;
+          } catch (err) {
+            console.warn("[Stripe][Checkout] expire failed; keeping order created for webhook safety", {
+              orderNo: attempt.order_no,
+              sessionId: previous.id,
+              error: err instanceof Error ? err.message : String(err),
+            });
           }
         }
-        const { error: expireError } = await billingDb()
-          .from(getTableName("orders"))
-          .update({ status: "deleted" })
-          .eq("order_no", attempt.order_no)
-          .eq("status", "created");
-        if (expireError) throw expireError;
+        if (canRetire) {
+          const { error: expireError } = await billingDb()
+            .from(getTableName("orders"))
+            .update({ status: "deleted" })
+            .eq("order_no", attempt.order_no)
+            .eq("status", "created");
+          if (expireError) throw expireError;
+        }
       }
     }
     const order_no = getSnowId();

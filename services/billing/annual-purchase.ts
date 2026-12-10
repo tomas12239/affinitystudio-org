@@ -29,9 +29,9 @@ export async function fulfillAnnualPurchase(
     order.product_id !== "starter_yearly" ||
     order.interval !== "year" ||
     order.credits !== catalog.credits ||
-    (order.status === "created" && order.amount !== catalog.amount) ||
+    ((order.status === "created" || order.status === "deleted") && order.amount !== catalog.amount) ||
     order.currency !== catalog.currency ||
-    !["created", "paid"].includes(order.status)
+    !["created", "deleted", "paid"].includes(order.status)
   )
     throw new Error("INVALID_ANNUAL_PURCHASE");
   const subId = stripeId(verified.subscription),
