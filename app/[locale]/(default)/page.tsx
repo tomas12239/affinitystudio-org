@@ -4,6 +4,11 @@ import AffinityHomeSections from "@/components/sites/affinity-studio/home-sectio
 import { BASE_URL, SITE_NAME, buildCanonical, buildPageMetadata } from "@/lib/seo";
 import { loadFreeImageMessages } from "@/lib/i18n-loaders";
 import { normalizeLocale } from "@/i18n/locale";
+import {
+  PAYMENT_PRODUCTS,
+  PRICING_ESTIMATE_CREDITS_PER_IMAGE,
+  getPricingOutputEstimates,
+} from "@/lib/payment/catalog";
 
 export async function generateMetadata({
   params,
@@ -61,6 +66,7 @@ export default async function LandingPage({
     process.env.NEXT_PUBLIC_BASE_URL || BASE_URL
   ).replace(/\/+$/, "");
   const pageUrl = buildCanonical(safeLocale, "");
+  const pricingUrl = buildCanonical(safeLocale, "/pricing");
 
   const webAppSchema = {
     "@context": "https://schema.org",
@@ -71,11 +77,36 @@ export default async function LandingPage({
     applicationCategory: "DesignApplication",
     operatingSystem: "Web Browser (Chrome, Safari, Firefox, Edge, Chromebook)",
     description: metaT("description"),
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-    },
+    offers: [
+      {
+        "@type": "Offer",
+        name: "Starter Access (Free Browser Darkroom)",
+        price: "0",
+        priceCurrency: "USD",
+        url: pageUrl,
+        availability: "https://schema.org/InStock",
+        description:
+          "Free client-side Pixel Lab grading and PNG exports in the browser, plus starter credits on sign-in.",
+      },
+      ...PAYMENT_PRODUCTS.map((product) => {
+        const outputs = getPricingOutputEstimates(product.credits);
+        const intervalText =
+          product.interval === "month"
+            ? "per month"
+            : product.interval === "year"
+              ? "per year, billed upfront"
+              : "one-time pack that never expires";
+        return {
+          "@type": "Offer",
+          name: product.product_name,
+          price: (product.amount / 100).toFixed(2),
+          priceCurrency: product.currency.toUpperCase(),
+          url: `${pricingUrl}#${product.product_id}`,
+          availability: "https://schema.org/InStock",
+          description: `${product.credits.toLocaleString("en-US")} AI editing credits (${intervalText}; up to ${outputs.images.toLocaleString("en-US")} images at ${PRICING_ESTIMATE_CREDITS_PER_IMAGE} credits per image).`,
+        };
+      }),
+    ],
   };
 
   const howToSchema = {
@@ -110,15 +141,21 @@ export default async function LandingPage({
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(webAppSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(howToSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <HomepageGeneratorTabs
         locale={safeLocale}

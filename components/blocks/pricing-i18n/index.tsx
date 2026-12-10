@@ -37,6 +37,7 @@ import Link from "next/link";
 import { localizePath } from "@/i18n/locale";
 import { AnywayPricingCheckout } from "@/components/anyway/anyway-pricing-checkout";
 import {
+  PAYMENT_PRODUCTS,
   getPaymentProduct,
   getPricingOutputEstimates,
   type PaymentProduct,
@@ -920,6 +921,30 @@ export default function PricingI18n({
               );
             })}
           </div>
+          <details className="relative z-10 mx-auto mt-8 max-w-4xl rounded-2xl border border-white/10 bg-[#0b0a09] px-5 py-3 text-xs text-slate-300">
+            <summary className="cursor-pointer font-semibold text-white">
+              All Affinity Studio Plans &amp; Credit Packs (USD)
+            </summary>
+            <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+              <li>
+                <span className="font-semibold text-white">Starter Access (Free Browser Darkroom)</span>:{" "}
+                <span translate="no">$0 USD</span>
+              </li>
+              {PAYMENT_PRODUCTS.map((item) => (
+                <li key={item.product_id} id={item.product_id}>
+                  <span className="font-semibold text-white">{item.product_name}</span>:{" "}
+                  <span translate="no">${(item.amount / 100).toFixed(2)} USD</span> ·{" "}
+                  {item.credits.toLocaleString("en-US")} credits (
+                  {item.interval === "month"
+                    ? "monthly"
+                    : item.interval === "year"
+                      ? "annual upfront"
+                      : "one-time"}
+                  )
+                </li>
+              ))}
+            </ul>
+          </details>
           <div className="relative z-10 mt-8 text-center text-sm text-slate-500">
             <span>{t("manage_subscription_prefix")}</span>{" "}
             <Link

@@ -18,6 +18,7 @@ import {
 import SplitCompareCard, {
   type BeforeAfterItem,
 } from "@/components/sites/affinity-studio/split-compare-card";
+import { PAYMENT_PRODUCTS } from "@/lib/payment/catalog";
 
 type ModeItem = {
   id: string;
@@ -690,6 +691,33 @@ export default function AffinityHomeSections() {
               </Link>
             </article>
           </div>
+
+          <details className="mt-6 rounded-2xl border border-white/10 bg-[#0b0a09] px-5 py-3 text-xs text-[#b3aea5]">
+            <summary className="cursor-pointer font-semibold text-[#e5e0d8]">
+              {t("pricingPreview.pro.cta")} (USD)
+            </summary>
+            <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
+              <li>
+                <span className="font-semibold text-white">Starter Access</span>:{" "}
+                <span translate="no">$0 USD</span>
+              </li>
+              {PAYMENT_PRODUCTS.map((product) => (
+                <li key={product.product_id}>
+                  <span className="font-semibold text-white">{product.product_name}</span>:{" "}
+                  <span translate="no">
+                    ${(product.amount / 100).toFixed(2)} USD
+                  </span>{" "}
+                  · {product.credits.toLocaleString("en-US")} credits (
+                  {product.interval === "month"
+                    ? "monthly"
+                    : product.interval === "year"
+                      ? "annual upfront"
+                      : "one-time"}
+                  )
+                </li>
+              ))}
+            </ul>
+          </details>
         </div>
       </section>
 
@@ -729,11 +757,16 @@ export default function AffinityHomeSections() {
                       aria-hidden="true"
                     />
                   </button>
-                  {isOpen && (
-                    <p className="mt-3 pe-8 text-sm leading-6 text-[#b3aea5] sm:text-base sm:leading-7">
-                      <span>{item.answer}</span>
-                    </p>
-                  )}
+                  <p
+                    className={
+                      isOpen
+                        ? "mt-3 pe-8 text-sm leading-6 text-[#b3aea5] sm:text-base sm:leading-7"
+                        : "hidden"
+                    }
+                    aria-hidden={!isOpen}
+                  >
+                    <span>{item.answer}</span>
+                  </p>
                 </div>
               );
             })}

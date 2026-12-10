@@ -1,9 +1,14 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import PricingI18n from "@/components/blocks/pricing-i18n";
-import { buildCanonical, buildPageMetadata } from "@/lib/seo";
+import { SITE_NAME, buildCanonical, buildPageMetadata } from "@/lib/seo";
 import { loadPricingCopy } from "@/lib/i18n-loaders";
 import { localizePath, normalizeLocale } from "@/i18n/locale";
+import {
+  PAYMENT_PRODUCTS,
+  PRICING_ESTIMATE_CREDITS_PER_IMAGE,
+  getPricingOutputEstimates,
+} from "@/lib/payment/catalog";
 
 export async function generateMetadata({
   params,
@@ -54,11 +59,60 @@ export default async function PricingPage({
     ],
   };
 
+  const softwareAppLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: `${SITE_NAME} AI Photo Editor`,
+    alternateName: SITE_NAME,
+    url: pageUrl,
+    applicationCategory: "DesignApplication",
+    operatingSystem: "Web Browser (Chrome, Safari, Firefox, Edge, Chromebook)",
+    description: copy.meta.description,
+    offers: [
+      {
+        "@type": "Offer",
+        name: "Starter Access (Free Browser Darkroom)",
+        price: "0",
+        priceCurrency: "USD",
+        url: homeUrl,
+        availability: "https://schema.org/InStock",
+        description:
+          "Free client-side Pixel Lab grading and PNG exports in the browser, plus starter credits on sign-in.",
+      },
+      ...PAYMENT_PRODUCTS.map((product) => {
+        const outputs = getPricingOutputEstimates(product.credits);
+        const intervalText =
+          product.interval === "month"
+            ? "per month"
+            : product.interval === "year"
+              ? "per year, billed upfront"
+              : "one-time pack that never expires";
+        return {
+          "@type": "Offer",
+          name: product.product_name,
+          price: (product.amount / 100).toFixed(2),
+          priceCurrency: product.currency.toUpperCase(),
+          url: `${pageUrl}#${product.product_id}`,
+          availability: "https://schema.org/InStock",
+          description: `${product.credits.toLocaleString("en-US")} AI editing credits (${intervalText}; up to ${outputs.images.toLocaleString("en-US")} images at ${PRICING_ESTIMATE_CREDITS_PER_IMAGE} credits per image).`,
+        };
+      }),
+    ],
+  };
+
   return (
     <div className="bg-[#050505] py-12 text-[#f5f2eb] sm:py-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbLd).replace(/</g, "\\u003c"),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(softwareAppLd).replace(/</g, "\\u003c"),
+        }}
       />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
