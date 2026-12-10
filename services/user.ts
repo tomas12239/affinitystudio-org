@@ -50,6 +50,9 @@ export async function saveUser(user: User) {
         user.id = existUserByOpenid.id;
         user.uuid = existUserByOpenid.uuid;
         user.created_at = existUserByOpenid.created_at;
+        if (user?.uuid) {
+          await mergeGuestCheckoutAccountIntoUser(user.uuid).catch(() => {});
+        }
         return user;
       }
     }
@@ -66,6 +69,9 @@ export async function saveUser(user: User) {
       user.id = existUserByEmail.id;
       user.uuid = existUserByEmail.uuid;
       user.created_at = existUserByEmail.created_at;
+      if (user?.uuid) {
+        await mergeGuestCheckoutAccountIntoUser(user.uuid).catch(() => {});
+      }
       return user;
     }
 
@@ -87,6 +93,9 @@ export async function saveUser(user: User) {
         error_code: (insertError as any)?.code,
         error_message: (insertError as any)?.message,
       });
+      if (existingUser?.uuid) {
+        await mergeGuestCheckoutAccountIntoUser(existingUser.uuid).catch(() => {});
+      }
       return existingUser;
     }
 
@@ -122,12 +131,14 @@ export async function saveUser(user: User) {
     
     // 返回规范化后的用户信息
     user.email = canonicalEmail;
+    if (user?.uuid) {
+      await mergeGuestCheckoutAccountIntoUser(user.uuid).catch(() => {});
+    }
     return user;
   } catch (e) {
     console.log("save user failed: ", e);
     throw e;
   }
-  if (user.uuid) await mergeGuestCheckoutAccountIntoUser(user.uuid).catch(() => {});
 }
 
 export async function getUserUuid() {
