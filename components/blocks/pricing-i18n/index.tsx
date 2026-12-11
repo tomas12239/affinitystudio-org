@@ -68,18 +68,18 @@ const pricingProduct = (
 // Keep the UI in lockstep with the server-side checkout and credit catalog.
 export const productData = {
   monthly: [
-    pricingProduct("starter_monthly"),
-    pricingProduct("pro_monthly", { is_featured: true }),
+    pricingProduct("starter_monthly", { is_featured: true }),
+    pricingProduct("pro_monthly"),
     pricingProduct("business_monthly"),
   ],
   yearly: [
-    pricingProduct("starter_yearly"),
-    pricingProduct("pro_yearly", { is_featured: true }),
+    pricingProduct("starter_yearly", { is_featured: true }),
+    pricingProduct("pro_yearly"),
     pricingProduct("business_yearly"),
   ],
   "one-time": [
-    pricingProduct("starter_pack"),
-    pricingProduct("growth_pack", { is_featured: true }),
+    pricingProduct("starter_pack", { is_featured: true }),
+    pricingProduct("growth_pack"),
     pricingProduct("professional_pack"),
     pricingProduct("business_pack"),
   ]
