@@ -108,7 +108,7 @@ export default function PricingI18n({
   // 仅弹出 toast，不在页面插入额外提示元素
   // 保持定价页干净：不再弹 toast
 
-  const [group, setGroup] = useState("yearly");
+  const [group, setGroup] = useState("monthly");
   const [isLoading, setIsLoading] = useState(false);
   const [productId, setProductId] = useState<string | null>(null);
 
