@@ -1,15 +1,13 @@
 import { getVerifiedGuestCheckoutUuid, mergeGuestCheckoutAccountIntoUser } from "@/lib/guest-checkout-session";
-import { CreditsAmount, CreditsTransType } from "./credit";
+import { CreditsAmount } from "./credit";
 import { findUserByEmail, findUserByUuid, insertUser, findUserBySigninProviderOpenid } from "@/models/user";
 
 import { User } from "@/types/user";
 import { auth } from "@/auth";
-import { getOneYearLaterTimestr } from "@/lib/time";
 import { getUserUuidByApiKey } from "@/models/apikey";
 import { headers } from "next/headers";
-import { increaseCredits } from "./credit";
 import { canonicalizeEmailForUniqueness } from "@/lib/utils";
-import { resolveNewUserTrialCredits } from "./trial-credit-policy";
+import { claimDirectGoogleTrialCredits } from "@/lib/trial-credit-policy";
 import { getTrialDeviceHashFromCurrentRequest } from "@/lib/trial-device";
 import { recordAuthDiagnostic } from "@/models/auth-diagnostic";
 
@@ -102,16 +100,10 @@ export async function saveUser(user: User) {
     // User persistence is the login-critical transaction. Trial-credit policy
     // and issuance are recoverable metadata work and must not break OAuth.
     try {
-      const trialCreditDecision = await resolveNewUserTrialCredits({
-        countryCode: user.country_code,
-        signinIp: user.signin_ip,
-        signupDeviceHash: user.signup_device_hash,
-      });
-      await increaseCredits({
-        user_uuid: user.uuid || "",
-        trans_type: CreditsTransType.NewUser,
-        credits: trialCreditDecision.credits,
-        expired_at: getOneYearLaterTimestr(),
+      await claimDirectGoogleTrialCredits({
+        userUuid: userToInsert.uuid || "",
+        signinIp: userToInsert.signin_ip,
+        credits: CreditsAmount.NewUserGet,
       });
     } catch (creditError) {
       await recordAuthDiagnostic({
