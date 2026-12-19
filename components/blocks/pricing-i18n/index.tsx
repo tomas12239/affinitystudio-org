@@ -36,6 +36,7 @@ import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
 import { localizePath } from "@/i18n/locale";
 import { AnywayPricingCheckout } from "@/components/anyway/anyway-pricing-checkout";
+import { WhopPricingCheckout } from "@/components/whop/whop-pricing-checkout";
 import {
   PAYMENT_PRODUCTS,
   getPaymentProduct,
@@ -474,23 +475,23 @@ export default function PricingI18n({
   };
 
   return (
-    <section id={sectionId ?? undefined} className="relative overflow-hidden bg-[#050505] pb-14 pt-5 text-white md:pb-20 md:pt-8">
+    <section id={sectionId ?? undefined} className="relative overflow-hidden bg-[#050505] pb-14 pt-3 text-white md:pb-20 md:pt-5">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(167,241,117,0.10),transparent_45%),linear-gradient(180deg,#050505_0%,#0d0c0b_54%,#050505_100%)]"></div>
       <div className="landing-wide-shell">
-        <div className="relative z-10 mx-auto mb-9 min-h-[164px] max-w-[112rem] overflow-hidden rounded-[24px] border border-[#a7f175]/25 bg-[#121110] shadow-[0_24px_80px_rgba(0,0,0,0.45)] md:min-h-[184px]">
+        <div className="relative z-10 mx-auto mb-4 max-w-[112rem] overflow-hidden rounded-[20px] border border-[#a7f175]/25 bg-[#121110] shadow-[0_16px_50px_rgba(0,0,0,0.4)]">
           <div
-            className="absolute inset-0 bg-cover bg-[center_55%] opacity-35 grayscale contrast-125"
+            className="absolute inset-0 bg-cover bg-[center_55%] opacity-30 grayscale contrast-125"
             style={{ backgroundImage: "url('/images/affinity-studio/studio-macro.webp')" }}
           />
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,10,9,0.98)_0%,rgba(18,17,16,0.92)_48%,rgba(18,17,16,0.55)_78%,rgba(10,10,9,0.28)_100%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,10,9,0.98)_0%,rgba(18,17,16,0.92)_52%,rgba(18,17,16,0.55)_82%,rgba(10,10,9,0.28)_100%)]" />
           <div className="absolute inset-y-0 left-0 w-1.5 bg-[#a7f175]" />
 
-          <div className="relative flex min-h-[164px] max-w-3xl flex-col items-start justify-center px-5 py-6 sm:px-8 md:min-h-[184px] md:px-10">
-            <h2 className="max-w-3xl font-serif text-2xl font-bold leading-[1.12] tracking-[-0.02em] text-white sm:text-3xl md:text-[34px]">
-              <span className="block text-[#a7f175]">{t("marketing_banner.title_line_1")}</span>
-              <span className="block">{t("marketing_banner.title_line_2")}</span>
+          <div className="relative flex flex-col items-start justify-center px-5 py-3.5 sm:px-7 sm:py-4 md:flex-row md:items-center md:justify-between md:gap-6">
+            <h2 className="font-serif text-lg font-bold leading-[1.15] tracking-[-0.02em] text-white sm:text-xl md:text-2xl">
+              <span className="text-[#a7f175]">{t("marketing_banner.title_line_1")}</span>{" "}
+              <span>{t("marketing_banner.title_line_2")}</span>
             </h2>
-            <p className="mt-3.5 max-w-3xl text-xs font-medium leading-5 text-[#c8c3ba] sm:text-sm">
+            <p className="mt-1.5 max-w-xl text-xs font-medium leading-4 text-[#c8c3ba] md:mt-0">
               <span className="font-bold text-white">
               {t("marketing_banner.models")}
               </span>
@@ -499,15 +500,11 @@ export default function PricingI18n({
           </div>
         </div>
 
-        <div className="relative z-10 mx-auto mb-8 max-w-4xl text-center">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-4 py-1.5 text-xs font-bold text-[#a7f175] shadow-sm">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#a7f175]" />
-            <span>{t("plans_badge", { defaultMessage: "Affinity Studio Plans" })}</span>
-          </div>
-          <Heading className="mb-4 text-balance font-serif text-4xl font-bold leading-[1.04] tracking-[-0.025em] text-white md:text-5xl">
+        <div className="relative z-10 mx-auto mb-4 max-w-4xl text-center">
+          <Heading className="mb-1.5 text-balance font-serif text-3xl font-bold leading-[1.06] tracking-[-0.025em] text-white md:text-4xl">
             {t('title')}
           </Heading>
-          <p className="mx-auto max-w-3xl text-base leading-7 text-slate-400 md:text-lg md:leading-8">
+          <p className="mx-auto max-w-3xl text-sm leading-6 text-slate-400 md:text-base">
             {t('description')}
           </p>
         </div>
@@ -558,15 +555,25 @@ export default function PricingI18n({
               </RadioGroup>
             </div>
           )}
-          {/* Cancel anytime tip - only show for subscriptions */}
-          {group !== "one-time" && (
-            <div className="relative z-10 mb-8">
-              <Badge className="rounded-full bg-emerald-50 px-3 py-2 font-bold text-emerald-700 shadow-none ring-1 ring-emerald-200">
-                <Icon name="RiCheckboxCircleFill" className="mr-2 size-4 text-emerald-600" />
+          {/* Cancel anytime + $4.99 Starter Pass impulse-buy shortcut */}
+          <div className="relative z-10 mb-4 flex flex-wrap items-center justify-center gap-2">
+            {group !== "one-time" && (
+              <Badge className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700 shadow-none ring-1 ring-emerald-200">
+                <Icon name="RiCheckboxCircleFill" className="mr-1.5 size-3.5 text-emerald-600" />
                 {t('cancel_anytime')}
               </Badge>
-            </div>
-          )}
+            )}
+            {group !== "one-time" && (
+              <button
+                type="button"
+                onClick={() => setGroup("one-time")}
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#a7f175]/40 bg-[#a7f175]/10 px-3 py-1 text-xs font-bold text-[#a7f175] transition hover:bg-[#a7f175]/20"
+              >
+                <span>Need a quick pack? Starter Pass from</span>
+                <span translate="no">$4.99 →</span>
+              </button>
+            )}
+          </div>
           <div
             className={`mx-auto mt-0 grid w-full gap-4 xl:gap-5 2xl:gap-6 ${
               group === "one-time"
@@ -789,6 +796,20 @@ export default function PricingI18n({
                               ? pricingModalContext?.source || "pricing_modal"
                               : "pricing_page"
                           }
+                        />
+                        <WhopPricingCheckout
+                          productId={productInfo.product_id}
+                          amountMinor={productInfo.amount}
+                          currency={productInfo.currency}
+                          featured={Boolean(plan.is_featured)}
+                          secondary={STRIPE_CHECKOUT_ENABLED}
+                          analyticsContext={{
+                            source: showPricingModal
+                              ? pricingModalContext?.source || "pricing_modal"
+                              : "pricing_page",
+                            pricing_surface: showPricingModal ? "modal" : "pricing_page",
+                            pricing_group: group,
+                          }}
                         />
                       </div>
                       <div className="mt-3 rounded-xl border border-white/10 bg-black/15 px-3 py-2 text-center text-xs text-white/45">

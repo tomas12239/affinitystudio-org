@@ -2,11 +2,13 @@ type PaymentAvailabilityResponse = {
   code?: number;
   data?: {
     anyway?: boolean;
+    whop?: boolean;
   };
 };
 
 export type PaymentAvailability = {
   anyway: boolean;
+  whop: boolean;
 };
 
 let availabilityRequest: Promise<PaymentAvailability> | undefined;
@@ -23,9 +25,10 @@ export function getPaymentAvailability() {
         }
         return {
           anyway: payload.data?.anyway === true,
+          whop: payload.data?.whop === true,
         };
       })
-      .catch(() => ({ anyway: false }));
+      .catch(() => ({ anyway: false, whop: false }));
   }
   return availabilityRequest;
 }

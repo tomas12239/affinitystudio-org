@@ -8,7 +8,7 @@ export interface Order {
   expired_at: string;
   status: string;
   stripe_session_id?: string;
-  payment_provider?: "stripe" | "paypal" | "clink" | "dodo" | "anyway" | "waffo";
+  payment_provider?: "stripe" | "paypal" | "clink" | "dodo" | "anyway" | "waffo" | "whop";
   paypal_order_id?: string;
   paypal_capture_id?: string;
   paypal_payer_email?: string;
@@ -39,7 +39,7 @@ export interface Order {
   subscription_status?: "pending" | "unknown" | "active" | "cancel_scheduled" | "cancelled" | "renewed" | "past_due" | "suspended" | "expired";
   cancel_at_period_end?: boolean;
   cancellation_reason?: string;
-  cancellation_source?: "website" | "stripe" | "paypal" | "admin" | "clink" | "dodo" | "anyway" | "waffo";
+  cancellation_source?: "website" | "stripe" | "paypal" | "admin" | "clink" | "dodo" | "anyway" | "waffo" | "whop";
   cancellation_requested_at?: string;
   cancelled_at?: string;
   retention_offer?: string;

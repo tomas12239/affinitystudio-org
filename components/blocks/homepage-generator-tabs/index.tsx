@@ -141,7 +141,7 @@ export default function HomepageGeneratorTabs({
     <section
       id={sectionId}
       aria-label={resolvedTitle}
-      className="relative overflow-hidden border-b border-white/[0.08] bg-[#050505] pb-14 pt-8 text-[#f5f2eb] sm:pb-18 sm:pt-12"
+      className="relative overflow-hidden border-b border-white/[0.08] bg-[#050505] pb-10 pt-4 text-[#f5f2eb] sm:pb-16 sm:pt-10"
     >
       {/* Subtle electric lime radial glow */}
       <div
@@ -176,9 +176,9 @@ export default function HomepageGeneratorTabs({
       </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Compact high-contrast editorial hero */}
-        <div className="mx-auto mb-7 max-w-4xl text-center sm:mb-9">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-3.5 py-1 text-xs font-semibold text-[#a7f175]">
+        {/* Compact high-contrast editorial hero (lifts studio controls into mobile fold) */}
+        <div className="mx-auto mb-4 max-w-4xl text-center sm:mb-8">
+          <div className="mb-3 hidden items-center gap-2 rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-3.5 py-1 text-xs font-semibold text-[#a7f175] sm:inline-flex">
             <span className="size-1.5 rounded-full bg-[#a7f175]" />
             <span>
               {t("hero.kicker", {
@@ -188,7 +188,7 @@ export default function HomepageGeneratorTabs({
             </span>
           </div>
 
-          <h1 className="font-serif text-4xl font-bold tracking-[-0.03em] text-white sm:text-5xl lg:text-[3.5rem] lg:leading-[1.04]">
+          <h1 className="font-serif text-3xl font-bold tracking-[-0.03em] text-white sm:text-5xl lg:text-[3.5rem] lg:leading-[1.04]">
             <span translate="no" className="notranslate">
               Affinity Studio
             </span>{" "}
@@ -197,11 +197,11 @@ export default function HomepageGeneratorTabs({
             </em>
           </h1>
 
-          <p className="mx-auto mt-4 max-w-2xl text-balance text-sm leading-6 text-[#b8b3aa] sm:text-base sm:leading-7">
+          <p className="mx-auto mt-2 max-w-2xl text-balance text-xs leading-5 text-[#b8b3aa] sm:mt-4 sm:text-base sm:leading-7">
             <span>{resolvedDescription}</span>
           </p>
 
-          <ul className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-[#d4cfc6]">
+          <ul className="mt-4 hidden flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-[#d4cfc6] sm:flex">
             {badges.map((badge) => (
               <li key={badge} className="inline-flex items-center gap-1.5">
                 <Check
@@ -222,11 +222,11 @@ export default function HomepageGeneratorTabs({
         >
           <TabsList
             data-home-generator-tabs
-            className="mx-auto grid h-auto w-full max-w-5xl grid-cols-2 gap-1.5 rounded-2xl border border-white/10 bg-[#121110] p-1.5 shadow-[0_20px_60px_rgba(0,0,0,0.6)] sm:grid-cols-3 lg:grid-cols-6"
+            className="mx-auto flex h-auto w-full max-w-5xl gap-1.5 overflow-x-auto rounded-2xl border border-white/10 bg-[#121110] p-1.5 shadow-[0_20px_60px_rgba(0,0,0,0.6)] sm:grid sm:grid-cols-3 lg:grid-cols-6"
           >
             <TabsTrigger
               value="image"
-              className="flex h-auto min-h-11 items-center justify-center gap-1.5 whitespace-normal rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#a7f175] data-[state=active]:text-[#0c100b] sm:text-sm"
+              className="flex h-auto min-h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#a7f175] data-[state=active]:text-[#0c100b] sm:min-h-11 sm:whitespace-normal sm:text-sm"
             >
               <ImageIcon className="size-4 shrink-0" aria-hidden="true" />
               <span>{labels.image || "AI Photo Editor"}</span>
@@ -234,7 +234,7 @@ export default function HomepageGeneratorTabs({
 
             <TabsTrigger
               value="canvas"
-              className="flex h-auto min-h-11 items-center justify-center gap-1.5 whitespace-normal rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#00d4ff] data-[state=active]:text-[#041318] sm:text-sm"
+              className="flex h-auto min-h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#00d4ff] data-[state=active]:text-[#041318] sm:min-h-11 sm:whitespace-normal sm:text-sm"
             >
               <SlidersHorizontal className="size-4 shrink-0" aria-hidden="true" />
               <span>{labels.canvas || "Pixel Lab"}</span>
@@ -242,7 +242,7 @@ export default function HomepageGeneratorTabs({
 
             <TabsTrigger
               value="background"
-              className="flex h-auto min-h-11 items-center justify-center gap-1.5 whitespace-normal rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#c084fc] data-[state=active]:text-[#140821] sm:text-sm"
+              className="flex h-auto min-h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#c084fc] data-[state=active]:text-[#140821] sm:min-h-11 sm:whitespace-normal sm:text-sm"
             >
               <Scissors className="size-4 shrink-0" aria-hidden="true" />
               <span>{labels.background || "Remove BG"}</span>
@@ -250,7 +250,7 @@ export default function HomepageGeneratorTabs({
 
             <TabsTrigger
               value="watermark"
-              className="flex h-auto min-h-11 items-center justify-center gap-1.5 whitespace-normal rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#fb7185] data-[state=active]:text-[#1f070c] sm:text-sm"
+              className="flex h-auto min-h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#fb7185] data-[state=active]:text-[#1f070c] sm:min-h-11 sm:whitespace-normal sm:text-sm"
             >
               <Eraser className="size-4 shrink-0" aria-hidden="true" />
               <span>{labels.watermark || "Erase Object"}</span>
@@ -258,7 +258,7 @@ export default function HomepageGeneratorTabs({
 
             <TabsTrigger
               value="upscale"
-              className="flex h-auto min-h-11 items-center justify-center gap-1.5 whitespace-normal rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#fbbf24] data-[state=active]:text-[#1c1302] sm:text-sm"
+              className="flex h-auto min-h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#fbbf24] data-[state=active]:text-[#1c1302] sm:min-h-11 sm:whitespace-normal sm:text-sm"
             >
               <ImageUp className="size-4 shrink-0" aria-hidden="true" />
               <span>{labels.upscale || "4K Upscale"}</span>
@@ -266,7 +266,7 @@ export default function HomepageGeneratorTabs({
 
             <TabsTrigger
               value="free-image"
-              className="flex h-auto min-h-11 items-center justify-center gap-1.5 whitespace-normal rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#ece7de] data-[state=active]:text-[#121110] sm:text-sm"
+              className="flex h-auto min-h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-2 text-xs font-bold text-[#a8a39b] transition-all hover:text-white data-[state=active]:bg-[#ece7de] data-[state=active]:text-[#121110] sm:min-h-11 sm:whitespace-normal sm:text-sm"
             >
               <Sparkles className="size-4 shrink-0" aria-hidden="true" />
               <span>{labels.freeImage || "Free AI Studio"}</span>
@@ -276,7 +276,7 @@ export default function HomepageGeneratorTabs({
 
         {/* Quick Studio Prompts */}
         {mode === "image" && (
-          <div className="mx-auto mt-3.5 flex max-w-5xl flex-wrap items-center justify-center gap-2">
+          <div className="mx-auto mt-3 hidden max-w-5xl flex-wrap items-center justify-center gap-2 sm:flex">
             <span className="text-xs font-semibold text-[#8f8a82]">
               <span>{quickPromptsLabel}</span>
             </span>

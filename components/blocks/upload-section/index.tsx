@@ -254,7 +254,7 @@ export default function UploadSection({
   const locale = useLocale();
   const router = useRouter();
   const { ref, isVisible } = useScrollAnimation();
-  const { setShowSignModal, setShowPricingModal, user } = useAppContext();
+  const { setShowSignModal, setShowPricingModal, user, ensureGuestSession, refreshUserCredits } = useAppContext();
   const submitWithRecovery = (url: string, init: RequestInit) => pendingGenerationFetch(url, init, user?.uuid);
   const { data: session } = useSession();
   const isPaidUser = Boolean(user?.credits?.is_recharged);
@@ -743,10 +743,15 @@ export default function UploadSection({
 
   const handleGenerateDesign = async () => {
     if (isSubmittingRef.current) return;
-    if (!session?.user) {
-      setShowSignModal(true);
-      toast.error(<span>{t("upload.login_required")}</span>);
-      return;
+    if (!session?.user && !user?.uuid) {
+      const guestUser = ensureGuestSession
+        ? await ensureGuestSession({ claimFree: true })
+        : null;
+      if (!guestUser?.uuid) {
+        setShowSignModal(true);
+        toast.error(<span>{t("upload.login_required")}</span>);
+        return;
+      }
     }
 
     if (!prompt.trim()) {
@@ -1087,6 +1092,7 @@ export default function UploadSection({
             setTimeout(() => {
               clearGenerationFailure();
               setGeneratedImage(generated_image_url);
+              void refreshUserCredits?.();
               toast.success(<span>{t("upload.generation_success")}</span>);
               setIsGenerating(false);
               isGeneratingRef.current = false;

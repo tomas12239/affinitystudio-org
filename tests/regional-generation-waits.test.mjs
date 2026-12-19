@@ -14,22 +14,27 @@ function load(relative, extras = {}, modules = {}) {
   return exports;
 }
 
-test('all unpaid users wait 50 seconds regardless of balance, region, or missing country', async () => {
+test('paid users, insufficient-credit requests, and T1/non-high-risk countries wait 0ms; high-risk unpaid countries wait 50s', async () => {
   const timers = [];
   const policy = load('lib/regional-delay.ts', { setTimeout: (callback, ms) => timers.push({ callback, ms }) });
+  const highRisk = new Set(['IN','PK','ID','NG','PH','EG']);
   for (const country of ['IN','PK','ID','NG','PH','EG','US','DE','SG','BN',null,' in ']) {
     for (const balance of [0, 10, 1000]) for (const paid of [false,true]) {
       const headers = new Headers(country ? { 'cf-ipcountry': country } : {});
       let completed = false;
       const promise = policy.applyGenerationWait(headers, { left_credits:balance, is_recharged:paid, is_pro:balance > 0 }, 10).then(ms => { completed=true; return ms; });
       await Promise.resolve();
-      if (paid) { assert.equal(await promise,0); assert.equal(timers.length,0); }
-      else {
-        assert.equal(completed,false,'must not continue to provider before timer');
-        const timer=timers.shift();
-        assert.equal(timer.ms,50000);
+      const norm = country ? country.trim().toUpperCase() : '';
+      const shouldWait = !paid && balance >= 10 && highRisk.has(norm);
+      if (!shouldWait) {
+        assert.equal(await promise, 0);
+        assert.equal(timers.length, 0);
+      } else {
+        assert.equal(completed, false, 'high-risk unpaid user with balance must wait');
+        const timer = timers.shift();
+        assert.equal(timer.ms, 50000);
         timer.callback();
-        assert.equal(await promise,timer.ms);
+        assert.equal(await promise, timer.ms);
       }
     }
   }
@@ -40,6 +45,7 @@ test('paid order lookup, not credit balance, controls is_recharged', async () =>
   const credit = load('services/credit.ts', {}, {
     '@/models/credit': { getUserValidCredits: async () => [{credits:1000}] },
     '@/models/order': { getFirstPaidOrderByUserUuid: async () => paidOrder },
+    '@/models/db': {},
     '@/models/user': {}, '@/lib/time': {}, '@/lib/hash': {},
     '@/lib/new-user-trial': { NEW_USER_TRIAL_CREDITS: 150, IMAGE_GENERATION_CREDIT_COST: 10 },
   });

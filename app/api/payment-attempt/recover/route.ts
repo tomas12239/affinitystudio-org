@@ -53,10 +53,10 @@ function getRecoveredData(
     };
   }
 
-  if (provider === "anyway") {
+  if (provider === "anyway" || provider === "whop") {
     const checkoutUrl = getString(detail.checkout_url);
     if (!checkoutUrl) return undefined;
-    return { order_no: order.order_no, session_id: order.order_no, checkout_url: checkoutUrl };
+    return { order_no: order.order_no, session_id: order.provider_transaction_id || order.order_no, checkout_url: checkoutUrl };
   }
 
   const approvalUrl =
@@ -93,7 +93,7 @@ export async function POST(req: Request) {
 
     if (
       !checkoutAttemptId ||
-      (provider !== "stripe" && provider !== "paypal" && provider !== "dodo" && provider !== "anyway") ||
+      (provider !== "stripe" && provider !== "paypal" && provider !== "dodo" && provider !== "anyway" && provider !== "whop") ||
       !productId
     ) {
       return jsonResponse(-1, "invalid recovery request", 400);

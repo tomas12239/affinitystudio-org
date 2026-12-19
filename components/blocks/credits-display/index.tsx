@@ -6,19 +6,19 @@ import { Plus } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { useAppContext } from "@/contexts/app";
-import { NEW_USER_TRIAL_CREDITS } from "@/lib/new-user-trial";
+import { GUEST_TRIAL_CREDITS } from "@/lib/new-user-trial";
 
-interface UserCredits {
-  left_credits: number;
-}
-
-// 免费积分配置（与 services/credit.ts 中的 CreditsAmount.NewUserGet 保持一致）
-const FREE_CREDITS = NEW_USER_TRIAL_CREDITS;
+// Free guest starter allowance shown before session hydration (matches GUEST_TRIAL_CREDITS)
+const FREE_CREDITS = GUEST_TRIAL_CREDITS;
 
 export default function CreditsDisplay() {
   const { user, setShowSignModal } = useAppContext();
   const t = useTranslations('header');
-  const [credits, setCredits] = useState<number>(FREE_CREDITS); // 默认显示免费积分
+  const [credits, setCredits] = useState<number>(
+    typeof user?.credits?.left_credits === "number"
+      ? user.credits.left_credits
+      : FREE_CREDITS,
+  );
   const [loading, setLoading] = useState(false);
 
   const fetchCredits = async () => {
@@ -48,19 +48,19 @@ export default function CreditsDisplay() {
 
   useEffect(() => {
     if (user) {
-      // 已登录：获取用户实际积分
+      if (typeof user.credits?.left_credits === "number") {
+        setCredits(user.credits.left_credits);
+      }
       fetchCredits();
     } else {
-      // 未登录：显示免费积分
       setCredits(FREE_CREDITS);
     }
-  }, [user]);
+  }, [user, user?.credits?.left_credits]);
 
   const handleClick = (e: React.MouseEvent) => {
-    // 未登录时，点击积分显示引导用户登录
+    // Allow direct pricing visit when clicking credits pill
     if (!user) {
-      e.preventDefault();
-      setShowSignModal(true);
+      return;
     }
   };
 

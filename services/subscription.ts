@@ -74,6 +74,7 @@ function getProvider(order: Order): SubscriptionProvider {
   if (order.payment_provider === "dodo") return "dodo";
   if (order.payment_provider === "anyway") return "anyway";
   if (order.payment_provider === "waffo") return "waffo";
+  if (order.payment_provider === "whop") return "whop";
   return "stripe";
 }
 

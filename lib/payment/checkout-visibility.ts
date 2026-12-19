@@ -1,12 +1,13 @@
 // Public checkout entry visibility is intentionally separate from provider
 // availability. Hidden providers keep their checkout, webhook, and historical
-// order code intact while the pricing surfaces expose only Anyway.
+// order code intact while Whop powers live Affinity Studio checkout.
 export const PAYMENT_ENTRY_VISIBILITY = {
   stripe: false,
   paypal: false,
   clink: false,
   dodo: false,
-  anyway: true,
+  anyway: false,
+  whop: process.env.NEXT_PUBLIC_WHOP_ENABLED !== "false",
 } as const;
 
 export type PaymentEntryProvider = keyof typeof PAYMENT_ENTRY_VISIBILITY;

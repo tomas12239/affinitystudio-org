@@ -1,6 +1,7 @@
 "use client";
 
 import { collectDeviceInfo } from "@/lib/device-info";
+import { trackClarityEvent, type ClarityEventName } from "@/lib/clarity-analytics";
 
 export type AnalyticsValue = string | number | boolean;
 export type AnalyticsProps = Record<
@@ -92,6 +93,22 @@ export function trackAnalyticsEvent(
       gaParams.value = revenue.amount;
     }
     window.gtag("event", toGa4EventName(name), gaParams);
+  }
+
+  const clarityEventMap: Record<string, { event: ClarityEventName; prioritize?: boolean }> = {
+    SignUpCompleted: { event: "signup_completed", prioritize: true },
+    GenerationStarted: { event: "generation_started" },
+    GenerationCompleted: { event: "generation_succeeded" },
+    GenerationSucceeded: { event: "generation_succeeded" },
+    GenerationFailed: { event: "generation_failed", prioritize: true },
+    InsufficientCredits: { event: "insufficient_credits", prioritize: true },
+    CheckoutFailed: { event: "generation_failed", prioritize: true },
+  };
+  const clarityTarget = clarityEventMap[name];
+  if (clarityTarget) {
+    trackClarityEvent(clarityTarget.event, mergedProps, {
+      prioritizeRecording: clarityTarget.prioritize,
+    });
   }
 }
 

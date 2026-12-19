@@ -40,10 +40,12 @@ export type ImageRoutePlan = {
 
 // Keep provider strategy in one place so changing an ordered provider chain does
 // not touch provider clients, task lifecycle, billing, polling, or webhooks.
+// Primary uses healthy funded GRSAI (gpt-image-2.5) with KIE / EvoLink / Replicate
+// fallbacks — never keyless Siray or 401 Runware.
 export const IMAGE_ROUTE_POLICY = {
   free_t2i: {
-    primary: { provider: "siray", model: SIRAY_Z_IMAGE_T2I_MODEL },
-    fallback: { provider: "runware", model: RUNWARE_Z_IMAGE_MODEL },
+    primary: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
+    fallback: { provider: "evolink", model: EVOLINK_Z_IMAGE_MODEL },
     finalFallback: {
       provider: "replicate",
       model: REPLICATE_FLUX_KLEIN_MODEL,
@@ -54,16 +56,19 @@ export const IMAGE_ROUTE_POLICY = {
     },
   },
   paid_t2i: {
-    primary: { provider: "siray", model: SIRAY_Z_IMAGE_T2I_MODEL },
-    fallback: { provider: "runware", model: RUNWARE_Z_IMAGE_MODEL },
-    finalFallback: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
+    primary: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
+    fallback: { provider: "evolink", model: EVOLINK_Z_IMAGE_MODEL },
+    finalFallback: {
+      provider: "replicate",
+      model: REPLICATE_FLUX_KLEIN_MODEL,
+    },
   },
   free_edit: {
-    primary: { provider: "runware", model: RUNWARE_Z_IMAGE_MODEL },
-    fallback: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
+    primary: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
+    fallback: { provider: "kie", model: KIE_NANO_BANANA_EDIT_MODEL },
   },
   paid_edit: {
-    primary: { provider: "runware", model: RUNWARE_Z_IMAGE_MODEL },
+    primary: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
     fallback: { provider: "kie", model: KIE_NANO_BANANA_EDIT_MODEL },
   },
 } satisfies Record<

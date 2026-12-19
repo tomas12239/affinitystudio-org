@@ -9,6 +9,11 @@ import {
   consumeAuthRetryPendingDetails,
   trackAuthRetryEvent,
 } from "@/lib/auth-retry-analytics";
+import {
+  identifyClarityUser,
+  initializeClarity,
+  setClarityConsent,
+} from "@/lib/clarity-analytics";
 
 interface ConditionalAnalyticsProps {
   canUseAnalytics: boolean;
@@ -16,6 +21,7 @@ interface ConditionalAnalyticsProps {
 }
 
 const DEFAULT_GA4_MEASUREMENT_ID = "G-TMQ61JC27P";
+const DEFAULT_CLARITY_PROJECT_ID = "zvd0qbv7jb";
 
 export default function ConditionalAnalytics({
   canUseAnalytics,
@@ -23,8 +29,11 @@ export default function ConditionalAnalytics({
 }: ConditionalAnalyticsProps) {
   const googleAnalyticsId =
     process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS_ID || DEFAULT_GA4_MEASUREMENT_ID;
+  const clarityProjectId = (
+    process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID || DEFAULT_CLARITY_PROJECT_ID
+  ).trim();
   const pathname = usePathname();
-  const { status } = useSession();
+  const { data: session, status } = useSession();
   const lastTrackedPathRef = useRef<string | null>(null);
 
   useEffect(() => {
@@ -40,6 +49,11 @@ export default function ConditionalAnalytics({
   useEffect(() => {
     if (typeof window === "undefined") return;
 
+    setClarityConsent({
+      analytics: canUseAnalytics,
+      marketing: canUseMarketing,
+    });
+
     if ((window as any).gtag) {
       (window as any).gtag("consent", "update", {
         analytics_storage: canUseAnalytics ? "granted" : "denied",
@@ -49,6 +63,21 @@ export default function ConditionalAnalytics({
       });
     }
   }, [canUseAnalytics, canUseMarketing]);
+
+  useEffect(() => {
+    if (!canUseAnalytics || !clarityProjectId) return;
+    return initializeClarity(clarityProjectId);
+  }, [canUseAnalytics, clarityProjectId]);
+
+  useEffect(() => {
+    const userUuid = (session?.user as { uuid?: string } | undefined)?.uuid;
+    if (!canUseAnalytics || !clarityProjectId || !userUuid || !pathname) return;
+    identifyClarityUser({
+      userUuid,
+      pageId: pathname,
+      tags: { site: "affinitystudio.org" },
+    });
+  }, [canUseAnalytics, clarityProjectId, pathname, session]);
 
   // Emit SPA route transitions to GA4 without duplicating the initial page_view
   useEffect(() => {

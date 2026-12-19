@@ -79,7 +79,7 @@ export async function POST(req: NextRequest) {
       !optionalInteger(body.output_width, 1, 32000) || !optionalInteger(body.output_height, 1, 32000) ||
       !optionalInteger(body.source_bytes, 1, 100000000) || !optionalInteger(body.output_bytes, 1, 100000000) ||
       !integer(body.duration_ms, 0, 600000) || !optionalInteger(body.attempt, 1, 3) ||
-      !optionalInteger(body.scale, 2, 4) || (body.scale !== undefined && body.scale !== 2 && body.scale !== 4) ||
+      !optionalInteger(body.scale, 2, 16) || (body.scale !== undefined && ![2, 4, 8, 16].includes(Number(body.scale))) ||
       !optionalText(body.model_tier, 32) || !optionalText(body.error_code, 64) ||
       (body.runtime_warm !== undefined && typeof body.runtime_warm !== "boolean") ||
       !optionalText(body.error_phase, 32) || !optionalText(body.error_message, 1000) ||

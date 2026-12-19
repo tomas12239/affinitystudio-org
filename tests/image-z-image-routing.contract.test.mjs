@@ -5,14 +5,14 @@ import test from "node:test";
 const readSource = (path) =>
   readFile(new URL(`../${path}`, import.meta.url), "utf8");
 
-test("text routes use Siray then Runware while edit routes stay on Runware", async () => {
+test("image routes use funded GRSAI primary with EvoLink/Replicate/KIE fallbacks", async () => {
   const source = await readSource("lib/image-generation-routing.ts");
   const compact = source.replace(/\s+/g, " ");
 
-  assert.match(compact, /free_t2i: \{ primary: \{ provider: "siray", model: SIRAY_Z_IMAGE_T2I_MODEL \}, fallback: \{ provider: "runware", model: RUNWARE_Z_IMAGE_MODEL \}, finalFallback: \{ provider: "replicate", model: REPLICATE_FLUX_KLEIN_MODEL,? \}, ultimateFallback: \{ provider: "replicate", model: REPLICATE_SDXL_LIGHTNING_MODEL/);
-  assert.match(compact, /paid_t2i: \{ primary: \{ provider: "siray", model: SIRAY_Z_IMAGE_T2I_MODEL \}, fallback: \{ provider: "runware", model: RUNWARE_Z_IMAGE_MODEL \}, finalFallback: \{ provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL \}/);
-  assert.match(compact, /free_edit: \{ primary: \{ provider: "runware", model: RUNWARE_Z_IMAGE_MODEL \}, fallback: \{ provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL \}/);
-  assert.match(compact, /paid_edit: \{ primary: \{ provider: "runware", model: RUNWARE_Z_IMAGE_MODEL \}, fallback: \{ provider: "kie", model: KIE_NANO_BANANA_EDIT_MODEL \}/);
+  assert.match(compact, /free_t2i: \{ primary: \{ provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL \}, fallback: \{ provider: "evolink", model: EVOLINK_Z_IMAGE_MODEL \}, finalFallback: \{ provider: "replicate", model: REPLICATE_FLUX_KLEIN_MODEL,? \}, ultimateFallback: \{ provider: "replicate", model: REPLICATE_SDXL_LIGHTNING_MODEL/);
+  assert.match(compact, /paid_t2i: \{ primary: \{ provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL \}, fallback: \{ provider: "evolink", model: EVOLINK_Z_IMAGE_MODEL \}, finalFallback: \{ provider: "replicate", model: REPLICATE_FLUX_KLEIN_MODEL,? \}/);
+  assert.match(compact, /free_edit: \{ primary: \{ provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL \}, fallback: \{ provider: "kie", model: KIE_NANO_BANANA_EDIT_MODEL \}/);
+  assert.match(compact, /paid_edit: \{ primary: \{ provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL \}, fallback: \{ provider: "kie", model: KIE_NANO_BANANA_EDIT_MODEL \}/);
 });
 
 test("Siray, Runware and fal have isolated provider contracts", async () => {

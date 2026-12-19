@@ -1,6 +1,6 @@
 import type { Order } from "@/types/order";
 
-export type CheckoutAttemptProvider = "stripe" | "paypal" | "dodo" | "anyway";
+export type CheckoutAttemptProvider = "stripe" | "paypal" | "dodo" | "anyway" | "whop";
 
 export function createCheckoutAttemptId(provider: CheckoutAttemptProvider) {
   if (typeof crypto !== "undefined" && "randomUUID" in crypto) {

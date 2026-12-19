@@ -45,16 +45,16 @@
     "STORAGE_BUCKET": "phototea",
     "STORAGE_DOMAIN": "https://pub-493b48089f3141ea8218e87f9282f46d.r2.dev",
     "KIE_WEBHOOK_URL": "https://www.affinitystudio.org/api/kie-webhook",
-    "ANYWAY_CHECKOUT_ENABLED": "true",
-    "NEXT_PUBLIC_ANYWAY_CHECKOUT_ENABLED": "true",
-    "ANYWAY_ORG_ID": "ORG26ZTHH6U5EANHW",
-    "ANYWAY_PRODUCT_MAP": "{\"starter_monthly\":{\"productId\":\"PRD264W0KS7WA1CPB\",\"pricingId\":\"PRC26AY2Z0UIFC07W\"},\"pro_monthly\":{\"productId\":\"PRD26N3JGLOYUH38E\",\"pricingId\":\"PRC26S410D48Y99IO\"},\"business_monthly\":{\"productId\":\"PRD26T9JDDB8JGQNU\",\"pricingId\":\"PRC26RENC21C53JIE\"},\"starter_yearly\":{\"productId\":\"PRD26MIHJLYZ4QNAB\",\"pricingId\":\"PRC26QKSQURBSY07O\"},\"pro_yearly\":{\"productId\":\"PRD26DXR7QKCOQ6OX\",\"pricingId\":\"PRC262DALHU7FR7ND\"},\"business_yearly\":{\"productId\":\"PRD2624Y88TEL3NOP\",\"pricingId\":\"PRC261MR9GFSP9KAW\"},\"starter_pack\":{\"productId\":\"PRD26JL03V45D3EKZ\",\"pricingId\":\"PRC26DHHZUAER7RJN\"},\"growth_pack\":{\"productId\":\"PRD26I5Z63O8N3T3W\",\"pricingId\":\"PRC26DCWZXFGS1VZT\"},\"professional_pack\":{\"productId\":\"PRD26OJM4KI7TQDTO\",\"pricingId\":\"PRC26AQX3R4PCN694\"},\"business_pack\":{\"productId\":\"PRD26P0GX82JIGTUA\",\"pricingId\":\"PRC26HEM165NKXMHT\"}}",
-    "ANYWAY_MERCHANT_API_BASE": "https://merchant-api-prod.anyway.sh",
-    "ANYWAY_MERCHANT_API_BASE_URL": "https://merchant-api-prod.anyway.sh",
-    "ANYWAY_WEBHOOK_SIGNING_KEY_URL": "https://api.anyway.sh/v1/webhooks/signing-key",
+    "KIE_VIDEO_WEBHOOK_URL": "https://www.affinitystudio.org/api/kie-video-webhook",
+    "ANYWAY_CHECKOUT_ENABLED": "false",
+    "NEXT_PUBLIC_ANYWAY_CHECKOUT_ENABLED": "false",
+    "NEXT_PUBLIC_WHOP_ENABLED": "true",
+    "WHOP_COMPANY_ID": "biz_la4R0JFdu0pSxo",
+    "WHOP_API_VERSION_DATE": "2026-12-09-1",
     "NEXT_PUBLIC_PAY_SUCCESS_URL": "https://www.affinitystudio.org",
     "NEXT_PUBLIC_PAY_FAIL_URL": "https://www.affinitystudio.org/pricing/",
     "NEXT_PUBLIC_PAY_CANCEL_URL": "https://www.affinitystudio.org/pricing/",
-    "NEXT_PUBLIC_GOOGLE_ANALYTICS_ID": "G-TMQ61JC27P"
+    "NEXT_PUBLIC_GOOGLE_ANALYTICS_ID": "G-TMQ61JC27P",
+    "NEXT_PUBLIC_CLARITY_PROJECT_ID": "zvd0qbv7jb"
   }
 }

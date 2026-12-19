@@ -1,4 +1,4 @@
-export type SubscriptionProvider = "stripe" | "paypal" | "dodo" | "anyway" | "waffo";
+export type SubscriptionProvider = "stripe" | "paypal" | "dodo" | "anyway" | "waffo" | "whop";
 export type RetentionOfferType =
   | "next_renewal_discount"
   | "bonus_credits";

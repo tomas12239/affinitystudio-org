@@ -9,6 +9,7 @@ import { getBrowserUpscaleConcurrency, getBrowserUpscaleInputPixelLimit, getBrow
 import { removeBackgroundLocally, removeWatermarkLocally } from "@/lib/browser-tool-workers";
 import { recordBrowserToolEvent } from "@/lib/browser-tool-telemetry";
 import { trackAnalyticsEvent } from "@/lib/analytics";
+import { useAppContext } from "@/contexts/app";
 import CutoutEditor from "./cutout-editor";
 
 export type BrowserToolMode = "upscale" | "background" | "watermark";
@@ -129,6 +130,8 @@ async function withBackground(blob: Blob, fill: string) {
 
 export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
   const t = useTranslations("browser_tools");
+  const { user, setShowPricingModal } = useAppContext();
+  const isPaidUser = Boolean(user?.credits?.is_recharged);
   const maxItems = mode === "upscale" ? 5 : mode === "background" ? 4 : 10;
   const maxBytes = mode === "watermark" ? 10 * 1024 * 1024 : 20 * 1024 * 1024;
   const inputRef = useRef<HTMLInputElement>(null);
@@ -416,7 +419,7 @@ export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
         </div>
         <div className="min-w-0 bg-primary/[0.025] p-4 sm:p-6 lg:p-7">
           <div className="flex flex-col items-start gap-3 sm:flex-row sm:justify-between"><div><div className="flex items-center gap-2 text-lg font-extrabold text-foreground"><span className="grid h-9 w-9 place-items-center rounded-xl bg-primary/15 text-primary"><ImageUp className="h-5 w-5" /></span><span>{t("results_title")}</span></div><p className="mt-2 text-sm leading-6 text-muted-foreground"><span>{t("results_description")}</span></p></div>{completed.length > 1 && <Button type="button" variant="outline" size="sm" onClick={() => void downloadAll()} className="min-h-11 shrink-0 border-border text-foreground"><Download className="mr-1 h-4 w-4" /><span>{t("download_all")}</span></Button>}</div>
-          {items.length === 0 ? <div className="mt-5 grid min-h-[27rem] place-items-center rounded-2xl border border-dashed border-border bg-background/40 p-8 text-center"><div><Images className="mx-auto h-9 w-9 text-primary/50" /><p className="mt-4 text-sm text-muted-foreground"><span>{t("result_empty")}</span></p></div></div> : <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+          {items.length === 0 ? <button type="button" onClick={() => inputRef.current?.click()} className="mt-5 grid min-h-[27rem] w-full cursor-pointer place-items-center rounded-2xl border border-dashed border-border bg-background/40 p-8 text-center transition hover:border-primary/60 hover:bg-primary/[0.04]"><div><Images className="mx-auto h-9 w-9 text-primary/50" /><p className="mt-4 text-sm text-muted-foreground"><span>{t("result_empty")}</span></p></div></button> : <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
             {items.map((item) => <div key={item.id} className="overflow-hidden rounded-2xl border border-border bg-background/60">
               <div className="relative aspect-[4/3] overflow-hidden bg-black"><img src={item.outputUrl || item.previewUrl} alt={item.file.name} className={`h-full w-full object-contain ${item.outputUrl || item.status === "failed" ? "" : "opacity-30 blur-[1px]"}`} />{item.status !== "completed" && <div className="absolute inset-0 grid place-items-center bg-black/30 p-4 text-center backdrop-blur-[1px]">{item.status === "failed" ? <div><AlertCircle className="mx-auto h-6 w-6 text-red-300" /><p className="mt-2 text-xs text-red-100"><span>{item.error}</span></p></div> : item.status === "ready" ? <span className="rounded-full bg-black/60 px-3 py-1.5 text-xs text-white"><span>{t("status_ready")}</span></span> : <div><Loader2 className="mx-auto h-6 w-6 animate-spin text-primary" /><p className="mt-2 text-xs text-white"><span>{t(`status_${item.status}`)}</span></p></div>}</div>}</div>
               <div className="flex items-center justify-between gap-2 p-3"><div className="min-w-0"><p className="notranslate truncate text-xs font-bold text-foreground" translate="no">{item.file.name}</p><p className="mt-0.5 text-[11px] text-muted-foreground"><span>{item.status === "completed" ? mode === "upscale" ? `${item.outputScale || scale}× · ${item.outputWidth} × ${item.outputHeight}` : t("status_completed") : t(`status_${item.status}`)}</span></p>{item.requestId && <p className="notranslate mt-0.5 break-all text-[10px] text-muted-foreground" translate="no">ID: {item.requestId}</p>}</div><div className="flex shrink-0 gap-1">{mode === "background" && item.status === "completed" && <button type="button" onClick={() => setCutoutId(item.id)} aria-label={t("refine_cutout")} className="grid h-11 w-11 place-items-center rounded-xl bg-card text-foreground hover:bg-primary/10"><Brush className="h-4 w-4" /></button>}{item.status === "completed" && <button type="button" onClick={() => void download(item)} aria-label={t("download")} className="grid h-11 w-11 place-items-center rounded-xl bg-primary text-primary-foreground hover:bg-primary/90"><Download className="h-4 w-4" /></button>}{item.status === "failed" && <button type="button" onClick={() => void processBatch([item])} aria-label={t("retry")} className="grid h-11 w-11 place-items-center rounded-xl bg-card text-foreground"><RotateCcw className="h-4 w-4" /></button>}</div></div>
@@ -424,6 +427,30 @@ export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
             </div>)}
           </div>}
           {items.length > 0 && <p className="mt-4 text-center text-xs text-muted-foreground"><span>{t("completed_summary", { completed: completed.length, total: items.length })}</span></p>}
+          {completed.length > 0 && !isPaidUser && (
+            <div className="mt-4 flex flex-col items-start justify-between gap-3 rounded-2xl border border-[#a7f175]/35 bg-[#a7f175]/10 p-4 sm:flex-row sm:items-center">
+              <div className="min-w-0">
+                <p className="text-xs font-bold text-[#a7f175]">
+                  <span>Upgrade to Cloud AI Studio</span>
+                </p>
+                <p className="mt-0.5 text-xs text-muted-foreground">
+                  <span>Unlock prompt-guided AI retouching, studio lighting &amp; priority 4K exports from </span>
+                  <span translate="no" className="font-bold text-foreground">$4.99</span>
+                </p>
+              </div>
+              <Button
+                type="button"
+                size="sm"
+                onClick={() => {
+                  trackAnalyticsEvent("BrowserToolUpgradeClicked", { tool: mode, completed: completed.length });
+                  setShowPricingModal(true);
+                }}
+                className="min-h-10 shrink-0 rounded-xl bg-[#a7f175] px-4 text-xs font-black text-[#0c100b] hover:bg-[#95e262]"
+              >
+                <span>Unlock Pro Studio</span>
+              </Button>
+            </div>
+          )}
         </div>
       </div>
       {editing && <div className="fixed inset-0 z-[70] flex items-center justify-center bg-black/80 p-3 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label={t("mark_watermark")}>

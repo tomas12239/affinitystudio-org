@@ -9,6 +9,7 @@ import {
 
 import { productData } from "@/components/blocks/pricing-i18n";
 import { AnywayPricingCheckout } from "@/components/anyway/anyway-pricing-checkout";
+import { WhopPricingCheckout } from "@/components/whop/whop-pricing-checkout";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -73,7 +74,7 @@ const CATALOG = productData as unknown as Record<
   readonly PricingProduct[]
 >;
 const DEFAULT_PURCHASE_TYPE: PurchaseType = "subscription";
-const DEFAULT_SUBSCRIPTION_PERIOD: SubscriptionPeriod = "yearly";
+const DEFAULT_SUBSCRIPTION_PERIOD: SubscriptionPeriod = "monthly";
 
 function eligibleProducts(group: PricingGroup) {
   return (CATALOG[group] || []).filter(
@@ -514,6 +515,12 @@ export default function MobileStarterPricingModal() {
               productId={selectedProduct.product_id}
               amountMinor={selectedProduct.amount}
               currency={selectedProduct.currency}
+            />
+            <WhopPricingCheckout
+              productId={selectedProduct.product_id}
+              amountMinor={selectedProduct.amount}
+              currency={selectedProduct.currency}
+              featured
             />
               <div className="mt-1.5 flex items-center justify-center gap-1.5 text-center text-[10px] font-medium text-zinc-500">
                 <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-400" />

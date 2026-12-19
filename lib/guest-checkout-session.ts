@@ -3,6 +3,8 @@ import { findUserByUuid, insertUser } from "@/models/user";
 import { getSupabaseClient, getTableName } from "@/models/db";
 
 export const GUEST_CHECKOUT_COOKIE = "gc_uid";
+export const GUEST_CHECKOUT_FLAG_COOKIE = "gc_active";
+export const GUEST_TRIAL_TOKEN_COOKIE = "gc_tok";
 const GUEST_COOKIE_MAX_AGE_SECONDS = 30 * 24 * 60 * 60;
 const RECOVERY_TOKEN_TTL_SECONDS = 2 * 60 * 60;
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -84,13 +86,44 @@ export async function getVerifiedGuestCheckoutUuid(): Promise<string> {
   }
 }
 
+export async function getGuestTrialToken(): Promise<string> {
+  try {
+    const jar = await cookies();
+    const raw = jar.get(GUEST_TRIAL_TOKEN_COOKIE)?.value?.trim() || "";
+    return /^[a-f0-9]{64}$/i.test(raw) ? raw.toLowerCase() : "";
+  } catch {
+    return "";
+  }
+}
+
 export function buildGuestCookieHeader(cookieValue: string): string {
   const secure = process.env.NODE_ENV === "production" ? "; Secure" : "";
   return `${GUEST_CHECKOUT_COOKIE}=${encodeURIComponent(cookieValue)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${GUEST_COOKIE_MAX_AGE_SECONDS}${secure}`;
 }
 
+export function buildGuestFlagCookieHeader(): string {
+  const secure = process.env.NODE_ENV === "production" ? "; Secure" : "";
+  return `${GUEST_CHECKOUT_FLAG_COOKIE}=1; Path=/; SameSite=Lax; Max-Age=${GUEST_COOKIE_MAX_AGE_SECONDS}${secure}`;
+}
+
+export function buildGuestTokenCookieHeader(rawToken: string): string {
+  const secure = process.env.NODE_ENV === "production" ? "; Secure" : "";
+  return `${GUEST_TRIAL_TOKEN_COOKIE}=${encodeURIComponent(rawToken)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${GUEST_COOKIE_MAX_AGE_SECONDS}${secure}`;
+}
+
 export function isGuestEmail(email: string | undefined | null): boolean {
   return typeof email === "string" && /^g_[a-f0-9]+@guest\./i.test(email.trim());
+}
+
+export function isGuestUserRecord(
+  user: { signin_type?: string | null; signin_provider?: string | null; email?: string | null } | null | undefined,
+): boolean {
+  if (!user) return false;
+  return (
+    user.signin_type === "guest" ||
+    user.signin_provider === "guest" ||
+    isGuestEmail(user.email)
+  );
 }
 
 /**
@@ -163,16 +196,60 @@ export async function mergeGuestCheckoutAccountIntoUser(targetUserUuid: string):
   const guestUuid = await getVerifiedGuestCheckoutUuid();
   if (!guestUuid || guestUuid === targetUserUuid) return;
   const guestUser = await findUserByUuid(guestUuid);
-  if (!guestUser || (guestUser.signin_provider !== "guest" && !isGuestEmail(guestUser.email))) {
+  if (!guestUser || !isGuestUserRecord(guestUser)) {
     return;
   }
   const supabase = getSupabaseClient();
+  const [{ data: guestOrders }, { data: targetTrial }] = await Promise.all([
+    supabase
+      .from(getTableName("orders"))
+      .select("order_no")
+      .eq("user_uuid", guestUuid)
+      .limit(1),
+    supabase
+      .from(getTableName("credits"))
+      .select("trans_no")
+      .eq("user_uuid", targetUserUuid)
+      .eq("trans_type", "new_user")
+      .limit(1),
+  ]);
+
   await supabase
     .from(getTableName("orders"))
     .update({ user_uuid: targetUserUuid })
     .eq("user_uuid", guestUuid);
-  await supabase
-    .from(getTableName("credits"))
-    .update({ user_uuid: targetUserUuid })
-    .eq("user_uuid", guestUuid);
+
+  const hasGuestOrders = Boolean(guestOrders && guestOrders.length > 0);
+  const targetHasTrial = Boolean(targetTrial && targetTrial.length > 0);
+  if (hasGuestOrders || !targetHasTrial) {
+    await supabase
+      .from(getTableName("credits"))
+      .update({ user_uuid: targetUserUuid })
+      .eq("user_uuid", guestUuid);
+  } else {
+    // Avoid stacking unspent guest trial credits on top of a Google user's new_user trial,
+    // while still transferring any paid or non-trial credit entries if present.
+    await supabase
+      .from(getTableName("credits"))
+      .update({ user_uuid: targetUserUuid })
+      .eq("user_uuid", guestUuid)
+      .neq("trans_type", "new_user")
+      .gt("credits", 0);
+  }
+
+  // Carry over guest creations so edited photos and videos remain accessible after Google sign-in.
+  await Promise.all([
+    supabase
+      .from(getTableName("image_generations"))
+      .update({ user_uuid: targetUserUuid })
+      .eq("user_uuid", guestUuid),
+    supabase
+      .from(getTableName("image_generation_batches"))
+      .update({ user_uuid: targetUserUuid })
+      .eq("user_uuid", guestUuid),
+    supabase
+      .from(getTableName("video_tasks"))
+      .update({ user_uuid: targetUserUuid })
+      .eq("user_uuid", guestUuid),
+  ]);
 }

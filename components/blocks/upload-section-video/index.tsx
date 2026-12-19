@@ -195,7 +195,7 @@ export default function UploadSectionVideo({
   const router = useRouter();
   const pathname = usePathname();
   const { data: session } = useSession();
-  const { user, setUser, setShowSignModal, setShowPricingModal } = useAppContext();
+  const { user, setUser, setShowSignModal, setShowPricingModal, ensureGuestSession } = useAppContext();
   const submitWithRecovery = (url: string, init: RequestInit) => pendingGenerationFetch(url, init, user?.uuid);
   const searchParams = useSearchParams();
   const requestedModelId = honorRouteParams
@@ -961,12 +961,17 @@ export default function UploadSectionVideo({
       return toast.info(<span>{progress || videoT("loading_description")}</span>);
     }
     submissionLockRef.current = true;
-    if (!session?.user) {
-      saveCurrentDraft();
-      setShowSignModal(true);
-      toast.error(<span>{errorText("authentication_required")}</span>);
-      submissionLockRef.current = false;
-      return;
+    if (!session?.user && !user?.uuid) {
+      const guestUser = ensureGuestSession
+        ? await ensureGuestSession({ claimFree: true })
+        : null;
+      if (!guestUser?.uuid) {
+        saveCurrentDraft();
+        setShowSignModal(true);
+        toast.error(<span>{errorText("authentication_required")}</span>);
+        submissionLockRef.current = false;
+        return;
+      }
     }
     const promptValidation = validateKieVideoPrompt(prompt, model.modelType);
     if (!promptValidation.valid) {

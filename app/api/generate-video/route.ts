@@ -80,9 +80,23 @@ async function getRule(model: string, generationType: string, resolution: string
   return getVideoCreditRule({ model, generationType, resolution, duration, billingContext });
 }
 function videoWebhookUrl() {
+  const configuredBase = (
+    process.env.NEXT_PUBLIC_APP_URL ||
+    process.env.APP_URL ||
+    "https://www.affinitystudio.org"
+  )
+    .trim()
+    .replace(/\/$/, "");
+  const safeBase = /(?:localhost|127\.0\.0\.1|0\.0\.0\.0|ngrok(?:-free)?\.(?:app|io))/i.test(
+    configuredBase,
+  )
+    ? "https://www.affinitystudio.org"
+    : configuredBase || "https://www.affinitystudio.org";
   const raw =
-    process.env.KIE_VIDEO_WEBHOOK_URL ||
-    `${(process.env.NEXT_PUBLIC_APP_URL || process.env.APP_URL || "").replace(/\/$/, "")}/api/kie-video-webhook`;
+    process.env.KIE_VIDEO_WEBHOOK_URL &&
+    !/(?:localhost|127\.0\.0\.1|0\.0\.0\.0|ngrok)/i.test(process.env.KIE_VIDEO_WEBHOOK_URL)
+      ? process.env.KIE_VIDEO_WEBHOOK_URL
+      : `${safeBase}/api/kie-video-webhook`;
   return buildSignedKieVeoWebhookUrl(raw);
 }
 

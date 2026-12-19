@@ -7,7 +7,7 @@ import { getUserUuid } from "@/services/user";
 const MAX_BODY_LENGTH = 20_000;
 const MAX_METADATA_LENGTH = 2_000;
 
-const PROVIDERS = new Set(["stripe", "paypal"]);
+const PROVIDERS = new Set(["stripe", "paypal", "whop"]);
 const ENTRY_POINTS = new Set([
   "stripe_card",
   "paypal_wallet",
@@ -15,6 +15,7 @@ const ENTRY_POINTS = new Set([
   "paypal_credit",
   "paypal_sdk",
   "paypal_entry",
+  "whop_button",
 ]);
 const STAGES = new Set([
   "stripe_checkout_api_failed",
@@ -30,6 +31,7 @@ const STAGES = new Set([
   "paypal_card_fields_failed",
   "paypal_capture_client_failed",
   "paypal_client_unexpected_error",
+  "whop_checkout_failed",
 ]);
 const METADATA_KEYS = new Set([
   "online",

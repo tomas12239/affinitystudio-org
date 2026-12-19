@@ -2,7 +2,7 @@
 
 import { collectDeviceInfo } from "@/lib/device-info";
 
-export type PaymentProvider = "stripe" | "paypal";
+export type PaymentProvider = "stripe" | "paypal" | "whop";
 
 export type PaymentEntryPoint =
   | "stripe_card"
@@ -10,7 +10,8 @@ export type PaymentEntryPoint =
   | "paypal_card"
   | "paypal_credit"
   | "paypal_sdk"
-  | "paypal_entry";
+  | "paypal_entry"
+  | "whop_button";
 
 export type PaymentErrorStage =
   | "stripe_checkout_api_failed"
@@ -25,7 +26,8 @@ export type PaymentErrorStage =
   | "paypal_sdk_action_failed"
   | "paypal_card_fields_failed"
   | "paypal_capture_client_failed"
-  | "paypal_client_unexpected_error";
+  | "paypal_client_unexpected_error"
+  | "whop_checkout_failed";
 
 export interface PaymentErrorPayload {
   checkoutAttemptId?: string;

@@ -41,7 +41,7 @@ export function isLongGenerationWaitCountry(countryCode?: string | null) {
 }
 
 export function getInsufficientCreditsDelayMs(_countryCode?: string | null) {
-  return 50_000;
+  return 0;
 }
 
 export function getRegionalDelayMs(countryCode?: string | null) {
@@ -57,12 +57,12 @@ export async function applyRegionalDelay(headers: Headers) {
 }
 
 export function getGenerationWaitMs(
-  _countryCode: string | null | undefined,
+  countryCode: string | null | undefined,
   isPaidUser: boolean,
-  _hasEnoughCredits: boolean,
+  hasEnoughCredits: boolean,
 ) {
-  if (isPaidUser) return 0;
-  return 50_000;
+  if (isPaidUser || !hasEnoughCredits) return 0;
+  return isLongGenerationWaitCountry(countryCode) ? 50_000 : 0;
 }
 
 export async function applyGenerationWait(

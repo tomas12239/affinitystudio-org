@@ -7,6 +7,7 @@ export const CHECKOUT_EXIT_PROVIDERS = [
   "dodo",
   "clink",
   "paypal",
+  "whop",
 ] as const;
 
 export const CHECKOUT_EXIT_EVENT = "checkout-exit-offer";

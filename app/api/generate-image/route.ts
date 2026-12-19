@@ -154,7 +154,6 @@ async function generateWithoutModeration(req: NextRequest) {
     }
 
     const credits = await getUserCredits(userUuid);
-    await applyGenerationWait(req.headers, credits, CreditsAmount.GenerateCost);
     if (credits.left_credits < CreditsAmount.GenerateCost) {
       console.info("[ImageRouter]", {
         event: "submission_blocked",
@@ -168,6 +167,7 @@ async function generateWithoutModeration(req: NextRequest) {
         { status: 402 },
       );
     }
+    await applyGenerationWait(req.headers, credits, CreditsAmount.GenerateCost);
 
     const isBatchChild = typeof body.batch_id === "string" && body.batch_id.length > 0;
     if (isBatchChild) {

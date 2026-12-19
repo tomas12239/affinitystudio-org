@@ -363,7 +363,15 @@ export default function SubscriptionManager({
                 <p className="text-xs leading-5 text-muted-foreground">
                   {interpolate(copy.billing_note, {
                     provider:
-                      subscription.provider === "stripe" ? "Stripe" : "PayPal",
+                      subscription.provider === "stripe"
+                        ? "Stripe"
+                        : subscription.provider === "whop"
+                          ? "Whop"
+                          : subscription.provider === "waffo"
+                            ? "Waffo"
+                            : subscription.provider === "anyway"
+                              ? "Anyway"
+                              : "PayPal",
                   })}
                 </p>
                 {subscription.canCancel && (

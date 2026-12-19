@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import {
   buildGuestCookieHeader,
+  buildGuestFlagCookieHeader,
   signGuestToken,
   verifyGuestToken,
 } from "@/lib/guest-checkout-session";
@@ -21,6 +22,7 @@ export async function GET(req: Request) {
   if (userUuid) {
     const cookieVal = await signGuestToken(userUuid);
     res.headers.append("Set-Cookie", buildGuestCookieHeader(cookieVal));
+    res.headers.append("Set-Cookie", buildGuestFlagCookieHeader());
   }
   return res;
 }

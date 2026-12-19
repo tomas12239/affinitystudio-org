@@ -5,6 +5,7 @@ import {
   createContext,
   useContext,
   useEffect,
+  useRef,
   useState,
 } from "react";
 import { cacheGet, cacheRemove } from "@/lib/cache";
@@ -17,6 +18,10 @@ import useOneTapLogin from "@/hooks/useOneTapLogin";
 import { useSession } from "next-auth/react";
 import { captureFirstTouchAttribution } from "@/lib/first-touch-attribution";
 import { collectDeviceInfo } from "@/lib/device-info";
+import {
+  collectDeviceSignalString,
+  getOrCreateBrowserKey,
+} from "@/lib/affinitystudio-guest-client";
 import {
   createCheckoutAnalyticsContext,
   inferPricingSource,
@@ -73,7 +78,10 @@ export const AppContextProvider = ({ children }: { children: ReactNode }) => {
     trackPendingPurchaseFromReturn();
   }, []);
 
-  const fetchUserInfo = async function () {
+  const guestSessionInFlightRef = useRef<Promise<User | null> | null>(null);
+  const registeredNoteSentRef = useRef<string | null>(null);
+
+  const fetchUserInfo = async function (): Promise<User | null> {
     try {
       const resp = await fetch("/api/get-user-info", {
         method: "POST",
@@ -91,9 +99,49 @@ export const AppContextProvider = ({ children }: { children: ReactNode }) => {
       setUser(data);
       trackSignUpCompletedOnce(data);
       updateInvite(data);
+      return data as User;
     } catch (e) {
       console.log("fetch user info failed");
+      return null;
     }
+  };
+
+  const ensureGuestSession = async function (
+    options?: { claimFree?: boolean },
+  ): Promise<User | null> {
+    if (guestSessionInFlightRef.current) {
+      return guestSessionInFlightRef.current;
+    }
+    const task = (async (): Promise<User | null> => {
+      try {
+        const resp = await fetch("/api/guest/session", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            deviceSignal: collectDeviceSignalString(),
+            browserKey: getOrCreateBrowserKey(),
+            claimFree: options?.claimFree ?? true,
+          }),
+        });
+        if (!resp.ok) return null;
+        const json = (await resp.json()) as { user?: User | null };
+        if (json?.user?.uuid) {
+          setUser(json.user);
+          return json.user;
+        }
+        return null;
+      } catch {
+        return null;
+      } finally {
+        guestSessionInFlightRef.current = null;
+      }
+    })();
+    guestSessionInFlightRef.current = task;
+    return task;
+  };
+
+  const refreshUserCredits = async function (): Promise<User | null> {
+    return fetchUserInfo();
   };
 
   const reportUtmSourceIfNeed = async function () {
@@ -165,8 +213,33 @@ export const AppContextProvider = ({ children }: { children: ReactNode }) => {
 
   useEffect(() => {
     if (session && session.user) {
-      fetchUserInfo();
+      void fetchUserInfo();
       reportUtmSourceIfNeed();
+      const sessionUuid =
+        (session.user as { uuid?: string }).uuid ||
+        session.user.email ||
+        "signed-in";
+      if (registeredNoteSentRef.current !== sessionUuid) {
+        registeredNoteSentRef.current = sessionUuid;
+        void fetch("/api/guest/session", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            deviceSignal: collectDeviceSignalString(),
+            browserKey: getOrCreateBrowserKey(),
+            claimFree: false,
+          }),
+        }).catch(() => {});
+      }
+      return;
+    }
+
+    if (typeof window !== "undefined") {
+      const hasGuestFlag = /(?:^|;\s*)gc_active=1(?:;|$)/.test(document.cookie);
+      const returnedFromPayment = /\/pay-success\//i.test(window.location.pathname);
+      if (hasGuestFlag || returnedFromPayment) {
+        void fetchUserInfo();
+      }
     }
   }, [session]);
 
@@ -183,6 +256,8 @@ export const AppContextProvider = ({ children }: { children: ReactNode }) => {
         setPricingModalContext,
         user,
         setUser,
+        ensureGuestSession,
+        refreshUserCredits,
         showFeedback,
         setShowFeedback,
       }}

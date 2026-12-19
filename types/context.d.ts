@@ -13,6 +13,8 @@ export interface ContextValue {
   setPricingModalContext: (context: CheckoutAnalyticsContext | null) => void;
   user: User | null;
   setUser: (user: User | null) => void;
+  ensureGuestSession?: (options?: { claimFree?: boolean }) => Promise<User | null>;
+  refreshUserCredits?: () => Promise<User | null>;
   showFeedback: boolean;
   setShowFeedback: (show: boolean) => void;
   [propName: string]: any;

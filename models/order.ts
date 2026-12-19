@@ -368,6 +368,66 @@ export async function updateOrderWaffoSession(
   return data as Order;
 }
 
+export async function updateOrderWhopSession(
+  orderNo: string,
+  sessionId: string,
+  orderDetail: string,
+) {
+  const { data, error } = await getSupabaseClient()
+    .from(getTableName("orders"))
+    .update(await attachOrderLanguage({
+      payment_provider: "whop",
+      provider_transaction_id: sessionId,
+      order_detail: orderDetail,
+    }))
+    .eq("order_no", orderNo)
+    .select("*")
+    .single();
+  if (error) throw error;
+  return data as Order;
+}
+
+export async function updateOrderWhopPayment(
+  orderNo: string,
+  update: {
+    providerTransactionId?: string;
+    providerEventId: string;
+    whopMembershipId?: string;
+    status?: string;
+    paidAt?: string;
+    paidEmail?: string;
+    paidDetail: string;
+    subscriptionStatus?: Order["subscription_status"];
+    subTimes?: number;
+  },
+) {
+  const values: Partial<Order> = {
+    payment_provider: "whop",
+    provider_event_id: update.providerEventId,
+    paid_detail: update.paidDetail,
+  };
+  if (update.providerTransactionId) {
+    values.provider_transaction_id = update.providerTransactionId;
+  }
+  if (update.whopMembershipId) values.sub_id = update.whopMembershipId;
+  if (update.status) values.status = update.status;
+  if (update.paidAt) values.paid_at = update.paidAt;
+  if (update.paidEmail !== undefined) values.paid_email = update.paidEmail;
+  if (update.subscriptionStatus) {
+    values.subscription_status = update.subscriptionStatus;
+  }
+  if (update.subTimes !== undefined) values.sub_times = update.subTimes;
+
+  const { data, error } = await getSupabaseClient()
+    .from(getTableName("orders"))
+    .update(await attachOrderLanguage(values))
+    .eq("order_no", orderNo)
+    .select("*")
+    .single();
+  if (error) throw error;
+  return data as Order;
+}
+
 export async function updateOrderFromAnyway(orderNo: string, update: Partial<Order>) {
   const { data, error } = await getSupabaseClient().from(getTableName("orders")).update(await attachOrderLanguage(update)).eq("order_no", orderNo).select("*").single();
   if (error) throw error;
