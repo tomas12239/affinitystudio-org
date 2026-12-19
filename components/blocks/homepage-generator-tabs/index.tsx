@@ -222,7 +222,7 @@ export default function HomepageGeneratorTabs({
         >
           <TabsList
             data-home-generator-tabs
-            className="mx-auto flex h-auto w-full max-w-5xl gap-1.5 overflow-x-auto rounded-2xl border border-white/10 bg-[#121110] p-1.5 shadow-[0_20px_60px_rgba(0,0,0,0.6)] sm:grid sm:grid-cols-3 lg:grid-cols-6"
+            className="mx-auto flex h-auto w-full max-w-5xl justify-start gap-1.5 overflow-x-auto rounded-2xl border border-white/10 bg-[#121110] p-1.5 shadow-[0_20px_60px_rgba(0,0,0,0.6)] sm:grid sm:grid-cols-3 sm:justify-center lg:grid-cols-6"
           >
             <TabsTrigger
               value="image"
