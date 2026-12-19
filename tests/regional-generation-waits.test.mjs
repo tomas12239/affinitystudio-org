@@ -45,7 +45,10 @@ test('paid order lookup, not credit balance, controls is_recharged', async () =>
   const credit = load('services/credit.ts', {}, {
     '@/models/credit': { getUserValidCredits: async () => [{credits:1000}] },
     '@/models/order': { getFirstPaidOrderByUserUuid: async () => paidOrder },
-    '@/models/db': {},
+    '@/models/db': {
+      getTableName: (n) => `affinitystudio_${n}`,
+      getSupabaseClient: () => ({ rpc: async () => ({ data: 1000, error: null }) }),
+    },
     '@/models/user': {}, '@/lib/time': {}, '@/lib/hash': {},
     '@/lib/new-user-trial': { NEW_USER_TRIAL_CREDITS: 150, IMAGE_GENERATION_CREDIT_COST: 10 },
   });
