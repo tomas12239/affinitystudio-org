@@ -730,7 +730,7 @@ export default function CreateWorkspace({
     media:
       requestedMedia === "image" || requestedMedia === "video"
         ? requestedMedia
-        : "video",
+        : "image",
     prompt: "",
     aspectRatio: requestedRatio,
     videoMode: "text_to_video",

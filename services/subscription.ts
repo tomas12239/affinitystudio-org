@@ -367,7 +367,7 @@ export async function getSubscriptionForUser({
       return buildLocalFallback(order, resolvedId);
     }
 
-    if (provider === "anyway") {
+    if (provider === "anyway" || provider === "whop" || provider === "waffo") {
       return buildLocalFallback(order, resolvedId);
     }
 

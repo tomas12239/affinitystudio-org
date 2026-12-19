@@ -31,6 +31,7 @@ import {
   AGNES_VIDEO_PROVIDER,
   AgnesVideoRequestError,
   createAgnesVideo,
+  hasAgnesVideoApiKey,
 } from "@/services/agnes-video";
 import {
   applyAgnesVideoStatus,
@@ -232,15 +233,20 @@ async function generateWithoutModeration(request: NextRequest) {
     }
     charged = true;
 
-    if (body.generateAudio === true || body.fixedLens === true) {
+    const agnesConfigured = hasAgnesVideoApiKey();
+    if (!agnesConfigured || body.generateAudio === true || body.fixedLens === true) {
       task = await startKieSeedanceStage({
         task,
         failedExternalTaskId: "",
-        reason: "agnes_capability_unsupported",
+        reason: !agnesConfigured
+          ? "agnes_unconfigured_direct_kie"
+          : "agnes_capability_unsupported",
       });
       task = await ensureSeedFastTaskExecutionPath({
         task,
-        reason: "agnes_capability_fallback_missing_external_task_id",
+        reason: !agnesConfigured
+          ? "agnes_unconfigured_fallback_missing_external_task_id"
+          : "agnes_capability_fallback_missing_external_task_id",
       });
       return NextResponse.json({ success: true, task_id: task.id, status: task.status });
     }

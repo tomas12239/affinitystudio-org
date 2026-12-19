@@ -976,17 +976,16 @@ export default function UploadSection({
             model: selectedImageModelId,
             output_count: outputCount,
           });
-          // Toast提示
-          toast.error(<span>{t("upload.paywall_title")}</span>);
-          
           // 根据环境变量决定使用弹窗还是跳转
           const usePricingModal = process.env.NEXT_PUBLIC_USE_PRICING_MODAL === 'true';
           
           if (usePricingModal) {
-            // 方案A：弹出定价弹窗（新方案 - 推荐）
+            // 方案A：直接弹出定价弹窗（弹窗顶栏已展示 paywall_title，不再叠盖红 Toast）
+            toast.dismiss();
             setShowPricingModal(true);
           } else {
             // 方案B：跳转到定价页面（原方案）
+            toast.error(<span>{t("upload.paywall_title")}</span>);
             setTimeout(() => {
               window.location.href = `/${locale}/pricing?from=insufficient_credits`;
             }, 500);

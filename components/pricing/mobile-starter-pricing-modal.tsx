@@ -249,6 +249,12 @@ export default function MobileStarterPricingModal() {
   }, []);
 
   useEffect(() => {
+    if (showPricingModal) {
+      toast.dismiss();
+    }
+  }, [showPricingModal]);
+
+  useEffect(() => {
     const handlePageShow = () => resetCheckoutState();
     const handleVisibility = () => {
       if (document.visibilityState === "visible") resetCheckoutState();

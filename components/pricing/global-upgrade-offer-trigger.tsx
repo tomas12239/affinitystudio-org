@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useAppContext } from "@/contexts/app";
+import { isAuthenticatedUser } from "@/lib/auth-user";
 
 const LoginUpgradeOfferModal = dynamic(
   () => import("@/components/pricing/login-upgrade-offer-modal"),
@@ -31,7 +32,7 @@ export default function GlobalUpgradeOfferTrigger() {
       setShowUpgradeOffer(false);
       return;
     }
-    if (!user || showSignModal || showPricingModal) return;
+    if (!isAuthenticatedUser(user) || showSignModal || showPricingModal) return;
 
     // Trial credits must not make an unpaid user look like a paid customer.
     const isPaidUser = Boolean(user.credits?.is_recharged);
@@ -56,7 +57,7 @@ export default function GlobalUpgradeOfferTrigger() {
     }
   }, [isPricingPage, showPricingModal, showSignModal, user]);
 
-  if (isPricingPage || !user || !showUpgradeOffer) return null;
+  if (isPricingPage || !isAuthenticatedUser(user) || !showUpgradeOffer) return null;
 
   return (
     <LoginUpgradeOfferModal

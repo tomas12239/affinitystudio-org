@@ -162,11 +162,12 @@ export function useBatchImageGeneration({
   const lastBatchRequestRef = useRef<(BatchRequestData & { batch_id: string }) | undefined>(undefined);
 
   const showInsufficientCreditsPaywall = () => {
-    toast.error(<span>{t("upload.paywall_title")}</span>);
     if (process.env.NEXT_PUBLIC_USE_PRICING_MODAL === "true") {
+      toast.dismiss();
       setShowPricingModal(true);
       return;
     }
+    toast.error(<span>{t("upload.paywall_title")}</span>);
     window.setTimeout(() => {
       window.location.href = `/${locale}/pricing?from=insufficient_credits`;
     }, 500);

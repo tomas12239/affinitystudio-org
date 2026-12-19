@@ -16,6 +16,7 @@ import {
   AGNES_VIDEO_PROVIDER,
   AgnesVideoRequestError,
   createAgnesVideo,
+  hasAgnesVideoApiKey,
 } from "@/services/agnes-video";
 import { applyAgnesVideoStatus } from "@/services/agnes-video-task";
 import {
@@ -122,16 +123,28 @@ function durationSeconds(task: VideoTask) {
   );
 }
 
+function isUnsafePublicWebhookBase(url: string): boolean {
+  return /(?:localhost|127\.0\.0\.1|0\.0\.0\.0|ngrok)/i.test(url);
+}
+
 function kieWebhookUrl() {
-  const raw =
-    process.env.KIE_VIDEO_WEBHOOK_URL ||
-    `${(
-      process.env.NEXT_PUBLIC_APP_URL ||
-      process.env.APP_URL ||
-      process.env.NEXT_PUBLIC_WEB_URL ||
-      ""
-    ).replace(/\/$/, "")}/api/kie-video-webhook`;
-  return buildSignedKieVeoWebhookUrl(raw);
+  const configured = process.env.KIE_VIDEO_WEBHOOK_URL?.trim();
+  if (configured && !isUnsafePublicWebhookBase(configured)) {
+    return buildSignedKieVeoWebhookUrl(configured);
+  }
+  const baseCandidates = [
+    process.env.NEXT_PUBLIC_APP_URL,
+    process.env.APP_URL,
+    process.env.NEXT_PUBLIC_WEB_URL,
+    process.env.NEXT_PUBLIC_BASE_URL,
+    "https://www.affinitystudio.org",
+  ];
+  const base =
+    baseCandidates
+      .map((item) => item?.trim().replace(/\/$/, ""))
+      .find((item) => item && /^https:\/\//i.test(item) && !isUnsafePublicWebhookBase(item)) ||
+    "https://www.affinitystudio.org";
+  return buildSignedKieVeoWebhookUrl(`${base}/api/kie-video-webhook`);
 }
 
 function providerFailure(error: unknown) {
@@ -231,7 +244,7 @@ export async function handleAgnesStageFailure(input: {
   retryAfterMs?: number;
 }) {
   let task = (await findVideoTaskById(input.task.id)) || input.task;
-  const canRetry = input.retryable !== false;
+  const canRetry = input.retryable !== false && hasAgnesVideoApiKey();
   while (
     canRetry &&
     task.actual_provider === AGNES_VIDEO_PROVIDER &&

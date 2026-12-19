@@ -867,7 +867,7 @@ export default function UploadSectionVideo({
         } else if (balanceTier === "image") {
           setCreditFallback("image");
         } else {
-          toast.error(<span>{errorText("insufficient_credits")}</span>);
+          toast.dismiss();
           setShowPricingModal(true);
         }
       },
@@ -925,7 +925,7 @@ export default function UploadSectionVideo({
         if (availableCredits >= 10) {
           setCreditFallback("image");
         } else {
-          toast.error(<span>{errorText("insufficient_credits")}</span>);
+          toast.dismiss();
           setShowPricingModal(true);
         }
       },
@@ -948,7 +948,7 @@ export default function UploadSectionVideo({
       onSwitchToTextToImage();
       return;
     }
-    router.push("/tools/free-image-generator");
+    router.push("/create/?media=image");
   };
 
   const upgradeFromFallback = () => {

@@ -47,6 +47,14 @@ export class AgnesVideoRequestError extends Error {
   }
 }
 
+export function hasAgnesVideoApiKey(): boolean {
+  return Boolean(
+    process.env.AGNES_TOKEN_PLAN_API_KEY?.trim() ||
+      process.env.AGNES_API_KEY?.trim() ||
+      process.env.AGNES_TOKEN_PLAN_BACKUP_API_KEY?.trim(),
+  );
+}
+
 function config(accountId: AgnesAccountId = "primary") {
   const apiKey = accountId === "secondary"
     ? process.env.AGNES_TOKEN_PLAN_BACKUP_API_KEY?.trim()

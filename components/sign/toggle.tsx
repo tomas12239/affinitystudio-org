@@ -4,16 +4,17 @@ import SignIn from "./sign_in";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import User from "./user";
 import { useAppContext } from "@/contexts/app";
+import { isAuthenticatedUser } from "@/lib/auth-user";
 import { useTranslations } from "next-intl";
 
 export default function SignToggle() {
-  const t = useTranslations();
   const th = useTranslations('header');
   const { user } = useAppContext();
+  const authenticated = isAuthenticatedUser(user);
 
   return (
-    <div className="flex items-center gap-x-2 px-2">
-      {user ? (
+    <div className="flex items-center gap-x-2 px-0 sm:px-2">
+      {authenticated ? (
         <User user={user} />
       ) : (
         <TooltipProvider>

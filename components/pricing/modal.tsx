@@ -20,6 +20,7 @@ import { useAppContext } from "@/contexts/app";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { useTranslations } from "next-intl";
 import { X } from "lucide-react";
+import { toast } from "sonner";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 
 const PricingI18n = dynamic(
@@ -38,6 +39,7 @@ export default function PricingModal() {
 
   React.useEffect(() => {
     if (!showPricingModal) return;
+    toast.dismiss();
     trackAnalyticsEvent("PricingModalViewed", {
       ...pricingModalContext,
       pricing_surface: "modal",
