@@ -211,7 +211,7 @@ export default function AffinityHeader() {
             </Link>
             <Link
               href={localizePath(locale, "/about/")}
-              className={`whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium transition lg:px-3 ${
+              className={`hidden whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium transition xl:inline-flex xl:px-3 ${
                 isActive("/about")
                   ? "bg-white/[0.08] text-white"
                   : "text-[#d6d1c8] hover:bg-white/[0.06] hover:text-white"
@@ -221,7 +221,7 @@ export default function AffinityHeader() {
             </Link>
             <Link
               href={localizePath(locale, "/contact/")}
-              className={`whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium transition lg:px-3 ${
+              className={`hidden whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium transition xl:inline-flex xl:px-3 ${
                 isActive("/contact")
                   ? "bg-white/[0.08] text-white"
                   : "text-[#d6d1c8] hover:bg-white/[0.06] hover:text-white"
