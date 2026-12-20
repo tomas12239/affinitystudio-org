@@ -41,6 +41,8 @@ export default async function AiPhotoEnhancerPage({
           initialMedia="image"
           imageOnly
           redirectToCreateOnStart={false}
+          workflowPreset="photo-enhancer"
+          defaultComposerMode="edit"
         />
       }
     />

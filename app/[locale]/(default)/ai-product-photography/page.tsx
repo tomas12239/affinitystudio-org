@@ -50,6 +50,8 @@ export default async function AiProductPhotographyPage({
           redirectToCreateOnStart={false}
           initialPrompt={copy.defaultPrompt}
           initialAspectRatio="1:1"
+          workflowPreset="product-studio"
+          defaultComposerMode="edit"
         />
       }
     />

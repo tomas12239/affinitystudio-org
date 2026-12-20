@@ -6,11 +6,11 @@ import PixelCanvasLab from "@/components/sites/affinity-studio/pixel-canvas-lab"
 import UploadSection, {
   type ImageModelDisplayId,
   type ImageWorkspaceCopy,
+  type StudioPendingHandoff,
 } from "@/components/blocks/upload-section";
 import { FreeImageEntry } from "@/components/sites/affinity-studio/free-image-entry";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { trackAnalyticsEvent } from "@/lib/analytics";
-import { applyExamplePrompt } from "@/lib/example-prompt";
 import {
   Check,
   Eraser,
@@ -21,7 +21,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 export type HomeGeneratorMode =
   | "image"
@@ -43,29 +43,6 @@ export type HomeGeneratorLabels = {
   watermark?: string;
   upscale?: string;
 };
-
-const QUICK_STUDIO_PROMPTS = [
-  {
-    label: "Studio rim light",
-    prompt:
-      "Balance shadows with crisp directional studio rim lighting while preserving natural skin texture, clothing details, and authentic camera grain",
-  },
-  {
-    label: "Travertine product plinth",
-    prompt:
-      "Place the product on a clean warm travertine stone surface against a calm neutral studio wall with realistic soft contact shadows",
-  },
-  {
-    label: "Erase cables & clutter",
-    prompt:
-      "Remove stray cables, signs, and background clutter seamlessly while preserving architectural perspective and daylight shadows",
-  },
-  {
-    label: "Neutral white balance",
-    prompt:
-      "Neutralize harsh yellow indoor cast, recover crisp shadow detail, and refine micro-contrast cleanly without artificial HDR halos",
-  },
-];
 
 export default function HomepageGeneratorTabs({
   locale,
@@ -101,15 +78,11 @@ export default function HomepageGeneratorTabs({
   const h1Accent = t("affinityHome.h1Accent", {
     defaultMessage: "AI Photo Editor",
   });
-  const quickPromptsLabel = t("affinityHome.quickPromptsLabel", {
-    defaultMessage: "Studio presets:",
-  });
-  const rawQuickPrompts = t.raw("affinityHome.quickPrompts");
-  const quickPrompts = Array.isArray(rawQuickPrompts)
-    ? (rawQuickPrompts as { label: string; prompt: string }[])
-    : QUICK_STUDIO_PROMPTS;
   const [mode, setMode] = useState<HomeGeneratorMode>(initialMode);
   const [freeVisited, setFreeVisited] = useState(false);
+  const [pixelLabImageSrc, setPixelLabImageSrc] = useState<string | null>(null);
+  const [pendingAiHandoff, setPendingAiHandoff] =
+    useState<StudioPendingHandoff | null>(null);
 
   useEffect(() => {
     if (mode === "free-image") setFreeVisited(true);
@@ -123,31 +96,26 @@ export default function HomepageGeneratorTabs({
     setMode(nextMode);
   };
 
-  const applyQuickPrompt = (prompt: string) => {
-    setMode("image");
-    window.setTimeout(() => {
-      applyExamplePrompt({ media: "image", prompt });
-    }, 60);
-  };
-
-  const applySamplePhotoEdit = (imageUrl: string, prompt: string) => {
-    setMode("image");
-    trackAnalyticsEvent("homepage_control_clicked", {
-      action: "sample_photo_edit",
-      source: "ai_photo_editor",
+  const handleHandoffToAi = (prompt: string, file?: File) => {
+    setPendingAiHandoff({
+      id: Date.now() + Math.random(),
+      prompt,
+      file,
+      replaceExisting: true,
     });
-    window.setTimeout(() => {
-      window.dispatchEvent(
-        new CustomEvent("affinity:load-sample-photo", {
-          detail: { imageUrl, prompt },
-        }),
-      );
-    }, 80);
+    setMode("image");
   };
 
-  const trySampleLabel = t("affinityHome.trySamplePhoto", {
-    defaultMessage: "Try with sample photo",
-  });
+  const handleAiHandoffConsumed = useCallback((handoffId: number) => {
+    setPendingAiHandoff((current) =>
+      current && current.id === handoffId ? null : current,
+    );
+  }, []);
+
+  const handleOpenInPixelLab = (imageUrl: string) => {
+    setPixelLabImageSrc(imageUrl);
+    setMode("canvas");
+  };
 
   const badges = [
     t("hero.badges.0", { defaultMessage: "No Software Install" }),
@@ -293,42 +261,13 @@ export default function HomepageGeneratorTabs({
           </TabsList>
         </Tabs>
 
-        {/* Quick Studio Prompts + One-click Sample Photo Try */}
-        {mode === "image" && (
-          <div className="mx-auto mt-2.5 flex max-w-5xl flex-wrap items-center justify-center gap-1.5 sm:gap-2">
-            <button
-              type="button"
-              onClick={() =>
-                applySamplePhotoEdit(
-                  "/images/affinity-studio/studio-portrait.webp",
-                  quickPrompts[0]?.prompt || QUICK_STUDIO_PROMPTS[0].prompt,
-                )
-              }
-              className="inline-flex items-center gap-1.5 rounded-full border border-[#a7f175]/45 bg-[#a7f175]/12 px-3 py-1 text-xs font-bold text-[#a7f175] transition hover:bg-[#a7f175]/22"
-            >
-              <Sparkles className="size-3 shrink-0" aria-hidden="true" />
-              <span>{trySampleLabel}</span>
-            </button>
-            <span className="hidden text-xs font-semibold text-[#8f8a82] sm:inline">
-              <span>{quickPromptsLabel}</span>
-            </span>
-            {quickPrompts.map((item) => (
-              <button
-                key={item.label}
-                type="button"
-                onClick={() => applyQuickPrompt(item.prompt)}
-                className="hidden rounded-full border border-white/12 bg-[#141312] px-3 py-1 text-xs font-medium text-[#d6d1c8] transition hover:border-[#a7f175]/60 hover:bg-[#1c1f18] hover:text-[#a7f175] sm:inline-flex"
-              >
-                <span>{item.label}</span>
-              </button>
-            ))}
-          </div>
-        )}
-
         {/* Active Workbench Container */}
         <div className="mt-3 sm:mt-4">
           {mode === "canvas" ? (
-            <PixelCanvasLab onSendToAi={applyQuickPrompt} />
+            <PixelCanvasLab
+              externalImageSrc={pixelLabImageSrc}
+              onSendToAi={handleHandoffToAi}
+            />
           ) : null}
 
           {isBrowserToolMode(mode) ? (
@@ -336,7 +275,7 @@ export default function HomepageGeneratorTabs({
               <BrowserImageTool
                 key={mode}
                 mode={mode}
-                onContinueInAi={(nextPrompt) => applyQuickPrompt(nextPrompt)}
+                onContinueInAi={handleHandoffToAi}
               />
             </div>
           ) : null}
@@ -359,6 +298,11 @@ export default function HomepageGeneratorTabs({
                 redirectToCreateOnStart={false}
                 imageOnly={imageOnly}
                 imageWorkspaceCopy={imageWorkspaceCopy}
+                workflowPreset="default"
+                defaultComposerMode="edit"
+                pendingHandoff={pendingAiHandoff}
+                onHandoffConsumed={handleAiHandoffConsumed}
+                onOpenInPixelLab={handleOpenInPixelLab}
               />
             </div>
           ) : null}

@@ -389,13 +389,54 @@ function drawRgbHistogram(
 
 export default function PixelCanvasLab({
   onSendToAi,
+  externalImageSrc,
 }: {
-  onSendToAi?: (prompt: string) => void;
+  onSendToAi?: (prompt: string, file?: File) => void;
+  externalImageSrc?: string | null;
 }) {
   const t = useTranslations("pixelLab");
   const { user, setShowPricingModal } = useAppContext();
   const isPaidUser = Boolean(user?.credits?.is_recharged);
-  const [imageSrc, setImageSrc] = useState(SAMPLE_FRAMES[0].src);
+  const resolvedExternalSrc = externalImageSrc
+    ? (externalImageSrc.startsWith("/") && !externalImageSrc.startsWith("//")) ||
+      externalImageSrc.startsWith("data:image/") ||
+      externalImageSrc.startsWith("blob:")
+      ? externalImageSrc
+      : `/api/image-preview?url=${encodeURIComponent(externalImageSrc)}`
+    : null;
+  const [imageSrc, setImageSrc] = useState(
+    resolvedExternalSrc || SAMPLE_FRAMES[0].src,
+  );
+  const ownedBlobUrlRef = useRef<string | null>(null);
+  const [isSendingToAi, setIsSendingToAi] = useState(false);
+  const sendingToAiRef = useRef(false);
+
+  const replaceImageSrc = useCallback((nextSrc: string, isOwnedBlob = false) => {
+    if (ownedBlobUrlRef.current && ownedBlobUrlRef.current !== nextSrc) {
+      URL.revokeObjectURL(ownedBlobUrlRef.current);
+      ownedBlobUrlRef.current = null;
+    }
+    if (isOwnedBlob) {
+      ownedBlobUrlRef.current = nextSrc;
+    }
+    setImageSrc(nextSrc);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (ownedBlobUrlRef.current) {
+        URL.revokeObjectURL(ownedBlobUrlRef.current);
+        ownedBlobUrlRef.current = null;
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    if (resolvedExternalSrc) {
+      replaceImageSrc(resolvedExternalSrc, false);
+      setTransform(DEFAULT_TRANSFORM);
+    }
+  }, [resolvedExternalSrc, replaceImageSrc]);
   const [settings, setSettings] = useState<PixelSettings>(DEFAULT_SETTINGS);
   const [transform, setTransform] = useState<TransformState>(DEFAULT_TRANSFORM);
   const [activePreset, setActivePreset] = useState<string>("Neutral Raw");
@@ -482,7 +523,7 @@ export default function PixelCanvasLab({
     const file = e.target.files?.[0];
     if (!file) return;
     const url = URL.createObjectURL(file);
-    setImageSrc(url);
+    replaceImageSrc(url, true);
     setTransform(DEFAULT_TRANSFORM);
   };
 
@@ -806,12 +847,50 @@ export default function PixelCanvasLab({
             {onSendToAi && (
               <button
                 type="button"
-                onClick={() =>
-                  onSendToAi(
-                    "Enhance studio lighting, recover highlight and shadow detail naturally, neutralize color cast, and preserve crisp editorial skin and surface texture",
-                  )
-                }
-                className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-[#a7f175]/35 bg-[#a7f175]/10 px-3 py-2 text-xs font-semibold text-[#a7f175] transition hover:bg-[#a7f175]/20"
+                disabled={isSendingToAi}
+                onClick={async () => {
+                  if (sendingToAiRef.current) return;
+                  sendingToAiRef.current = true;
+                  setIsSendingToAi(true);
+                  const aiPrompt =
+                    "Enhance studio lighting, recover highlight and shadow detail naturally, neutralize color cast, and preserve crisp editorial skin and surface texture";
+                  let gradedFile: File | undefined;
+                  let sourceCanvas: HTMLCanvasElement | undefined;
+                  let gradedCanvas: HTMLCanvasElement | undefined;
+                  try {
+                    const img = imgRef.current;
+                    if (img && img.complete && img.naturalWidth > 0) {
+                      sourceCanvas = renderTransformedSource(img, transform, 1600);
+                      gradedCanvas = renderGradedCanvas(sourceCanvas, settings);
+                      const blob = await new Promise<Blob | null>((resolve) =>
+                        gradedCanvas!.toBlob(resolve, "image/webp", 0.92),
+                      );
+                      if (blob) {
+                        gradedFile = new File([blob], "pixel-lab-graded.webp", {
+                          type: "image/webp",
+                        });
+                      }
+                    }
+                  } catch {
+                    // Non-fatal: still hand off prompt even if canvas export fails.
+                  } finally {
+                    if (sourceCanvas) {
+                      sourceCanvas.width = 0;
+                      sourceCanvas.height = 0;
+                    }
+                    if (gradedCanvas) {
+                      gradedCanvas.width = 0;
+                      gradedCanvas.height = 0;
+                    }
+                    sendingToAiRef.current = false;
+                    setIsSendingToAi(false);
+                  }
+                  trackAnalyticsEvent("PixelLabSendToAiClicked", {
+                    hasImageHandoff: Boolean(gradedFile),
+                  });
+                  onSendToAi(aiPrompt, gradedFile);
+                }}
+                className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-[#a7f175]/35 bg-[#a7f175]/10 px-3 py-2 text-xs font-semibold text-[#a7f175] transition hover:bg-[#a7f175]/20 disabled:opacity-50"
               >
                 <Sparkles className="size-3.5" aria-hidden="true" />
                 <span>{t("sendToAi")}</span>
@@ -861,7 +940,7 @@ export default function PixelCanvasLab({
                   key={sample.label}
                   type="button"
                   onClick={() => {
-                    setImageSrc(sample.src);
+                    replaceImageSrc(sample.src, false);
                     setTransform(DEFAULT_TRANSFORM);
                   }}
                   className={`rounded-lg px-2.5 py-1 font-medium transition ${

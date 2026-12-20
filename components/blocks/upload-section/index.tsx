@@ -22,7 +22,9 @@ import {
 } from "@/components/ui/dropdown-menu";
 // import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Image as ImageIcon, Sparkles, Loader2, X, Zap, AlertTriangle, RotateCcw, Video, ChevronDown, MonitorSmartphone, Images, Plus, ArrowUp, Minimize2, Clock3, Coins, Check, Wand2, Layers } from "lucide-react";
+import { Image as ImageIcon, Sparkles, Loader2, X, Zap, AlertTriangle, RotateCcw, Video, ChevronDown, MonitorSmartphone, Images, Plus, ArrowUp, Minimize2, Clock3, Coins, Check, Wand2, Layers, Upload, SlidersHorizontal, FileCode2 } from "lucide-react";
+import ResultBeforeAfter from "@/components/sites/affinity-studio/result-before-after";
+import { exportImageUrlAsSvg } from "@/lib/client-svg-export";
 import { useRef, useState, useEffect, type CSSProperties } from "react";
 import { useScrollAnimation } from "@/components/hooks/useScrollAnimation";
 import { useTypewriterPlaceholder } from "@/components/hooks/useTypewriterPlaceholder";
@@ -217,6 +219,186 @@ const AspectRatioIcon = ({
   );
 };
 
+export type StudioWorkflowPreset =
+  | "default"
+  | "photo-enhancer"
+  | "product-studio"
+  | "vector-studio";
+
+export type StudioPendingHandoff = {
+  id: number;
+  imageUrl?: string;
+  file?: File;
+  prompt?: string;
+  replaceExisting?: boolean;
+};
+
+const WORKFLOW_SAMPLE_PHOTOS: {
+  id: string;
+  src: string;
+  labelKey: string;
+  fallbackLabel: string;
+  prompt: string;
+}[] = [
+  {
+    id: "portrait",
+    src: "/images/affinity-studio/studio-portrait.webp",
+    labelKey: "studioWorkflow.samplePortrait",
+    fallbackLabel: "Portrait",
+    prompt:
+      "Balance shadows with crisp directional studio rim lighting while preserving natural skin texture, clothing details, and authentic camera grain",
+  },
+  {
+    id: "product",
+    src: "/images/affinity-studio/studio-product-cutout.webp",
+    labelKey: "studioWorkflow.sampleProduct",
+    fallbackLabel: "Product",
+    prompt:
+      "Place the product on a clean warm travertine stone plinth against a calm neutral studio wall with realistic soft contact shadows",
+  },
+  {
+    id: "editorial",
+    src: "/images/affinity-studio/studio-macro.webp",
+    labelKey: "studioWorkflow.sampleEditorial",
+    fallbackLabel: "Detail",
+    prompt:
+      "Neutralize harsh color cast, sharpen crisp micro-contrast, and recover shadow and highlight detail cleanly without artificial HDR halos",
+  },
+];
+
+const WORKFLOW_PRESET_ACTIONS: Record<
+  StudioWorkflowPreset,
+  { id: string; labelKey: string; fallbackLabel: string; prompt: string }[]
+> = {
+  default: [
+    {
+      id: "rim_light",
+      labelKey: "studioWorkflow.presetRimLight",
+      fallbackLabel: "Studio Rim Light",
+      prompt:
+        "Balance shadows with crisp directional studio rim lighting while preserving natural skin texture and authentic camera grain",
+    },
+    {
+      id: "product_plinth",
+      labelKey: "studioWorkflow.presetProductPlinth",
+      fallbackLabel: "Product Backdrop",
+      prompt:
+        "Place the subject cleanly on a warm travertine studio plinth against a calm neutral backdrop with soft natural contact shadows",
+    },
+    {
+      id: "clean_clutter",
+      labelKey: "studioWorkflow.presetCleanClutter",
+      fallbackLabel: "Erase Clutter",
+      prompt:
+        "Remove distracting background people, stray cables, and clutter seamlessly while keeping original perspective and daylight shadows intact",
+    },
+    {
+      id: "full_body",
+      labelKey: "studioWorkflow.presetFullBody",
+      fallbackLabel: "Expand Full-Body",
+      prompt:
+        "Expand the framing naturally into a realistic full-body portrait matching the subject identity, outfit style, lighting, and floor perspective",
+    },
+    {
+      id: "restore_4k",
+      labelKey: "studioWorkflow.presetRestore4k",
+      fallbackLabel: "4K Photo Restore",
+      prompt:
+        "Recover crisp micro-detail, reduce noise and motion blur, balance white balance naturally, and deliver sharp 4K editorial clarity",
+    },
+  ],
+  "photo-enhancer": [
+    {
+      id: "portrait_clarity",
+      labelKey: "studioWorkflow.enhancerPortrait",
+      fallbackLabel: "Portrait Clarity",
+      prompt:
+        "Enhance portrait sharpness, recover natural eye and hair detail, balance skin tones without plastic smoothing, and clean low-light grain",
+    },
+    {
+      id: "deblur",
+      labelKey: "studioWorkflow.enhancerDeblur",
+      fallbackLabel: "Deblur & Sharpen",
+      prompt:
+        "Correct camera shake and focus blur, reconstruct crisp edges and fine surface textures naturally with zero artificial ringing halos",
+    },
+    {
+      id: "old_photo",
+      labelKey: "studioWorkflow.enhancerRestore",
+      fallbackLabel: "Restore Old Photo",
+      prompt:
+        "Restore faded vintage photo contrast, remove dust scratches and creases, repair worn details naturally while preserving authentic period character",
+    },
+    {
+      id: "low_light",
+      labelKey: "studioWorkflow.enhancerLowLight",
+      fallbackLabel: "Fix Low Light",
+      prompt:
+        "Brighten underexposed shadows cleanly, neutralize harsh yellow indoor color cast, and recover crisp highlight detail without noise",
+    },
+  ],
+  "product-studio": [
+    {
+      id: "pure_white",
+      labelKey: "studioWorkflow.productWhite",
+      fallbackLabel: "Pure White Studio",
+      prompt:
+        "Place the product centered on a clean pure white e-commerce seamless sweep with crisp commercial softbox highlights and subtle grounded shadow",
+    },
+    {
+      id: "travertine",
+      labelKey: "studioWorkflow.productTravertine",
+      fallbackLabel: "Travertine Plinth",
+      prompt:
+        "Style the product on a warm carved travertine stone plinth with gentle architectural window light and refined luxury editorial shadows",
+    },
+    {
+      id: "wood_daylight",
+      labelKey: "studioWorkflow.productWood",
+      fallbackLabel: "Natural Wood Daylight",
+      prompt:
+        "Place the product on a warm natural oak tabletop with dappled morning sunlight, soft botanical shadow play, and crisp product label clarity",
+    },
+    {
+      id: "dark_luxury",
+      labelKey: "studioWorkflow.productDark",
+      fallbackLabel: "Dark Luxury",
+      prompt:
+        "Stage the product on matte obsidian slate with dramatic precision rim lighting, glossy reflections, and ultra-clean commercial contrast",
+    },
+  ],
+  "vector-studio": [
+    {
+      id: "flat_logo",
+      labelKey: "studioWorkflow.vectorLogo",
+      fallbackLabel: "Flat Brand Logo",
+      prompt:
+        "Minimal geometric vector brand mark, bold clean silhouette, flat 3-color palette, crisp uniform strokes, centered on pure solid white background, no gradients or shadows",
+    },
+    {
+      id: "iso_icon",
+      labelKey: "studioWorkflow.vectorIcon",
+      fallbackLabel: "UI App Icon",
+      prompt:
+        "Clean flat modern vector app icon, sharp geometric construction, vibrant 4-color editorial palette, crisp edges, isolated on solid light background",
+    },
+    {
+      id: "line_emblem",
+      labelKey: "studioWorkflow.vectorEmblem",
+      fallbackLabel: "Monoline Emblem",
+      prompt:
+        "Precision monoline vector badge emblem, balanced symmetrical geometry, crisp black ink lines on pure white background, scalable print-ready graphic",
+    },
+    {
+      id: "sticker_badge",
+      labelKey: "studioWorkflow.vectorSticker",
+      fallbackLabel: "Vector Sticker",
+      prompt:
+        "Playful flat vector illustration sticker with crisp white die-cut border, bold clean color blocks, minimal shading, centered on solid neutral backdrop",
+    },
+  ],
+};
+
 export default function UploadSection({
   embedded = false,
   redirectToCreateOnStart = true,
@@ -232,6 +414,11 @@ export default function UploadSection({
   initialPrompt = "",
   initialAspectRatio = "16:9",
   initialVideoMode = "text_to_video",
+  workflowPreset = "default",
+  defaultComposerMode,
+  pendingHandoff,
+  onHandoffConsumed,
+  onOpenInPixelLab,
   onImageToVideo,
 }: {
   embedded?: boolean;
@@ -248,6 +435,11 @@ export default function UploadSection({
   initialPrompt?: string;
   initialAspectRatio?: string;
   initialVideoMode?: "text_to_video" | "image_to_video";
+  workflowPreset?: StudioWorkflowPreset;
+  defaultComposerMode?: "edit" | "create";
+  pendingHandoff?: StudioPendingHandoff | null;
+  onHandoffConsumed?: (handoffId: number) => void;
+  onOpenInPixelLab?: (imageUrl: string) => void;
   onImageToVideo?: (handoff: ImageToVideoHandoff) => void;
 } = {}) {
   const t = useTranslations();
@@ -283,6 +475,15 @@ export default function UploadSection({
   const [imageMode, setImageMode] = useState<"t2i" | "edit">(
     initialImageReferences.length > 0 ? "edit" : "t2i",
   );
+  const resolvedDefaultComposerMode: "edit" | "create" =
+    defaultComposerMode ?? (workflowPreset === "vector-studio" ? "create" : "edit");
+  const [composerMode, setComposerMode] = useState<"edit" | "create">(
+    initialImageReferences.length > 0 ? "edit" : resolvedDefaultComposerMode,
+  );
+  const [lastSubmittedInputPreview, setLastSubmittedInputPreview] = useState<string | null>(null);
+  const pendingInputPreviewRef = useRef<string | null>(null);
+  const [isExportingSvg, setIsExportingSvg] = useState(false);
+  const [isChainingEdit, setIsChainingEdit] = useState(false);
   const [referencesExpanded, setReferencesExpanded] = useState(false);
   const [uploadedImages, setUploadedImages] = useState<
     UploadedImageReference[]
@@ -745,50 +946,143 @@ export default function UploadSection({
   appendImageFilesRef.current = appendImageFiles;
   const isLoadingSampleRef = useRef(false);
 
+  const clearExistingUploadedImages = () => {
+    for (const item of uploadedImagesRef.current) {
+      if (item.preview.startsWith("blob:")) {
+        URL.revokeObjectURL(item.preview);
+      }
+    }
+    uploadedImagesRef.current = [];
+    setUploadedImages([]);
+    setImageMode("t2i");
+  };
+
+  const loadSampleOrHandoff = async (
+    detail: {
+      imageUrl?: string;
+      file?: File;
+      prompt?: string;
+      replaceExisting?: boolean;
+    },
+    isCancelled?: () => boolean,
+  ): Promise<boolean> => {
+    if (isCancelled?.()) return false;
+    const hasImageInput =
+      detail.file instanceof File ||
+      (typeof detail.imageUrl === "string" && detail.imageUrl.length > 0);
+    if (hasImageInput && isLoadingSampleRef.current) {
+      return false;
+    }
+
+    const canAttach =
+      detail.replaceExisting ||
+      (uploadedImagesRef.current.length === 0 && pendingImageCountRef.current === 0);
+
+    let attached = !hasImageInput;
+
+    if (detail.file instanceof File && canAttach) {
+      isLoadingSampleRef.current = true;
+      try {
+        if (detail.replaceExisting && uploadedImagesRef.current.length > 0) {
+          clearExistingUploadedImages();
+        }
+        await appendImageFilesRef.current([detail.file]);
+        attached = uploadedImagesRef.current.length > 0;
+      } finally {
+        isLoadingSampleRef.current = false;
+      }
+    } else if (typeof detail.imageUrl === "string" && detail.imageUrl.length > 0 && canAttach) {
+      const isSafeLocalSource =
+        (detail.imageUrl.startsWith("/") && !detail.imageUrl.startsWith("//")) ||
+        detail.imageUrl.startsWith("data:image/");
+      if (!isSafeLocalSource) {
+        return false;
+      }
+      isLoadingSampleRef.current = true;
+      try {
+        const resp = await fetch(detail.imageUrl);
+        if (isCancelled?.() || !resp.ok) return false;
+        const blob = await resp.blob();
+        if (
+          isCancelled?.() ||
+          (!detail.replaceExisting &&
+            (uploadedImagesRef.current.length > 0 || pendingImageCountRef.current > 0))
+        ) {
+          return false;
+        }
+        if (detail.replaceExisting && uploadedImagesRef.current.length > 0) {
+          clearExistingUploadedImages();
+        }
+        const mime = ALLOWED_UPLOAD_IMAGE_TYPES.has(blob.type)
+          ? blob.type
+          : "image/webp";
+        const file = new File([blob], "studio-photo.webp", { type: mime });
+        await appendImageFilesRef.current([file]);
+        attached = uploadedImagesRef.current.length > 0;
+      } catch {
+        return false;
+      } finally {
+        isLoadingSampleRef.current = false;
+      }
+    }
+
+    if (isCancelled?.()) return false;
+    if (!attached) return false;
+
+    if (typeof detail.prompt === "string" && detail.prompt.trim()) {
+      setPrompt(detail.prompt.trim());
+    }
+    setComposerMode("edit");
+
+    const promptEl = document.querySelector<HTMLTextAreaElement>(
+      "textarea.home-image-creator__prompt",
+    );
+    promptEl?.focus({ preventScroll: true });
+    return true;
+  };
+
+  const loadSampleOrHandoffRef = useRef(loadSampleOrHandoff);
+  loadSampleOrHandoffRef.current = loadSampleOrHandoff;
+  const onHandoffConsumedRef = useRef(onHandoffConsumed);
+  onHandoffConsumedRef.current = onHandoffConsumed;
+  const consumedHandoffIdRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    if (!pendingHandoff || consumedHandoffIdRef.current === pendingHandoff.id) {
+      return;
+    }
+    let cancelled = false;
+    let completed = false;
+    const handoffId = pendingHandoff.id;
+    consumedHandoffIdRef.current = handoffId;
+    void loadSampleOrHandoffRef.current(pendingHandoff, () => cancelled)
+      .then(() => {
+        if (!cancelled) {
+          completed = true;
+          onHandoffConsumedRef.current?.(handoffId);
+        }
+      });
+    return () => {
+      cancelled = true;
+      if (!completed && consumedHandoffIdRef.current === handoffId) {
+        consumedHandoffIdRef.current = null;
+      }
+    };
+  }, [pendingHandoff]);
+
   useEffect(() => {
     let cancelled = false;
     const onLoadSamplePhoto = async (event: Event) => {
-      const detail = (event as CustomEvent<{ imageUrl?: string; prompt?: string }>)
-        .detail;
+      const detail = (
+        event as CustomEvent<{
+          imageUrl?: string;
+          file?: File;
+          prompt?: string;
+          replaceExisting?: boolean;
+        }>
+      ).detail;
       if (!detail || cancelled) return;
-      if (typeof detail.prompt === "string" && detail.prompt.trim()) {
-        setPrompt(detail.prompt.trim());
-      }
-      if (
-        typeof detail.imageUrl === "string" &&
-        detail.imageUrl.startsWith("/") &&
-        !isLoadingSampleRef.current &&
-        uploadedImagesRef.current.length === 0 &&
-        pendingImageCountRef.current === 0
-      ) {
-        isLoadingSampleRef.current = true;
-        try {
-          const resp = await fetch(detail.imageUrl);
-          if (cancelled || !resp.ok) return;
-          const blob = await resp.blob();
-          if (
-            cancelled ||
-            uploadedImagesRef.current.length > 0 ||
-            pendingImageCountRef.current > 0
-          ) {
-            return;
-          }
-          const mime = ALLOWED_UPLOAD_IMAGE_TYPES.has(blob.type)
-            ? blob.type
-            : "image/webp";
-          const file = new File([blob], "sample-photo.webp", { type: mime });
-          await appendImageFilesRef.current([file]);
-        } catch {
-          // Non-fatal: prompt is still applied even if sample image fetch fails.
-        } finally {
-          isLoadingSampleRef.current = false;
-        }
-      }
-      if (cancelled) return;
-      const promptEl = document.querySelector<HTMLTextAreaElement>(
-        "textarea.home-image-creator__prompt",
-      );
-      promptEl?.focus({ preventScroll: true });
+      await loadSampleOrHandoffRef.current(detail, () => cancelled);
     };
     window.addEventListener("affinity:load-sample-photo", onLoadSamplePhoto);
     return () => {
@@ -799,6 +1093,68 @@ export default function UploadSection({
       );
     };
   }, []);
+
+  const handleChainEditResult = async () => {
+    if (!generatedImage || isChainingEdit) return;
+    setIsChainingEdit(true);
+    try {
+      const isDirectSafe =
+        (generatedImage.startsWith("/") && !generatedImage.startsWith("//")) ||
+        generatedImage.startsWith("data:image/");
+      const proxyUrl = isDirectSafe
+        ? generatedImage
+        : `/api/image-preview?url=${encodeURIComponent(generatedImage)}`;
+      const loaded = await loadSampleOrHandoffRef.current({
+        imageUrl: proxyUrl,
+        replaceExisting: true,
+      });
+      if (!loaded) {
+        toast.error(<span>{t("upload.download_failed")}</span>);
+        return;
+      }
+      trackAnalyticsEvent("ResultChainEditClicked", {
+        workflow: workflowPreset,
+      });
+      toast.success(
+        <span>
+          {t("studioWorkflow.chainReadyToast", {
+            defaultMessage: "Loaded result into editor — describe your next edit",
+          })}
+        </span>,
+      );
+    } finally {
+      setIsChainingEdit(false);
+    }
+  };
+
+  const handleExportVectorSvg = async () => {
+    if (!generatedImage || isExportingSvg) return;
+    if (!isPaidUser) {
+      trackAnalyticsEvent("VectorSvgUpgradeClicked", {
+        workflow: workflowPreset,
+      });
+      setShowPricingModal(true);
+      return;
+    }
+    setIsExportingSvg(true);
+    try {
+      await exportImageUrlAsSvg(generatedImage);
+      trackAnalyticsEvent("VectorSvgExported", {
+        workflow: workflowPreset,
+      });
+      toast.success(
+        <span>
+          {t("studioWorkflow.svgExportSuccess", {
+            defaultMessage: "True SVG vector exported",
+          })}
+        </span>,
+      );
+    } catch {
+      toast.error(<span>{t("upload.download_failed")}</span>);
+    } finally {
+      setIsExportingSvg(false);
+    }
+  };
 
   const handleGenerateDesign = async () => {
     if (isSubmittingRef.current) return;
@@ -846,6 +1202,9 @@ export default function UploadSection({
       toast.error(<span>{t("upload.api_errors.too_many_images")}</span>);
       return;
     }
+
+    pendingInputPreviewRef.current =
+      isEditMode && uploadedImagePreviews[0] ? uploadedImagePreviews[0] : null;
 
     isSubmittingRef.current = true;
     setStockImageMatch(null);
@@ -983,6 +1342,7 @@ export default function UploadSection({
           };
 
           if (stockResult.success && stockResult.matched && stockResult.data) {
+            setLastSubmittedInputPreview(pendingInputPreviewRef.current);
             setGeneratedImage(stockResult.data.image_url);
             setStockImageMatch(stockResult.data);
             setProgressPercent(100);
@@ -1163,6 +1523,7 @@ export default function UploadSection({
             setGenerationProgress(t("upload.progress_complete"));
             setTimeout(() => {
               clearGenerationFailure();
+              setLastSubmittedInputPreview(pendingInputPreviewRef.current);
               setGeneratedImage(generated_image_url);
               void refreshUserCredits?.();
               toast.success(<span>{t("upload.generation_success")}</span>);
@@ -1408,6 +1769,169 @@ export default function UploadSection({
               />
             ) : (
               <div className="home-image-creator">
+                {embedded && (
+                  <div className="mb-3 space-y-2.5">
+                    {/* Dual-mode switcher: Edit Photo (photo-editor first) vs Create Image (text-to-image) */}
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div
+                        role="tablist"
+                        aria-label="Studio workspace mode"
+                        className="inline-flex items-center gap-1 rounded-xl border border-white/10 bg-black/50 p-1"
+                      >
+                        <button
+                          type="button"
+                          role="tab"
+                          aria-selected={composerMode === "edit"}
+                          onClick={() => {
+                            setComposerMode("edit");
+                            trackAnalyticsEvent("homepage_control_clicked", {
+                              action: "composer_mode_edit",
+                              source: workflowPreset,
+                            });
+                          }}
+                          className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold transition ${
+                            composerMode === "edit"
+                              ? "bg-[#a7f175] text-[#0b0e09] shadow"
+                              : "text-[#b8b3aa] hover:text-white"
+                          }`}
+                        >
+                          <Wand2 className="size-3.5 shrink-0" aria-hidden="true" />
+                          <span>
+                            {t("studioWorkflow.modeEdit", {
+                              defaultMessage: "Edit Photo",
+                            })}
+                          </span>
+                        </button>
+                        <button
+                          type="button"
+                          role="tab"
+                          aria-selected={composerMode === "create"}
+                          onClick={() => {
+                            setComposerMode("create");
+                            trackAnalyticsEvent("homepage_control_clicked", {
+                              action: "composer_mode_create",
+                              source: workflowPreset,
+                            });
+                          }}
+                          className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold transition ${
+                            composerMode === "create"
+                              ? "bg-[#a7f175] text-[#0b0e09] shadow"
+                              : "text-[#b8b3aa] hover:text-white"
+                          }`}
+                        >
+                          <Sparkles className="size-3.5 shrink-0" aria-hidden="true" />
+                          <span>
+                            {t("studioWorkflow.modeCreate", {
+                              defaultMessage: "Create Image",
+                            })}
+                          </span>
+                        </button>
+                      </div>
+
+                      {/* One-click photo edit presets (zero-prompt workflow) */}
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        {WORKFLOW_PRESET_ACTIONS[workflowPreset].map((preset) => (
+                          <button
+                            key={preset.id}
+                            type="button"
+                            onClick={() => {
+                              setPrompt(preset.prompt);
+                              trackAnalyticsEvent("homepage_control_clicked", {
+                                action: `preset_${preset.id}`,
+                                source: workflowPreset,
+                              });
+                              if (
+                                (workflowPreset === "photo-enhancer" ||
+                                  workflowPreset === "product-studio") &&
+                                uploadedImagesRef.current.length === 0
+                              ) {
+                                document
+                                  .getElementById("home-image-reference-upload")
+                                  ?.click();
+                              }
+                            }}
+                            className="rounded-full border border-white/12 bg-white/[0.04] px-2.5 py-1 text-[11px] font-semibold text-[#dcd7ce] transition hover:border-[#a7f175]/60 hover:bg-[#a7f175]/12 hover:text-[#a7f175]"
+                          >
+                            <span>
+                              {t(preset.labelKey, {
+                                defaultMessage: preset.fallbackLabel,
+                              })}
+                            </span>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* Photo-editor first dropzone & 3 one-click samples when in Edit Photo mode */}
+                    {composerMode === "edit" && uploadedImagePreviews.length === 0 && (
+                      <div className="flex flex-col items-stretch justify-between gap-2.5 rounded-2xl border border-dashed border-[#a7f175]/35 bg-[#a7f175]/[0.05] px-3.5 py-2.5 sm:flex-row sm:items-center">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            document
+                              .getElementById("home-image-reference-upload")
+                              ?.click()
+                          }
+                          className="flex min-w-0 flex-1 items-center gap-3 text-left transition hover:opacity-90"
+                        >
+                          <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#a7f175]/15 text-[#a7f175]">
+                            <Upload className="size-5" aria-hidden="true" />
+                          </span>
+                          <span className="min-w-0">
+                            <span className="block text-xs font-bold text-white sm:text-sm">
+                              {t("studioWorkflow.dropPhotoTitle", {
+                                defaultMessage: "Upload your photo to edit with AI",
+                              })}
+                            </span>
+                            <span className="mt-0.5 block text-[11px] text-[#a8a39b]">
+                              {t("studioWorkflow.dropPhotoHint", {
+                                defaultMessage:
+                                  "JPG, PNG, WebP · Or pick a sample photo to test instantly",
+                              })}
+                            </span>
+                          </span>
+                        </button>
+
+                        <div className="flex shrink-0 items-center gap-1.5">
+                          <span className="hidden text-[11px] font-semibold text-[#9e9990] md:inline">
+                            <span>
+                              {t("studioWorkflow.trySampleLabel", {
+                                defaultMessage: "Try sample:",
+                              })}
+                            </span>
+                          </span>
+                          {WORKFLOW_SAMPLE_PHOTOS.map((sample) => (
+                            <button
+                              key={sample.id}
+                              type="button"
+                              onClick={() =>
+                                void loadSampleOrHandoffRef.current({
+                                  imageUrl: sample.src,
+                                  prompt: sample.prompt,
+                                  replaceExisting: true,
+                                })
+                              }
+                              className="group inline-flex items-center gap-1.5 rounded-xl border border-white/12 bg-black/45 p-1 pr-2 text-[11px] font-semibold text-[#e6e1d8] transition hover:border-[#a7f175]/60 hover:text-[#a7f175]"
+                            >
+                              <img
+                                src={sample.src}
+                                alt={sample.fallbackLabel}
+                                width={28}
+                                height={28}
+                                className="size-7 rounded-lg object-cover"
+                              />
+                              <span>
+                                {t(sample.labelKey, {
+                                  defaultMessage: sample.fallbackLabel,
+                                })}
+                              </span>
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                )}
                 <div
                   className="home-image-creator__composer"
                   onDragOver={handleDragOver}
@@ -1850,7 +2374,14 @@ export default function UploadSection({
                         ) : (
                           <Sparkles className="h-4 w-4" />
                         )}
-                        <span>{t("upload.generate_button")}</span>
+                        <span>
+                          {embedded &&
+                          (composerMode === "edit" || uploadedImagePreviews.length > 0)
+                            ? t("studioWorkflow.applyEditCta", {
+                                defaultMessage: "Apply AI Edit",
+                              })
+                            : t("upload.generate_button")}
+                        </span>
                         <strong translate="no">
                           {t("upload.output_count_cost", {
                             credits: outputCount * imageCreditCost(selectedImageModelId),
@@ -1905,13 +2436,127 @@ export default function UploadSection({
                             <p>{prompt}</p>
                           </div>
                         </div>
-                        <RetryImage
-                          src={generatedImage}
-                          alt={
-                            imageWorkspaceCopy?.generated_image_alt ||
-                            t("upload.generated_image_title")
-                          }
-                        />
+                        {lastSubmittedInputPreview ? (
+                          <ResultBeforeAfter
+                            beforeSrc={lastSubmittedInputPreview}
+                            afterSrc={generatedImage}
+                            beforeLabel={t("studioWorkflow.beforeLabel", {
+                              defaultMessage: "Original",
+                            })}
+                            afterLabel={t("studioWorkflow.afterLabel", {
+                              defaultMessage: "AI Edited",
+                            })}
+                            alt={
+                              imageWorkspaceCopy?.generated_image_alt ||
+                              t("upload.generated_image_title")
+                            }
+                          />
+                        ) : (
+                          <RetryImage
+                            src={generatedImage}
+                            alt={
+                              imageWorkspaceCopy?.generated_image_alt ||
+                              t("upload.generated_image_title")
+                            }
+                          />
+                        )}
+                        <div className="mt-3 flex flex-wrap items-center gap-2 rounded-2xl border border-white/10 bg-black/40 p-2.5">
+                          <Button
+                            type="button"
+                            size="sm"
+                            variant="outline"
+                            disabled={isChainingEdit}
+                            onClick={() => void handleChainEditResult()}
+                            className="min-h-9 rounded-xl border-[#a7f175]/40 bg-[#a7f175]/10 text-xs font-bold text-[#a7f175] hover:bg-[#a7f175]/20"
+                          >
+                            {isChainingEdit ? (
+                              <Loader2 className="mr-1.5 size-3.5 animate-spin" aria-hidden="true" />
+                            ) : (
+                              <Wand2 className="mr-1.5 size-3.5" aria-hidden="true" />
+                            )}
+                            <span>
+                              {t("studioWorkflow.chainEditCta", {
+                                defaultMessage: "Edit Again (Chain)",
+                              })}
+                            </span>
+                          </Button>
+                          {onOpenInPixelLab && (
+                            <Button
+                              type="button"
+                              size="sm"
+                              variant="outline"
+                              onClick={() => {
+                                trackAnalyticsEvent("ResultOpenPixelLabClicked", {
+                                  workflow: workflowPreset,
+                                });
+                                onOpenInPixelLab(generatedImage);
+                              }}
+                              className="min-h-9 rounded-xl border-white/15 bg-white/[0.04] text-xs font-semibold text-white hover:border-[#00d4ff]/60 hover:text-[#00d4ff]"
+                            >
+                              <SlidersHorizontal className="mr-1.5 size-3.5" aria-hidden="true" />
+                              <span>
+                                {t("studioWorkflow.fineTunePixelLabCta", {
+                                  defaultMessage: "Fine-tune in Pixel Lab",
+                                })}
+                              </span>
+                            </Button>
+                          )}
+                          {workflowPreset === "vector-studio" && (
+                            <Button
+                              type="button"
+                              size="sm"
+                              disabled={isExportingSvg}
+                              onClick={() => void handleExportVectorSvg()}
+                              className="min-h-9 rounded-xl bg-[#a7f175] text-xs font-black text-[#0b0e09] hover:bg-[#baf690]"
+                            >
+                              {isExportingSvg ? (
+                                <Loader2 className="mr-1.5 size-3.5 animate-spin" aria-hidden="true" />
+                              ) : (
+                                <FileCode2 className="mr-1.5 size-3.5" aria-hidden="true" />
+                              )}
+                              <span>
+                                {t("studioWorkflow.exportSvgProCta", {
+                                  defaultMessage: "Export True SVG",
+                                })}
+                              </span>
+                              {!isPaidUser && (
+                                <span
+                                  translate="no"
+                                  className="notranslate ml-1.5 rounded bg-black/20 px-1.5 py-0.5 text-[10px] font-black uppercase"
+                                >
+                                  PRO
+                                </span>
+                              )}
+                            </Button>
+                          )}
+                          {!isPaidUser && (
+                            <Button
+                              type="button"
+                              size="sm"
+                              variant="outline"
+                              onClick={() => {
+                                trackAnalyticsEvent("ResultUpscaleProClicked", {
+                                  workflow: workflowPreset,
+                                });
+                                setShowPricingModal(true);
+                              }}
+                              className="min-h-9 rounded-xl border-amber-300/35 bg-amber-300/10 text-xs font-bold text-amber-200 hover:bg-amber-300/20"
+                            >
+                              <Zap className="mr-1.5 size-3.5" aria-hidden="true" />
+                              <span>
+                                {t("studioWorkflow.upscale4kProCta", {
+                                  defaultMessage: "4K Pro Export",
+                                })}
+                              </span>
+                              <span
+                                translate="no"
+                                className="notranslate ml-1 font-black text-amber-100"
+                              >
+                                $4.99
+                              </span>
+                            </Button>
+                          )}
+                        </div>
                         <ImageResultActions
                           imageUrl={generatedImage}
                           prompt={prompt}

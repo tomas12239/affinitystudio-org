@@ -133,7 +133,7 @@ export default function BrowserImageTool({
   onContinueInAi,
 }: {
   mode: BrowserToolMode;
-  onContinueInAi?: (prompt: string) => void;
+  onContinueInAi?: (prompt: string, file?: File) => void;
 }) {
   const t = useTranslations("browser_tools");
   const { user, setShowPricingModal } = useAppContext();
@@ -466,11 +466,23 @@ export default function BrowserImageTool({
                           : mode === "watermark"
                             ? "Finish retouching the cleaned photo with balanced studio lighting, crisp natural texture, and neutral white balance"
                             : "Enhance fine details, micro-contrast, and studio lighting cleanly while preserving authentic skin and surface texture";
+                      const latestCompleted = completed[completed.length - 1];
+                      let handoffFile: File | undefined;
+                      if (latestCompleted?.outputBlob) {
+                        const rawType = latestCompleted.outputBlob.type || "image/png";
+                        const safeType = TYPES.has(rawType) ? rawType : "image/png";
+                        handoffFile = new File(
+                          [latestCompleted.outputBlob],
+                          `affinity-${mode}-result.png`,
+                          { type: safeType },
+                        );
+                      }
                       trackAnalyticsEvent("BrowserToolContinueInAiClicked", {
                         tool: mode,
                         completed: completed.length,
+                        hasImageHandoff: Boolean(handoffFile),
                       });
-                      onContinueInAi(suggestedPrompt);
+                      onContinueInAi(suggestedPrompt, handoffFile);
                     }}
                     className="min-h-10 rounded-xl border-[#a7f175]/40 bg-black/30 px-3.5 text-xs font-bold text-[#a7f175] hover:bg-[#a7f175]/15"
                   >

@@ -44,6 +44,8 @@ export default async function AiVectorGeneratorPage({
           redirectToCreateOnStart={false}
           initialPrompt={copy.defaultPrompt}
           initialAspectRatio="1:1"
+          workflowPreset="vector-studio"
+          defaultComposerMode="create"
         />
       }
     />

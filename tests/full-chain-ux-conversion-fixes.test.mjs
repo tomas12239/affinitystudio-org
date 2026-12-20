@@ -94,9 +94,9 @@ test("D3 & D4: sample photo edit quick-start works safely (no stale closure/doub
   const upload = read("components/blocks/upload-section/index.tsx");
   const oneTap = read("hooks/useOneTapLogin.tsx");
 
-  assert.match(tabs, /affinity:load-sample-photo/);
-  assert.match(tabs, /trySamplePhoto/);
+  assert.match(tabs, /pendingHandoff=\{pendingAiHandoff\}/);
   assert.match(upload, /affinity:load-sample-photo/);
+  assert.match(upload, /WORKFLOW_SAMPLE_PHOTOS/);
   assert.match(upload, /appendImageFilesRef\.current = appendImageFiles/);
   assert.match(upload, /isLoadingSampleRef\.current = true/);
   assert.match(upload, /cancelled = true/);
