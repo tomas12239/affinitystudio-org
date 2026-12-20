@@ -208,7 +208,7 @@
     "sample_tip": "Tam boyut görmek için görsele tıklayın • Daha fazlası için kaydırın veya okları kullanın",
     "error_selection": "Lütfen önce bir komut yazın ve stil seçin",
     "prompt_label": "Komut (Prompt)",
-    "prompt_placeholder": "Nasıl bir sonuç istediğinizi yazın... örn. 'Gün batımında sakin bir dağ manzarası, sinematik ışık, 4K'",
+    "prompt_placeholder": "Bir fotoğraf yükleyin ve düzenlemeyi yazın — örn. 'Stüdyo ışığı ekle, tam boy portreye çevir veya arka plandaki dağınıklığı temizle'...",
     "smart_expansion": "Akıllı Genişletme",
     "number_of_images_label": "Görsel Sayısı",
     "seed_label": "Tohum (Seed)",
@@ -1016,7 +1016,11 @@
     "apply": "Değişiklikleri uygula",
     "upscale_auto_fit": "Büyük görseller cihazınıza uyum sağlamak için otomatik olarak güvenli bir çıktı boyutuna ayarlanır. Orijinal dosyanız değişmez.",
     "upscale_fit_notice": "Çıktı {width} × {height} olarak ayarlandı (orijinalin yaklaşık {scale}× katı).",
-    "upscale_reduced_notice": "Bu çıktı orijinalden daha küçüktür. Daha büyük boyut için bilgisayar kullanın."
+    "upscale_reduced_notice": "Bu çıktı orijinalden daha küçüktür. Daha büyük boyut için bilgisayar kullanın.",
+    "upgrade_banner_title": "Cloud AI Studio’ya Yükseltin",
+    "upgrade_banner_desc": "İstem destekli yapay zeka rötuş, stüdyo ışığı ve öncelikli 4K dışa aktarımı açın — başlangıç",
+    "upgrade_banner_cta": "Pro Studio’yu Aç",
+    "continue_in_ai": "AI Düzenleyicide Devam Et"
   },
   "mediaRecovery": {
     "failed": "Görsel geçici olarak yüklenemiyor.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "Kredi Paketlerini Gör"
       }
-    }
+    },
+    "trySamplePhoto": "Örnek fotoğrafla dene"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Üretmeye devam edin",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Orijinal İçin Basılı Tut",
     "originalBadge": "Orijinal",
     "gradedBadge": "Düzenlenmiş",
-    "footerNote": "Canlı histogram, bölünmüş perde, kırpma ve çoklu format dışa aktarımla kayıpsız tarayıcı karanlık odası — buluta yükleme yok."
+    "footerNote": "Canlı histogram, bölünmüş perde, kırpma ve çoklu format dışa aktarımla kayıpsız tarayıcı karanlık odası — buluta yükleme yok.",
+    "upgradeProCta": "Cloud AI Pro’yu Aç"
   },
   "login_upgrade_offer": {
     "badge": "AffinityStudio'a Hoş Geldiniz",

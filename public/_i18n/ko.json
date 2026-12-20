@@ -208,7 +208,7 @@
     "sample_tip": "클릭해 크게 보기 • 스와이프하거나 화살표로 더 보기",
     "error_selection": "먼저 프롬프트를 입력하고 스타일을 선택해 주세요",
     "prompt_label": "프롬프트",
-    "prompt_placeholder": "만들고 싶은 장면이나 보정 방향을 입력하세요... 예: '노을 지는 고요한 산악 풍경, 시네마틱 조명, 4K'",
+    "prompt_placeholder": "사진을 업로드하고 원하는 편집을 입력하세요 — 예: '스튜디오 조명 적용, 전신 사진으로 변경 또는 배경 잡동사니 제거'...",
     "smart_expansion": "스마트 프롬프트 확장",
     "number_of_images_label": "생성 수량",
     "seed_label": "시드(Seed)",
@@ -1016,7 +1016,11 @@
     "apply": "변경 적용",
     "upscale_auto_fit": "큰 이미지는 기기 메모리에 맞춰 출력 크기가 자동 조정됩니다. 원본 파일은 그대로 보존됩니다.",
     "upscale_fit_notice": "출력 크기가 {width} × {height}(원본의 약 {scale}배)로 조정되었습니다.",
-    "upscale_reduced_notice": "이 출력 크기가 원본보다 작습니다. 더 큰 고해상도 출력은 PC 브라우저를 이용해 주세요."
+    "upscale_reduced_notice": "이 출력 크기가 원본보다 작습니다. 더 큰 고해상도 출력은 PC 브라우저를 이용해 주세요.",
+    "upgrade_banner_title": "Cloud AI Studio로 업그레이드",
+    "upgrade_banner_desc": "프롬프트 기반 AI 리터칭, 스튜디오 조명 및 우선 4K 내보내기를 잠금 해제하세요. 시작가",
+    "upgrade_banner_cta": "Pro Studio 잠금 해제",
+    "continue_in_ai": "AI 에디터에서 이어서 편집"
   },
   "mediaRecovery": {
     "failed": "이미지를 일시적으로 불러올 수 없습니다.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "크레딧 팩 보기"
       }
-    }
+    },
+    "trySamplePhoto": "샘플 사진으로 체험"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "계속 작업하기",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "길게 눌러 원본 보기",
     "originalBadge": "원본",
     "gradedBadge": "보정됨",
-    "footerNote": "실시간 히스토그램, 분할 비교, 자르기, 멀티 포맷 저장을 지원하는 비파괴 브라우저 암실 — 클라우드 업로드 없음."
+    "footerNote": "실시간 히스토그램, 분할 비교, 자르기, 멀티 포맷 저장을 지원하는 비파괴 브라우저 암실 — 클라우드 업로드 없음.",
+    "upgradeProCta": "Cloud AI Pro 잠금 해제"
   },
   "login_upgrade_offer": {
     "badge": "AffinityStudio에 오신 것을 환영합니다",

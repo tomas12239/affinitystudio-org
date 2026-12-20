@@ -117,10 +117,50 @@ export async function POST(req: Request) {
       const existingUser = await findUserByUuid(existingGuestUuid);
       if (existingUser && isGuestUserRecord(existingUser)) {
         let claimed = false;
+        let newlyIssuedRawToken = "";
         if (claimFree) {
           const currentCredits = await getUserCredits(existingGuestUuid);
           if (!currentCredits.is_recharged && currentCredits.left_credits <= 0) {
-            const rawToken = await getGuestTrialToken();
+            let rawToken = await getGuestTrialToken();
+            if (!rawToken) {
+              // Checkout-first guest (provisioned via ensureZeroCreditCheckoutGuest without gc_tok):
+              // attach a fresh guest_sessions row so the exact 5-point anti-abuse RPC can evaluate
+              // and grant one-time trial credits without deadlocking the user at 0 credits.
+              const networkBasis =
+                parsedNetwork || (ip ? `raw:${ip}` : `anon:${existingGuestUuid}`);
+              const candidateRawToken = randomHex(32);
+              const [tokenHash, networkKey, deviceKey, browserHash] =
+                await Promise.all([
+                  riskKey("session-token", candidateRawToken),
+                  riskKey("network", networkBasis),
+                  riskKey("device", deviceSignal),
+                  browserKey ? riskKey("browser", browserKey) : Promise.resolve(""),
+                ]);
+
+              const oneHourAgoIso = new Date(Date.now() - 60 * 60 * 1000).toISOString();
+              const { count: recentOpens } = await supabase
+                .from("affinitystudio_guest_sessions")
+                .select("token_hash", { count: "exact", head: true })
+                .eq("network_key", networkKey)
+                .gt("created_at", oneHourAgoIso);
+
+              if ((recentOpens ?? 0) < 30) {
+                const { error: sessionInsertError } = await supabase
+                  .from("affinitystudio_guest_sessions")
+                  .insert({
+                    token_hash: tokenHash,
+                    user_uuid: existingGuestUuid,
+                    device_key: deviceKey,
+                    browser_key: browserHash,
+                    network_key: networkKey,
+                    legacy_device_key: null,
+                  });
+                if (!sessionInsertError) {
+                  rawToken = candidateRawToken;
+                  newlyIssuedRawToken = candidateRawToken;
+                }
+              }
+            }
             if (rawToken) {
               const tokenHash = await riskKey("session-token", rawToken);
               const { data: claimOk } = await supabase.rpc(
@@ -149,6 +189,9 @@ export async function POST(req: Request) {
         );
         res.headers.append("Set-Cookie", buildGuestCookieHeader(refreshedCookie));
         res.headers.append("Set-Cookie", buildGuestFlagCookieHeader());
+        if (newlyIssuedRawToken) {
+          res.headers.append("Set-Cookie", buildGuestTokenCookieHeader(newlyIssuedRawToken));
+        }
         return res;
       }
     }

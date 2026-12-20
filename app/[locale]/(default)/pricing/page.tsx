@@ -101,7 +101,7 @@ export default async function PricingPage({
   };
 
   return (
-    <div className="bg-[#050505] py-12 text-[#f5f2eb] sm:py-16">
+    <div className="bg-[#050505] py-5 text-[#f5f2eb] sm:py-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -118,7 +118,7 @@ export default async function PricingPage({
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav
           aria-label="Breadcrumb"
-          className="mb-6 flex items-center gap-1.5 text-xs text-[#9e9990]"
+          className="mb-3 flex items-center gap-1.5 text-xs text-[#9e9990]"
         >
           <Link
             href={localizePath(safeLocale, "/")}
@@ -136,19 +136,19 @@ export default async function PricingPage({
         </nav>
 
         <div className="mx-auto max-w-3xl text-center">
-          <span className="inline-flex items-center rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-3.5 py-1 text-xs font-semibold text-[#a7f175]">
+          <span className="inline-flex items-center rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-3 py-0.5 text-xs font-semibold text-[#a7f175]">
             <span>{copy.hero.badge}</span>
           </span>
-          <h1 className="mt-4 font-serif text-4xl font-bold tracking-[-0.025em] text-white sm:text-5xl">
+          <h1 className="mt-2.5 font-serif text-3xl font-bold tracking-[-0.025em] text-white sm:text-4xl">
             <span>{copy.hero.h1}</span>
           </h1>
-          <p className="mt-4 text-base leading-7 text-[#b3aea5]">
+          <p className="mt-2 text-sm leading-6 text-[#b3aea5] sm:text-base">
             <span>{copy.hero.subtitle}</span>
           </p>
         </div>
 
-        <div className="mt-10">
-          <PricingI18n />
+        <div className="mt-5">
+          <PricingI18n compactHeader />
         </div>
 
         <section

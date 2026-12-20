@@ -208,7 +208,7 @@
     "sample_tip": "クリックで拡大表示 • スワイプまたは矢印で他のサンプルを見る",
     "error_selection": "先にプロンプトを入力し、スタイルを選択してください",
     "prompt_label": "プロンプト",
-    "prompt_placeholder": "作りたいイメージや編集内容を入力... 例：「夕暮れの静かな山岳風景、シネマティックな光、4K」",
+    "prompt_placeholder": "写真をアップロードして編集内容を入力 — 例：「スタジオ照明に変更」「全身像に変更」「背景の不要物を消去」...",
     "smart_expansion": "スマートプロンプト拡張",
     "number_of_images_label": "生成枚数",
     "seed_label": "シード値",
@@ -1016,7 +1016,11 @@
     "apply": "変更を適用",
     "upscale_auto_fit": "大きな画像は端末メモリに合わせて出力サイズを自動調整します。元のファイルは変更されません。",
     "upscale_fit_notice": "出力サイズを {width} × {height}（元画像の約 {scale} 倍）に最適化しました。",
-    "upscale_reduced_notice": "この出力は元画像より小さくなっています。より高解像度で保存するにはPCブラウザをご利用ください。"
+    "upscale_reduced_notice": "この出力は元画像より小さくなっています。より高解像度で保存するにはPCブラウザをご利用ください。",
+    "upgrade_banner_title": "Cloud AI Studio にアップグレード",
+    "upgrade_banner_desc": "プロンプトによるAIレタッチ、スタジオ照明、優先4K書き出しを解放 — 最安",
+    "upgrade_banner_cta": "Pro Studio を解放",
+    "continue_in_ai": "AIエディターで続ける"
   },
   "mediaRecovery": {
     "failed": "画像を一時的に読み込めません。",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "クレジットパックを見る"
       }
-    }
+    },
+    "trySamplePhoto": "サンプル写真で試す"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "編集を続ける",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "長押しで元画像",
     "originalBadge": "元画像",
     "gradedBadge": "補正後",
-    "footerNote": "リアルタイムヒストグラム・分割比較・トリミング・複数形式書き出し対応の非破壊ブラウザ暗室（クラウド送信なし）。"
+    "footerNote": "リアルタイムヒストグラム・分割比較・トリミング・複数形式書き出し対応の非破壊ブラウザ暗室（クラウド送信なし）。",
+    "upgradeProCta": "Cloud AI Pro を解放"
   },
   "login_upgrade_offer": {
     "badge": "AffinityStudioへようこそ",

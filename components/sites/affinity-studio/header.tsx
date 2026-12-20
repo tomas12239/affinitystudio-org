@@ -123,10 +123,10 @@ export default function AffinityHeader() {
     <header className="sticky top-0 z-40 border-b border-white/[0.08] bg-[#050505]/95 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:gap-3 sm:px-6 lg:px-8">
         {/* Left: Brand mark + Nav */}
-        <div className="flex min-w-0 items-center gap-4 lg:gap-7">
+        <div className="flex min-w-0 items-center gap-3 lg:gap-5 xl:gap-7">
           <Link
             href={localizePath(locale, "/")}
-            className="group flex min-w-0 shrink items-center gap-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a7f175] sm:gap-2.5"
+            className="group flex shrink-0 items-center gap-1.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a7f175] sm:gap-2.5"
           >
             <img
               src="/logo.svg"
@@ -137,7 +137,7 @@ export default function AffinityHeader() {
             />
             <span
               translate="no"
-              className="notranslate truncate font-serif text-base font-bold tracking-tight text-white sm:text-xl"
+              className="notranslate whitespace-nowrap font-serif text-[15px] font-bold tracking-tight text-white sm:text-xl"
             >
               AffinityStudio
             </span>
@@ -145,7 +145,7 @@ export default function AffinityHeader() {
 
           <nav
             aria-label={t("primaryNavLabel")}
-            className="hidden items-center gap-1 md:flex"
+            className="hidden items-center gap-0.5 md:flex lg:gap-1"
           >
             <div
               className="relative"
@@ -156,7 +156,7 @@ export default function AffinityHeader() {
                 type="button"
                 onClick={() => setToolsOpen((v) => !v)}
                 aria-expanded={toolsOpen}
-                className="inline-flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-[#d6d1c8] transition hover:bg-white/[0.06] hover:text-white"
+                className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium text-[#d6d1c8] transition hover:bg-white/[0.06] hover:text-white lg:px-3"
               >
                 <span>{t("studioTools")}</span>
                 <ChevronDown
@@ -201,7 +201,7 @@ export default function AffinityHeader() {
 
             <Link
               href={localizePath(locale, "/pricing/")}
-              className={`rounded-lg px-3 py-2 text-sm font-medium transition ${
+              className={`whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium transition lg:px-3 ${
                 isActive("/pricing")
                   ? "bg-white/[0.08] text-white"
                   : "text-[#d6d1c8] hover:bg-white/[0.06] hover:text-white"
@@ -211,7 +211,7 @@ export default function AffinityHeader() {
             </Link>
             <Link
               href={localizePath(locale, "/about/")}
-              className={`rounded-lg px-3 py-2 text-sm font-medium transition ${
+              className={`whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium transition lg:px-3 ${
                 isActive("/about")
                   ? "bg-white/[0.08] text-white"
                   : "text-[#d6d1c8] hover:bg-white/[0.06] hover:text-white"
@@ -221,7 +221,7 @@ export default function AffinityHeader() {
             </Link>
             <Link
               href={localizePath(locale, "/contact/")}
-              className={`rounded-lg px-3 py-2 text-sm font-medium transition ${
+              className={`whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium transition lg:px-3 ${
                 isActive("/contact")
                   ? "bg-white/[0.08] text-white"
                   : "text-[#d6d1c8] hover:bg-white/[0.06] hover:text-white"
@@ -233,7 +233,7 @@ export default function AffinityHeader() {
         </div>
 
         {/* Right: Locale Switcher + Credits + SignIn + Electric Lime Studio CTA */}
-        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-2">
           <AffinityLocaleSwitcher placement="header" />
           <div className="hidden lg:block">
             <CreditsDisplay />
@@ -242,7 +242,7 @@ export default function AffinityHeader() {
           <Link
             href={localizePath(locale, "/#studio")}
             onClick={(event) => handleOpenStudioClick(event)}
-            className="hidden items-center gap-1.5 rounded-xl bg-[#a7f175] px-4 py-2 text-sm font-bold text-[#0c100b] transition hover:bg-[#baf690] sm:inline-flex"
+            className="hidden items-center gap-1.5 whitespace-nowrap rounded-xl bg-[#a7f175] px-3.5 py-2 text-sm font-bold text-[#0c100b] transition hover:bg-[#baf690] xl:inline-flex"
           >
             <Sparkles className="size-3.5" aria-hidden="true" />
             <span>{t("openStudio")}</span>

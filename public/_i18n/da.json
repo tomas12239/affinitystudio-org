@@ -208,7 +208,7 @@
     "sample_tip": "Klik på billedet for fuld størrelse • Stryg eller brug piletaster for at se flere",
     "error_selection": "Indtast først en prompt og vælg en stil",
     "prompt_label": "Prompt",
-    "prompt_placeholder": "Beskriv hvad du vil skabe... f.eks. 'Et roligt bjerglandskab ved solnedgang, filmisk lys, 4K'",
+    "prompt_placeholder": "Upload et foto og beskriv din redigering — f.eks. 'Skift til studielys, udvid til helfigur eller fjern baggrundsrod'...",
     "smart_expansion": "Smart udvidelse",
     "number_of_images_label": "Antal billeder",
     "seed_label": "Seed",
@@ -1016,7 +1016,11 @@
     "apply": "Anvend ændringer",
     "upscale_auto_fit": "Store billeder tilpasses automatisk til enhedens hukommelse. Din originalfil ændres ikke.",
     "upscale_fit_notice": "Output justeret til {width} × {height} (ca. {scale}× originalen).",
-    "upscale_reduced_notice": "Dette output er mindre end originalen. Brug en computer for større opløsning."
+    "upscale_reduced_notice": "Dette output er mindre end originalen. Brug en computer for større opløsning.",
+    "upgrade_banner_title": "Opgrader til Cloud AI Studio",
+    "upgrade_banner_desc": "Lås op for prompt-styret AI-retouchering, studielys og prioriteret 4K-eksport fra",
+    "upgrade_banner_cta": "Lås op for Pro Studio",
+    "continue_in_ai": "Fortsæt i AI-editor"
   },
   "mediaRecovery": {
     "failed": "Billedet er midlertidigt utilgængeligt.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "Se kreditpakker"
       }
-    }
+    },
+    "trySamplePhoto": "Prøv med eksempelfoto"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Fortsæt redigeringen",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Hold for original",
     "originalBadge": "Original",
     "gradedBadge": "Graderet",
-    "footerNote": "Ikke-destruktivt mørkekammer i browseren med live histogram, før/efter-skyder, beskæring & eksport i flere formater — helt uden upload til skyen."
+    "footerNote": "Ikke-destruktivt mørkekammer i browseren med live histogram, før/efter-skyder, beskæring & eksport i flere formater — helt uden upload til skyen.",
+    "upgradeProCta": "Lås op for Cloud AI Pro"
   },
   "login_upgrade_offer": {
     "badge": "Velkommen til AffinityStudio",

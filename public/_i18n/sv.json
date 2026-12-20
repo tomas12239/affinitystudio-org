@@ -208,7 +208,7 @@
     "sample_tip": "Klicka på bilden för full storlek • Svep eller använd pilarna för att se fler",
     "error_selection": "Ange en prompt och välj en stil först",
     "prompt_label": "Prompt",
-    "prompt_placeholder": "Beskriv vad du vill skapa eller ändra... t.ex. 'Ett stilla fjällandskap i solnedgång, varmt filmiskt ljus, 4K'",
+    "prompt_placeholder": "Ladda upp ett foto och beskriv redigeringen — t.ex. 'Lägg till studioljus, gör till helkroppsporträtt eller ta bort störande objekt'...",
     "smart_expansion": "Smart utvidgning",
     "number_of_images_label": "Antal bilder",
     "seed_label": "Seed",
@@ -1016,7 +1016,11 @@
     "apply": "Tillämpa ändringar",
     "upscale_auto_fit": "Stora bilder anpassas automatiskt till en mindre utdata för att passa din enhet. Originalfilen förblir oförändrad.",
     "upscale_fit_notice": "Utdatan justerades till {width} × {height} (ungefär {scale}× originalet).",
-    "upscale_reduced_notice": "Resultatet är mindre än originalet. Använd en dator för större upplösning."
+    "upscale_reduced_notice": "Resultatet är mindre än originalet. Använd en dator för större upplösning.",
+    "upgrade_banner_title": "Uppgradera till Cloud AI Studio",
+    "upgrade_banner_desc": "Lås upp promptstyrd AI-retusch, studioljus och prioriterad 4K-export från",
+    "upgrade_banner_cta": "Lås upp Pro Studio",
+    "continue_in_ai": "Fortsätt i AI-redigeraren"
   },
   "mediaRecovery": {
     "failed": "Bilden är tillfälligt otillgänglig.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "Visa kreditpaket"
       }
-    }
+    },
+    "trySamplePhoto": "Testa med exempelfoto"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Fortsätt skapa",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Håll för original",
     "originalBadge": "Original",
     "gradedBadge": "Graderad",
-    "footerNote": "Icke-destruktivt mörkrum i webbläsaren med livehistogram, delningsridå, beskärning och export i flera format — helt utan molnuppladdning."
+    "footerNote": "Icke-destruktivt mörkrum i webbläsaren med livehistogram, delningsridå, beskärning och export i flera format — helt utan molnuppladdning.",
+    "upgradeProCta": "Lås upp Cloud AI Pro"
   },
   "login_upgrade_offer": {
     "badge": "Välkommen till AffinityStudio",

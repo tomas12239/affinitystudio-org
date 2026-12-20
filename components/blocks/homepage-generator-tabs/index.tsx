@@ -130,6 +130,25 @@ export default function HomepageGeneratorTabs({
     }, 60);
   };
 
+  const applySamplePhotoEdit = (imageUrl: string, prompt: string) => {
+    setMode("image");
+    trackAnalyticsEvent("homepage_control_clicked", {
+      action: "sample_photo_edit",
+      source: "ai_photo_editor",
+    });
+    window.setTimeout(() => {
+      window.dispatchEvent(
+        new CustomEvent("affinity:load-sample-photo", {
+          detail: { imageUrl, prompt },
+        }),
+      );
+    }, 80);
+  };
+
+  const trySampleLabel = t("affinityHome.trySamplePhoto", {
+    defaultMessage: "Try with sample photo",
+  });
+
   const badges = [
     t("hero.badges.0", { defaultMessage: "No Software Install" }),
     t("hero.badges.1", { defaultMessage: "Prompt & Pixel Darkroom" }),
@@ -141,18 +160,18 @@ export default function HomepageGeneratorTabs({
     <section
       id={sectionId}
       aria-label={resolvedTitle}
-      className="relative overflow-hidden border-b border-white/[0.08] bg-[#050505] pb-10 pt-4 text-[#f5f2eb] sm:pb-16 sm:pt-10"
+      className="relative overflow-hidden border-b border-white/[0.08] bg-[#050505] pb-8 pt-2.5 text-[#f5f2eb] sm:pb-12 sm:pt-5"
     >
       {/* Subtle electric lime radial glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-[radial-gradient(ellipse_at_top,rgba(167,241,117,0.12),transparent_64%)]"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[360px] bg-[radial-gradient(ellipse_at_top,rgba(167,241,117,0.12),transparent_64%)]"
       />
 
       {/* Editorial floating art accents on ultra-wide desktop */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-4 top-12 hidden w-36 overflow-hidden rounded-2xl border border-white/10 opacity-45 shadow-2xl 2xl:block"
+        className="pointer-events-none absolute left-4 top-10 hidden w-36 overflow-hidden rounded-2xl border border-white/10 opacity-45 shadow-2xl 2xl:block"
       >
         <img
           src="/images/affinity-studio/studio-portrait.webp"
@@ -164,7 +183,7 @@ export default function HomepageGeneratorTabs({
       </div>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-4 top-16 hidden w-36 overflow-hidden rounded-2xl border border-white/10 opacity-45 shadow-2xl 2xl:block"
+        className="pointer-events-none absolute right-4 top-12 hidden w-36 overflow-hidden rounded-2xl border border-white/10 opacity-45 shadow-2xl 2xl:block"
       >
         <img
           src="/images/affinity-studio/studio-product-cutout.webp"
@@ -176,9 +195,9 @@ export default function HomepageGeneratorTabs({
       </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Compact high-contrast editorial hero (lifts studio controls into mobile fold) */}
-        <div className="mx-auto mb-4 max-w-4xl text-center sm:mb-8">
-          <div className="mb-3 hidden items-center gap-2 rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-3.5 py-1 text-xs font-semibold text-[#a7f175] sm:inline-flex">
+        {/* Compact high-contrast editorial hero (lifts studio controls & Generate CTA into desktop & mobile fold) */}
+        <div className="mx-auto mb-3 max-w-4xl text-center sm:mb-4">
+          <div className="mb-2 hidden items-center gap-2 rounded-full border border-[#a7f175]/30 bg-[#a7f175]/10 px-3 py-0.5 text-xs font-semibold text-[#a7f175] sm:inline-flex">
             <span className="size-1.5 rounded-full bg-[#a7f175]" />
             <span>
               {t("hero.kicker", {
@@ -188,7 +207,7 @@ export default function HomepageGeneratorTabs({
             </span>
           </div>
 
-          <h1 className="font-serif text-3xl font-bold tracking-[-0.03em] text-white sm:text-5xl lg:text-[3.5rem] lg:leading-[1.04]">
+          <h1 className="font-serif text-3xl font-bold tracking-[-0.03em] text-white sm:text-4xl lg:text-[3.1rem] lg:leading-[1.05]">
             <span translate="no" className="notranslate">
               Affinity Studio
             </span>{" "}
@@ -197,11 +216,11 @@ export default function HomepageGeneratorTabs({
             </em>
           </h1>
 
-          <p className="mx-auto mt-2 max-w-2xl text-balance text-xs leading-5 text-[#b8b3aa] sm:mt-4 sm:text-base sm:leading-7">
+          <p className="mx-auto mt-1.5 max-w-2xl text-balance text-xs leading-5 text-[#b8b3aa] sm:mt-2.5 sm:text-sm sm:leading-6">
             <span>{resolvedDescription}</span>
           </p>
 
-          <ul className="mt-4 hidden flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-[#d4cfc6] sm:flex">
+          <ul className="mt-2.5 hidden flex-wrap items-center justify-center gap-x-5 gap-y-1.5 text-xs font-medium text-[#d4cfc6] sm:flex">
             {badges.map((badge) => (
               <li key={badge} className="inline-flex items-center gap-1.5">
                 <Check
@@ -274,10 +293,23 @@ export default function HomepageGeneratorTabs({
           </TabsList>
         </Tabs>
 
-        {/* Quick Studio Prompts */}
+        {/* Quick Studio Prompts + One-click Sample Photo Try */}
         {mode === "image" && (
-          <div className="mx-auto mt-3 hidden max-w-5xl flex-wrap items-center justify-center gap-2 sm:flex">
-            <span className="text-xs font-semibold text-[#8f8a82]">
+          <div className="mx-auto mt-2.5 flex max-w-5xl flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+            <button
+              type="button"
+              onClick={() =>
+                applySamplePhotoEdit(
+                  "/images/affinity-studio/studio-portrait.webp",
+                  quickPrompts[0]?.prompt || QUICK_STUDIO_PROMPTS[0].prompt,
+                )
+              }
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#a7f175]/45 bg-[#a7f175]/12 px-3 py-1 text-xs font-bold text-[#a7f175] transition hover:bg-[#a7f175]/22"
+            >
+              <Sparkles className="size-3 shrink-0" aria-hidden="true" />
+              <span>{trySampleLabel}</span>
+            </button>
+            <span className="hidden text-xs font-semibold text-[#8f8a82] sm:inline">
               <span>{quickPromptsLabel}</span>
             </span>
             {quickPrompts.map((item) => (
@@ -285,7 +317,7 @@ export default function HomepageGeneratorTabs({
                 key={item.label}
                 type="button"
                 onClick={() => applyQuickPrompt(item.prompt)}
-                className="rounded-full border border-white/12 bg-[#141312] px-3 py-1 text-xs font-medium text-[#d6d1c8] transition hover:border-[#a7f175]/60 hover:bg-[#1c1f18] hover:text-[#a7f175]"
+                className="hidden rounded-full border border-white/12 bg-[#141312] px-3 py-1 text-xs font-medium text-[#d6d1c8] transition hover:border-[#a7f175]/60 hover:bg-[#1c1f18] hover:text-[#a7f175] sm:inline-flex"
               >
                 <span>{item.label}</span>
               </button>
@@ -294,14 +326,18 @@ export default function HomepageGeneratorTabs({
         )}
 
         {/* Active Workbench Container */}
-        <div className="mt-5">
+        <div className="mt-3 sm:mt-4">
           {mode === "canvas" ? (
             <PixelCanvasLab onSendToAi={applyQuickPrompt} />
           ) : null}
 
           {isBrowserToolMode(mode) ? (
             <div className="rounded-2xl border border-white/10 bg-[#121110] p-2 sm:p-4">
-              <BrowserImageTool key={mode} mode={mode} />
+              <BrowserImageTool
+                key={mode}
+                mode={mode}
+                onContinueInAi={(nextPrompt) => applyQuickPrompt(nextPrompt)}
+              />
             </div>
           ) : null}
 

@@ -43,7 +43,6 @@ export default function useOneTapLogin(options: OneTapOptions = {}) {
     const clientId = process.env.NEXT_PUBLIC_AUTH_GOOGLE_ID;
     if (!clientId) return;
 
-    triggeredRef.current = true;
     let cancelled = false;
 
     const handleCredential = async (credential: string) => {
@@ -66,6 +65,8 @@ export default function useOneTapLogin(options: OneTapOptions = {}) {
     };
 
     const startOneTap = async () => {
+      if (triggeredRef.current || cancelled || isDismissed()) return;
+      triggeredRef.current = true;
       const start = Date.now();
       while (!cancelled && Date.now() - start < 4000) {
         if ((globalThis as any).google?.accounts?.id) break;
@@ -97,6 +98,26 @@ export default function useOneTapLogin(options: OneTapOptions = {}) {
         console.warn("[OneTap] initialize/prompt skipped:", err);
       }
     };
+
+    // On mobile viewports (<768px), Google One Tap covers the bottom 30% of the
+    // screen right over the studio prompt textarea. Defer until the user completes
+    // a first generation/tool action (`affinity:prompt-onetap`) so the first fold
+    // stays completely unobstructed.
+    const isMobileViewport =
+      typeof window !== "undefined" && window.innerWidth < 768;
+
+    if (isMobileViewport) {
+      const onDeferredTrigger = () => {
+        void startOneTap();
+      };
+      window.addEventListener("affinity:prompt-onetap", onDeferredTrigger, {
+        once: true,
+      });
+      return () => {
+        cancelled = true;
+        window.removeEventListener("affinity:prompt-onetap", onDeferredTrigger);
+      };
+    }
 
     void startOneTap();
 

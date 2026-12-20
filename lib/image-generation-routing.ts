@@ -40,8 +40,10 @@ export type ImageRoutePlan = {
 
 // Keep provider strategy in one place so changing an ordered provider chain does
 // not touch provider clients, task lifecycle, billing, polling, or webhooks.
-// Primary uses healthy funded GRSAI (gpt-image-2.5) with KIE / EvoLink / Replicate
-// fallbacks — never keyless Siray or 401 Runware.
+// Primary T2I uses healthy funded GRSAI (gpt-image-2.5) with EvoLink / Replicate
+// fallbacks; photo editing (free_edit / paid_edit) uses fast KIE nano-banana-edit
+// primary (~10-18s) with GRSAI gpt-image-2.5 fallback so mobile edit users never
+// stall 60s+ waiting for a first result.
 export const IMAGE_ROUTE_POLICY = {
   free_t2i: {
     primary: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
@@ -64,12 +66,12 @@ export const IMAGE_ROUTE_POLICY = {
     },
   },
   free_edit: {
-    primary: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
-    fallback: { provider: "kie", model: KIE_NANO_BANANA_EDIT_MODEL },
+    primary: { provider: "kie", model: KIE_NANO_BANANA_EDIT_MODEL },
+    fallback: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
   },
   paid_edit: {
-    primary: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
-    fallback: { provider: "kie", model: KIE_NANO_BANANA_EDIT_MODEL },
+    primary: { provider: "kie", model: KIE_NANO_BANANA_EDIT_MODEL },
+    fallback: { provider: "grsai", model: GRSAI_PRIMARY_IMAGE_MODEL },
   },
 } satisfies Record<
   "free_t2i" | "paid_t2i" | "free_edit" | "paid_edit",

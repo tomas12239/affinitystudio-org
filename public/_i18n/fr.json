@@ -208,7 +208,7 @@
     "sample_tip": "Cliquez sur l'image pour l'afficher en grand • Balayez ou utilisez les flèches pour en voir d'autres",
     "error_selection": "Veuillez d'abord saisir un prompt et sélectionner un style",
     "prompt_label": "Prompt",
-    "prompt_placeholder": "Décrivez ce que vous souhaitez créer... Ex. : « Paysage alpin paisible au coucher du soleil, lumière cinématographique, 4K »",
+    "prompt_placeholder": "Importez une photo et décrivez la retouche — ex. : 'Éclairage studio, transformer en portrait en pied ou supprimer les éléments gênants'...",
     "smart_expansion": "Enrichissement intelligent",
     "number_of_images_label": "Nombre d'images",
     "seed_label": "Graine (Seed)",
@@ -1016,7 +1016,11 @@
     "apply": "Appliquer les modifications",
     "upscale_auto_fit": "Les grandes images adoptent automatiquement une sortie adaptée à la mémoire de cet appareil. Votre fichier d'origine reste intact.",
     "upscale_fit_notice": "Sortie ajustée à {width} × {height} (environ {scale}× l'original).",
-    "upscale_reduced_notice": "Cette sortie est plus petite que l'original. Utilisez un ordinateur pour un agrandissement supérieur."
+    "upscale_reduced_notice": "Cette sortie est plus petite que l'original. Utilisez un ordinateur pour un agrandissement supérieur.",
+    "upgrade_banner_title": "Passer à Cloud AI Studio",
+    "upgrade_banner_desc": "Débloquez la retouche IA par prompt, l’éclairage studio et l’export 4K prioritaire dès",
+    "upgrade_banner_cta": "Débloquer Pro Studio",
+    "continue_in_ai": "Continuer dans l’éditeur IA"
   },
   "mediaRecovery": {
     "failed": "L'image est temporairement indisponible.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "Voir les packs de crédits"
       }
-    }
+    },
+    "trySamplePhoto": "Essayer avec une photo exemple"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Poursuivez vos créations",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Maintenir pour l'original",
     "originalBadge": "Originale",
     "gradedBadge": "Étalonnée",
-    "footerNote": "Chambre noire navigateur non destructive avec histogramme temps réel, rideau avant/après, recadrage et export multi-format — sans aucun envoi cloud."
+    "footerNote": "Chambre noire navigateur non destructive avec histogramme temps réel, rideau avant/après, recadrage et export multi-format — sans aucun envoi cloud.",
+    "upgradeProCta": "Débloquer Cloud AI Pro"
   },
   "login_upgrade_offer": {
     "badge": "Bienvenue sur AffinityStudio",

@@ -208,7 +208,7 @@
     "sample_tip": "Klik op de afbeelding voor volledig formaat • Veeg of gebruik de pijlen voor meer",
     "error_selection": "Vul eerst een prompt in en kies een stijl",
     "prompt_label": "Prompt",
-    "prompt_placeholder": "Beschrijf wat je wilt maken of aanpassen... bijv. 'Rustig berglandschap bij zonsondergang, warm licht, 4K'",
+    "prompt_placeholder": "Upload een foto en beschrijf je bewerking — bijv. 'Studio-tegenlicht toevoegen, wijzigen naar volledig portret of achtergrond opruimen'...",
     "smart_expansion": "Slimme uitbreiding",
     "number_of_images_label": "Aantal afbeeldingen",
     "seed_label": "Seed",
@@ -1016,7 +1016,11 @@
     "apply": "Wijzigingen toepassen",
     "upscale_auto_fit": "Grote foto's krijgen automatisch een passend uitvoerformaat voor dit apparaat. Je origineel blijft ongewijzigd.",
     "upscale_fit_notice": "Uitvoer aangepast naar {width} × {height} (ongeveer {scale}× het origineel).",
-    "upscale_reduced_notice": "Deze uitvoer is kleiner dan het origineel. Gebruik een computer voor een groter resultaat."
+    "upscale_reduced_notice": "Deze uitvoer is kleiner dan het origineel. Gebruik een computer voor een groter resultaat.",
+    "upgrade_banner_title": "Upgrade naar Cloud AI Studio",
+    "upgrade_banner_desc": "Ontgrendel prompt-gestuurde AI-retouche, studiolicht en snelle 4K-exports vanaf",
+    "upgrade_banner_cta": "Ontgrendel Pro Studio",
+    "continue_in_ai": "Verder in AI-editor"
   },
   "mediaRecovery": {
     "failed": "Afbeelding is tijdelijk niet beschikbaar.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "Bekijk creditpakketten"
       }
-    }
+    },
+    "trySamplePhoto": "Test met voorbeeldfoto"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Blijf creëren",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Houd vast: Origineel",
     "originalBadge": "Origineel",
     "gradedBadge": "Bewerkt",
-    "footerNote": "Niet-destructieve browser-doka met live histogram, vergelijkingsschuif, uitsnijden & export in elk formaat — zonder cloudupload."
+    "footerNote": "Niet-destructieve browser-doka met live histogram, vergelijkingsschuif, uitsnijden & export in elk formaat — zonder cloudupload.",
+    "upgradeProCta": "Ontgrendel Cloud AI Pro"
   },
   "login_upgrade_offer": {
     "badge": "Welkom bij AffinityStudio",

@@ -128,7 +128,13 @@ async function withBackground(blob: Blob, fill: string) {
   }
 }
 
-export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
+export default function BrowserImageTool({
+  mode,
+  onContinueInAi,
+}: {
+  mode: BrowserToolMode;
+  onContinueInAi?: (prompt: string) => void;
+}) {
   const t = useTranslations("browser_tools");
   const { user, setShowPricingModal } = useAppContext();
   const isPaidUser = Boolean(user?.credits?.is_recharged);
@@ -440,24 +446,50 @@ export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
             <div className="mt-4 flex flex-col items-start justify-between gap-3 rounded-2xl border border-[#a7f175]/35 bg-[#a7f175]/10 p-4 sm:flex-row sm:items-center">
               <div className="min-w-0">
                 <p className="text-xs font-bold text-[#a7f175]">
-                  <span>Upgrade to Cloud AI Studio</span>
+                  <span>{t("upgrade_banner_title")}</span>
                 </p>
                 <p className="mt-0.5 text-xs text-muted-foreground">
-                  <span>Unlock prompt-guided AI retouching, studio lighting &amp; priority 4K exports from </span>
-                  <span translate="no" className="font-bold text-foreground">$4.99</span>
+                  <span>{t("upgrade_banner_desc")}</span>{" "}
+                  <span translate="no" className="notranslate font-bold text-foreground">$4.99</span>
                 </p>
               </div>
-              <Button
-                type="button"
-                size="sm"
-                onClick={() => {
-                  trackAnalyticsEvent("BrowserToolUpgradeClicked", { tool: mode, completed: completed.length });
-                  setShowPricingModal(true);
-                }}
-                className="min-h-10 shrink-0 rounded-xl bg-[#a7f175] px-4 text-xs font-black text-[#0c100b] hover:bg-[#95e262]"
-              >
-                <span>Unlock Pro Studio</span>
-              </Button>
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                {onContinueInAi && (
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="outline"
+                    onClick={() => {
+                      const suggestedPrompt =
+                        mode === "background"
+                          ? "Place the cutout subject onto a clean warm studio backdrop with natural contact shadows and soft rim lighting"
+                          : mode === "watermark"
+                            ? "Finish retouching the cleaned photo with balanced studio lighting, crisp natural texture, and neutral white balance"
+                            : "Enhance fine details, micro-contrast, and studio lighting cleanly while preserving authentic skin and surface texture";
+                      trackAnalyticsEvent("BrowserToolContinueInAiClicked", {
+                        tool: mode,
+                        completed: completed.length,
+                      });
+                      onContinueInAi(suggestedPrompt);
+                    }}
+                    className="min-h-10 rounded-xl border-[#a7f175]/40 bg-black/30 px-3.5 text-xs font-bold text-[#a7f175] hover:bg-[#a7f175]/15"
+                  >
+                    <Sparkles className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
+                    <span>{t("continue_in_ai")}</span>
+                  </Button>
+                )}
+                <Button
+                  type="button"
+                  size="sm"
+                  onClick={() => {
+                    trackAnalyticsEvent("BrowserToolUpgradeClicked", { tool: mode, completed: completed.length });
+                    setShowPricingModal(true);
+                  }}
+                  className="min-h-10 shrink-0 rounded-xl bg-[#a7f175] px-4 text-xs font-black text-[#0c100b] hover:bg-[#95e262]"
+                >
+                  <span>{t("upgrade_banner_cta")}</span>
+                </Button>
+              </div>
             </div>
           )}
         </div>

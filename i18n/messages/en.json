@@ -208,7 +208,7 @@
     "sample_tip": "Click image to view full size • Swipe or use arrows to see more",
     "error_selection": "Please enter a prompt and select a style first",
     "prompt_label": "Prompt",
-    "prompt_placeholder": "Describe what you want to create... e.g., 'A serene mountain landscape at sunset, cinematic lighting, 4K'",
+    "prompt_placeholder": "Upload a photo and describe your edit — e.g., 'Switch to studio rim lighting, expand to full-body portrait, or remove background clutter'...",
     "smart_expansion": "Smart Expansion",
     "number_of_images_label": "Number of Images",
     "seed_label": "Seed",
@@ -1016,7 +1016,11 @@
     "apply": "Apply changes",
     "upscale_auto_fit": "Large images automatically use a smaller output to fit this device. Your original file stays unchanged.",
     "upscale_fit_notice": "Output adjusted to {width} × {height} (approximately {scale}× the original).",
-    "upscale_reduced_notice": "This output is smaller than the original. Use a computer for a larger output."
+    "upscale_reduced_notice": "This output is smaller than the original. Use a computer for a larger output.",
+    "upgrade_banner_title": "Upgrade to Cloud AI Studio",
+    "upgrade_banner_desc": "Unlock prompt-guided AI retouching, studio lighting & priority 4K exports from",
+    "upgrade_banner_cta": "Unlock Pro Studio",
+    "continue_in_ai": "Continue in AI Editor"
   },
   "mediaRecovery": {
     "failed": "Image is temporarily unavailable.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "View Credit Packs"
       }
-    }
+    },
+    "trySamplePhoto": "Try with sample photo"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Keep creating",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Hold Original",
     "originalBadge": "Original",
     "gradedBadge": "Graded",
-    "footerNote": "Non-destructive browser darkroom with live histogram, split curtain, crop & multi-format export — zero cloud upload."
+    "footerNote": "Non-destructive browser darkroom with live histogram, split curtain, crop & multi-format export — zero cloud upload.",
+    "upgradeProCta": "Unlock Cloud AI Pro"
   },
   "login_upgrade_offer": {
     "badge": "Welcome to AffinityStudio",

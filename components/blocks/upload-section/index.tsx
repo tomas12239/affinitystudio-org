@@ -741,8 +741,73 @@ export default function UploadSection({
     setOutputCount(draft.outputCount);
   });
 
+  const appendImageFilesRef = useRef(appendImageFiles);
+  appendImageFilesRef.current = appendImageFiles;
+  const isLoadingSampleRef = useRef(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    const onLoadSamplePhoto = async (event: Event) => {
+      const detail = (event as CustomEvent<{ imageUrl?: string; prompt?: string }>)
+        .detail;
+      if (!detail || cancelled) return;
+      if (typeof detail.prompt === "string" && detail.prompt.trim()) {
+        setPrompt(detail.prompt.trim());
+      }
+      if (
+        typeof detail.imageUrl === "string" &&
+        detail.imageUrl.startsWith("/") &&
+        !isLoadingSampleRef.current &&
+        uploadedImagesRef.current.length === 0 &&
+        pendingImageCountRef.current === 0
+      ) {
+        isLoadingSampleRef.current = true;
+        try {
+          const resp = await fetch(detail.imageUrl);
+          if (cancelled || !resp.ok) return;
+          const blob = await resp.blob();
+          if (
+            cancelled ||
+            uploadedImagesRef.current.length > 0 ||
+            pendingImageCountRef.current > 0
+          ) {
+            return;
+          }
+          const mime = ALLOWED_UPLOAD_IMAGE_TYPES.has(blob.type)
+            ? blob.type
+            : "image/webp";
+          const file = new File([blob], "sample-photo.webp", { type: mime });
+          await appendImageFilesRef.current([file]);
+        } catch {
+          // Non-fatal: prompt is still applied even if sample image fetch fails.
+        } finally {
+          isLoadingSampleRef.current = false;
+        }
+      }
+      if (cancelled) return;
+      const promptEl = document.querySelector<HTMLTextAreaElement>(
+        "textarea.home-image-creator__prompt",
+      );
+      promptEl?.focus({ preventScroll: true });
+    };
+    window.addEventListener("affinity:load-sample-photo", onLoadSamplePhoto);
+    return () => {
+      cancelled = true;
+      window.removeEventListener(
+        "affinity:load-sample-photo",
+        onLoadSamplePhoto,
+      );
+    };
+  }, []);
+
   const handleGenerateDesign = async () => {
     if (isSubmittingRef.current) return;
+    const isZeroCreditUnrechargedGuest =
+      !session?.user &&
+      Boolean(user?.uuid) &&
+      !user?.credits?.is_recharged &&
+      (user?.credits?.left_credits ?? 0) <= 0;
+
     if (!session?.user && !user?.uuid) {
       const guestUser = ensureGuestSession
         ? await ensureGuestSession({ claimFree: true })
@@ -752,6 +817,8 @@ export default function UploadSection({
         toast.error(<span>{t("upload.login_required")}</span>);
         return;
       }
+    } else if (isZeroCreditUnrechargedGuest && ensureGuestSession) {
+      await ensureGuestSession({ claimFree: true }).catch(() => null);
     }
 
     if (!prompt.trim()) {
@@ -1103,6 +1170,9 @@ export default function UploadSection({
               isGeneratingRef.current = false;
               isSubmittingRef.current = false;
               activeGenerationIdRef.current = null;
+              if (!session?.user) {
+                window.dispatchEvent(new CustomEvent("affinity:prompt-onetap"));
+              }
             }, 500);
             return;
           }

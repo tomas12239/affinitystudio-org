@@ -208,7 +208,7 @@
     "sample_tip": "Bild anklicken für Vollansicht • Wischen oder Pfeile für weitere Beispiele",
     "error_selection": "Bitte geben Sie zuerst einen Prompt ein und wählen Sie einen Stil",
     "prompt_label": "Prompt",
-    "prompt_placeholder": "Beschreiben Sie Ihr Motiv... z. B. „Ruhige Berglandschaft im Abendlicht, filmische Beleuchtung, 4K“",
+    "prompt_placeholder": "Foto hochladen und Bearbeitung beschreiben — z. B. 'Studiolicht hinzufügen, in Ganzkörperporträt ändern oder Hintergrund aufräumen'...",
     "smart_expansion": "Intelligente Erweiterung",
     "number_of_images_label": "Anzahl der Bilder",
     "seed_label": "Seed",
@@ -1016,7 +1016,11 @@
     "apply": "Änderungen anwenden",
     "upscale_auto_fit": "Große Bilder passen ihre Ausgabe automatisch an den Arbeitsspeicher dieses Geräts an. Ihre Originaldatei bleibt unverändert.",
     "upscale_fit_notice": "Ausgabe angepasst auf {width} × {height} (etwa {scale}× des Originals).",
-    "upscale_reduced_notice": "Diese Ausgabe ist kleiner als das Original. Nutzen Sie für größere Auflösungen einen Desktop-Computer."
+    "upscale_reduced_notice": "Diese Ausgabe ist kleiner als das Original. Nutzen Sie für größere Auflösungen einen Desktop-Computer.",
+    "upgrade_banner_title": "Upgrade auf Cloud AI Studio",
+    "upgrade_banner_desc": "Prompt-gestützte KI-Retusche, Studiolicht & schnelle 4K-Exporte freischalten ab",
+    "upgrade_banner_cta": "Pro Studio freischalten",
+    "continue_in_ai": "Im KI-Editor weiterbearbeiten"
   },
   "mediaRecovery": {
     "failed": "Das Bild ist vorübergehend nicht verfügbar.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "Credit-Pakete ansehen"
       }
-    }
+    },
+    "trySamplePhoto": "Mit Beispielfoto testen"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Weiter bearbeiten",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Halten für Original",
     "originalBadge": "Original",
     "gradedBadge": "Bearbeitet",
-    "footerNote": "Verlustfreie Browser-Dunkelkammer mit Live-Histogramm, Vorher-Nachher-Teiler, Zuschnitt und Multi-Format-Export — ganz ohne Cloud-Upload."
+    "footerNote": "Verlustfreie Browser-Dunkelkammer mit Live-Histogramm, Vorher-Nachher-Teiler, Zuschnitt und Multi-Format-Export — ganz ohne Cloud-Upload.",
+    "upgradeProCta": "Cloud AI Pro freischalten"
   },
   "login_upgrade_offer": {
     "badge": "Willkommen bei AffinityStudio",

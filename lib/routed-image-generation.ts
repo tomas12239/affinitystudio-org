@@ -68,12 +68,12 @@ const LOG_PREFIX = "[ImageRouter]";
 const PROVIDER_TIMEOUT_MS: Record<RoutedImageProvider, number> = {
   cloudflare: 60_000,
   replicate: 10 * 60_000,
-  grsai: 80_000,
+  grsai: 45_000,
   evolink: 5 * 60_000,
   siray: 5 * 60_000,
   runware: 5 * 60_000,
   fal: 5 * 60_000,
-  kie: 10 * 60_000,
+  kie: 90_000,
 };
 
 type TransitionSource = "submission" | "polling" | "webhook";

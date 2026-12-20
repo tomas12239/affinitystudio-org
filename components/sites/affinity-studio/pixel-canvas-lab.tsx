@@ -15,6 +15,7 @@ import {
   Upload,
 } from "lucide-react";
 import { trackAnalyticsEvent } from "@/lib/analytics";
+import { useAppContext } from "@/contexts/app";
 
 type PixelSettings = {
   exposure: number;
@@ -392,6 +393,8 @@ export default function PixelCanvasLab({
   onSendToAi?: (prompt: string) => void;
 }) {
   const t = useTranslations("pixelLab");
+  const { user, setShowPricingModal } = useAppContext();
+  const isPaidUser = Boolean(user?.credits?.is_recharged);
   const [imageSrc, setImageSrc] = useState(SAMPLE_FRAMES[0].src);
   const [settings, setSettings] = useState<PixelSettings>(DEFAULT_SETTINGS);
   const [transform, setTransform] = useState<TransformState>(DEFAULT_TRANSFORM);
@@ -812,6 +815,30 @@ export default function PixelCanvasLab({
               >
                 <Sparkles className="size-3.5" aria-hidden="true" />
                 <span>{t("sendToAi")}</span>
+              </button>
+            )}
+            {!isPaidUser && (
+              <button
+                type="button"
+                onClick={() => {
+                  trackAnalyticsEvent("PixelLabUpgradeClicked", {
+                    source: "pixel_lab_export_bar",
+                  });
+                  setShowPricingModal(true);
+                }}
+                className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.04] px-3 py-2 text-xs font-semibold text-[#e6f9d8] transition hover:border-[#a7f175]/50 hover:bg-[#a7f175]/10"
+              >
+                <span>
+                  {t("upgradeProCta", {
+                    defaultMessage: "Unlock Cloud AI Pro",
+                  })}
+                </span>
+                <span
+                  translate="no"
+                  className="notranslate rounded bg-[#a7f175]/20 px-1.5 py-0.5 text-[10px] font-black text-[#a7f175]"
+                >
+                  $4.99
+                </span>
               </button>
             )}
             <input

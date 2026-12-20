@@ -208,7 +208,7 @@
     "sample_tip": "Haz clic en la imagen para verla a tamaño completo • Desliza o usa las flechas para ver más",
     "error_selection": "Introduce un prompt y selecciona un estilo primero",
     "prompt_label": "Prompt",
-    "prompt_placeholder": "Describe qué quieres crear o editar... p. ej., 'Un paisaje de montaña sereno al atardecer, luz cinematográfica, 4K'",
+    "prompt_placeholder": "Sube una foto y describe el retoque — ej.: 'Iluminación de estudio, cambiar a cuerpo completo o quitar objetos del fondo'...",
     "smart_expansion": "Expansión inteligente",
     "number_of_images_label": "Número de imágenes",
     "seed_label": "Semilla",
@@ -1016,7 +1016,11 @@
     "apply": "Aplicar cambios",
     "upscale_auto_fit": "Las imágenes muy grandes usan automáticamente una salida más contenida para adaptarse a este dispositivo. Tu archivo original no cambia.",
     "upscale_fit_notice": "Salida ajustada a {width} × {height} (aproximadamente {scale}× el original).",
-    "upscale_reduced_notice": "Esta salida es más pequeña que el original. Usa un ordenador para obtener un tamaño mayor."
+    "upscale_reduced_notice": "Esta salida es más pequeña que el original. Usa un ordenador para obtener un tamaño mayor.",
+    "upgrade_banner_title": "Mejora a Cloud AI Studio",
+    "upgrade_banner_desc": "Desbloquea retoque IA por prompt, iluminación de estudio y exportación 4K prioritaria desde",
+    "upgrade_banner_cta": "Desbloquear Pro Studio",
+    "continue_in_ai": "Seguir en Editor IA"
   },
   "mediaRecovery": {
     "failed": "La imagen no está disponible temporalmente.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "Ver packs de créditos"
       }
-    }
+    },
+    "trySamplePhoto": "Probar con foto de ejemplo"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Sigue creando",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Mantener para ver original",
     "originalBadge": "Original",
     "gradedBadge": "Editada",
-    "footerNote": "Cuarto oscuro no destructivo en tu navegador con histograma en vivo, cortina comparativa, recorte y exportación multiformato, sin subir archivos a la nube."
+    "footerNote": "Cuarto oscuro no destructivo en tu navegador con histograma en vivo, cortina comparativa, recorte y exportación multiformato, sin subir archivos a la nube.",
+    "upgradeProCta": "Desbloquear Cloud AI Pro"
   },
   "login_upgrade_offer": {
     "badge": "Te damos la bienvenida a AffinityStudio",

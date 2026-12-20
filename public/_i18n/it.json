@@ -208,7 +208,7 @@
     "sample_tip": "Clicca sull'immagine per ingrandire • Scorri o usa le frecce per vederne altre",
     "error_selection": "Inserisci prima un prompt e seleziona uno stile",
     "prompt_label": "Prompt",
-    "prompt_placeholder": "Descrivi cosa vuoi creare o ritoccare... es. 'Paesaggio alpino al tramonto, luce calda cinematografica, 4K'",
+    "prompt_placeholder": "Carica una foto e descrivi la modifica — es.: 'Luce da studio, trasforma in figura intera o rimuovi gli oggetti sullo sfondo'...",
     "smart_expansion": "Espansione intelligente",
     "number_of_images_label": "Numero di immagini",
     "seed_label": "Seed",
@@ -1016,7 +1016,11 @@
     "apply": "Applica modifiche",
     "upscale_auto_fit": "Le immagini molto grandi usano automaticamente un output adattato a questo dispositivo. Il file originale resta intatto.",
     "upscale_fit_notice": "Output adattato a {width} × {height} (circa {scale}× rispetto all'originale).",
-    "upscale_reduced_notice": "Questo output è più piccolo dell'originale. Usa un computer per ottenere dimensioni maggiori."
+    "upscale_reduced_notice": "Questo output è più piccolo dell'originale. Usa un computer per ottenere dimensioni maggiori.",
+    "upgrade_banner_title": "Passa a Cloud AI Studio",
+    "upgrade_banner_desc": "Sblocca fotoritocco IA da prompt, luci da studio ed esportazioni 4K prioritarie da",
+    "upgrade_banner_cta": "Sblocca Pro Studio",
+    "continue_in_ai": "Continua nell’editor IA"
   },
   "mediaRecovery": {
     "failed": "Immagine temporaneamente non disponibile.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "Vedi pacchetti crediti"
       }
-    }
+    },
+    "trySamplePhoto": "Prova con foto di esempio"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Continua a creare",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Tieni premuto: Originale",
     "originalBadge": "Originale",
     "gradedBadge": "Ritoccata",
-    "footerNote": "Camera oscura browser non distruttiva con istogramma live, tendina confronto, ritaglio ed esportazione multiformato — zero caricamento cloud."
+    "footerNote": "Camera oscura browser non distruttiva con istogramma live, tendina confronto, ritaglio ed esportazione multiformato — zero caricamento cloud.",
+    "upgradeProCta": "Sblocca Cloud AI Pro"
   },
   "login_upgrade_offer": {
     "badge": "Benvenuto su AffinityStudio",

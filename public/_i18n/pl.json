@@ -208,7 +208,7 @@
     "sample_tip": "Kliknij obraz, aby powiększyć • Przesuwaj lub użyj strzałek, aby zobaczyć więcej",
     "error_selection": "Najpierw wpisz prompt i wybierz styl",
     "prompt_label": "Prompt",
-    "prompt_placeholder": "Opisz, co chcesz uzyskać... np. „Spokojny górski krajobraz o zachodzie słońca, filmowe oświetlenie, 4K”",
+    "prompt_placeholder": "Prześlij zdjęcie i opisz edycję — np. 'Dodaj światło studyjne, zmień na całą sylwetkę lub usuń zbędne obiekty z tła'...",
     "smart_expansion": "Inteligentne rozszerzanie",
     "number_of_images_label": "Liczba obrazów",
     "seed_label": "Ziarno (Seed)",
@@ -1016,7 +1016,11 @@
     "apply": "Zastosuj zmiany",
     "upscale_auto_fit": "Dla dużych plików automatycznie dobieramy bezpieczny rozmiar wyjściowy pod pamięć urządzenia. Oryginał pozostaje bez zmian.",
     "upscale_fit_notice": "Rozmiar wyjściowy dopasowano do {width} × {height} (ok. {scale}× względem oryginału).",
-    "upscale_reduced_notice": "Ten wynik jest mniejszy od oryginału. Skorzystaj z komputera, aby uzyskać wyższą rozdzielczość."
+    "upscale_reduced_notice": "Ten wynik jest mniejszy od oryginału. Skorzystaj z komputera, aby uzyskać wyższą rozdzielczość.",
+    "upgrade_banner_title": "Przejdź na Cloud AI Studio",
+    "upgrade_banner_desc": "Odblokuj retusz AI z promptu, oświetlenie studyjne i priorytetowy eksport 4K od",
+    "upgrade_banner_cta": "Odblokuj Pro Studio",
+    "continue_in_ai": "Kontynuuj w edytorze AI"
   },
   "mediaRecovery": {
     "failed": "Obraz jest chwilowo niedostępny.",
@@ -1465,7 +1469,8 @@
         ],
         "cta": "Zobacz pakiety kredytów"
       }
-    }
+    },
+    "trySamplePhoto": "Wypróbuj na przykładowym zdjęciu"
   },
   "mobile_starter_pricing_modal": {
     "choose_title": "Twórz dalej bez przerw",
@@ -1608,7 +1613,8 @@
     "holdOriginal": "Przytrzymaj — oryginał",
     "originalBadge": "Oryginał",
     "gradedBadge": "Po korekcie",
-    "footerNote": "Niedestrukcyjna ciemnia w przeglądarce z histogramem na żywo, kurtyną przed/po, kadrowaniem i eksportem — bez wysyłania w chmurę."
+    "footerNote": "Niedestrukcyjna ciemnia w przeglądarce z histogramem na żywo, kurtyną przed/po, kadrowaniem i eksportem — bez wysyłania w chmurę.",
+    "upgradeProCta": "Odblokuj Cloud AI Pro"
   },
   "login_upgrade_offer": {
     "badge": "Witaj w AffinityStudio",

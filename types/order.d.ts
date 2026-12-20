@@ -69,4 +69,5 @@ export interface Order {
   provider_period_number?: number;
   provider_order_id?: string;
   refund_status?: "pending" | "succeeded" | "failed";
+  site_key?: string;
 }

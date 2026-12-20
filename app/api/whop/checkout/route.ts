@@ -141,6 +141,7 @@ export async function POST(req: Request) {
       product_name: product.name,
       valid_months: product.validMonths ?? undefined,
       payment_provider: "whop",
+      site_key: "affinitystudio",
       checkout_attempt_id: checkoutAttemptId,
       order_type: isOneTime ? "one_time" : "subscription_initial",
       subscription_status: isOneTime ? undefined : "pending",

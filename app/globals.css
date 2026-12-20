@@ -2932,9 +2932,10 @@ html[dir="rtl"] .font-serif {
 .home-image-creator__reference-add,
 .home-image-creator__reference-thumb {
   position: relative;
-  width: 82px;
-  height: 112px;
-  flex: 0 0 82px;
+  width: 96px;
+  min-height: 112px;
+  height: auto;
+  flex: 0 0 96px;
   overflow: hidden;
   border: 1px dashed rgb(186 255 88 / 0.3);
   border-radius: 0.75rem;
@@ -2946,7 +2947,10 @@ html[dir="rtl"] .font-serif {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.35rem;
+  gap: 0.25rem;
+  padding: 0.45rem 0.35rem;
+  text-align: center;
+  line-height: 1.2;
   color: rgb(201 255 125);
   font-size: 0.72rem;
   font-weight: 700;
@@ -2959,8 +2963,10 @@ html[dir="rtl"] .font-serif {
 }
 
 .home-image-creator__reference-add small {
-  color: rgb(125 141 132);
+  color: rgb(156 172 163);
   font-size: 0.62rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
 }
 
 .home-image-creator__reference-thumb img {

@@ -90,9 +90,11 @@ export const productData = {
 export default function PricingI18n({
   headingLevel = "h2",
   sectionId = "pricing",
+  compactHeader = false,
 }: {
   headingLevel?: "h1" | "h2";
   sectionId?: string | null;
+  compactHeader?: boolean;
 }) {
   const {
     user,
@@ -475,39 +477,43 @@ export default function PricingI18n({
   };
 
   return (
-    <section id={sectionId ?? undefined} className="relative overflow-hidden bg-[#050505] pb-14 pt-3 text-white md:pb-20 md:pt-5">
+    <section id={sectionId ?? undefined} className={`relative overflow-hidden bg-[#050505] pb-12 text-white md:pb-16 ${compactHeader ? "pt-1 md:pt-2" : "pt-3 md:pt-5"}`}>
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(167,241,117,0.10),transparent_45%),linear-gradient(180deg,#050505_0%,#0d0c0b_54%,#050505_100%)]"></div>
       <div className="landing-wide-shell">
-        <div className="relative z-10 mx-auto mb-4 max-w-[112rem] overflow-hidden rounded-[20px] border border-[#a7f175]/25 bg-[#121110] shadow-[0_16px_50px_rgba(0,0,0,0.4)]">
-          <div
-            className="absolute inset-0 bg-cover bg-[center_55%] opacity-30 grayscale contrast-125"
-            style={{ backgroundImage: "url('/images/affinity-studio/studio-macro.webp')" }}
-          />
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,10,9,0.98)_0%,rgba(18,17,16,0.92)_52%,rgba(18,17,16,0.55)_82%,rgba(10,10,9,0.28)_100%)]" />
-          <div className="absolute inset-y-0 left-0 w-1.5 bg-[#a7f175]" />
+        {!compactHeader && (
+          <div className="relative z-10 mx-auto mb-4 max-w-[112rem] overflow-hidden rounded-[20px] border border-[#a7f175]/25 bg-[#121110] shadow-[0_16px_50px_rgba(0,0,0,0.4)]">
+            <div
+              className="absolute inset-0 bg-cover bg-[center_55%] opacity-30 grayscale contrast-125"
+              style={{ backgroundImage: "url('/images/affinity-studio/studio-macro.webp')" }}
+            />
+            <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,10,9,0.98)_0%,rgba(18,17,16,0.92)_52%,rgba(18,17,16,0.55)_82%,rgba(10,10,9,0.28)_100%)]" />
+            <div className="absolute inset-y-0 left-0 w-1.5 bg-[#a7f175]" />
 
-          <div className="relative flex flex-col items-start justify-center px-5 py-3.5 sm:px-7 sm:py-4 md:flex-row md:items-center md:justify-between md:gap-6">
-            <h2 className="font-serif text-lg font-bold leading-[1.15] tracking-[-0.02em] text-white sm:text-xl md:text-2xl">
-              <span className="text-[#a7f175]">{t("marketing_banner.title_line_1")}</span>{" "}
-              <span>{t("marketing_banner.title_line_2")}</span>
-            </h2>
-            <p className="mt-1.5 max-w-xl text-xs font-medium leading-4 text-[#c8c3ba] md:mt-0">
-              <span className="font-bold text-white">
-              {t("marketing_banner.models")}
-              </span>
-              <span> {t("marketing_banner.description")}</span>
+            <div className="relative flex flex-col items-start justify-center px-5 py-3.5 sm:px-7 sm:py-4 md:flex-row md:items-center md:justify-between md:gap-6">
+              <h2 className="font-serif text-lg font-bold leading-[1.15] tracking-[-0.02em] text-white sm:text-xl md:text-2xl">
+                <span className="text-[#a7f175]">{t("marketing_banner.title_line_1")}</span>{" "}
+                <span>{t("marketing_banner.title_line_2")}</span>
+              </h2>
+              <p className="mt-1.5 max-w-xl text-xs font-medium leading-4 text-[#c8c3ba] md:mt-0">
+                <span className="font-bold text-white">
+                {t("marketing_banner.models")}
+                </span>
+                <span> {t("marketing_banner.description")}</span>
+              </p>
+            </div>
+          </div>
+        )}
+
+        {!compactHeader && (
+          <div className="relative z-10 mx-auto mb-4 max-w-4xl text-center">
+            <Heading className="mb-1.5 text-balance font-serif text-3xl font-bold leading-[1.06] tracking-[-0.025em] text-white md:text-4xl">
+              {t('title')}
+            </Heading>
+            <p className="mx-auto max-w-3xl text-sm leading-6 text-slate-400 md:text-base">
+              {t('description')}
             </p>
           </div>
-        </div>
-
-        <div className="relative z-10 mx-auto mb-4 max-w-4xl text-center">
-          <Heading className="mb-1.5 text-balance font-serif text-3xl font-bold leading-[1.06] tracking-[-0.025em] text-white md:text-4xl">
-            {t('title')}
-          </Heading>
-          <p className="mx-auto max-w-3xl text-sm leading-6 text-slate-400 md:text-base">
-            {t('description')}
-          </p>
-        </div>
+        )}
 
         <div id="pricing-plans" className="flex scroll-mt-24 flex-col items-center gap-2">
           {groups && groups.length > 0 && (

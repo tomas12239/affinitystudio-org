@@ -30,9 +30,9 @@ import {
 const POLL_LEASE_MS = 120_000;
 const NORMAL_POLL_INTERVAL_MS = 3_000;
 const MAX_POLL_BACKOFF_MS = 60_000;
-// A GRS-AI task that has already been accepted gets an 80 second user-facing
-// window. It then falls back to KIE instead of issuing another GRS-AI task.
-const GRSAI_ATTEMPT_TIMEOUT_MS = 80_000;
+// A GRS-AI task that has already been accepted gets a 45 second user-facing
+// window (safely covering normal 29-35s T2I runs) before failing over to KIE.
+const GRSAI_ATTEMPT_TIMEOUT_MS = 45_000;
 const KIE_ATTEMPT_TIMEOUT_MS = 10 * 60_000;
 const KIE_START_TIMEOUT_MS = 15 * 60_000;
 const GRSAI_RETRY_CLAIM_TIMEOUT_MS = 2 * 60_000;
@@ -277,7 +277,7 @@ export async function reconcileStaleUserImageGenerations(
   options?: { minAgeMs?: number; limit?: number }
 ): Promise<number> {
   if (!userUuid) return 0;
-  const minAgeMs = options?.minAgeMs ?? 3 * 60_000;
+  const minAgeMs = options?.minAgeMs ?? 90_000;
   const limit = options?.limit ?? 3;
   let reconciled = 0;
 
