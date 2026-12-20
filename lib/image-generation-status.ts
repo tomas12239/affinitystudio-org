@@ -2,6 +2,7 @@ import { resumeModeratedOutput, readModeratedTask } from '@/lib/content-moderati
 import {
   claimImageProviderPoll,
   findImageGenerationByUuid,
+  findStaleProcessingImageGenerationsForUser,
   ImageGenerationStatus,
 } from "@/models/image-generation";
 import { getSupabaseClient, getTableName } from "@/models/db";
@@ -269,6 +270,45 @@ export async function syncImageGenerationStatus(
     });
     return (await findImageGenerationByUuid(claimed.uuid)) || claimed;
   }
+}
+
+export async function reconcileStaleUserImageGenerations(
+  userUuid: string,
+  options?: { minAgeMs?: number; limit?: number }
+): Promise<number> {
+  if (!userUuid) return 0;
+  const minAgeMs = options?.minAgeMs ?? 3 * 60_000;
+  const limit = options?.limit ?? 3;
+  let reconciled = 0;
+
+  try {
+    const olderThanIso = new Date(Date.now() - minAgeMs).toISOString();
+    const staleRecords = await findStaleProcessingImageGenerationsForUser(
+      userUuid,
+      olderThanIso,
+      limit
+    );
+    for (const record of staleRecords) {
+      try {
+        await syncImageGenerationStatus(record);
+        reconciled++;
+      } catch (error) {
+        console.warn(
+          "[reconcileStaleUserImageGenerations] sync failed:",
+          record.uuid,
+          error
+        );
+      }
+    }
+  } catch (error) {
+    console.warn(
+      "[reconcileStaleUserImageGenerations] query failed:",
+      userUuid,
+      error
+    );
+  }
+
+  return reconciled;
 }
 
 export function imageGenerationStatusView(record: ImageGeneration) {

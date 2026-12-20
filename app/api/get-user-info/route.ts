@@ -6,6 +6,7 @@ import { isLocalFreeRoutingTestUser } from "@/lib/image-generation-test-routing"
 import { findUserByUuid } from "@/models/user";
 import { getUserUuid } from "@/services/user";
 import { getUserCredits } from "@/services/credit";
+import { reconcileStaleUserImageGenerations } from "@/lib/image-generation-status";
 
 export async function POST(req: Request) {
   try {
@@ -19,6 +20,7 @@ export async function POST(req: Request) {
       return respErr("user not exist");
     }
 
+    await reconcileStaleUserImageGenerations(user_uuid);
     user.credits = await getUserCredits(user_uuid);
     if (isLocalFreeRoutingTestUser(user_uuid)) {
       user.credits.is_recharged = false;

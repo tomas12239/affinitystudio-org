@@ -533,6 +533,28 @@ export async function getImageGenerationsByUserUuid(
   return data;
 }
 
+export async function findStaleProcessingImageGenerationsForUser(
+  user_uuid: string,
+  olderThanIso: string,
+  limit: number = 3
+): Promise<ImageGeneration[]> {
+  const supabase = getSupabaseClient();
+  const { data, error } = await supabase
+    .from(getTableName("image_generations"))
+    .select("*")
+    .eq("user_uuid", user_uuid)
+    .eq("status", ImageGenerationStatus.Processing)
+    .lt("created_at", olderThanIso)
+    .order("created_at", { ascending: true })
+    .limit(limit);
+
+  if (error) {
+    return [];
+  }
+
+  return (data || []) as ImageGeneration[];
+}
+
 export async function updateImageGenerationStatus(
   uuid: string,
   status: ImageGenerationStatus

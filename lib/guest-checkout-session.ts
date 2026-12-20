@@ -167,6 +167,17 @@ export async function ensureZeroCreditCheckoutGuest(
   const userEmail = `g_${compact}@guest.${host}`;
   const nowIso = new Date().toISOString();
 
+  const rawIp =
+    req.headers.get("cf-connecting-ip")?.trim() ||
+    req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    req.headers.get("x-real-ip")?.trim() ||
+    "";
+  const rawCountry = (req.headers.get("cf-ipcountry") || "").trim().toUpperCase();
+  const countryCode =
+    /^[A-Z]{2}$/.test(rawCountry) && rawCountry !== "XX" && rawCountry !== "T1"
+      ? rawCountry
+      : undefined;
+
   await insertUser({
     uuid: userUuid,
     email: userEmail,
@@ -175,6 +186,10 @@ export async function ensureZeroCreditCheckoutGuest(
     signin_type: "guest",
     signin_provider: "guest",
     signin_openid: userUuid,
+    signin_ip: rawIp || undefined,
+    country_code: countryCode,
+    site_key: "affinitystudio",
+    signup_domain: host,
     created_at: nowIso,
     invite_code: "",
     invited_by: "",

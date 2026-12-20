@@ -342,6 +342,15 @@ export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
     } catch { toast.error(t("processing_failed")); }
   };
   const downloadAll = async () => {
+    if (completed.length > 1 && !isPaidUser) {
+      trackAnalyticsEvent("BrowserToolUpgradeClicked", {
+        tool: mode,
+        trigger: "download_all",
+        completed: completed.length,
+      });
+      setShowPricingModal(true);
+      return;
+    }
     for (const item of completed) {
       await download(item);
       if (completed.length > 1) await new Promise((resolve) => window.setTimeout(resolve, 300));
@@ -396,7 +405,7 @@ export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
           </div>}
           {mode === "upscale" && <div className="mt-5 rounded-2xl border border-border bg-card/50 p-4">
             <div className="grid gap-4 sm:grid-cols-3 sm:divide-x sm:divide-border">
-              <fieldset className="space-y-2 sm:pr-4"><legend className="text-sm font-bold text-foreground"><span>{t("resolution")}</span></legend><div className="flex gap-4">{([2, 4] as const).map((value) => <label key={value} className="flex cursor-pointer items-center gap-1.5 text-sm text-foreground"><input type="radio" name="browser-upscale-scale" checked={scale === value} disabled={running} onChange={() => setScale(value)} className="accent-primary" /><span className="notranslate" translate="no">{value}×</span></label>)}</div></fieldset>
+              <fieldset className="space-y-2 sm:pr-4"><legend className="text-sm font-bold text-foreground"><span>{t("resolution")}</span></legend><div className="flex gap-4">{([2, 4] as const).map((value) => { const locked = value === 4 && !isPaidUser; return <label key={value} className="flex cursor-pointer items-center gap-1.5 text-sm text-foreground"><input type="radio" name="browser-upscale-scale" checked={scale === value} disabled={running} onChange={() => { if (locked) { trackAnalyticsEvent("BrowserToolUpgradeClicked", { tool: mode, trigger: "upscale_4x" }); setShowPricingModal(true); return; } setScale(value); }} className="accent-primary" /><span className="notranslate" translate="no">{value}×</span>{locked && <span className="notranslate rounded bg-[#a7f175]/20 px-1.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-[#a7f175]" translate="no">PRO</span>}</label>; })}</div></fieldset>
               <div className="flex items-center justify-between text-sm font-semibold text-foreground sm:flex-col sm:items-start sm:px-4"><span>{t("processing_mode")}</span><span className="flex items-center gap-1 text-xs text-primary"><span aria-hidden="true">●</span><span>{t("local_zero")}</span></span></div>
               <label className="flex items-center justify-between gap-2 text-sm font-semibold text-foreground sm:flex-col sm:items-start sm:pl-4"><span>{t("output_format")}</span><select value={format} disabled={running} onChange={(event) => setFormat(event.target.value as BrowserUpscaleFormat)} className="rounded-lg border border-border bg-background px-2 py-1 text-sm text-foreground"><option value="png">PNG</option><option value="jpg">JPG</option><option value="webp">WebP</option></select></label>
             </div>
@@ -418,7 +427,7 @@ export default function BrowserImageTool({ mode }: { mode: BrowserToolMode }) {
           </div>
         </div>
         <div className="min-w-0 bg-primary/[0.025] p-4 sm:p-6 lg:p-7">
-          <div className="flex flex-col items-start gap-3 sm:flex-row sm:justify-between"><div><div className="flex items-center gap-2 text-lg font-extrabold text-foreground"><span className="grid h-9 w-9 place-items-center rounded-xl bg-primary/15 text-primary"><ImageUp className="h-5 w-5" /></span><span>{t("results_title")}</span></div><p className="mt-2 text-sm leading-6 text-muted-foreground"><span>{t("results_description")}</span></p></div>{completed.length > 1 && <Button type="button" variant="outline" size="sm" onClick={() => void downloadAll()} className="min-h-11 shrink-0 border-border text-foreground"><Download className="mr-1 h-4 w-4" /><span>{t("download_all")}</span></Button>}</div>
+          <div className="flex flex-col items-start gap-3 sm:flex-row sm:justify-between"><div><div className="flex items-center gap-2 text-lg font-extrabold text-foreground"><span className="grid h-9 w-9 place-items-center rounded-xl bg-primary/15 text-primary"><ImageUp className="h-5 w-5" /></span><span>{t("results_title")}</span></div><p className="mt-2 text-sm leading-6 text-muted-foreground"><span>{t("results_description")}</span></p></div>{completed.length > 1 && <Button type="button" variant="outline" size="sm" onClick={() => void downloadAll()} className="min-h-11 shrink-0 border-border text-foreground"><Download className="mr-1 h-4 w-4" /><span>{t("download_all")}</span>{!isPaidUser && <span className="notranslate ml-1.5 rounded bg-[#a7f175]/20 px-1.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-[#a7f175]" translate="no">PRO</span>}</Button>}</div>
           {items.length === 0 ? <button type="button" onClick={() => inputRef.current?.click()} className="mt-5 grid min-h-[27rem] w-full cursor-pointer place-items-center rounded-2xl border border-dashed border-border bg-background/40 p-8 text-center transition hover:border-primary/60 hover:bg-primary/[0.04]"><div><Images className="mx-auto h-9 w-9 text-primary/50" /><p className="mt-4 text-sm text-muted-foreground"><span>{t("result_empty")}</span></p></div></button> : <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
             {items.map((item) => <div key={item.id} className="overflow-hidden rounded-2xl border border-border bg-background/60">
               <div className="relative aspect-[4/3] overflow-hidden bg-black"><img src={item.outputUrl || item.previewUrl} alt={item.file.name} className={`h-full w-full object-contain ${item.outputUrl || item.status === "failed" ? "" : "opacity-30 blur-[1px]"}`} />{item.status !== "completed" && <div className="absolute inset-0 grid place-items-center bg-black/30 p-4 text-center backdrop-blur-[1px]">{item.status === "failed" ? <div><AlertCircle className="mx-auto h-6 w-6 text-red-300" /><p className="mt-2 text-xs text-red-100"><span>{item.error}</span></p></div> : item.status === "ready" ? <span className="rounded-full bg-black/60 px-3 py-1.5 text-xs text-white"><span>{t("status_ready")}</span></span> : <div><Loader2 className="mx-auto h-6 w-6 animate-spin text-primary" /><p className="mt-2 text-xs text-white"><span>{t(`status_${item.status}`)}</span></p></div>}</div>}</div>

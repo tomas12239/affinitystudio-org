@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
@@ -78,6 +78,45 @@ export default function AffinityHeader() {
     const clean = href.replace(/\/+$/, "") || "/";
     const cur = stripSupportedLocale(pathname || "/").replace(/\/+$/, "") || "/";
     return cur === clean;
+  };
+
+  const handleOpenStudioClick = (
+    event: MouseEvent<HTMLAnchorElement>,
+    closeMobileDrawer = false,
+  ) => {
+    if (closeMobileDrawer) {
+      setMobileOpen(false);
+    }
+    if (!isActive("/")) {
+      return;
+    }
+    event.preventDefault();
+    const studioEl = document.getElementById("studio");
+    const promptEl = document.querySelector<HTMLTextAreaElement>(
+      "textarea.home-image-creator__prompt",
+    );
+    if (studioEl) {
+      studioEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (promptEl) {
+      promptEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+    if (promptEl) {
+      promptEl.focus({ preventScroll: true });
+      promptEl.classList.add(
+        "ring-2",
+        "ring-[#a7f175]",
+        "ring-offset-2",
+        "ring-offset-[#0c100b]",
+      );
+      window.setTimeout(() => {
+        promptEl.classList.remove(
+          "ring-2",
+          "ring-[#a7f175]",
+          "ring-offset-2",
+          "ring-offset-[#0c100b]",
+        );
+      }, 1200);
+    }
   };
 
   return (
@@ -202,6 +241,7 @@ export default function AffinityHeader() {
           <SignToggle />
           <Link
             href={localizePath(locale, "/#studio")}
+            onClick={(event) => handleOpenStudioClick(event)}
             className="hidden items-center gap-1.5 rounded-xl bg-[#a7f175] px-4 py-2 text-sm font-bold text-[#0c100b] transition hover:bg-[#baf690] sm:inline-flex"
           >
             <Sparkles className="size-3.5" aria-hidden="true" />
@@ -266,7 +306,7 @@ export default function AffinityHeader() {
             <div className="pt-2">
               <Link
                 href={localizePath(locale, "/#studio")}
-                onClick={() => setMobileOpen(false)}
+                onClick={(event) => handleOpenStudioClick(event, true)}
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#a7f175] px-4 py-2.5 text-sm font-bold text-[#0c100b]"
               >
                 <Sparkles className="size-4" aria-hidden="true" />

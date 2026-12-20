@@ -884,7 +884,13 @@ export default function UploadSection({
       setProgressPercent(5);
       setGenerationProgress(t("upload.progress_creating"));
 
-      if (!explicitModel && !isPaidUser && mode === "t2i" && !complexImagePrompt) {
+      if (
+        process.env.NEXT_PUBLIC_STOCK_IMAGE_FALLBACK_ENABLED === "true" &&
+        !explicitModel &&
+        !isPaidUser &&
+        mode === "t2i" &&
+        !complexImagePrompt
+      ) {
         try {
           const stockClientRequestId =
             typeof crypto.randomUUID === "function"

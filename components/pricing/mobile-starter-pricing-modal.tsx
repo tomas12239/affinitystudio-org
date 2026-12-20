@@ -73,7 +73,7 @@ const CATALOG = productData as unknown as Record<
   PricingGroup,
   readonly PricingProduct[]
 >;
-const DEFAULT_PURCHASE_TYPE: PurchaseType = "subscription";
+const DEFAULT_PURCHASE_TYPE: PurchaseType = "one-time";
 const DEFAULT_SUBSCRIPTION_PERIOD: SubscriptionPeriod = "monthly";
 
 function eligibleProducts(group: PricingGroup) {
@@ -527,6 +527,15 @@ export default function MobileStarterPricingModal() {
               amountMinor={selectedProduct.amount}
               currency={selectedProduct.currency}
               featured
+              analyticsContext={{
+                source:
+                  typeof loginContext.pricingModalContext?.source === "string"
+                    ? loginContext.pricingModalContext.source
+                    : "pricing_modal",
+                pricing_surface: "modal",
+                modal_variant: "mobile_starter",
+                pricing_group: activeGroup,
+              }}
             />
               <div className="mt-1.5 flex items-center justify-center gap-1.5 text-center text-[10px] font-medium text-zinc-500">
                 <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-400" />

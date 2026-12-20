@@ -139,7 +139,7 @@ export default async function RootLayout({
   const description = metaT("description");
 
   const countryInfo = await getCountryFromCloudflare();
-  const isEU = countryInfo ? isEuropeanCountry(countryInfo.country_code) : true;
+  const isEU = countryInfo ? isEuropeanCountry(countryInfo.country_code) : false;
   const baseUrl = (process.env.NEXT_PUBLIC_BASE_URL || BASE_URL).replace(
     /\/+$/,
     "",
